@@ -1,0 +1,95 @@
+{
+ "id": "2a08ce3fbfe3",
+ "created": "2026-11-29T03:13:34+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/police-trace-1980s-electoral-records-in-sonia-gandhi-citizenship-case-12390524#publisher=newsstand",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Police locate 1980s election records in Sonia Gandhi case",
+  "hook": "Old voting files could shape a high‑profile citizenship probe.",
+  "what": "Police have retrieved electoral records from the 1980s that are linked to the Sonia Gandhi citizenship case. The investigation has been scheduled for further hearing on December 14.",
+  "why": "The documents may influence the outcome of a prominent legal battle, showing how past political data can affect current affairs. Stay tuned for updates on the case.",
+  "tags": [
+   "politics",
+   "legal",
+   "SoniaGandhi",
+   "India",
+   "news"
+  ]
+ },
+ "ml": {
+  "headline": "പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസിൽ കണ്ടെത്തി",
+  "hook": "പഴയ വോട്ടിംഗ് ഫയലുകൾ ഉയർന്ന പ്രൊഫൈൽ സിവിലി കേസിനെ ബാധിക്കാം.",
+  "what": "പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസുമായി ബന്ധപ്പെട്ടതായി കണ്ടെത്തി. കേസ് ഡിസംബർ 14-ന് കൂടുതൽ നടപടികളിലേക്ക് നീക്കപ്പെടും.",
+  "why": "ഈ രേഖകൾ പ്രശസ്തമായ നിയമപരമായ പോരാട്ടത്തിന്റെ ഫലത്തെ ബാധിക്കാം, പഴയ രാഷ്ട്രീയ ഡാറ്റ ഇന്നത്തെ കാര്യങ്ങളിൽ എങ്ങനെ സ്വാധീനിക്കാമെന്ന് കാണിക്കുന്നു. അപ്ഡേറ്റുകൾക്കായി കാത്തിരിക്കുക.",
+  "tags": [
+   "രാഷ്ട്രീയം",
+   "നിയമം",
+   "SoniaGandhi",
+   "ഇന്ത്യ",
+   "വാർത്ത"
+  ],
+  "say": "പഴയ വോട്ടിംഗ് ഫയലുകൾ ഉയർന്ന പ്രൊഫൈൽ സിവിലി കേസിനെ ബാധിക്കാം. പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസുമായി ബന്ധപ്പെട്ടതായി കണ്ടെത്തി. കേസ് ഡിസംബർ 14-ന് കൂടുതൽ നടപടികളിലേക്ക് നീക്കപ്പെടും. ഈ രേഖകൾ പഴയ രാഷ്ട്രീയ ഡാറ്റ ഇന്നത്തെ നിയമ പോരാട്ടത്തെ എങ്ങനെ സ്വാധീനിക്കുമെന്നു കാണിക്കുന്നു. അപ്ഡേറ്റുകൾക്കായി കാത്തിരിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "legal",
+   "SoniaGandhi",
+   "India",
+   "news"
+  ]
+ },
+ "beats": {
+  "cover": "OLD VOTES, NEW DRAMA?",
+  "cover_accent": "VOTES",
+  "beats": [
+   {
+    "title": "VOTING FILES FOUND?",
+    "accent": "FILES",
+    "query": "old voting records",
+    "en": "Police have uncovered election records from the 1980s that are tied to Sonia Gandhi’s citizenship case.",
+    "ml": "പോലീസ് 1980‑കളിലെ തിരഞ്ഞെടുപ്പ് ഫയലുകൾ കണ്ടെത്തി, സോണിയ ഗാൻധിയുടെ സിറ്റിസൻഷിപ്പ് കേസുമായി ബന്ധപ്പെട്ടവയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "court documents",
+    "en": "These aren’t just dusty papers – they could be the missing link in a high‑profile legal battle.",
+    "ml": "ഇവ പഴയ പേപ്പറുകൾ മാത്രം അല്ല – ഉയർന്ന പ്രൊഫൈൽ നിയമപോരാട്ടത്തിൽ നഷ്ടപ്പെട്ട കണക്ഷൻ ആയിരിക്കാം."
+   },
+   {
+    "title": "WHAT'S IN THEM?",
+    "accent": "WHAT'S",
+    "query": "voter list archive",
+    "en": "The files contain voter rolls and ballot details from the 1980s, the era when Sonia first entered politics.",
+    "ml": "ഫയലുകളിൽ 1980‑കളിലെ വോട്ടർ പട്ടികയും ബല്ലറ്റ് വിശദാംശങ്ങളും ഉണ്ട്, സോണിയ രാഷ്ട്രീയത്തിൽ പ്രവേശിച്ച കാലം."
+   },
+   {
+    "title": "NEXT HEARING SET",
+    "accent": "HEARING",
+    "query": "court hearing",
+    "en": "The investigation is set for a fresh hearing on December 14, where the documents will be examined.",
+    "ml": "അന്വേഷണം ഡിസംബർ 14 ന് വീണ്ടും കേൾപ്പിക്കപ്പെടും, അതിൽ ഈ രേഖകൾ പരിശോധിക്കും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "citizenship law",
+    "en": "If the records sway the case, they could change how citizenship and political eligibility are judged in India today.",
+    "ml": "ഈ രേഖകൾ കേസിനെ ബാധിച്ചാൽ, ഇന്ത്യയിലെ സിറ്റിസൻഷിപ്പ്, രാഷ്ട്രീയ യോഗ്യത എന്നിവയുടെ നിയമം മാറാൻ സാധ്യതയുണ്ട്."
+   },
+   {
+    "title": "STAY TUNED",
+    "accent": "TUNED",
+    "query": "news alert",
+    "en": "Keep an eye on this story – the past is shaping the future of Indian politics.",
+    "ml": "കഥയുടെ അപ്ഡേറ്റുകൾക്കായി കണക്റ്റ് ആയി ഇരിക്കുക – പഴയതെക്കുറിച്ചാണ് ഭാവി രൂപം കൊണ്ടിരിക്കുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

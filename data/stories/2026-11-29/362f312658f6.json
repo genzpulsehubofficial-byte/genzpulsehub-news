@@ -1,0 +1,45 @@
+{
+ "id": "362f312658f6",
+ "created": "2026-11-29T03:13:44+05:30",
+ "category": "trending",
+ "region": "in",
+ "breaking": false,
+ "source": "CNET",
+ "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "NYT releases Wordle hints and answer for Nov 29 puzzle",
+  "hook": "Stuck on today’s Wordle? Here’s the solution.",
+  "what": "The New York Times posted hints and the answer for the Wordle puzzle numbered 1989, released on Sunday, November 29. Hints were also shared for the previous day’s puzzle (#1988).",
+  "why": "Many Indian teens play Wordle daily, so the hints help them finish the game or compare strategies.",
+  "tags": [
+   "Wordle",
+   "NYT",
+   "gaming",
+   "puzzles",
+   "Nov2026"
+  ]
+ },
+ "ml": {
+  "headline": "NYT പുറത്തിറക്കിയ Wordle സൂചനകളും നവം 29 ലെ ഉത്തരവും",
+  "hook": "ഇന്ന്‌ Wordle‑ൽ കുടുങ്ങിയോ? ഇതാ പരിഹാരം.",
+  "what": "ന്യൂയോർക്ക്ടൈംസ് നവം 29, ഞായറാഴ്ച പുറത്തിറക്കിയ Wordle #1989‑ന് സൂചനകളും ഉത്തരവും പ്രസിദ്ധീകരിച്ചു. കഴിഞ്ഞ ദിവസത്തെ #1988‑ന്‌യും സൂചനകൾ ലഭ്യമാണ്.",
+  "why": "ഇന്ത്യയിലെ പല ടെന്‍agers-ും Wordle ദിവസേന കളിക്കുന്നതിനാൽ, ഈ സൂചനകൾ ഗെയിം പൂർത്തിയാക്കാൻ അല്ലെങ്കിൽ തന്ത്രം താരതമ്യം ചെയ്യാൻ സഹായിക്കും.",
+  "tags": [
+   "Wordle",
+   "NYT",
+   "ഗെയിമിംഗ്",
+   "പസിലുകൾ",
+   "Nov2026"
+  ],
+  "ok": true,
+  "tags_en": [
+   "Wordle",
+   "NYT",
+   "gaming",
+   "puzzles",
+   "Nov2026"
+  ]
+ }
+}
