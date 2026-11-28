@@ -1,0 +1,95 @@
+{
+ "id": "40247f3f6434",
+ "created": "2026-11-29T00:41:35+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/vd-satheesan-questions-bjp-delimitation-exercise-2026-pti63rhy5ke",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala CM doubts BJP's intent in delimitation proposal",
+  "hook": "Is the new map plan a power play or a democratic risk?",
+  "what": "Kerala Chief Minister V D Satheesan raised concerns about the BJP's proposed delimitation, saying it could weaken federalism and reduce the state's representation.",
+  "why": "Changes to constituency boundaries can affect how young voters are heard, so staying aware of the process matters.",
+  "tags": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ]
+ },
+ "ml": {
+  "headline": "കേരളം സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ പദ്ധതി ചോദ്യമുയർത്തി",
+  "hook": "പുതിയ വോട്ട് പരിധി പദ്ധതി ജനാധിപത്യം സുരക്ഷിതമോ, ശക്തി നിലനിർത്തുമോ?",
+  "what": "കേരളത്തിലെ പ്രധാനമന്ത്രിയായ വി.ഡി. സതീഷ്, സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ നിർദ്ദേശത്തെപ്പറ്റി ചോദ്യങ്ങൾ ഉയർത്തി. അദ്ദേഹം പറയുന്നു, ഇത് ഫെഡറലിസം ദുർബലമാക്കി, സംസ്ഥാനത്തിന്റെ പ്രതിനിധിത്വം കുറയ്ക്കാം.",
+  "why": "വോട്ട് പരിധി മാറ്റം യുവജനങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സ്വാധീനത്തെ ബാധിക്കാം. അതിനാൽ ഈ മാറ്റം എന്താണെന്ന് അറിയുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ],
+  "say": "പുതിയ വോട്ട് പരിധി പദ്ധതി ജനാധിപത്യം സുരക്ഷിതമോ, ശക്തി നിലനിർത്തുമോ? കേരളത്തിലെ പ്രധാനമന്ത്രിയായ വി.ഡി. സതീഷ്, സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ നിർദ്ദേശത്തെപ്പറ്റി ചോദ്യങ്ങൾ ഉയർത്തി. അദ്ദേഹം പറയുന്നു, ഇത് ഫെഡറലിസം ദുർബലമാക്കി, സംസ്ഥാനത്തിന്റെ പ്രതിനിധിത്വം കുറയ്ക്കാം. വോട്ട് പരിധി മാറ്റം യുവജനങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സ്വാധീനത്തെ ബാധിക്കാം. അതിനാൽ ഈ മാറ്റം എന്താണെന്ന് അറിയുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ]
+ },
+ "beats": {
+  "cover": "NEW MAP, NEW POWER?",
+  "cover_accent": "POWER",
+  "beats": [
+   {
+    "title": "POWER PLAY?",
+    "accent": "POWER",
+    "query": "political map animation",
+    "en": "Is the new map plan a power play or a democratic risk?",
+    "ml": "പുതിയ മാപ്പ് പ്ലാൻ ഒരു പവർ പ്ലേ ആണോ, ജനാധിപത്യ അപകടമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Kerala CM speaking",
+    "en": "Kerala’s chief minister says the BJP’s delimitation push could weaken federalism.",
+    "ml": "കേരളം ചീഫ് മിനിസ്ട്രി പറയുന്നു, BJPയുടെ ഡെലിമിറ്റേഷൻ ശ്രമം ഫെഡറലിസം ദുർബലമാക്കാം."
+   },
+   {
+    "title": "WHAT IS DELIMITATION?",
+    "accent": "DELIMITATION",
+    "query": "constituency boundaries",
+    "en": "Delimitation redraws constituency borders, deciding how many seats each state gets.",
+    "ml": "ഡെലിമിറ്റേഷൻ എന്നത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ പുനഃരൂപപ്പെടുത്തുന്നത്, ഓരോ സംസ്ഥാനത്തിനും എത്ര സീറ്റുകൾ ലഭിക്കും എന്ന് നിശ്ചയിക്കുന്നു."
+   },
+   {
+    "title": "KERALA'S STAKE",
+    "accent": "KERALA",
+    "query": "Kerala map seats",
+    "en": "If boundaries shift, Kerala could lose seats, reducing its voice in Parliament.",
+    "ml": "അറ്റിരുകൾ മാറുകയാണെങ്കിൽ, കേരളം സീറ്റുകൾ നഷ്ടപ്പെടാം, പാർലമെന്റിലെ അതിന്റെ ശബ്ദം കുറയും."
+   },
+   {
+    "title": "YOUR VOTE MATTERS",
+    "accent": "VOTE",
+    "query": "young voters phones",
+    "en": "For young voters, fewer seats mean less chance to push issues like education and jobs.",
+    "ml": "യുവവോട്ടർമാർക്ക്, സീറ്റുകൾ കുറയുന്നത് വിദ്യാഭ്യാസം, ജോലി തുടങ്ങിയ വിഷയങ്ങൾ മുന്നോട്ട് കൊണ്ടുപോകാൻ അവസരം കുറയ്ക്കും."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "social media news",
+    "en": "Keep an eye on the delimitation debate – your future representation depends on it.",
+    "ml": "ഡെലിമിറ്റേഷൻ ചർച്ചകളിൽ ശ്രദ്ധ പുലർത്തൂ, നിങ്ങളുടെ ഭാവി പ്രതിനിധാനം അതിൽ ആശ്രയിച്ചിരിക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

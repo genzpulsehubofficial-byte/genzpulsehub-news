@@ -1,0 +1,45 @@
+{
+ "id": "67e5000684e9",
+ "created": "2026-11-29T00:41:46+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjc4UkZtd2k3eXNTaklGUVEzMTFjN3ZiMVpJU2J0b0pjSXczdXlPSmpCTzY1bVpXamxMTzN4Z29LY25zX0NRdTNrZWNGczlhM1JjOGl6dzIydDNnMjN1Mmo5bm1HTlpURjBRZWpwdFNfa1JUX0JKV284WlZDaWlJV05iaXNHSzcwOEJYOTgwSTRUWkU0R0tVdHVxZnFBMVdEN2RZRHRoSlRxeVZadDljT0VXYUN2VnhKM21zelhOc084eE1OTHg1V0RYdnhwOUw3eGY2bU9hWTJuMVE?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "CUK orders six students to apologise for library use; they refuse",
+  "hook": "Students stand their ground against university demand.",
+  "what": "CUK asked six students to apologise for using the library. The students declined to apologise.",
+  "why": "The clash highlights tension between campus authorities and students, reminding young people to stay aware of their rights on campus.",
+  "tags": [
+   "CUK",
+   "library",
+   "studentrights",
+   "Kerala",
+   "campus"
+  ]
+ },
+ "ml": {
+  "headline": "CUK ആറു വിദ്യാർത്ഥികളെ ലൈബ്രറി പ്രവേശനത്തിന് ക്ഷമാപണം ചെയ്യാൻ ആവശ്യപ്പെട്ടു; അവർ നിരസിച്ചു",
+  "hook": "വിദ്യാർത്ഥികൾ സർവകലാശാലയുടെ ആവശ്യത്തെതിരെ നിലകൊള്ളുന്നു",
+  "what": "CUK ആറു വിദ്യാർത്ഥികളെ ലൈബ്രറി ഉപയോഗിച്ചതിന് ക്ഷമാപണം ചെയ്യാൻ ആവശ്യപ്പെട്ടു. വിദ്യാർത്ഥികൾ ക്ഷമാപണം ചെയ്യാൻ നിരസിച്ചു.",
+  "why": "ഇത് ക്യാമ്പസ് അധികാരികളുടെയും വിദ്യാർത്ഥികളുടെയും ഇടയിലെ സംഘർഷം കാണിക്കുന്നു, അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ പ്രാധാന്യം ഉയർത്തുന്നു.",
+  "tags": [
+   "CUK",
+   "ലൈബ്രറി",
+   "വിദ്യാർത്ഥി അവകാശം",
+   "കേരളം",
+   "ക്യാമ്പസ്"
+  ],
+  "ok": true,
+  "tags_en": [
+   "CUK",
+   "library",
+   "studentrights",
+   "Kerala",
+   "campus"
+  ]
+ }
+}

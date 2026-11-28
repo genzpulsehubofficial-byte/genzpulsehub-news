@@ -1,5 +1,153 @@
 [
  {
+  "id": "4c3d16148498",
+  "created": "2026-11-29T00:41:15+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWM5RmVKVXRmdlB0VnAzdnRpUWFpWFBEZ1Nac2hKZm85RTV5a21oZXM4VXk0MjJjS1RaWm1idEtlYTBLNnI3YlV0dWgySDFvXzZtbTg1aDRFLXYwbi1La1ZWb0Y5V3RRZ3g3OEpIZVpDYml5Mk9rZ2ctdGk1UmtubUg4d2ZPcXV0emJz?oc=5",
+  "headline": "Ramayana Stays Strong at Box Office on Day 24",
+  "hook": "The epic keeps pulling crowds even after three weeks.",
+  "what": "Ramayana posted an 81% rise and hovered around Rs 8.73 crore on its 22nd day. Godzilla Minus Zero just passed Rs 1 crore but later fell to about Rs 35 lakh, while OM, Gunmaaster G9 and Bhogi are also in theatres.",
+  "why": "For Gen Z, the film’s endurance highlights the appeal of mythic stories and may guide their next movie pick.",
+  "tags": [
+   "Ramayana",
+   "BoxOffice",
+   "Bollywood",
+   "Movies",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "RAMAYANA CRUSHES DAY 24",
+   "cover_accent": "CRUSHES",
+   "beats": [
+    {
+     "title": "UNSTOPPABLE AT CINEMAS?",
+     "accent": "UNSTOPPABLE",
+     "query": "crowded movie theater",
+     "en": "Most movies fade out quickly. But can an epic keep pulling massive crowds even after three weeks?",
+     "ml": "ഒട്ടുമിക്ക സിനിമകളും പെട്ടെന്ന് തന്നെ തിയേറ്റർ വിടും. എന്നാൽ മൂന്ന് ആഴ്ച കഴിഞ്ഞിട്ടും വൻ ജനക്കൂട്ടത്തെ ആകർഷിക്കാൻ ഒരു സിനിമയ്ക്ക് കഴിയുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cinema screen audience",
+     "en": "Ramayana is completely defying the odds, staying rock solid at the box office on Day 24.",
+     "ml": "But actually, Ramayana തീയേറ്ററുകളിൽ ഇപ്പോഴും ശക്തമായി തുടരുകയാണ്, അതും 24-ാം ദിവസത്തിൽ."
+    },
+    {
+     "title": "MASSIVE 81% RISE",
+     "accent": "RISE",
+     "query": "box office cash",
+     "en": "On its 22nd day, the film saw an 81% jump, pulling in around Rs 8.73 crore.",
+     "ml": "22-ാം ദിവസത്തിൽ 81% വർധനവോടെ ചിത്രം നേടിയത് Rs 8.73 crore രൂപയാണ്."
+    },
+    {
+     "title": "THE COMPETITION FADES",
+     "accent": "COMPETITION",
+     "query": "movie poster cinema",
+     "en": "Godzilla Minus Zero just passed Rs 1 crore before dropping to Rs 35 lakh, while OM, Gunmaaster G9 and Bhogi are also playing.",
+     "ml": "OM, Gunmaaster G9, Bhogi എന്നിവ തീയേറ്ററുകളിലുണ്ട്. Godzilla Minus Zero ആകട്ടെ Rs 1 crore പിന്നിട്ടെങ്കിലും പിന്നീട് Rs 35 lakh രൂപയിലേക്ക് വീണു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching film",
+     "en": "For Gen Z, this epic run proves the unmatched appeal of mythic stories. It might just decide your next movie plan.",
+     "ml": "Gen Z-ന് ഇത് പുരാണ കഥകൾക്കുള്ള വൻ സ്വീകാര്യത തെളിയിക്കുന്നു. നിങ്ങളുടെ അടുത്ത മൂവി പ്ലാൻ തീരുമാനിക്കാനും ഇത് സഹായിച്ചേക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "40247f3f6434",
+  "created": "2026-11-29T00:41:35+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/vd-satheesan-questions-bjp-delimitation-exercise-2026-pti63rhy5ke",
+  "headline": "Kerala CM doubts BJP's intent in delimitation proposal",
+  "hook": "Is the new map plan a power play or a democratic risk?",
+  "what": "Kerala Chief Minister V D Satheesan raised concerns about the BJP's proposed delimitation, saying it could weaken federalism and reduce the state's representation.",
+  "why": "Changes to constituency boundaries can affect how young voters are heard, so staying aware of the process matters.",
+  "tags": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ],
+  "beats": {
+   "cover": "NEW MAP, NEW POWER?",
+   "cover_accent": "POWER",
+   "beats": [
+    {
+     "title": "POWER PLAY?",
+     "accent": "POWER",
+     "query": "political map animation",
+     "en": "Is the new map plan a power play or a democratic risk?",
+     "ml": "പുതിയ മാപ്പ് പ്ലാൻ ഒരു പവർ പ്ലേ ആണോ, ജനാധിപത്യ അപകടമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Kerala CM speaking",
+     "en": "Kerala’s chief minister says the BJP’s delimitation push could weaken federalism.",
+     "ml": "കേരളം ചീഫ് മിനിസ്ട്രി പറയുന്നു, BJPയുടെ ഡെലിമിറ്റേഷൻ ശ്രമം ഫെഡറലിസം ദുർബലമാക്കാം."
+    },
+    {
+     "title": "WHAT IS DELIMITATION?",
+     "accent": "DELIMITATION",
+     "query": "constituency boundaries",
+     "en": "Delimitation redraws constituency borders, deciding how many seats each state gets.",
+     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ പുനഃരൂപപ്പെടുത്തുന്നത്, ഓരോ സംസ്ഥാനത്തിനും എത്ര സീറ്റുകൾ ലഭിക്കും എന്ന് നിശ്ചയിക്കുന്നു."
+    },
+    {
+     "title": "KERALA'S STAKE",
+     "accent": "KERALA",
+     "query": "Kerala map seats",
+     "en": "If boundaries shift, Kerala could lose seats, reducing its voice in Parliament.",
+     "ml": "അറ്റിരുകൾ മാറുകയാണെങ്കിൽ, കേരളം സീറ്റുകൾ നഷ്ടപ്പെടാം, പാർലമെന്റിലെ അതിന്റെ ശബ്ദം കുറയും."
+    },
+    {
+     "title": "YOUR VOTE MATTERS",
+     "accent": "VOTE",
+     "query": "young voters phones",
+     "en": "For young voters, fewer seats mean less chance to push issues like education and jobs.",
+     "ml": "യുവവോട്ടർമാർക്ക്, സീറ്റുകൾ കുറയുന്നത് വിദ്യാഭ്യാസം, ജോലി തുടങ്ങിയ വിഷയങ്ങൾ മുന്നോട്ട് കൊണ്ടുപോകാൻ അവസരം കുറയ്ക്കും."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "social media news",
+     "en": "Keep an eye on the delimitation debate – your future representation depends on it.",
+     "ml": "ഡെലിമിറ്റേഷൻ ചർച്ചകളിൽ ശ്രദ്ധ പുലർത്തൂ, നിങ്ങളുടെ ഭാവി പ്രതിനിധാനം അതിൽ ആശ്രയിച്ചിരിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "67e5000684e9",
+  "created": "2026-11-29T00:41:46+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjc4UkZtd2k3eXNTaklGUVEzMTFjN3ZiMVpJU2J0b0pjSXczdXlPSmpCTzY1bVpXamxMTzN4Z29LY25zX0NRdTNrZWNGczlhM1JjOGl6dzIydDNnMjN1Mmo5bm1HTlpURjBRZWpwdFNfa1JUX0JKV284WlZDaWlJV05iaXNHSzcwOEJYOTgwSTRUWkU0R0tVdHVxZnFBMVdEN2RZRHRoSlRxeVZadDljT0VXYUN2VnhKM21zelhOc084eE1OTHg1V0RYdnhwOUw3eGY2bU9hWTJuMVE?oc=5",
+  "headline": "CUK orders six students to apologise for library use; they refuse",
+  "hook": "Students stand their ground against university demand.",
+  "what": "CUK asked six students to apologise for using the library. The students declined to apologise.",
+  "why": "The clash highlights tension between campus authorities and students, reminding young people to stay aware of their rights on campus.",
+  "tags": [
+   "CUK",
+   "library",
+   "studentrights",
+   "Kerala",
+   "campus"
+  ]
+ },
+ {
   "id": "5c6e7f081278",
   "created": "2026-11-28T23:43:39+05:30",
   "category": "tech",
@@ -2005,62 +2153,6 @@
    "MissionChakkakomban",
    "PIL",
    "LegalNews"
-  ]
- },
- {
-  "id": "30899721bbb1",
-  "created": "2026-11-27T19:58:08+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/arikomban-memories-a-reservoir-escape-keralas-chakkakomban-leaves-forest-teams-chasing-again-orfaqr98",
-  "headline": "Chakkakomban flees forest team, swims across Idukki reservoir",
-  "hook": "The famed elephant slipped away despite tranquiliser attempts.",
-  "what": "Kerala forest officials tried to tranquilise the elephant Chakkakomban with two darts, but it broke free and crossed the Anayirankal reservoir in Idukki.",
-  "why": "Its escape highlights challenges in handling human‑wildlife conflicts; teens should follow safety advice near forest zones.",
-  "tags": [
-   "Kerala",
-   "wildlife",
-   "elephant",
-   "forest",
-   "Idukki"
-  ]
- },
- {
-  "id": "457df8a4da9f",
-  "created": "2026-11-27T19:58:27+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-  "headline": "Gold and silver ETFs drop up to 62% after rally",
-  "hook": "Late buyers see big losses as prices tumble",
-  "what": "Gold and silver exchange‑traded funds fell as much as 62 per cent after a sharp price correction. Investors who entered after the recent rally are facing the biggest losses.",
-  "why": "The slump shows the risk of chasing hot assets; young investors should evaluate risk before buying.",
-  "tags": [
-   "gold",
-   "silver",
-   "ETFs",
-   "investment",
-   "risk"
-  ]
- },
- {
-  "id": "104d39387155",
-  "created": "2026-11-27T19:59:17+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/rbi-consolidates-25-card-payment-circulars-into-one-framework-what-debit-and-credit-card-users-should-know-11795785543520.html",
-  "headline": "New Card Payment Rules",
-  "hook": "Big change for debit and credit card users in India",
-  "what": "The RBI has combined 25 circulars into one framework for card transactions. This framework covers security, authentication, and data storage for cards. It also includes rules for merchant discount rates.",
-  "why": "This new framework affects all debit and credit card users, who should be aware of the changes to ensure secure transactions. Understanding these rules can help young Indians use their cards safely.",
-  "tags": [
-   "card payments",
-   "RBI",
-   "debit cards",
-   "credit cards"
   ]
  }
 ]

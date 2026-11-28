@@ -1,5 +1,179 @@
 [
  {
+  "id": "4c3d16148498",
+  "created": "2026-11-29T00:41:15+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWM5RmVKVXRmdlB0VnAzdnRpUWFpWFBEZ1Nac2hKZm85RTV5a21oZXM4VXk0MjJjS1RaWm1idEtlYTBLNnI3YlV0dWgySDFvXzZtbTg1aDRFLXYwbi1La1ZWb0Y5V3RRZ3g3OEpIZVpDYml5Mk9rZ2ctdGk1UmtubUg4d2ZPcXV0emJz?oc=5",
+  "headline": "24-ാം ദിവസവും ബോക്സ് ഓഫീസിൽ തരംഗമായി 'Ramayana'",
+  "hook": "മൂന്നാഴ്ച പിന്നിട്ടിട്ടും തിയേറ്ററുകളിൽ 'Ramayana' കാണാൻ ആളുകൾ ഒഴുകിയെത്തുന്നു.",
+  "what": "22-ാം ദിവസം 81% കളക്ഷൻ വർധനയോടെ 'Ramayana' നേടിയത് ഏകദേശം ₹8.73 കോടിയാണ്. 'Godzilla Minus Zero' ₹1 കോടി കടന്നെങ്കിലും പിന്നീട് ₹35 ലക്ഷത്തിലേക്ക് താഴ്ന്നു. 'OM', 'Gunmaaster G9', 'Bhogi' എന്നീ സിനിമകളും മത്സരരംഗത്തുണ്ട്.",
+  "why": "ക്ലാസിക് കഥകൾ ഇന്നത്തെ തലമുറയ്ക്കും എത്രത്തോളം പ്രിയപ്പെട്ടതാണെന്ന് ഇത് വ്യക്തമാക്കുന്നു. അടുത്ത സിനിമ തിരഞ്ഞെടുക്കാൻ ഇത് ചെറുപ്പക്കാരെ സഹായിച്ചേക്കാം.",
+  "tags": [
+   "Ramayana",
+   "BoxOffice",
+   "Bollywood",
+   "Movies",
+   "GenZ"
+  ],
+  "say": "തിയേറ്ററുകളിൽ ഇപ്പോഴും 'Ramayana' തരംഗം തുടരുകയാണ്. മൂന്നാഴ്ച കഴിഞ്ഞിട്ടും, ആളുകൾ വീണ്ടും സിനിമ കാണാൻ എത്തുന്നുണ്ട്. 22-ാം ദിവസം 81% വളർച്ചയോടെ, ചിത്രം നേടിയത് ഏകദേശം ₹8.73 കോടിയാണ്. അതേസമയം, 'Godzilla Minus Zero' ₹1 കോടി കടന്നെങ്കിലും, പിന്നീട് ₹35 ലക്ഷത്തിലേക്ക് താഴ്ന്നു. 'OM', 'Gunmaaster G9', 'Bhogi' എന്നീ സിനിമകളും ഒപ്പത്തിനൊപ്പം മത്സരത്തിലുണ്ട്. ക്ലാസിക് കഥകൾക്ക് ഇപ്പോഴും എത്രത്തോളം ആകർഷണീയതയുണ്ടെന്ന് ഇത് കാട്ടിത്തരുന്നു. അടുത്ത സിനിമ തിരഞ്ഞെടുക്കാൻ ഒരുപക്ഷേ ഇത് നിങ്ങളെ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "Ramayana",
+   "BoxOffice",
+   "Bollywood",
+   "Movies",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "RAMAYANA CRUSHES DAY 24",
+   "cover_accent": "CRUSHES",
+   "beats": [
+    {
+     "title": "UNSTOPPABLE AT CINEMAS?",
+     "accent": "UNSTOPPABLE",
+     "query": "crowded movie theater",
+     "en": "Most movies fade out quickly. But can an epic keep pulling massive crowds even after three weeks?",
+     "ml": "ഒട്ടുമിക്ക സിനിമകളും പെട്ടെന്ന് തന്നെ തിയേറ്റർ വിടും. എന്നാൽ മൂന്ന് ആഴ്ച കഴിഞ്ഞിട്ടും വൻ ജനക്കൂട്ടത്തെ ആകർഷിക്കാൻ ഒരു സിനിമയ്ക്ക് കഴിയുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cinema screen audience",
+     "en": "Ramayana is completely defying the odds, staying rock solid at the box office on Day 24.",
+     "ml": "But actually, Ramayana തീയേറ്ററുകളിൽ ഇപ്പോഴും ശക്തമായി തുടരുകയാണ്, അതും 24-ാം ദിവസത്തിൽ."
+    },
+    {
+     "title": "MASSIVE 81% RISE",
+     "accent": "RISE",
+     "query": "box office cash",
+     "en": "On its 22nd day, the film saw an 81% jump, pulling in around Rs 8.73 crore.",
+     "ml": "22-ാം ദിവസത്തിൽ 81% വർധനവോടെ ചിത്രം നേടിയത് Rs 8.73 crore രൂപയാണ്."
+    },
+    {
+     "title": "THE COMPETITION FADES",
+     "accent": "COMPETITION",
+     "query": "movie poster cinema",
+     "en": "Godzilla Minus Zero just passed Rs 1 crore before dropping to Rs 35 lakh, while OM, Gunmaaster G9 and Bhogi are also playing.",
+     "ml": "OM, Gunmaaster G9, Bhogi എന്നിവ തീയേറ്ററുകളിലുണ്ട്. Godzilla Minus Zero ആകട്ടെ Rs 1 crore പിന്നിട്ടെങ്കിലും പിന്നീട് Rs 35 lakh രൂപയിലേക്ക് വീണു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching film",
+     "en": "For Gen Z, this epic run proves the unmatched appeal of mythic stories. It might just decide your next movie plan.",
+     "ml": "Gen Z-ന് ഇത് പുരാണ കഥകൾക്കുള്ള വൻ സ്വീകാര്യത തെളിയിക്കുന്നു. നിങ്ങളുടെ അടുത്ത മൂവി പ്ലാൻ തീരുമാനിക്കാനും ഇത് സഹായിച്ചേക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "40247f3f6434",
+  "created": "2026-11-29T00:41:35+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/vd-satheesan-questions-bjp-delimitation-exercise-2026-pti63rhy5ke",
+  "headline": "കേരളം സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ പദ്ധതി ചോദ്യമുയർത്തി",
+  "hook": "പുതിയ വോട്ട് പരിധി പദ്ധതി ജനാധിപത്യം സുരക്ഷിതമോ, ശക്തി നിലനിർത്തുമോ?",
+  "what": "കേരളത്തിലെ പ്രധാനമന്ത്രിയായ വി.ഡി. സതീഷ്, സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ നിർദ്ദേശത്തെപ്പറ്റി ചോദ്യങ്ങൾ ഉയർത്തി. അദ്ദേഹം പറയുന്നു, ഇത് ഫെഡറലിസം ദുർബലമാക്കി, സംസ്ഥാനത്തിന്റെ പ്രതിനിധിത്വം കുറയ്ക്കാം.",
+  "why": "വോട്ട് പരിധി മാറ്റം യുവജനങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സ്വാധീനത്തെ ബാധിക്കാം. അതിനാൽ ഈ മാറ്റം എന്താണെന്ന് അറിയുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ],
+  "say": "പുതിയ വോട്ട് പരിധി പദ്ധതി ജനാധിപത്യം സുരക്ഷിതമോ, ശക്തി നിലനിർത്തുമോ? കേരളത്തിലെ പ്രധാനമന്ത്രിയായ വി.ഡി. സതീഷ്, സി.എം.ബി.ജെ.പി.യുടെ ഡെലിമിറ്റേഷൻ നിർദ്ദേശത്തെപ്പറ്റി ചോദ്യങ്ങൾ ഉയർത്തി. അദ്ദേഹം പറയുന്നു, ഇത് ഫെഡറലിസം ദുർബലമാക്കി, സംസ്ഥാനത്തിന്റെ പ്രതിനിധിത്വം കുറയ്ക്കാം. വോട്ട് പരിധി മാറ്റം യുവജനങ്ങളുടെ തിരഞ്ഞെടുപ്പ് സ്വാധീനത്തെ ബാധിക്കാം. അതിനാൽ ഈ മാറ്റം എന്താണെന്ന് അറിയുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "Kerala",
+   "delimitation",
+   "youth",
+   "democracy"
+  ],
+  "beats": {
+   "cover": "NEW MAP, NEW POWER?",
+   "cover_accent": "POWER",
+   "beats": [
+    {
+     "title": "POWER PLAY?",
+     "accent": "POWER",
+     "query": "political map animation",
+     "en": "Is the new map plan a power play or a democratic risk?",
+     "ml": "പുതിയ മാപ്പ് പ്ലാൻ ഒരു പവർ പ്ലേ ആണോ, ജനാധിപത്യ അപകടമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Kerala CM speaking",
+     "en": "Kerala’s chief minister says the BJP’s delimitation push could weaken federalism.",
+     "ml": "കേരളം ചീഫ് മിനിസ്ട്രി പറയുന്നു, BJPയുടെ ഡെലിമിറ്റേഷൻ ശ്രമം ഫെഡറലിസം ദുർബലമാക്കാം."
+    },
+    {
+     "title": "WHAT IS DELIMITATION?",
+     "accent": "DELIMITATION",
+     "query": "constituency boundaries",
+     "en": "Delimitation redraws constituency borders, deciding how many seats each state gets.",
+     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ പുനഃരൂപപ്പെടുത്തുന്നത്, ഓരോ സംസ്ഥാനത്തിനും എത്ര സീറ്റുകൾ ലഭിക്കും എന്ന് നിശ്ചയിക്കുന്നു."
+    },
+    {
+     "title": "KERALA'S STAKE",
+     "accent": "KERALA",
+     "query": "Kerala map seats",
+     "en": "If boundaries shift, Kerala could lose seats, reducing its voice in Parliament.",
+     "ml": "അറ്റിരുകൾ മാറുകയാണെങ്കിൽ, കേരളം സീറ്റുകൾ നഷ്ടപ്പെടാം, പാർലമെന്റിലെ അതിന്റെ ശബ്ദം കുറയും."
+    },
+    {
+     "title": "YOUR VOTE MATTERS",
+     "accent": "VOTE",
+     "query": "young voters phones",
+     "en": "For young voters, fewer seats mean less chance to push issues like education and jobs.",
+     "ml": "യുവവോട്ടർമാർക്ക്, സീറ്റുകൾ കുറയുന്നത് വിദ്യാഭ്യാസം, ജോലി തുടങ്ങിയ വിഷയങ്ങൾ മുന്നോട്ട് കൊണ്ടുപോകാൻ അവസരം കുറയ്ക്കും."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "social media news",
+     "en": "Keep an eye on the delimitation debate – your future representation depends on it.",
+     "ml": "ഡെലിമിറ്റേഷൻ ചർച്ചകളിൽ ശ്രദ്ധ പുലർത്തൂ, നിങ്ങളുടെ ഭാവി പ്രതിനിധാനം അതിൽ ആശ്രയിച്ചിരിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "67e5000684e9",
+  "created": "2026-11-29T00:41:46+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjc4UkZtd2k3eXNTaklGUVEzMTFjN3ZiMVpJU2J0b0pjSXczdXlPSmpCTzY1bVpXamxMTzN4Z29LY25zX0NRdTNrZWNGczlhM1JjOGl6dzIydDNnMjN1Mmo5bm1HTlpURjBRZWpwdFNfa1JUX0JKV284WlZDaWlJV05iaXNHSzcwOEJYOTgwSTRUWkU0R0tVdHVxZnFBMVdEN2RZRHRoSlRxeVZadDljT0VXYUN2VnhKM21zelhOc084eE1OTHg1V0RYdnhwOUw3eGY2bU9hWTJuMVE?oc=5",
+  "headline": "CUK ആറു വിദ്യാർത്ഥികളെ ലൈബ്രറി പ്രവേശനത്തിന് ക്ഷമാപണം ചെയ്യാൻ ആവശ്യപ്പെട്ടു; അവർ നിരസിച്ചു",
+  "hook": "വിദ്യാർത്ഥികൾ സർവകലാശാലയുടെ ആവശ്യത്തെതിരെ നിലകൊള്ളുന്നു",
+  "what": "CUK ആറു വിദ്യാർത്ഥികളെ ലൈബ്രറി ഉപയോഗിച്ചതിന് ക്ഷമാപണം ചെയ്യാൻ ആവശ്യപ്പെട്ടു. വിദ്യാർത്ഥികൾ ക്ഷമാപണം ചെയ്യാൻ നിരസിച്ചു.",
+  "why": "ഇത് ക്യാമ്പസ് അധികാരികളുടെയും വിദ്യാർത്ഥികളുടെയും ഇടയിലെ സംഘർഷം കാണിക്കുന്നു, അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ പ്രാധാന്യം ഉയർത്തുന്നു.",
+  "tags": [
+   "CUK",
+   "ലൈബ്രറി",
+   "വിദ്യാർത്ഥി അവകാശം",
+   "കേരളം",
+   "ക്യാമ്പസ്"
+  ],
+  "ok": true,
+  "tags_en": [
+   "CUK",
+   "library",
+   "studentrights",
+   "Kerala",
+   "campus"
+  ]
+ },
+ {
   "id": "5c6e7f081278",
   "created": "2026-11-28T23:43:39+05:30",
   "category": "tech",
@@ -1545,88 +1719,6 @@
    "MissionChakkakomban",
    "PIL",
    "LegalNews"
-  ]
- },
- {
-  "id": "30899721bbb1",
-  "created": "2026-11-27T19:58:08+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/arikomban-memories-a-reservoir-escape-keralas-chakkakomban-leaves-forest-teams-chasing-again-orfaqr98",
-  "headline": "ചക്കകോമ്പൻ രക്ഷപ്പെട്ടു; ഇടുക്കിയിലെ തടാകം കടന്ന് ആന!",
-  "hook": "രണ്ട് ശാന്തമായ dart shots പരാജയപ്പെട്ടു, ആ ആന ഒളിഞ്ഞിരിക്കുകയാണ്.",
-  "what": "ചക്കകോമ്പൻ എന്ന ആനയെ പിടിക്കാൻ കേരള വനംവകുപ്പ് രണ്ട് dart shots ഉപയോഗിച്ച് ശ്രമിച്ചെങ്കിലും പരാജയപ്പെട്ടു. ആന അനായിരങ്കൽ തടാകം കടന്ന് രക്ഷപ്പെട്ടു.",
-  "why": "മനുഷ്യ-വന്യജീവി സംഘർഷം നിയന്ത്രിക്കാൻ ഇത് വലിയൊരു വെല്ലുവിളിയാണ്. വനപ്രദേശങ്ങളിലേക്ക് പോകുന്ന യുവാക്കൾ സുരക്ഷാ നിർദ്ദേശങ്ങൾ കൃത്യമായി പാലിക്കണം.",
-  "tags": [
-   "കേരളം",
-   "വന്യജീവി",
-   "ആന",
-   "ഇടുക്കി",
-   "തടാകം"
-  ],
-  "say": "ചക്കകോമ്പൻ രക്ഷപ്പെട്ടു! ഇടുക്കിയിലെ തടാകം കടന്ന് ആ ആന ഒളിഞ്ഞിരിക്കുകയാണ്. വനംവകുപ്പ് രണ്ട് dart shots ഉപയോഗിച്ച് ആനയെ പിടിക്കാൻ ശ്രമിച്ചിരുന്നു. പക്ഷേ പരാജയപ്പെട്ടു. ആന അനായിരങ്കൽ തടാകം കടന്ന് പോയി. മനുഷ്യരും വന്യമൃഗങ്ങളും തമ്മിലുള്ള പ്രശ്നങ്ങൾ പരിഹരിക്കാൻ ഇത് വലിയൊരു വെല്ലുവിളിയാണ്. അതുകൊണ്ട് വനപ്രദേശങ്ങളിലേക്ക് പോകുന്നവർ സുരക്ഷാ നിർദ്ദേശങ്ങൾ കൃത്യമായി പാലിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "wildlife",
-   "elephant",
-   "forest",
-   "Idukki"
-  ]
- },
- {
-  "id": "457df8a4da9f",
-  "created": "2026-11-27T19:58:27+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/bought-gold-or-silver-at-peak-etfs-plunge-up-to-62-as-late-investors-bear-the-brunt-of-sharp-correction-11795782657816.html",
-  "headline": "സ്വർണം, വെള്ളി ETF‑കൾ 62% വരെ ഇടിഞ്ഞു",
-  "hook": "പിന്നീട് വാങ്ങിയവർക്ക് വലിയ നഷ്ടം",
-  "what": "സ്വർണം, വെള്ളി ETF‑കൾ കുത്തനെ വില കുറഞ്ഞതിനു ശേഷം 62% വരെ ഇടിഞ്ഞു. അടുത്ത കാലത്തെ ഉയർച്ചയ്ക്ക് ശേഷം പ്രവേശിച്ച നിക്ഷേപകർക്ക് ഏറ്റവും കൂടുതൽ നഷ്ടം.",
-  "why": "ഇത് ചൂടുള്ള ആസ്തികളിൽ അപ്രതീക്ഷിതമായി ചാടുന്നതിന്റെ അപകടം കാണിക്കുന്നു. യുവ നിക്ഷേപകർ അപകടം വിലയിരുത്തി വാങ്ങണം.",
-  "tags": [
-   "സ്വർണം",
-   "വെള്ളി",
-   "ETF",
-   "നിക്ഷേപം",
-   "അപായം"
-  ],
-  "say": "സ്വർണം, വെള്ളി ETF‑കൾ 62% വരെ ഇടിഞ്ഞു. പിന്നീട് വാങ്ങിയവർക്ക് വലിയ നഷ്ടം. അടുത്ത കാലത്തെ ഉയർച്ചയ്ക്ക് ശേഷം പ്രവേശിച്ച നിക്ഷേപകർക്ക് ഏറ്റവും കൂടുതൽ നഷ്ടം. ഇത് ചൂടുള്ള ആസ്തികളിൽ അപ്രതീക്ഷിതമായി ചാടുന്നതിന്റെ അപകടം കാണിക്കുന്നു. യുവ നിക്ഷേപകർ അപകടം വിലയിരുത്തി വാങ്ങണം. ETF എന്നത്, ഓഹരി കമ്പോളികളെ അടിസ്ഥാനമാക്കിയുള്ള നിക്ഷേപമാണ്. ഇത് ഒരു പ്രത്യേക തരം നിക്ഷേപമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "gold",
-   "silver",
-   "ETFs",
-   "investment",
-   "risk"
-  ]
- },
- {
-  "id": "104d39387155",
-  "created": "2026-11-27T19:59:17+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/rbi-consolidates-25-card-payment-circulars-into-one-framework-what-debit-and-credit-card-users-should-know-11795785543520.html",
-  "headline": "പുതിയ കാർഡ് പേയ്മെന്റ് നിയമങ്ങൾ",
-  "hook": "ഇന്ത്യയിലെ ഡെബിറ്റ്, ക്രെഡിറ്റ് കാർഡ് ഉപയോക്താക്കൾക്ക് വലിയ മാറ്റം",
-  "what": "RBI ഡെബിറ്റ്, ക്രെഡിറ്റ്, പ്രീപെയ്ഡ് കാർഡ് ഇടപാടുകൾക്കായി 25 നിലവിലുള്ള വൃത്തങ്ങളെ ഒരു ഫ്രെയിംവർക്കിലേക്ക് കൂട്ടിച്ചേർത്തിരിക്കുന്നു. ഈ ഫ്രെയിംവർക്ക് കാർഡ് സുരക്ഷ, വിശ്വസനീയത, ടോക്കനൈസേഷൻ, കാർഡ് ഡാറ്റ സംഭരണം എന്നിവയെ ഉൾക്കൊള്ളുന്നു, കൂടാതെ മെർച്ചന്റ് ഡിസ്കൗണ്ട് നിരക്കുകൾക്കായുള്ള നിയമങ്ങളും ഉൾപ്പെടുത്തിയിരിക്കുന്നു.",
-  "why": "ഡെബിറ്റ്, ക്രെഡിറ്റ് കാർഡ് ഉപയോക്താക്കളെയെല്ലാം ഈ പുതിയ ഫ്രെയിംവർക്ക് ബാധിക്കുന്നു, അതിനാൽ അവർ മാറ്റങ്ങൾ അറിഞ്ഞിരിക്കണം, സുരക്ഷിതമായ ഇടപാടുകൾ ഉറപ്പാക്കാൻ. ഈ നിയമങ്ങൾ മനസ്സിലാക്കുന്നത് യുവ ഇന്ത്യക്കാർക്ക് അവരുടെ കാർഡുകൾ സുരക്ഷിതമായി ഉപയോഗിക്കാൻ സഹായിക്കും.",
-  "tags": [
-   "കാർഡ് പേയ്മെന്റുകൾ",
-   "RBI",
-   "ഡെബിറ്റ് കാർഡുകൾ",
-   "ക്രെഡിറ്റ് കാർഡുകൾ"
-  ],
-  "say": "ഇന്ത്യയിലെ ഡെബിറ്റ്, ക്രെഡിറ്റ് കാർഡ് ഉപയോക്താക്കൾക്ക് ഒരു വലിയ മാറ്റം വന്നിരിക്കുന്നു. RBI, 25 നിലവിലുള്ള നിയമങ്ങളെ ഒരു ഫ്രെയിംവർക്കിലേക്ക് കൂട്ടിച്ചേർത്തിരിക്കുന്നു. കാർഡ് സുരക്ഷ, വിശ്വസനീയത, ടോക്കനൈസേഷൻ, കാർഡ് ഡാറ്റ സംഭരണം എന്നിവ ഈ ഫ്രെയിംവർക്കിൽ ഉൾപ്പെടുന്നു. കൂടാതെ, മെർച്ചന്റ് ഡിസ്കൗണ്ട് നിരക്കുകൾക്കായുള്ള നിയമങ്ങളും ഇതിൽ ഉണ്ട്. ഇത് എല്ലാ കാർഡ് ഉപയോക്താക്കളെയും ബാധിക്കുന്നു. അതിനാൽ, ഈ മാറ്റങ്ങൾ അറിഞ്ഞ്, സുരക്ഷിതമായി ഇടപാടുകൾ നടത്താൻ ശ്രമിക്കണം. ഇത് യുവ ഇന്ത്യക്കാർക്ക് അവരുടെ കാർഡുകൾ സുരക്ഷിതമായി ഉപയോഗിക്കാൻ സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "card payments",
-   "RBI",
-   "debit cards",
-   "credit cards"
   ]
  }
 ]
