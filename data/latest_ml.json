@@ -1,5 +1,185 @@
 [
  {
+  "id": "b6c362a3b66a",
+  "created": "2026-11-29T03:57:08+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+  "headline": "കണ്ണൂരിലെ MCC സമൂഹം ദേശീയ പുരസ്കാരം നേടി",
+  "hook": "നിങ്ങളുടെ പ്രദേശത്തെ കൂട്ടായ്മക്ക് രാജ്യത്തെ അംഗീകാരം!",
+  "what": "കണ്ണൂരിലെ MCC സമൂഹം അടുത്തിടെ ദേശീയ പുരസ്കാരം നേടി. ഈ വിജയം സമൂഹത്തെ അഭിമാനിപ്പിച്ചു.",
+  "why": "ഇത് യുവാക്കളെ സമൂഹ പ്രവർത്തനങ്ങളിൽ പങ്കാളികളാക്കാൻ പ്രോത്സാഹിപ്പിക്കും. നിങ്ങളുടെ പ്രദേശത്തെ പദ്ധതികളിൽ ചേരാൻ ശ്രമിക്കുക.",
+  "tags": [
+   "കണ്ണൂർ",
+   "MCC",
+   "ദേശീയപുരസ്കാരം",
+   "സമൂഹം",
+   "യുവാക്കൾ"
+  ],
+  "say": "നിങ്ങളുടെ പ്രദേശത്തെ കൂട്ടായ്മക്ക് രാജ്യത്തെ അംഗീകാരം! കണ്ണൂരിലെ MCC സമൂഹം അടുത്തിടെ ദേശീയ പുരസ്കാരം നേടി. ഈ വിജയം എല്ലാവരെയും അഭിമാനിപ്പിച്ചു. ഇത് യുവാക്കളെ സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹിപ്പിക്കും, നിങ്ങളുടെ പ്രദേശത്തെ പദ്ധതികളിലും പങ്കാളിയാകൂ.",
+  "ok": true,
+  "tags_en": [
+   "Kannur",
+   "MCC",
+   "NationalAward",
+   "Community",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "KANNUR'S COMMUNITY SHINES NATIONALLY",
+   "cover_accent": "COMMUNITY",
+   "beats": [
+    {
+     "title": "LOCAL HEROES?",
+     "accent": "HEROES",
+     "query": "Kannur community",
+     "en": "Did you know a small society in Kannur just earned a national award?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, കണ്ണൂരിലെ ഒരു ചെറിയ സമൂഹം ദേശീയ പുരസ്കാരം നേടി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "award ceremony",
+     "en": "But actually, it’s the MCC Society that’s being celebrated, not a big corporation.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, MCC സൊസൈറ്റിയാണ് ആഘോഷിക്കപ്പെടുന്നത്, വലിയ കമ്പനികളല്ല."
+    },
+    {
+     "title": "WHAT IS MCC?",
+     "accent": "MCC",
+     "query": "community meeting",
+     "en": "MCC stands for Mahila Co‑operative Credit, a grassroots group helping locals with finance and skill training.",
+     "ml": "MCC എന്നത് Mahila Co‑operative Credit എന്നതിന്റെ ചുരുക്കപ്പേരാണ്, ഇത് സാമ്പത്തികവും സ്കിൽ ട്രെയിനിംഗും നൽകുന്ന ഒരു ഗ്രാമീണ കൂട്ടായ്മയാണ്."
+    },
+    {
+     "title": "NATIONAL RECOGNITION",
+     "accent": "NATIONAL",
+     "query": "award trophy",
+     "en": "The society was announced as a national award winner this week, putting Kannur on the map.",
+     "ml": "ഈ ആഴ്ച, ഈ സമൂഹം ദേശീയ പുരസ്കാര ജേതാവായി പ്രഖ്യാപിക്കപ്പെട്ടു, കണ്ണൂരിനെ മാപ്പിൽ ഉയർത്തി."
+    },
+    {
+     "title": "JOIN THE MOVEMENT",
+     "accent": "JOIN",
+     "query": "youth volunteering",
+     "en": "That means you can be part of real change – join local groups, learn, and maybe win the next award.",
+     "ml": "ഇത് നിങ്ങളുടെ ഭാഗമാകാൻ അവസരമുണ്ട് – പ്രാദേശിക കൂട്ടങ്ങളിലേർപ്പെടൂ, പഠിക്കൂ, അടുത്ത പുരസ്കാരം നേടാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d7f1f646868f",
+  "created": "2026-11-29T03:57:35+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+  "headline": "ലിക്വർ സ്കാം പ്രധാന സംശയിതവന്‍ യു.എഇയില്‍ നിന്ന് തിരികെ പിടികൂടി",
+  "hook": "ചത്തീസ്‌ഗഢ് ലിക്വർ തട്ടിപ്പില്‍ പ്രധാന സംശയിതവന്‍ വിദേശത്ത് നിന്ന് പിടികൂടി.",
+  "what": "വികാസ് അഗ്രവാള്‍, ചത്തീസ്‌ഗഢ് ലിക്വർ സ്കാം-ന്റെ പ്രധാന സംശയിതവന്‍, യു.എഇയില്‍ നിന്ന് തിരികെ കൊണ്ടുവന്ന് സാമ്പത്തിക കുറ്റവാളി വിഭാഗത്തിന്റെ കൈവശം വന്നു. 2022 ഒക്ടോബരില്‍ അന്വേഷണങ്ങള്‍ തുടങ്ങുമ്പോള്‍ അദ്ദേഹം കുടുംബത്തോടൊപ്പം ദുബായിലേക്ക് പോയിരുന്നു.",
+  "why": "ഇത് അധികാരികള്‍ രാജ്യാന്തര തലത്തില്‍ തട്ടിപ്പ് കേസുകള്‍ പിന്തുടരുന്നുവെന്ന് കാണിക്കുന്നു, യുവാക്കള്‍ നിയമവിരുദ്ധ പ്രവര്‍ത്തനങ്ങളില്‍ ഇടപെടാതിരിക്കാന്‍ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "ലിക്വർ സ്‌കാം",
+   "ചത്തീസ്ഗഡ്‌ധര്‍",
+   "പിടികൂടല്‍",
+   "UAE",
+   "EOW"
+  ],
+  "say": "ചത്തീസ്‌ഗഢ് ലിക്വർ സ്കാം പ്രധാന സംശയിതവന്‍ പിടിയിലായി. വികാസ് അഗ്രവാള്‍ എന്നയാള്‍. യു.എഇയില്‍ നിന്ന് അദ്ദേഹത്തെ തിരികെ കൊണ്ടുവന്നു. 2022 ഒക്ടോബരിലാണ് അന്വേഷണം തുടങ്ങിയത്. അപ്പോള്‍ അദ്ദേഹം കുടുംബത്തോടൊപ്പം ദുബായിലേക്ക് പോയിരുന്നു. ഇത് അധികാരികള്‍ രാജ്യാന്തര തലത്തില്‍ തട്ടിപ്പ് കേസുകള്‍ പിന്തുടരുന്നുവെന്ന് കാണിക്കുന്നു. യുവാക്കള്‍ നിയമവിരുദ്ധ പ്രവര്‍ത്തനങ്ങളില്‍ ഇടപെടാതിരിക്കാന്‍ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "liquor scam",
+   "Chhattisgarh",
+   "arrest",
+   "UAE",
+   "EOW"
+  ]
+ },
+ {
+  "id": "4fe299b13f68",
+  "created": "2026-11-29T03:58:17+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Forbes",
+  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlEY2JiUWRCUmlSRDFJSmxzWmhFSnl2RlEwdTVpaVY0NU43Q0M5enBwNGtnUFhHckg4dE13MGl4d3hJdmhOd2VhSXRvRWJGbVMwYmpMZTBfZzF0WnBmWnZyeko1Q3hLZFRpMWlzSnQ2OE4xZXBjUWtsQ1hMR0djaXBmWGdJanlQdk5qTGc0SVVsTmN1?oc=5",
+  "headline": "ബ്ലാക്ക് ഫ്രൈഡേ ലാപ്ടോപ്പ് ഡീലുകൾ",
+  "hook": "ടോപ്പ് ബ്രാൻഡുകളിൽ നിന്നുള്ള ലാപ്ടോപ്പുകൾക്ക് വലിയ കുറെച്ചുകൾ നേടുക",
+  "what": "ബ്ലാക്ക് ഫ്രൈഡേയ്ക്ക് ശേഷവും നിരവധി ലാപ്ടോപ്പ് ഡീലുകൾ ലഭ്യമാണ്. ഗണ്യമായ ലാഭങ്ങൾ വാഗ്ദാനം ചെയ്യുന്നു. Dell, HP, Apple തുടങ്ങിയ ബ്രാൻഡുകളിൽ നിന്നുള്ള ലാപ്ടോപ്പുകൾക്ക് ഡിസ്കൗണ്ടുകൾ ലഭ്യമാണ്. ചില ഗെയിമിംഗ് ലാപ്ടോപ്പുകൾക്കും വില കുറയുന്നു.",
+  "why": "ജനപ്രിയ ബ്രാൻഡുകളിൽ നിന്നുള്ള ലാപ്ടോപ്പുകൾക്ക് പണം സഞ്ചയിക്കാൻ ഈ ഡീലുകൾ യുവ ഇന്ത്യക്കാർക്ക് സഹായിക്കും. ഒരു പുതിയ ലാപ്ടോപ്പ് വാങ്ങാനോ അപ്ഗ്രേഡ് ചെയ്യാനോ ഇത് ഒരു നല്ല അവസരമാണ്.",
+  "tags": [
+   "ലാപ്ടോപ്പുകൾ",
+   "ബ്ലാക്ക് ഫ്രൈഡേ",
+   "ഡീലുകൾ",
+   "ടെക്ക്",
+   "ഗെയിമിംഗ്"
+  ],
+  "say": "ബ്ലാക്ക് ഫ്രൈഡേ കഴിഞ്ഞും, നിരവധി ലാപ്ടോപ്പ് ഡീലുകൾ ലഭ്യമാണ്. ടോപ്പ് ബ്രാൻഡുകളായ Dell, HP, Apple എന്നിവയിൽ നിന്നുള്ള ലാപ്ടോപ്പുകൾക്ക് ഡിസ്കൗണ്ടുകൾ ലഭിക്കും. ചില ഗെയിമിംഗ് ലാപ്ടോപ്പുകളുടെ വിലയും കുറയും. ഇത് ഒരു നല്ല അവസരമാണ്, പണം സഞ്ചയിക്കാൻ. ഒരു പുതിയ ലാപ്ടോപ്പ് വാങ്ങാനോ, അപ്ഗ്രേഡ് ചെയ്യാനോ.",
+  "ok": true,
+  "tags_en": [
+   "laptops",
+   "Black Friday",
+   "deals",
+   "tech",
+   "gaming"
+  ]
+ },
+ {
+  "id": "d112a7238e1d",
+  "created": "2026-11-29T03:59:10+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Chess.com",
+  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
+  "headline": "ഗുകേഷ്, സിന്ദാറോവ് തുല്യതയിൽ",
+  "hook": "ലോക ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ ഇരുവരും ആകര്ഷകമായ തുടക്കം",
+  "what": "ഗുകേഷും സിന്ദാറോവും നാലാം ഗെയിം തുല്യതയിൽ കലാശിച്ചു. സ്കോർ തുല്യമായി നിൽക്കുന്നു. ഗുകേഷിന്റെ ആകസ്മികമായ തുടക്കം മത്സരത്തിൽ ശ്രദ്ധേയമായി. ലോക ചെസ്സ് ചാമ്പ്യൻഷിപ്പ് തുടരുന്നു.",
+  "why": "ഇന്ത്യയിലെ പ്രതിഭാധനങ്ങളെ പ്രദർശിപ്പിക്കുന്നതിനാൽ യുവ ഇന്ത്യക്കാർക്ക് ഈ ചാമ്പ്യൻഷിപ്പ് പ്രധാനപ്പെട്ടതാണ്. മത്സരം എങ്ങനെ മുന്നോട്ട് പോകുന്നുവെന്ന് കാണാൻ ആരാധകർക്ക് ടൂർണമെന്റ് പിന്തുടരാം.",
+  "tags": [
+   "ലോക ചെസ്സ്",
+   "ഗുകേഷ്",
+   "സിന്ദാറോവ്",
+   "ചെസ്സ് ചാമ്പ്യൻഷിപ്പ്"
+  ],
+  "say": "ലോക ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ ഗുകേഷും സിന്ദാറോവും മത്സരത്തിന് തുടക്കമിട്ടു. നാലാം ഗെയിം തുല്യതയിൽ കലാശിച്ചു. ഇപ്പോൾ സ്കോർ തുല്യമായി നിൽക്കുന്നു. ഗുകേഷിന്റെ ആകസ്മികമായ തുടക്കം ശ്രദ്ധേയമായി. ഇന്ത്യയിലെ പ്രതിഭാധനങ്ങളെ കാണാൻ യുവ ഇന്ത്യക്കാർക്ക് ഈ ചാമ്പ്യൻഷിപ്പ് പ്രധാനപ്പെട്ടതാണ്. മത്സരം എങ്ങനെ മുന്നോട്ട് പോകുന്നുവെന്ന് കാണാൻ ടൂർണമെന്റ് പിന്തുടരാം.",
+  "ok": true,
+  "tags_en": [
+   "World Chess",
+   "Gukesh",
+   "Sindarov",
+   "Chess Championship"
+  ]
+ },
+ {
+  "id": "e1ea1cb1665e",
+  "created": "2026-11-29T03:59:40+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTJ6TDRTR3lJWldQS1RMTW8xeEFld2swelBORF9BcEJ5VGZkeTlZT1NsT0t2NTVjbU4yVE85dUZSQ3l0cTkxNTd5UUxJOVBMdG50Y3ZxVTBzaXA4c3lfQ2NUUDF3dnhhMW5RbG92TTVxZ1BnMzBBSWVRUElkaEZSa0xaeklpS1RxOHA0a1ZR?oc=5",
+  "headline": "ആകാശത്തൊരു താര box office collection",
+  "hook": "തെലുഗു സിനിമയിലെ ആകാശത്തൊരു താര ശ്രദ്ധിക്കപ്പെടുന്നു",
+  "what": "ആകാശത്തൊരു താര ബോക്സ് ഓഫീസിൽ നന്നായി. സിനിമയുടെ ഡയറക്ടർ ഒരു ഫാനിന്റെ വ്യക്തിയിൽ നിന്നുള്ള പ്രതികരണം പറയുന്നു. ഒരു പ്രശസ്ത ഫിലിമ് മേക്കർ നായികയെ സ്തുതിക്കുന്നു",
+  "why": "സിനിമയുടെ പ്രദർശനവും തെലുഗു സിനിമയുടെ ചർച്ചയും യുവാക്കളുടെയും ഇന്ത്യൻ സിനിമാക്കാരുടെയും ശ്രദ്ധയും പ്രശംസയും നേടുന്നു. നായികയുടെ സ്തുതി ആസ്പിറിംഗ് നടന്മാർക്ക് പ്രേരണയായി",
+  "tags": [
+   "Telugu cinema",
+   "box office",
+   "puthiya cinemakal",
+   "Indian cinemakal",
+   "natanar"
+  ],
+  "say": "തെലുഗു സിനിമയിൽ ആകാശത്തൊരു താര ശ്രദ്ധിക്കപ്പെടുന്നു. ബോക്സ് ഓഫീസിൽ നന്നായി പ്രദർശനം നടക്കുന്നു. ഡയറക്ടർ ഒരു ഫാനിന്റെ അഭിപ്രായം പറയുന്നു. ഒരു പ്രശസ്ത ഫിലിമ് മേക്കർ നായികയെ സ്തുതിക്കുന്നു. ഇത് യുവാക്കളുടെയും ഇന്ത്യൻ സിനിമാക്കാരുടെയും ശ്രദ്ധയും പ്രശംസയും നേടുന്നു. നായികയുടെ സ്തുതി ആസ്പിറിംഗ് നടന്മാർക്ക് പ്രേരണയായി.",
+  "ok": true,
+  "tags_en": [
+   "Telugu cinema",
+   "box office",
+   "new films",
+   "Indian movies",
+   "actors"
+  ]
+ },
+ {
   "id": "2a08ce3fbfe3",
   "created": "2026-11-29T03:13:34+05:30",
   "category": "headlines",
@@ -1542,275 +1722,6 @@
    "index fund",
    "mutual fund",
    "investment"
-  ]
- },
- {
-  "id": "c155e3bc3614",
-  "created": "2026-11-28T04:10:40+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/us-disables-ship-attempting-to-breach-naval-blockade-on-iranian-ports-12386970#publisher=newsstand",
-  "headline": "അമേരിക്കൻ നാവികർ ഇറാനിലെ ബ്ലോക്കേഡ് ലംഘിക്കാൻ ശ്രമിച്ച കപ്പൽ തടഞ്ഞു",
-  "hook": "അമേരിക്കയുടെ സൈന്യം ഇറാനിലെ നാവിക ബ്ലോക്കേഡ് കടക്കാൻ ശ്രമിച്ച ഒരു കപ്പൽ തടഞ്ഞു.",
-  "what": "അമേരിക്കൻ സൈന്യം വ്യാഴാഴ്ച ഒരു വ്യാപാര കപ്പലിനെ നിഷ്ക്രിയമാക്കി. ആ കപ്പൽ ഇറാനിലെ തുറവുകളിലെ നാവിക ബ്ലോക്കേഡ് ലംഘിക്കാൻ ശ്രമിച്ചിരുന്നു.",
-  "why": "ഇത് പ്രദേശത്തെ രാഷ്ട്രീയ സാഹചര്യത്തെ സൂചിപ്പിക്കുന്നു, വ്യാപാരവും യാത്രയും ബാധിക്കാം. അന്താരാഷ്ട്ര വാർത്തകൾക്കായി ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "അമേരിക്ക",
-   "ഇറാൻ",
-   "നാവിക",
-   "ബ്ലോക്കേഡ്",
-   "വാർത്ത"
-  ],
-  "say": "അമേരിക്കയുടെ സൈന്യം ഇറാനിലെ ബ്ലോക്കേഡ് കടക്കാൻ ശ്രമിച്ച കപ്പൽ പിടിച്ചു! വ്യാഴാഴ്ച, അമേരിക്കൻ സൈന്യം ഒരു വ്യാപാര കപ്പലിനെ നിഷ്ക്രിയമാക്കി. ആ കപ്പൽ തുറവുകളിലെ ബ്ലോക്കേഡ് ലംഘിക്കാൻ ശ്രമിച്ചിരുന്നു. ഇതു പ്രദേശത്തെ രാഷ്ട്രീയ സാഹചര്യത്തെ കാണിക്കുന്നു, വ്യാപാരവും യാത്രയും ബാധിക്കാം. അതിനാൽ അന്താരാഷ്ട്ര വാർത്തകൾക്ക് ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "US",
-   "Iran",
-   "naval",
-   "blockade",
-   "news"
-  ],
-  "beats": {
-   "cover": "US NAVY BLOCKS IRAN SHIP",
-   "cover_accent": "NAVY",
-   "beats": [
-    {
-     "title": "SHIP SLIPPED PAST?",
-     "accent": "SLIPPED",
-     "query": "ship at sea",
-     "en": "Did a vessel really try to sneak through Iran’s naval blockade?",
-     "ml": "ഒരു കപ്പൽ ഇറാന്റെ നാവൽ ബ്ലോക്കേഡ് കടക്കാൻ ശ്രമിച്ചതാണോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "US navy ship",
-     "en": "Actually, the US Navy stepped in and disabled the ship on Thursday.",
-     "ml": "വാസ്തവത്തിൽ, US Navy അതേ ദിവസം കപ്പലിനെ നിഷ്ക്രിയമാക്കി."
-    },
-    {
-     "title": "BLOCKADE DETAILS",
-     "accent": "BLOCKADE",
-     "query": "Iran naval base",
-     "en": "Iran has set up a naval blockade around its ports to control shipping.",
-     "ml": "ഇറാൻ തന്റെ തുറമുഖങ്ങളിലൊക്കെ ഷിപ്പിംഗ് നിയന്ത്രിക്കാൻ ഒരു നാവൽ ബ്ലോക്കേഡ് സ്ഥാപിച്ചു."
-    },
-    {
-     "title": "US INTERVENTION",
-     "accent": "US",
-     "query": "military radar",
-     "en": "The US military detected the breach and used force to stop the commercial vessel.",
-     "ml": "US സൈന്യം ആ ലംഘനം കണ്ടെത്തി, ബലപ്രയോഗം കൊണ്ട് കപ്പലിനെ നിർത്തി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "global trade routes",
-     "en": "This shows rising tensions that could disrupt trade routes and affect travel for everyone.",
-     "ml": "ഇത് ഉയരുന്ന സംഘർഷം വ്യാപാര മാർഗങ്ങളും യാത്രയും ബാധിക്കാമെന്ന് സൂചിപ്പിക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "91d39a06137e",
-  "created": "2026-11-28T04:10:47+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "WIRED",
-  "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tTWFkZGtKWUJKLU9Vb2E1YnVHWEozRndhS1FRbG0wdzNsZFF0MXA1Rlcyekd3TjV6QlZyVnFqOEdpVE1YbU4wRVVsSU1XbllzX0FLUXczeW9lQllRWDhwOG11Y05PUjlHWlNpYzkwV2RyZw?oc=5",
-  "headline": "Apple Black Friday: AirPods Pro 3 വില $149",
-  "hook": "ഈ വാരാന്ത്യത്തിൽ AirPods Pro 3 ഏറ്റവും കുറഞ്ഞ വിലയിൽ ലഭ്യമാകും!",
-  "what": "Apple-ന്റെ Black Friday സെയിലിൽ AirPods Pro 3-ന്റെ വില $149 ആയി. MacBooks-ിലും വിലക്കുറവ് കാണാം. Apple Store-ൽ വാങ്ങുമ്പോൾ $300 വരെ ഗിഫ്റ്റ് കാർഡ് ലഭിക്കും.",
-  "why": "വിദ്യാർത്ഥികൾക്ക് ക്ലാസ്സുകളും സംഗീതവും വേണ്ട ചെലവ് കുറയ്ക്കാം, ഗിഫ്റ്റ് കാർഡ് മറ്റു ഗാഡ്ജറ്റുകൾക്ക് ഉപയോഗിക്കാം. ഓഫറുകൾ Apple Store അല്ലെങ്കിൽ പങ്കാളി വെബ്സൈറ്റുകളിൽ പരിശോധിക്കുക.",
-  "tags": [
-   "Apple",
-   "BlackFriday",
-   "Deals",
-   "Tech",
-   "Students"
-  ],
-  "say": "ഈ വാരാന്ത്യത്തിൽ AirPods Pro 3 ഏറ്റവും കുറഞ്ഞ വിലയിൽ ലഭ്യമാകും! Apple-ന്റെ Black Friday സെയിലിൽ AirPods Pro 3-ന്റെ വില $149 ആയി. MacBooks-ിലും വിലക്കുറവ് കാണാം. Apple Store-ൽ വാങ്ങുമ്പോൾ $300 വരെ ഗിഫ്റ്റ് കാർഡ് ലഭിക്കും. വിദ്യാർത്ഥികൾക്ക് ക്ലാസ്സുകളും സംഗീതവും വേണ്ട ചെലവ് കുറയ്ക്കാം, ഗിഫ്റ്റ് കാർഡ് മറ്റു ഗാഡ്ജറ്റുകൾക്ക് ഉപയോഗിക്കാം. ഓഫറുകൾ Apple Store അല്ലെങ്കിൽ പങ്കാളി വെബ്സൈറ്റുകളിൽ പരിശോധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Apple",
-   "BlackFriday",
-   "Deals",
-   "Tech",
-   "Students"
-  ],
-  "beats": {
-   "cover": "CHEAPEST AIRPODS EVER",
-   "cover_accent": "EVER",
-   "beats": [
-    {
-     "title": "CHEAP AIRPODS",
-     "accent": "CHEAP",
-     "query": "earbuds on sale",
-     "en": "Are you looking for affordable earbuds? This weekend, you can grab the cheapest AirPods ever!",
-     "ml": "ഞാൻ ചെലവ് കുറഞ്ഞ ഇയർബഡുകൾ തേടുന്നുണ്ടോ? ഈ വീക്കെൻഡിൽ, ഞാൻ ഏറ്റവും ചെലവ് കുറഞ്ഞ എയർപോഡുകൾ വാങ്ങാം!"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Apple Black Friday sale",
-     "en": "But actually, it's Apple's Black Friday sale that's making this possible, with discounts on AirPods and more.",
-     "ml": "പക്ഷേ യാഥാർത്ഥ്യത്തിൽ, ഇത് സാധ്യമാക്കുന്നത് ആപ്പിളിന്റെ ബ്ലാക്ക് ഫ്രൈഡേ വിൽപ്പനയാണ്, എയർപോഡുകൾ, മറ്റുള്ളവയുടെ മെച്ചപ്പെട്ട വിലകൾക്കൊപ്പം."
-    },
-    {
-     "title": "AIRPODS PRO 3",
-     "accent": "PRO",
-     "query": "AirPods Pro 3",
-     "en": "The AirPods Pro 3 are now priced at $149, making them super affordable.",
-     "ml": "എയർപോഡ്സ് പ്രോ 3 ഇപ്പോൾ $149 വിലയിൽ ലഭ്യമാണ്, ഇത് വളരെ ചെലവ് കുറഞ്ഞതാക്കുന്നു."
-    },
-    {
-     "title": "GIFT CARD OFFER",
-     "accent": "GIFT",
-     "query": "gift card",
-     "en": "Plus, the Apple Store is offering a gift card worth up to $300 with purchases.",
-     "ml": "കൂടാതെ, ആപ്പിൾ സ്റ്റോർ $300 വരെ വിലവരുന്ന ഒരു ഗിഫ്റ്റ് കാർഡ് വാങ്ങലുകൾക്കൊപ്പം നൽകുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students online classes",
-     "en": "So, why does it matter? Students can save on earbuds for online classes and music, and use the gift card for other tech needs.",
-     "ml": "എന്തുകൊണ്ട് ഇത് പ്രധാനമാണ്? വിദ്യാർത്ഥികൾക്ക് ഓൺലൈൻ ക്ലാസുകൾക്കും സംഗീതത്തിനുമായി ഇയർബഡുകൾക്ക് ചെലവ് കുറയ്ക്കാം, ഗിഫ്റ്റ് കാർഡ് മറ്റ് ടെക്ക് ആവശ്യങ്ങൾക്കായി ഉപയോഗിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "0c9e53a9795a",
-  "created": "2026-11-28T04:12:03+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "The Times of India",
-  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnpDY2hRODhzcUNLOEdpUWpvbVZ3b0FCQTdqMGdHcmdDY3dpR2o5TzgzSVlhd3BYQWRUZWtmX3hUc0NVRHRPdU16UXZrYmJxNkViQ2F3U0daM1BrYXdzQlFIVjc2TEdncUVnd0k2T3FfbndfZWtldzQwQ0ZSZU5xQkIwRzJLdXBaZlcteHNRZjg5TkVXUk5qQW5LemJ5aWJ5eWdiR3UxVVJPTUN4TC04MHpPUkZybUxnaXpPN1ZOcVJySnRmUmhqb2JJVQ?oc=5",
-  "headline": "UPI പിഴവുമായി ബന്ധപ്പെട്ട ഇരയ്ക്ക് പണം തിരിച്ചടച്ചു",
-  "hook": "ഒരു UPI പിഴവ് ഇരയ്ക്ക് പണം തിരിച്ചുകിട്ടി",
-  "what": "UPI പിഴവിന്റെ ഇരയ്ക്ക് പണം തിരിച്ചടച്ചു. സൈബർക്രൈം പോലീസ് ഇടപെട്ടു. പോലീസ് നടപടി എടുത്തതിനെ തുടർന്ന് ഇരയ്ക്ക് പണം തിരിച്ച് കിട്ടി.",
-  "why": "സൈബർക്രൈം റിപ്പോർട്ട് ചെയ്യുന്നത് നല്ലതാണ്. ഇത് നമ്മളെ രക്ഷിക്കും.",
-  "tags": [
-   "സൈബർക്രൈം",
-   "UPI",
-   "പിഴവ്",
-   "തിരിച്ചടയല്",
-   "പോലീസ്"
-  ],
-  "say": "ഒരു UPI പിഴവ് ഇരയ്ക്ക് പണം തിരിച്ചുകിട്ടി. സൈബർക്രൈം പോലീസ് ഇടപെട്ടു, ഇരയ്ക്ക് പണം തിരിച്ച് കിട്ടി. സൈബർക്രൈം എന്തെന്ന് അറിയാം. ഇത് ഒരു കുറ്റമാണ്. നമ്മൾ ഇത് റിപ്പോർട്ട് ചെയ്യണം. അപ്പോൾ പോലീസ് നടപടി എടുക്കും. നമ്മളെ രക്ഷിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "cybercrime",
-   "UPI",
-   "fraud",
-   "refund",
-   "police"
-  ],
-  "beats": {
-   "cover": "CYBERCRIME VICTIM REFUNDED",
-   "cover_accent": "REFUNDED",
-   "beats": [
-    {
-     "title": "MONEY LOST FOREVER",
-     "accent": "FOREVER",
-     "query": "person looking worried at iPhone",
-     "en": "Have you ever lost money to a UPI scam and thought it's gone forever? UPI fraud can be devastating.",
-     "ml": "UPI scam il പണം നഷ്ടപ്പെട്ടാലും, അത് തിരിച്ച് കിട്ടില്ലെന്ന് നിങ്ങൾ കരുതിയിട്ടുണ്ടോ? UPI വഞ്ചന വിനാശകരമാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cybercrime police at work",
-     "en": "But actually, the cybercrime police can help you get your money back. They took action in a recent case.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, സൈബർക്രൈം പോലീസ് നിങ്ങളുടെ പണം തിരിച്ച് കിട്ടുന്നതിൽ സഹായിക്കാനാകും. ഒരു സമീപകാല കേസിൽ അവർ നടപടി സ്വീകരിച്ചു."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "person reporting cybercrime",
-     "en": "So, how does it work? When you report a UPI fraud to the cybercrime police, they investigate and take action.",
-     "ml": "എങ്ങനെയാണ് ഇത് പ്രവർത്തിക്കുന്നത്? UPI വഞ്ചന സൈബർക്രൈം പോലീസിന് റിപ്പോർട്ട് ചെയ്താൽ, അവർ അന്വേഷിക്കുകയും നടപടി സ്വീകരിക്കുകയും ചെയ്യുന്നു."
-    },
-    {
-     "title": "VICTIM REFUNDED",
-     "accent": "REFUNDED",
-     "query": "person happy with iPhone",
-     "en": "In this case, the victim got their money back after the police took action. It's a positive outcome.",
-     "ml": "ഈ കേസിൽ, പോലീസ് നടപടി സ്വീകരിച്ചതിനെ തുടർന്ന് ഇരകൾക്ക് പണം തിരിച്ച് കിട്ടി. ഇത് ഒരു സാന്ദർഭിക ഫലമാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using UPI app",
-     "en": "So, why does it matter? It shows that reporting cybercrime can lead to a positive outcome, and young Indians should be aware of such frauds.",
-     "ml": "എന്തുകൊണ്ട് ഇത് പ്രാധാന്യമർഹിക്കുന്നു? സൈബർക്രൈം റിപ്പോർട്ട് ചെയ്യുന്നത് ഒരു സാന്ദർഭിക ഫലത്തിലേക്ക് നയിക്കുമെന്ന് ഇത് കാണിക്കുന്നു, ഇത്തരം വഞ്ചനകളെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് ബോധവാനായിരിക്കണം."
-    },
-    {
-     "title": "STAY SAFE ONLINE",
-     "accent": "ONLINE",
-     "query": "person using UPI safely",
-     "en": "So, stay safe online and report any UPI fraud to the cybercrime police. You can get your money back.",
-     "ml": "അതിനാൽ, ഓൺലൈനിൽ സുരക്ഷിതനായിരിക്കുക, UPI വഞ്ചനകൾ സൈബർക്രൈം പോലീസിന് റിപ്പോർട്ട് ചെയ്യുക. നിങ്ങൾക്ക് നിങ്ങളുടെ പണം തിരിച്ച് കിട്ടാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b845dda017eb",
-  "created": "2026-11-28T04:13:09+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/cert-in-flags-five-cybersecurity-vulnerabilities-in-whatsapp-warns-of-data-exposure/",
-  "headline": "വാട്സ്ആപ്പിൽ സുരക്ഷാ വിള്ളലുകൾ കണ്ടെത്തി",
-  "hook": "നിങ്ങളുടെ വാട്സ്ആപ്പ് വിവരങ്ങൾ സുരക്ഷാ പിശകുകൾ കാരണം അപകടത്തിലായേക്കാം.",
-  "what": "ഇന്ത്യയിലെ സൈബർ സുരക്ഷാ ഏജൻസി വാട്സ്ആപ്പിൽ ആക്രമണകാരികൾക്ക് പ്രയോജനപ്പെടുത്താവുന്ന വിള്ളലുകൾ കണ്ടെത്തിയിട്ടുണ്ട്. ഈ വിള്ളലുകൾ വിവര വെളിപ്പെടുത്തലിലേക്ക് നയിക്കുന്നവയാണ്. ഏജൻസി മെസേജിംഗ് പ്ലാറ്റ്ഫോമിൽ അഞ്ച് തരത്തിലുള്ള അപകടങ്ങളെ കുറിച്ച് മുന്നറിയിപ്പ് നൽകിയിട്ടുണ്ട്.",
-  "why": "വാട്സ്ആപ്പ് ഉപയോഗിക്കുമ്പോൾ സാധ്യമായ വിവര വെളിപ്പെടുത്തലുകൾക്ക് മുന്നിലെത്താതിരിക്കാൻ പ്രതിരോധ നടപടികൾ സ്വീകരിക്കേണ്ടത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. അവർ തങ്ങളുടെ വിവരങ്ങൾ സംരക്ഷിക്കാൻ ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "വാട്സ്ആപ്പ്",
-   "സൈബർ സുരക്ഷ",
-   "വിവര സംരക്ഷണം",
-   "ടെക്ക് അപകടങ്ങൾ",
-   "ഓൺലൈൻ സുരക്ഷ"
-  ],
-  "say": "നിങ്ങളുടെ വാട്സ്ആപ്പ് വിവരങ്ങൾ അപകടത്തിലായേക്കാം. ഇന്ത്യയിലെ സൈബർ സുരക്ഷാ ഏജൻസി വാട്സ്ആപ്പിൽ വിള്ളലുകൾ കണ്ടെത്തി. ഇത് വിവര വെളിപ്പെടുത്തലിലേക്ക് നയിക്കും. വാട്സ്ആപ്പ് ഉപയോഗിക്കുമ്പോൾ, നിങ്ങൾക്ക് പ്രതിരോധ നടപടികൾ എടുക്കേണ്ടത് പ്രധാനമാണ്. നിങ്ങളുടെ വിവരങ്ങൾ സംരക്ഷിക്കാൻ ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "WhatsApp",
-   "Cybersecurity",
-   "Data Protection",
-   "Tech Risks",
-   "Online Safety"
-  ]
- },
- {
-  "id": "2ccbdb6b6705",
-  "created": "2026-11-28T04:13:48+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "IMDb",
-  "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MHdEdjY5NmNkNDlQQ3oxaFNHZGpReUNWbEJaUWw2RFNaUlJ2RWtBcXlJM3IzRGdOYjU5bHVjR01CM2NVY0NMTzIwcmlvVXZXRWNBajBJRkY1WkMzdFYydDNJV25mWWc?oc=5",
-  "headline": "പുതിയ OTT റിലീസുകൾ",
-  "hook": "ഇപ്പോൾ തന്നെ പുറത്തിറങ്ങിയിരിക്കുന്ന രസകരമായ പുതിയ ഷോകളും സിനിമകളും",
-  "what": "ഈ ആഴ്ച ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ 10 നിരവധി പുതിയ ടൈറ്റിലുകൾ പുറത്തിറങ്ങി. ദൃശ്യം 3, ഹനുമാൻ അൻഷ്, AK47, മഹാഭാരത സീസൺ 2 എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു. കൂടുതൽ പുതിയ റിലീസുകളും ലഭ്യമാണ്.",
-  "why": "യുവ ഇന്ത്യക്കാർക്ക് ഈ പുതിയ റിലീസുകൾ വിനോദത്തിനായി പരിശോധിക്കാം. വിവിധ ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ വ്യത്യസ്ത ജന്രകൾ, കഥകൾ എന്നിവ അവർക്ക് ആസ്വദിക്കാം.",
-  "tags": [
-   "ഒടിടി റിലീസുകൾ",
-   "പുതിയ സിനിമകൾ",
-   "വെബ് പരമ്പര"
-  ],
-  "say": "പുതിയ OTT റിലീസുകൾ ഇറങ്ങിയിരിക്കുന്നു. ദൃശ്യം 3, ഹനുമാൻ അൻഷ്, AK47, മഹാഭാരത സീസൺ 2 എന്നിവ ഉണ്ട്. വിവിധ ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ കാണാം. യുവാക്കൾക്ക് ഇത് വിനോദത്തിനായി നോക്കാം. വ്യത്യസ്ത കഥകൾ, ജന്രകൾ ആസ്വദിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "OTT releases",
-   "new movies",
-   "web series"
   ]
  }
 ]
