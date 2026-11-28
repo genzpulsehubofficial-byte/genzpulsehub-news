@@ -1,5 +1,73 @@
 [
  {
+  "id": "5c6e7f081278",
+  "created": "2026-11-28T23:43:39+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/india-denmark-agree-on-5-year-green-partnership-roadmap-12390274#publisher=newsstand",
+  "headline": "India, Denmark launch 5-year green partnership",
+  "hook": "New tech and climate talks aim to boost sustainability.",
+  "what": "India and Denmark signed a roadmap for a five-year green collaboration. They also set up fresh dialogues on technology and climate issues.",
+  "why": "The initiative could create eco-friendly tech jobs and help India meet climate goals, relevant for youth interested in sustainability.",
+  "tags": [
+   "climate",
+   "greenTech",
+   "IndiaDenmark",
+   "sustainability",
+   "partnership"
+  ],
+  "beats": {
+   "cover": "INDIA‑DENMARK GREEN PACT",
+   "cover_accent": "GREEN",
+   "beats": [
+    {
+     "title": "GREEN ALLIANCE?",
+     "accent": "GREEN",
+     "query": "handshake flags",
+     "en": "What if two countries teamed up to power the future with green tech?",
+     "ml": "എന്താണ് സംഭവിക്കുക, രണ്ട് രാജ്യങ്ങൾ ചേർന്ന് ഹരിത സാങ്കേതിക വിദ്യയാൽ ഭാവി ശക്തിപ്പെടുത്തുമ്പോൾ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Denmark India flag",
+     "en": "But actually, India and Denmark just signed a five‑year roadmap for collaboration.",
+     "ml": "വാസ്തവത്തിൽ, ഇന്ത്യയും ഡെൻമാർക്കും അഞ്ചു വർഷത്തെ ഹരിത സഹകരണ റോഡ്മാപ്പ് ഒപ്പിട്ടു."
+    },
+    {
+     "title": "NEW DIALOGUES",
+     "accent": "DIALOGUES",
+     "query": "technology conference",
+     "en": "They've set up fresh dialogues on technology and climate issues.",
+     "ml": "അവർ സാങ്കേതികതയും കാലാവസ്ഥാ വിഷയങ്ങളും സംബന്ധിച്ച് പുതിയ സംഭാഷണങ്ങൾ ആരംഭിച്ചു."
+    },
+    {
+     "title": "JOB BOOST",
+     "accent": "JOB",
+     "query": "young professionals lab",
+     "en": "The partnership aims to create eco‑friendly tech jobs for Indian youth.",
+     "ml": "ഈ പങ്കാളിത്തം ഇന്ത്യൻ യുവജനങ്ങൾക്ക് പരിസ്ഥിതി‑സൗഹൃദ സാങ്കേതിക ജോലികൾ സൃഷ്ടിക്കാൻ ലക്ഷ്യമിടുന്നു."
+    },
+    {
+     "title": "CLIMATE GOALS",
+     "accent": "CLIMATE",
+     "query": "solar panels field",
+     "en": "It also helps India hit its climate targets faster.",
+     "ml": "ഇത് ഇന്ത്യയുടെ കാലാവസ്ഥാ ലക്ഷ്യങ്ങൾ വേഗത്തിൽ കൈവരിക്കാൻ സഹായിക്കും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using laptop",
+     "en": "So if you care about sustainability, new green jobs and tech could be your next career path.",
+     "ml": "അതിനാൽ, നിങ്ങൾക്ക് സുസ്ഥിരത പ്രധാനമാണെങ്കിൽ, ഹരിത ജോലികളും സാങ്കേതികതയും നിങ്ങളുടെ അടുത്ത കരിയർ വഴിയാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "c68e7d69cdab",
   "created": "2026-11-28T22:52:29+05:30",
   "category": "headlines",
@@ -1993,25 +2061,6 @@
    "RBI",
    "debit cards",
    "credit cards"
-  ]
- },
- {
-  "id": "c0dc0994b1b9",
-  "created": "2026-11-27T14:06:27+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/pm-hm-jodi-lying-special-sitting-not-for-womens-quota-but-delimitation-congress/article71749507.ece",
-  "headline": "Congress vows to battle delimitation bill in special session",
-  "hook": "Parliament meets on Nov 30, but not for women’s quota.",
-  "what": "The government has scheduled a special parliamentary sitting starting November 30 to discuss the delimitation bill. Congress says the meeting is about redrawing constituencies, not the women’s reservation proposal, and it will oppose the bill strongly.",
-  "why": "The outcome could reshape electoral boundaries, affecting future elections. Young voters should watch the debate as it may influence political representation.",
-  "tags": [
-   "delimitation",
-   "parliament",
-   "Congress",
-   "India",
-   "elections"
   ]
  }
 ]
