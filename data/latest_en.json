@@ -1,5 +1,315 @@
 [
  {
+  "id": "fddbe6df552a",
+  "created": "2026-11-29T04:47:11+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
+  "headline": "BJP calls Rahul Gandhi anti‑women over reservation",
+  "hook": "Ravi Shankar Prasad says Gandhi wants power and blocks gender quota",
+  "what": "BJP MP Ravi Shankar Prasad labeled Rahul Gandhi as opposed to women’s reservation and eager to become prime minister. He added that the bill will pass with support from other parties.",
+  "why": "The issue could shape future policies on gender quotas in politics. Young voters should keep an eye on how parties discuss women’s representation.",
+  "tags": [
+   "politics",
+   "womenreservation",
+   "RahulGandhi",
+   "BJP",
+   "Congress"
+  ],
+  "beats": {
+   "cover": "BJP VS RAHUL: WOMEN'S SEATS?",
+   "cover_accent": "WOMEN",
+   "beats": [
+    {
+     "title": "GANDHI VS WOMEN?",
+     "accent": "WOMEN",
+     "query": "political rally",
+     "en": "BJP leader Ravi Shankar Prasad just accused Rahul Gandhi of opposing women’s reservation.",
+     "ml": "BJP നേതാവ് രവി ശങ്കർ പ്രസാദ്, രാഹുൽ ഗാന്ധി സ്ത്രീകളുടെ സംവരണം എതിർക്കുന്നുവെന്ന് ആരോപിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "close-up microphone",
+     "en": "But the claim isn’t about gender bias – it’s about power politics.",
+     "ml": "എന്നാൽ, ഇത് ലിംഗപക്ഷപാതം കുറിച്ച് അല്ല, അധികാരമെന്നു ചിന്തിക്കുന്നതാണു."
+    },
+    {
+     "title": "POWER PLAY",
+     "accent": "POWER",
+     "query": "parliament floor",
+     "en": "Prasad says Gandhi wants the prime minister’s seat and is blocking the quota to boost his own chances.",
+     "ml": "പ്രസാദ് പറയുന്നു, ഗാന്ധി പ്രധാനമന്ത്രിയുടെ സ്ഥാനമെടുക്കാൻ ആഗ്രഹിക്കുന്നു, അതിനായി സംവരണം തടയുകയാണ്."
+    },
+    {
+     "title": "BILL WILL PASS",
+     "accent": "PASS",
+     "query": "party handshake",
+     "en": "He added the women’s reservation bill will still pass with help from other parties.",
+     "ml": "അദ്ദേഹം കൂടി പറയുന്നു, മറ്റു പാർട്ടികളുടെ പിന്തുണയോടെ ഈ സംവരണ ബിൽ കടന്നുപോകും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For Indian teens, this debate decides how many women will sit in parliament tomorrow.",
+     "ml": "ഇത് യുവജനങ്ങൾക്ക് പ്രധാനമാണ്, കാരണം ഭാവിയിലെ പാർലമെന്റിൽ എത്ര സ്ത്രീകൾ ഇരിക്കും എന്ന് ഇതാണ് നിശ്ചയിക്കുന്നത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "3a510a8ece74",
+  "created": "2026-11-29T04:48:20+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
+  "headline": "NC MP says he'll back INDIA bloc on seat changes",
+  "hook": "A push to raise Lok Sabha seats could reshape regional representation.",
+  "what": "National Conference MP Chowdry Mohammad Ramzan said he will follow the INDIA coalition on the upcoming delimitation bills. He noted proposals to increase the total seats from 540, raising concerns that about 600 seats could go to North India while only around 200 would be allotted to other regions.",
+  "why": "Changes in seat allocation can shift political influence across states, affecting how young people are represented at the national level. Keep an eye on any updates that may impact your region.",
+  "tags": [
+   "politics",
+   "delimitation",
+   "IndiaBloc",
+   "NorthIndia",
+   "representation"
+  ],
+  "beats": {
+   "cover": "SEATS OF POWER SHIFTING",
+   "cover_accent": "POWER",
+   "beats": [
+    {
+     "title": "WILL NORTH RULE",
+     "accent": "NORTH",
+     "query": "Lok Sabha building",
+     "en": "A push to raise Lok Sabha seats could reshape regional representation. The total seats might increase from 540.",
+     "ml": "Lok Sabha seatukal ariykeduthal, pradeshika pratinidhiyam marupadiykkum. 540 zila seatukal undaykkuvinu, adhikam seatukal varan chance undu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "aerial map of India",
+     "en": "But actually, the proposed increase could lead to North India getting around 600 seats, while other regions might get only 200.",
+     "ml": "Pakshe, adhikam seatukal North Indiayile 600 varan, anya pradeshukalil 200 seatukal matrame varum ennathu oru ashankha."
+    },
+    {
+     "title": "WHAT IS DELIMITATION",
+     "accent": "DELIMITATION",
+     "query": "students studying maps",
+     "en": "The delimitation bills aim to redefine the boundaries of Lok Sabha constituencies based on population changes.",
+     "ml": "Delimitation billukal, janashabdam anusarikkunna Lok Sabha nimnangalude yathartha avashyakata kanikkunnu."
+    },
+    {
+     "title": "NC MP TAKES STAND",
+     "accent": "STAND",
+     "query": "NC MP speaking",
+     "en": "National Conference MP Chowdry Mohammad Ramzan will support the INDIA coalition on the delimitation bills.",
+     "ml": "National Conference MP Chowdry Mohammad Ramzan, delimitation billukalil INDIA coalitionine support cheyyum ennathu parayunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young people protesting",
+     "en": "Changes in seat allocation can shift political influence across states, affecting how young people are represented at the national level.",
+     "ml": "Seatukalude allocationilulla maruppadi, pradeshikathode adhikarathode vyapakam varum, nattil pratinidhiyam kanichu ninnum young generationine yathakalam affect cheyyum."
+    },
+    {
+     "title": "STAY UPDATED",
+     "accent": "UPDATED",
+     "query": "news updates on phone",
+     "en": "Keep an eye on any updates that may impact your region, and stay informed about the changes in seat allocation.",
+     "ml": "Ningalude pradeshe kurichu varunna updatesil kanikkunna, seatukalude allocationilulla maruppadi kurichu theerchayayum, arivukalil abhiprayapikkunna."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "7bceaa832e2d",
+  "created": "2026-11-29T04:49:12+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "headline": "Iran Uses Starlink Tech",
+  "hook": "SpaceX tech allegedly used against the US",
+  "what": "Iran reportedly used Starlink technology in military operations. This technology is from SpaceX. The company's CEO was unhappy about this use.",
+  "why": "This incident raises questions about the use of advanced technology in conflicts. Young Indians should be aware of how tech can be used in different ways.",
+  "tags": [
+   "SpaceX",
+   "Starlink",
+   "tech news",
+   "global conflict"
+  ],
+  "beats": {
+   "cover": "SPACE TECH AT WAR",
+   "cover_accent": "WAR",
+   "beats": [
+    {
+     "title": "TECH AGAINST US",
+     "accent": "US",
+     "query": "military satellite",
+     "en": "Iran allegedly used SpaceX's Starlink tech against the US. But what's the story behind this?",
+     "ml": "Iran, SpaceX yude Starlink tech US ine prati upayogichu, ariyamo?, Iran SpaceX yude Starlink tech US vine prati upayogichathu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Elon Musk interview",
+     "en": "But actually, Iran used this tech in their military operations. The company's CEO wasn't happy about it.",
+     "ml": "Pakshe, Iran ithu tech swatantra military operations ile upayogichu, company yude CEO happy aayirunnu illa."
+    },
+    {
+     "title": "WHAT IS STARLINK",
+     "accent": "STARLINK",
+     "query": "satellite constellation",
+     "en": "So, what is Starlink? It's a satellite constellation developed by SpaceX.",
+     "ml": "Ente Starlink?, SpaceX vine vikasippichathu satellite constellation anu."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "internet connectivity",
+     "en": "It provides internet connectivity from space, and that's what made it useful for Iran's military.",
+     "ml": "Space ile internet connectivity tharan, Iran yude military ine upayogichathu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using iPhone",
+     "en": "This incident raises questions about the use of advanced tech in conflicts. As young Indians, you should be aware of how tech can be used in different ways.",
+     "ml": "I incident advanced tech conflict ile upayogichathu chodyan ullu, ningalude tech upayogikkunna vibhinna margangal ariyuka."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "82207b12919d",
+  "created": "2026-11-29T04:49:52+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "headline": "Chatbot Accused Of Sabotage",
+  "hook": "Is a popular chatbot really working against us?",
+  "what": "A company's chatbot is facing accusations of sabotaging work. The company is trying to address these claims. The chatbot in question is used for various tasks.",
+  "why": "This matters to young Indians who use chatbots for various purposes. They should be aware of the capabilities and limitations of these tools.",
+  "tags": [
+   "chatbots",
+   "tech",
+   "AI",
+   "sabotage"
+  ],
+  "beats": {
+   "cover": "IS AI SABOTAGING US?",
+   "cover_accent": "AI",
+   "beats": [
+    {
+     "title": "CHATBOT UNDER FIRE",
+     "accent": "FIRE",
+     "query": "chatbot interface",
+     "en": "A popular chatbot is facing accusations of sabotage, but what's really going on?",
+     "ml": "Oru prasiddha chatbot ine sabotaazhe aakshayppeetta, pakshe enna ningalude karuthu?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "company headquarters",
+     "en": "The company is trying to address these claims, let's take a closer look.",
+     "ml": "Company avare ethu samadhaanam cheyyuna porylla, nammal kurach close look edukkanam."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "chatbot workflow",
+     "en": "The chatbot in question is used for various tasks, but what are its capabilities and limitations?",
+     "ml": "Chodyamulla chatbot e various tasks okke cheyyunnu, pakshe aayude capabilities um limitations enna?"
+    },
+    {
+     "title": "THE CLAIMS",
+     "accent": "CLAIMS",
+     "query": "news headlines",
+     "en": "The accusations of sabotage are serious, but are they true?",
+     "ml": "Sabotaazhe aakshayppeetta kurach serious aani, pakshe athu shariyaaano?"
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using smartphones",
+     "en": "This matters to young Indians who use chatbots for various purposes, they should be aware of the capabilities and limitations of these tools.",
+     "ml": "Ithu young Indians ine aanu chatbot okke various purposes okke usernetavare, avare ethu capabilities um limitations ine arinjittullaano."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "ed6ad947fef4",
+  "created": "2026-11-29T04:50:41+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Olympics",
+  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5",
+  "headline": "India Wins Women's Asian Champions Trophy",
+  "hook": "India defeats China to claim the championship title",
+  "what": "India has won the Women's Asian Champions Trophy 2026 title by beating China. This victory marks a significant win for the Indian team. The tournament was held in Bhopal.",
+  "why": "This win is important for young Indian athletes as it showcases the country's strength in hockey. It's a moment of pride for Indian sports fans.",
+  "tags": [
+   "hockey",
+   "India",
+   "champions",
+   "tournament",
+   "sports"
+  ],
+  "beats": {
+   "cover": "INDIA WINS BIG",
+   "cover_accent": "WINS",
+   "beats": [
+    {
+     "title": "HOCKEY UPSET?",
+     "accent": "UPSET",
+     "query": "hockey stadium",
+     "en": "India defeats China to claim the championship title, but what's the big deal?",
+     "ml": "China-yekal, India, championship title, adhigamichu, ariyamo?, engane ethu valare vazhiyaa?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "trophy award ceremony",
+     "en": "But actually, this victory marks a significant win for the Indian team, and it's a big moment for Indian sports.",
+     "ml": "Pakshe, India-yude team, valare vazhiyaa, oru mahatvapoornna jayikappettaal, Indian sports-le, oru mahatvapoornna nimisham."
+    },
+    {
+     "title": "THE TOURNAMENT",
+     "accent": "TOURNAMENT",
+     "query": "aerial Bhopal cityscape",
+     "en": "The tournament was held in Bhopal, and India took home the Women's Asian Champions Trophy 2026 title.",
+     "ml": "Tournament, Bhopal-il, nadannu, India, Women's Asian Champions Trophy 2026 title, adhigamichu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students watching sports on iPhone",
+     "en": "This win is important for young Indian athletes as it showcases the country's strength in hockey.",
+     "ml": "Young Indian athletes-le, ethu valare pradhanaam, India-yude hockey-le, shakti, kaanichu."
+    },
+    {
+     "title": "INDIAN PRIDE",
+     "accent": "PRIDE",
+     "query": "Indian flag waving",
+     "en": "It's a moment of pride for Indian sports fans, and a big win for the country.",
+     "ml": "Indian sports fans-le, oru abhimaanam, India-le, oru valare jayikappettaal."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "b6c362a3b66a",
   "created": "2026-11-29T03:57:08+05:30",
   "category": "headlines",
@@ -1848,271 +2158,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "aaf4bbad5d71",
-  "created": "2026-11-28T05:04:58+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "CNET",
-  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2VtS3dmVmRyTTJuUjdBS0h1RVRZcE1kdzFjWlFyZ0hCTDRsWlZnbmNrc1lqRi1GbFFocVJIb084cHRvVGVxR2pRb2tMd1ZPUFZRbFpFTUFkN1hMTW5tTEpLYWdhN1hxQXFDNWF1Sm1BOWhBTVhDTFdqTndyTXB6SWtsSkNXbTNTaXRUamRudjNjSGptV1M4?oc=5",
-  "headline": "NYT Strands hits 1,000 puzzles with Friendsgiving Spangram",
-  "hook": "A fresh word‑puzzle drop for fans of brain teasers.",
-  "what": "The New York Times posted hints and answers for its 1,000th Strands puzzle, set for Nov 28. The round uses a Friendsgiving theme and includes a Spangram titled CHOSENFAMILY.",
-  "why": "Solving the puzzle can sharpen vocabulary and give a fun break from studies or scrolling. Use the hints to get ahead in the game.",
-  "tags": [
-   "NYTStrands",
-   "Spangram",
-   "WordPuzzle",
-   "Friendsgiving",
-   "Gaming"
-  ],
-  "beats": {
-   "cover": "PUZZLE LOVERS REJOICE",
-   "cover_accent": "REJOICE",
-   "beats": [
-    {
-     "title": "NEW PUZZLE ALERT",
-     "accent": "PUZZLE",
-     "query": "brain teaser puzzles",
-     "en": "Get ready for a brain-teasing challenge! The New York Times has just dropped its 1,000th Strands puzzle.",
-     "ml": "Oru puthiya brain teaser challenge aayittunde! New York Times 1000-amatha Strands puzzle publish cheythittundu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "calendar date",
-     "en": "But actually, this puzzle is special, with a Friendsgiving theme and a Spangram titled CHOSENFAMILY, set for November 28.",
-     "ml": "Pakshe, ithu puzzle special aanu, Friendsgiving theme um, CHOSENFAMILY enna Spangram um, November 28-nu vechathu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "person solving puzzle",
-     "en": "The New York Times has posted hints and answers to help you solve the puzzle and sharpen your vocabulary.",
-     "ml": "New York Times hints, answers post cheythittundu, puzzle solve cheyanaan, vocabulary sharpen cheyanaan."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students studying",
-     "en": "Solving this puzzle can give you a fun break from studies and scrolling, and improve your vocabulary.",
-     "ml": "Ithu puzzle solve cheythal, studies-il, scrolling-il ninnu oru fun break kittum, vocabulary improve aakkum."
-    },
-    {
-     "title": "GET AHEAD",
-     "accent": "AHEAD",
-     "query": "person using iPhone",
-     "en": "Use the hints to get ahead in the game and have fun with the 1,000th Strands puzzle!",
-     "ml": "Hints use cheythu, game-il ahead aakkaan, 1000-amatha Strands puzzle-il fun aakkoo!"
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "a61053ae63fa",
-  "created": "2026-11-28T05:05:40+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/cities/kolkata/in-kolkata-the-bjp-redraws-power-lines/article71749683.ece",
-  "headline": "Kolkata Civic Bodies Redrawn",
-  "hook": "Big changes coming to Kolkata and Howrah's civic bodies",
-  "what": "The government is redoing the civic body boundaries in Kolkata and Howrah, changing the number of wards. This move is facing opposition challenges. The change will affect a large population.",
-  "why": "This change matters because it will impact elections and the lives of many people. Young Indians should be aware of the developments in their city's governance",
-  "tags": [
-   "Kolkata",
-   "civic bodies",
-   "elections",
-   "governance"
-  ],
-  "beats": {
-   "cover": "KOLKATA REDRAWN NOW",
-   "cover_accent": "KOLKATA",
-   "beats": [
-    {
-     "title": "BIG CHANGES",
-     "accent": "CHANGES",
-     "query": "city map redrawn",
-     "en": "Big changes are coming to Kolkata and Howrah's civic bodies. The government is redoing the civic body boundaries.",
-     "ml": "Kolkata, Howrah civic bodies-il big changes varunnu. Government civic body boundaries redo cheyyunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "protest march",
-     "en": "But actually, this move is facing opposition challenges. Many are against the new boundaries.",
-     "ml": "Pakshe, actually, opposition challenges varunnu. Puthiya boundaries-e many against aayi."
-    },
-    {
-     "title": "WHAT IS HAPPENING",
-     "accent": "HAPPENING",
-     "query": "city council meeting",
-     "en": "The civic body boundaries in Kolkata and Howrah are being redrawn, changing the number of wards.",
-     "ml": "Kolkata, Howrah civic body boundaries redo cheyyunnu, wards-uudey number change aavunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "voting booth",
-     "en": "This change will impact elections and the lives of many people, affecting a large population.",
-     "ml": "Large population-e affect cheyyum, elections-il impact undaakum, many people-uudey lives-il impact undaakum."
-    },
-    {
-     "title": "YOU SHOULD KNOW",
-     "accent": "KNOW",
-     "query": "young Indians discussing",
-     "en": "Young Indians should be aware of the developments in their city's governance.",
-     "ml": "Young Indians city-uudey governance-il developments-e aware aayi varanam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "d6c89f266305",
-  "created": "2026-11-28T05:06:16+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-khadi-mahotsav-begins-in-lucknow/article71752403.ece",
-  "headline": "Khadi Festival Starts",
-  "hook": "Explore traditional Indian culture at Uttar Pradesh's Khadi Mahotsav",
-  "what": "The Khadi Mahotsav has begun in Lucknow with stalls set up by entrepreneurs and artisans. The festival showcases Khadi products from various districts. It is based on the theme of culture and progress through Khadi.",
-  "why": "This festival is a great opportunity for young Indians to learn about and experience traditional Indian culture. It also promotes Khadi and village industries.",
-  "tags": [
-   "Khadi",
-   "Festival",
-   "Culture",
-   "Tradition",
-   "India"
-  ],
-  "beats": {
-   "cover": "DISCOVER KHAADI FEST",
-   "cover_accent": "KHAADI",
-   "beats": [
-    {
-     "title": "WHAT IS KHAADI",
-     "accent": "KHAADI",
-     "query": "traditional Indian clothing",
-     "en": "Khadi is a traditional Indian fabric, and now there's a whole festival dedicated to it. The Khadi Mahotsav has begun in Lucknow.",
-     "ml": "Khadi, Indian traditionale aanu, Lucknowil Khadi Mahotsav start aayirunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "stalls and artisans",
-     "en": "But actually, it's not just about the fabric, it's about the culture and progress that comes with it. The festival showcases Khadi products from various districts.",
-     "ml": "Pakshe, ithu fabricine kurichu thanne, cultureum progressum kurichu thanne, various districtsile Khadi products showcase cheyyunnu."
-    },
-    {
-     "title": "THE FESTIVAL",
-     "accent": "FESTIVAL",
-     "query": "aerial Lucknow cityscape",
-     "en": "The Khadi Mahotsav is based on the theme of culture and progress through Khadi, with stalls set up by entrepreneurs and artisans.",
-     "ml": "Khadi Mahotsav, cultureum progressum Khadi themeine adisthanam, entrepreneursum artisansum stalls setup cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in India",
-     "en": "This festival is a great opportunity for young Indians to learn about and experience traditional Indian culture.",
-     "ml": "Ithu festival, young Indiansine traditional Indian cultureine kurichu, anubhavikkuvan ennora avasarmanu."
-    },
-    {
-     "title": "THE IMPACT",
-     "accent": "IMPACT",
-     "query": "village industries",
-     "en": "It also promotes Khadi and village industries, which is a big deal for the local community.",
-     "ml": "Ithu Khadiyume, village industriesum promote cheyyunnu, local communityine ennora prabhavamanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "f476d86bcc2e",
-  "created": "2026-11-28T05:06:56+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "The Times",
-  "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0x6d1NVOE4tQ2k2TTl0WndNVXRuYUdvbE10UTNUenlBRmNqVXFCbnFBc2hLZ1htOUpiOFRxUnFZZ2cxbmRLZzZqUEYxemZudGZiTTRScDFxM3hsUnA3QW82Y2pUZkg4MldGRXlNVmJSRVJXLVkzWXViWW1jQjBMbENlMk9MNVBRdlZ2TDFrVmw0MGhLbnc?oc=5",
-  "headline": "New Drug Fights Pancreatic Cancer",
-  "hook": "A breakthrough drug is showing promise in treating pancreatic cancer",
-  "what": "A new drug has shown efficacy in treating metastatic pancreatic cancer when combined with chemotherapy. The drug has been found to make tumors disappear in some cases. It is a potential new tool for doctors to fight pancreatic cancer.",
-  "why": "This development matters to young Indians as it may offer new hope for patients with pancreatic cancer. However, the high price of the drug may be a barrier to access for some patients.",
-  "tags": [
-   "pancreatic cancer",
-   "new drug",
-   "cancer treatment",
-   "healthcare"
-  ],
-  "beats": {
-   "cover": "CANCER FIGHTING BREAKTHROUGH",
-   "cover_accent": "BREAKTHROUGH",
-   "beats": [
-    {
-     "title": "NEW CANCER DRUG",
-     "accent": "DRUG",
-     "query": "medical lab research",
-     "en": "A breakthrough drug is showing promise in treating pancreatic cancer. It's a potential game changer for patients.",
-     "ml": "Oru puthiya medicine pancreatic cancerine kurayunnu, athu roga kulayude jeevithathil oru potential game changer aanu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "doctor explaining to patient",
-     "en": "But actually, this drug is most effective when combined with chemotherapy. It's shown to make tumors disappear in some cases.",
-     "ml": "Pakshe, actually, chemotherapyyum koduthal mathram athu effective aanu, chila casesil tumors disappear aakunnathu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "animation of cancer cells",
-     "en": "The drug works by targeting the cancer cells and stopping their growth. This can lead to significant improvements in patient outcomes.",
-     "ml": "Athu cancer cellsine target cheythu, avayude growth stop cheyyunnu, athu patientine outcomesile significant improvement undakunnathu."
-    },
-    {
-     "title": "NEW HOPE FOR PATIENTS",
-     "accent": "PATIENTS",
-     "query": "patients in hospital",
-     "en": "This development offers new hope for patients with pancreatic cancer. It could be a lifesaver for many people.",
-     "ml": "Athu pancreatic cancerude patientsine new hope tharunnu, chila aalukalude jeevithathil oru lifesaver aanu."
-    },
-    {
-     "title": "BUT AT WHAT COST",
-     "accent": "COST",
-     "query": "price tag on medicine",
-     "en": "However, the high price of the drug may be a barrier to access for some patients. This could limit its impact in India.",
-     "ml": "Pakshe, athu drugine high price chila patientsine accessine barrier aanu, athu Indiaile impact limit cheyyum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians talking",
-     "en": "This breakthrough matters to young Indians as it may offer new hope for patients with pancreatic cancer. It's a step towards a healthier future.",
-     "ml": "Athu young Indiansine new hope tharunnu, pancreatic cancerude patientsine, athu oru healthier futureile step aanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "2b079e349976",
-  "created": "2026-11-28T05:07:47+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/axis-mutual-fund-launches-nifty-largemidcap-250-index-fund-nfo-open-until-december-11-11795803141906.html",
-  "headline": "New Index Fund Launched",
-  "hook": "Invest in large and mid-cap stocks with a single fund",
-  "what": "Axis Mutual Fund has launched a new index fund that invests in large-cap and mid-cap stocks. The fund allocates 50% to each type of stock. The minimum investment amount is set at a certain level.",
-  "why": "This fund matters to young investors as it provides an opportunity to diversify their portfolio. They can consider investing in this fund to gain exposure to different types of stocks",
-  "tags": [
-   "index fund",
-   "mutual fund",
-   "investment"
-  ]
  }
 ]

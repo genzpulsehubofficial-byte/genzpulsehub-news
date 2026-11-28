@@ -1,0 +1,88 @@
+{
+ "id": "ed6ad947fef4",
+ "created": "2026-11-29T04:50:41+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Olympics",
+ "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "India Wins Women's Asian Champions Trophy",
+  "hook": "India defeats China to claim the championship title",
+  "what": "India has won the Women's Asian Champions Trophy 2026 title by beating China. This victory marks a significant win for the Indian team. The tournament was held in Bhopal.",
+  "why": "This win is important for young Indian athletes as it showcases the country's strength in hockey. It's a moment of pride for Indian sports fans.",
+  "tags": [
+   "hockey",
+   "India",
+   "champions",
+   "tournament",
+   "sports"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യ വനിതാ ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി നേടി",
+  "hook": "ചൈനയെ തോല്പിച്ച് ഇന്ത്യ ചാമ്പ്യന്സ് പട്ടം നേടി",
+  "what": "2026-ലെ വനിതാ ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി ഇന്ത്യ നേടിയത് ചൈനയെ പരാജയപ്പെടുത്തിയാണ്. ഇന്ത്യൻ ടീമിന് ഇത് ഒരു പ്രധാന വിജയമാണ്. ഭോപ്പാലിൽ നടന്ന ടൂർണമെന്റിൽ ഇത് നേടി.",
+  "why": "ഇന്ത്യൻ കായികരംഗത്തെ പ്രതിഭകൾക്ക് ഈ വിജയം പ്രധാനമാണ്. ഇത് ഹോക്കിയിലെ ഇന്ത്യയുടെ ശക്തിയെ പ്രകടമാക്കുന്നു. ഇന്ത്യൻ കായിക ആരാധകർക്ക് അഭിമാനകരമായ ഒരു നിമിഷമാണ് ഇത്.",
+  "tags": [
+   "ഹോക്കി",
+   "ഇന്ത്യ",
+   "ചാമ്പ്യന്മാർ",
+   "ടൂർണമെന്റ്",
+   "കായികം"
+  ],
+  "say": "ഇന്ത്യ വനിതാ ടീം, ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി 2026 നേടി. ചൈനയെ തോല്പിച്ചാണ് ഇത് നേടിയത്. ഭോപ്പാലിലാണ് മത്സരം നടന്നത്. ഇന്ത്യൻ ഹോക്കി ടീമിന് ഇത് ഒരു പ്രധാന വിജയമാണ്. കായിക രംഗത്തെ പ്രതിഭകൾക്ക് പ്രധാനമായ ഒരു വിജയം. ഇന്ത്യയുടെ ഹോക്കി ശക്തി ഇതോടെ ലോകമെമ്പാടും തെളിയിച്ചു. ഇന്ത്യൻ ആരാധകർക്ക് അഭിമാനിക്കാൻ കഴിയുന്ന ഒരു നിമിഷമാണിത്.",
+  "ok": true,
+  "tags_en": [
+   "hockey",
+   "India",
+   "champions",
+   "tournament",
+   "sports"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA WINS BIG",
+  "cover_accent": "WINS",
+  "beats": [
+   {
+    "title": "HOCKEY UPSET?",
+    "accent": "UPSET",
+    "query": "hockey stadium",
+    "en": "India defeats China to claim the championship title, but what's the big deal?",
+    "ml": "China-yekal, India, championship title, adhigamichu, ariyamo?, engane ethu valare vazhiyaa?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "trophy award ceremony",
+    "en": "But actually, this victory marks a significant win for the Indian team, and it's a big moment for Indian sports.",
+    "ml": "Pakshe, India-yude team, valare vazhiyaa, oru mahatvapoornna jayikappettaal, Indian sports-le, oru mahatvapoornna nimisham."
+   },
+   {
+    "title": "THE TOURNAMENT",
+    "accent": "TOURNAMENT",
+    "query": "aerial Bhopal cityscape",
+    "en": "The tournament was held in Bhopal, and India took home the Women's Asian Champions Trophy 2026 title.",
+    "ml": "Tournament, Bhopal-il, nadannu, India, Women's Asian Champions Trophy 2026 title, adhigamichu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching sports on iPhone",
+    "en": "This win is important for young Indian athletes as it showcases the country's strength in hockey.",
+    "ml": "Young Indian athletes-le, ethu valare pradhanaam, India-yude hockey-le, shakti, kaanichu."
+   },
+   {
+    "title": "INDIAN PRIDE",
+    "accent": "PRIDE",
+    "query": "Indian flag waving",
+    "en": "It's a moment of pride for Indian sports fans, and a big win for the country.",
+    "ml": "Indian sports fans-le, oru abhimaanam, India-le, oru valare jayikappettaal."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "fddbe6df552a",
+ "created": "2026-11-29T04:47:11+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "BJP calls Rahul Gandhi anti‑women over reservation",
+  "hook": "Ravi Shankar Prasad says Gandhi wants power and blocks gender quota",
+  "what": "BJP MP Ravi Shankar Prasad labeled Rahul Gandhi as opposed to women’s reservation and eager to become prime minister. He added that the bill will pass with support from other parties.",
+  "why": "The issue could shape future policies on gender quotas in politics. Young voters should keep an eye on how parties discuss women’s representation.",
+  "tags": [
+   "politics",
+   "womenreservation",
+   "RahulGandhi",
+   "BJP",
+   "Congress"
+  ]
+ },
+ "ml": {
+  "headline": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തിന് എതിരെന്ന് BJP",
+  "hook": "രാഹുൽ ഗാന്ധിക്ക് താല്പര്യം അധികാരത്തിൽ മാത്രമാണെന്നും, അദ്ദേഹം വനിതാ സംവരണത്തെ എതിർക്കുകയാണെന്നും രവിശങ്കർ പ്രസാദ്.",
+  "what": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തെ എതിർക്കുന്ന ആളാണെന്നും പ്രധാനമന്ത്രി പദവി മാത്രമാണ് അദ്ദേഹത്തിന്റെ ലക്ഷ്യമെന്നും BJP MP രവിശങ്കർ പ്രസാദ് ആരോപിച്ചു. മറ്റ് പാർട്ടികളുടെ പിന്തുണയോടെ ബിൽ പാസാകുമെന്നും അദ്ദേഹം വ്യക്തമാക്കി.",
+  "why": "രാഷ്ട്രീയത്തിൽ സ്ത്രീകളുടെ പ്രാതിനിധ്യത്തെ ബാധിക്കുന്ന വിഷയമായതിനാൽ, യുവ വോട്ടർമാർ ഈ ചർച്ച ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "tags": [
+   "രാഷ്ട്രീയം",
+   "സ്ത്രീസംവരണം",
+   "രാഹുൽഗാന്ധി",
+   "ബി‌ജെപി",
+   "കംഗ്രസ്"
+  ],
+  "say": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തിന് എതിരാണെന്ന് BJP ആരോപിക്കുന്നു. അദ്ദേഹത്തിന് താല്പര്യം അധികാരത്തിൽ മാത്രമാണെന്നാണ് BJP നേതാവ് രവിശങ്കർ പ്രസാദ് പറയുന്നത്. പ്രധാനമന്ത്രി പദവി മാത്രമാണ് രാഹുലിന്റെ ലക്ഷ്യമെന്നും, വനിതാ സംവരണത്തെ അദ്ദേഹം എതിർക്കുകയാണെന്നും BJP MP ആരോപിച്ചു. മറ്റ് പാർട്ടികളുടെ പിന്തുണയോടെ bill പാസാകുമെന്നും അദ്ദേഹം വ്യക്തമാക്കി. രാഷ്ട്രീയത്തിൽ സ്ത്രീകളുടെ പ്രാതിനിധ്യത്തെ നേരിട്ട് ബാധിക്കുന്ന കാര്യമാണിത്. അതുകൊണ്ട്, യുവ വോട്ടർമാർ ഈ രാഷ്ട്രീയ ചർച്ച കൃത്യമായി ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "womenreservation",
+   "RahulGandhi",
+   "BJP",
+   "Congress"
+  ]
+ },
+ "beats": {
+  "cover": "BJP VS RAHUL: WOMEN'S SEATS?",
+  "cover_accent": "WOMEN",
+  "beats": [
+   {
+    "title": "GANDHI VS WOMEN?",
+    "accent": "WOMEN",
+    "query": "political rally",
+    "en": "BJP leader Ravi Shankar Prasad just accused Rahul Gandhi of opposing women’s reservation.",
+    "ml": "BJP നേതാവ് രവി ശങ്കർ പ്രസാദ്, രാഹുൽ ഗാന്ധി സ്ത്രീകളുടെ സംവരണം എതിർക്കുന്നുവെന്ന് ആരോപിച്ചു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "close-up microphone",
+    "en": "But the claim isn’t about gender bias – it’s about power politics.",
+    "ml": "എന്നാൽ, ഇത് ലിംഗപക്ഷപാതം കുറിച്ച് അല്ല, അധികാരമെന്നു ചിന്തിക്കുന്നതാണു."
+   },
+   {
+    "title": "POWER PLAY",
+    "accent": "POWER",
+    "query": "parliament floor",
+    "en": "Prasad says Gandhi wants the prime minister’s seat and is blocking the quota to boost his own chances.",
+    "ml": "പ്രസാദ് പറയുന്നു, ഗാന്ധി പ്രധാനമന്ത്രിയുടെ സ്ഥാനമെടുക്കാൻ ആഗ്രഹിക്കുന്നു, അതിനായി സംവരണം തടയുകയാണ്."
+   },
+   {
+    "title": "BILL WILL PASS",
+    "accent": "PASS",
+    "query": "party handshake",
+    "en": "He added the women’s reservation bill will still pass with help from other parties.",
+    "ml": "അദ്ദേഹം കൂടി പറയുന്നു, മറ്റു പാർട്ടികളുടെ പിന്തുണയോടെ ഈ സംവരണ ബിൽ കടന്നുപോകും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young voters",
+    "en": "For Indian teens, this debate decides how many women will sit in parliament tomorrow.",
+    "ml": "ഇത് യുവജനങ്ങൾക്ക് പ്രധാനമാണ്, കാരണം ഭാവിയിലെ പാർലമെന്റിൽ എത്ര സ്ത്രീകൾ ഇരിക്കും എന്ന് ഇതാണ് നിശ്ചയിക്കുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}
