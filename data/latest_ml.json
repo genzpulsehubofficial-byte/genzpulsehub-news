@@ -1,5 +1,103 @@
 [
  {
+  "id": "ffb76c89c644",
+  "created": "2026-11-29T02:30:23+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
+  "headline": "900‑ത്തിലധികം പഴയ വോട്ടർ ഐഡി കാർഡുകൾ കണ്ടെത്തി കൊഴിക്കോഡ്",
+  "hook": "കൊഴിക്കോഡിൽ ഒരു സാക്കിൽ പഴയ വോട്ടർ കാർഡുകൾ കണ്ടെത്തി.",
+  "what": "900‑ത്തിലധികം വോട്ടർ ഐഡി കാർഡുകൾ കൊഴിക്കോഡിലെ ഒരു സാക്കിൽ കണ്ടെത്തി. ഇവ ഒലവന്നാ ഗ്രാമപഞ്ചായത്തിലെവരുടെവയും 2015‑മുമ്പ് ഉപയോഗിച്ചവയുമാണ്.",
+  "why": "പഴയ തെരഞ്ഞെടുപ്പ് രേഖകൾ ശരിയായി നശിപ്പിക്കേണ്ടതിന്റെ പ്രാധാന്യം ഇത് കാണിക്കുന്നു. യുവവോട്ടർമാർ അവരുടെ നിലവിലെ ഐഡി അപ്ഡേറ്റ് ചെയ്തിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക.",
+  "tags": [
+   "Kozhikode",
+   "VoterID",
+   "Olavanna",
+   "Kerala",
+   "Election"
+  ],
+  "say": "കൊഴിക്കോഡിൽ ഒരു സാക്കിൽ 900‑ത്തിലധികം പഴയ വോട്ടർ ഐഡി കാർഡുകൾ കണ്ടെത്തി. ഇവ ഒലവന്നാ ഗ്രാമപഞ്ചായത്തിലെവരുടെവയും 2015‑മുമ്പ് ഉപയോഗിച്ചവയാണ്. പഴയ തെരഞ്ഞെടുപ്പ് രേഖകൾ ശരിയായി നശിപ്പിക്കേണ്ടതിന്റെ പ്രാധാന്യം ഇതു കാണിക്കുന്നു. യുവവോട്ടർമാർ, നിങ്ങളുടെ ഐഡി ഇപ്പോഴും പഴയതാണോ? ഇപ്പോൾ തന്നെ അപ്ഡേറ്റ് ചെയ്യൂ.",
+  "ok": true,
+  "tags_en": [
+   "Kozhikode",
+   "VoterID",
+   "Olavanna",
+   "Kerala",
+   "Election"
+  ],
+  "beats": {
+   "cover": "900 VOTER IDs FOUND!",
+   "cover_accent": "VOTER",
+   "beats": [
+    {
+     "title": "WHAT'S IN THE SACK?",
+     "accent": "SACK",
+     "query": "old voter cards",
+     "en": "A dusty sack in Kozhikode revealed something unexpected.",
+     "ml": "Kozhikode‑ലെ ഒരു പൊടി നിറഞ്ഞ സാക്കില്‍ അനുമാനിക്കാനാവാത്ത ഒന്നാണ് കണ്ടെത്തിയത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "voter ID pile",
+     "en": "It wasn’t treasure – it was over 900 old voter ID cards.",
+     "ml": "അത് സ്വര്‍ണ്ണം അല്ല, 900‑ലധികം പഴയ വോട്ടര്‍ ഐഡി കാര്‍ഡുകള്‍ ആയിരുന്നു."
+    },
+    {
+     "title": "WHERE THEY CAME FROM",
+     "accent": "CAME",
+     "query": "Olavanna panchayat",
+     "en": "All cards belong to residents of Olavanna panchayat and were issued before 2015.",
+     "ml": "ഈ കാര്‍ഡുകള്‍ എല്ലാം ഒലവണ്ണാ ഗ്രാമപഞ്ചായത്തിലെ ആളുകളുടെതാണ്, 2015‑മുമ്പ് നല്‍കിയവ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "voter document disposal",
+     "en": "Old cards linger because outdated electoral documents aren’t properly shredded.",
+     "ml": "പഴയ കാര്‍ഡുകള്‍ ഇനിയും നിലനില്‍ക്കുന്നത്, പഴയ തെരഞ്ഞെടുപ്പ് രേഖകള്‍ ശരിയായി നശിപ്പിക്കാത്തതുകൊണ്ടാണ്."
+    },
+    {
+     "title": "YOUR TURN",
+     "accent": "TURN",
+     "query": "young voter update",
+     "en": "Young voters, check your EPIC now and update it if needed.",
+     "ml": "യുവജനങ്ങളേ, നിങ്ങളുടെ EPIC പരിശോധിച്ച്, ആവശ്യമുണ്ടെങ്കില്‍ അപ്ഡേറ്റ് ചെയ്യൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "30bf5784f8bd",
+  "created": "2026-11-29T02:30:30+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/lok-sabha-seats-of-97-mps-changed-as-dmk-backs-delimitation-bill-12390534#publisher=newsstand",
+  "headline": "DMK പിന്തുണയോടെ 97 എംപികളുടെ ലോക്ക്സഭ സീറ്റ് മാറ്റം",
+  "hook": "നിങ്ങളുടെ ഭാവി എംപി മാറാം; സീറ്റ് പുനർവിതരണം നടക്കുന്നു",
+  "what": "Delimitation Bill, 1971 ജനസംഖ്യാ ഡാറ്റ ഉപയോഗിച്ച്, ലോക്ക്സഭയുടെ സീറ്റ് മാറ്റം നിർദ്ദേശിച്ചു; DMK ഇതിനെ പിന്തുണച്ചു. ഇതോടെ 97 എംപികളുടെ സീറ്റ് മാറ്റം നടക്കും.",
+  "why": "ഇത് തെരഞ്ഞെടുപ്പിന്റെ പ്രതിനിധിത്വം മാറ്റി, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം ഉണ്ടാക്കാം. നിങ്ങളുടെ പ്രദേശത്തെ മാറ്റങ്ങൾ അറിയുക.",
+  "tags": [
+   "delimitation",
+   "LokSabha",
+   "DMK",
+   "politics",
+   "youth"
+  ],
+  "say": "നിങ്ങളുടെ ഭാവി എംപി മാറാം! Delimitation Bill, 1971‑ലെ ജനസംഖ്യാ ഡാറ്റ ഉപയോഗിച്ച്, ലോക്ക്സഭയുടെ സീറ്റ് മാറ്റം നിർദ്ദേശിച്ചു. DMK ഇതിനെ പിന്തുണച്ചു. ഇതോടെ 97 എംപികളുടെ സീറ്റ് മാറ്റം വരും. അതിനാൽ തെരഞ്ഞെടുപ്പിന്റെ പ്രതിനിധിത്വം മാറും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. നിങ്ങളുടെ പ്രദേശത്തെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "delimitation",
+   "LokSabha",
+   "DMK",
+   "politics",
+   "youth"
+  ]
+ },
+ {
   "id": "656aae3aa5ed",
   "created": "2026-11-29T01:34:26+05:30",
   "category": "headlines",
@@ -1714,60 +1812,6 @@
    "India",
    "championship",
    "tournament"
-  ]
- },
- {
-  "id": "58625fbcb1b8",
-  "created": "2026-11-28T03:10:08+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Sheep Esports",
-  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1FjeFlJa24wUWFLN2ZYM0RidWZxdW1UN2dxOGREdU5VZTNBVHpLcFdCUUFmSzJCbWJEaHIwTTJ5b3loWVQ1STNJc05mSUFPdXJhWVJ2Nm04anNwWDhXNk9tNjY3UkVUaWJ0bkktemRsdDFPcWZvR3JrdDRXc3NncFF1cGcxSGZra0E?oc=5",
-  "headline": "ഏഷ്യൻ ഗെയിംസ് യോഗ്യതാ മത്സരം",
-  "hook": "ഇന്ത്യൻ ഗെയ്മർമാർക്ക് അന്തർദേശീയ തലത്തിൽ മികവ് പുറത്തെടുക്കാനുള്ള വലിയ അവസരം",
-  "what": "2026-ലെ ഏഷ്യൻ ഗെയിംസിന്റെ യോഗ്യതാ മത്സരം ആരംഭിച്ചു. ഷീപ്പ് സ്പോർട്സ് പങ്കെടുക്കുന്നു. ടീമുകൾക്ക് അടുത്ത ഏഷ്യൻ ഗെയിംസിൽ ഒരു സ്ഥാനം ഉറപ്പിക്കാൻ ഈ ഇവന്റ് ഒരു അവസരമാണ്. ഈ മത്സരം ഏത് ടീമുകൾ മുന്നോട്ട് പോകുന്നുവെന്ന് നിർണ്ണയിക്കും.",
-  "why": "ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഇത് അന്താരാഷ്ട്ര തലത്തിൽ തങ്ങളുടെ രാജ്യത്തെ പ്രതിനിധീകരിക്കാനുള്ള അവസരമാണ്. അവർ ഈ ഇവന്റ് ഫോളോ ചെയ്ത് പുതിയ വികസനങ്ങളെക്കുറിച്ച് അപ്ഡേറ്റ് ആയിരിക്കണം.",
-  "tags": [
-   "ഏഷ്യൻ ഗെയിംസ്",
-   "ഗെയ്മിംഗ്",
-   "എസ്പോർട്സ്",
-   "യോഗ്യത"
-  ],
-  "say": "2026-ലെ ഏഷ്യൻ ഗെയിംസിന്റെ യോഗ്യതാ മത്സരം ആരംഭിച്ചു. ഇതിൽ ഷീപ്പ് സ്പോർട്സ് പങ്കെടുക്കുന്നു. ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഇത് അന്താരാഷ്ട്ര തലത്തിൽ മികവ് പുറത്തെടുക്കാനുള്ള അവസരമാണ്. അടുത്ത ഏഷ്യൻ ഗെയിംസിൽ ഒരു സ്ഥാനം ഉറപ്പിക്കാൻ ടീമുകൾക്ക് ഈ ഇവന്റ് സഹായിക്കും. അവർ ഈ ഇവന്റ് ഫോളോ ചെയ്ത് പുതിയ വികസനങ്ങളെക്കുറിച്ച് അപ്ഡേറ്റ് ആയിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Asian Games",
-   "Gaming",
-   "Esports",
-   "Qualifier"
-  ]
- },
- {
-  "id": "324db666305c",
-  "created": "2026-11-27T19:57:39+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Business Standard",
-  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2Rxa3ZhSURvcGpZQnp1R1VQRHMwQ05oc2cwSHRBQTNIZS14US1WcXh0R0xLWjVuU1FIRGZjV1lEVWRkV3hoUDh3QXEzMmsyV2VVSUFEVktERlE5ckp3VWV2LUF4NTZMam80OE1fd1hEaTcybGlEcXNYNUx5YU56MFlCc3ZJRUM0MFFrRTRDZDZDWXVIaG5lWWVKQjhJX1F2SnR1LVc5Qm4xa3NhZlJXM2VkQkNSajBaTFVVaEhwbmJVT3d1azZRNDc0bnA2NkhpWFMwTnB3MVFTZ9IB3wFBVV95cUxNdDZaQWV6ZjViQmE4OVk3NDVaY0xUcExUM3dmRnROTWR0SFNRbnFqaHZaVUl6QXpPZ1QwS3FXaGlQMUJxd2RFUnp2cXByUFpTLVRvTW9Ud2s0UXdxZXlORHVCUnM0cEd5OG1hVVZGdVg0VERPcFhEeUQ5R0U3RHlrZG9nejNKQ3lVUG9aX2kwc29Rd29uQXFzVTQ2M0p1eUlxbEVndkM1Xy16OUh3S0k5dVhNR3dMN0wxTkp5Ri1HSEg4U1pkQkp5Nm5tQzRLWVNIU2U5S0RDQkd4MDNhcVZz?oc=5",
-  "headline": "ഈ ആഴ്ച OTT-യിൽ പുതിയ ഷോകൾ: ഹനുമാൻ അൻശ്, സ്പൈഡർമാൻ",
-  "hook": "ഇതാ, പുതിയ സീരീസുകൾ ഇപ്പോൾ തന്നെ കാണാം!",
-  "what": "ഈ ആഴ്ച OTT-യിൽ ഹനുമാൻ അൻശ്, സ്പൈഡർമാൻ ഉൾപ്പെടെ നിരവധി പുതിയ ഷോകൾ എത്തും. ഇവയെല്ലാം വിവിധ പ്ലാറ്റ്‌ഫോമുകളിൽ ലഭ്യമാണ്.",
-  "why": "Gen Z പ്രേക്ഷകർക്ക് പുതിയ content ഉടൻ തന്നെ ആസ്വദിക്കാൻ കഴിയും. ഈ weekend-ൽ binge-watch ചെയ്യാൻ പറ്റിയ മികച്ച അവസരമാണിത്.",
-  "tags": [
-   "OTT",
-   "പുതിയ റിലീസ്",
-   "ബിംജി",
-   "സ്റ്റ്രീമിംഗ്",
-   "GenZ"
-  ],
-  "say": "ഇതാ, പുതിയ സീരീസുകൾ ഇപ്പോൾ തന്നെ കാണാം. ഈ ആഴ്ച OTT-യിൽ ഹനുമാൻ അൻശ്, Spider-Man ഉൾപ്പെടെ നിരവധി പുതിയ ഷോകൾ എത്തുന്നുണ്ട്. വിവിധ പ്ലാറ്റ്‌ഫോമുകളിൽ ഇവ ലഭ്യമാണ്. Gen Z-ന് പുതിയ content ഉടൻ തന്നെ ആസ്വദിക്കാം. ഈ weekend-ൽ binge-watch ചെയ്യാൻ പറ്റിയ നല്ലൊരു അവസരമാണിത്.",
-  "ok": true,
-  "tags_en": [
-   "OTT",
-   "newreleases",
-   "binge",
-   "streaming",
-   "GenZ"
   ]
  }
 ]

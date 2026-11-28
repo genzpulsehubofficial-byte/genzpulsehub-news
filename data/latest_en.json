@@ -1,5 +1,85 @@
 [
  {
+  "id": "ffb76c89c644",
+  "created": "2026-11-29T02:30:23+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
+  "headline": "900+ old voter IDs discovered in Kozhikode sack",
+  "hook": "A sack of decades‑old voter cards was found in Kozhikode.",
+  "what": "Officials uncovered more than 900 voter ID cards in a sack in Kozhikode. The cards belong to residents of Olavanna panchayat and were issued before 2015.",
+  "why": "It highlights the need to properly dispose of outdated electoral documents. Young voters should ensure their current ID is updated.",
+  "tags": [
+   "Kozhikode",
+   "VoterID",
+   "Olavanna",
+   "Kerala",
+   "Election"
+  ],
+  "beats": {
+   "cover": "900 VOTER IDs FOUND!",
+   "cover_accent": "VOTER",
+   "beats": [
+    {
+     "title": "WHAT'S IN THE SACK?",
+     "accent": "SACK",
+     "query": "old voter cards",
+     "en": "A dusty sack in Kozhikode revealed something unexpected.",
+     "ml": "Kozhikode‑ലെ ഒരു പൊടി നിറഞ്ഞ സാക്കില്‍ അനുമാനിക്കാനാവാത്ത ഒന്നാണ് കണ്ടെത്തിയത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "voter ID pile",
+     "en": "It wasn’t treasure – it was over 900 old voter ID cards.",
+     "ml": "അത് സ്വര്‍ണ്ണം അല്ല, 900‑ലധികം പഴയ വോട്ടര്‍ ഐഡി കാര്‍ഡുകള്‍ ആയിരുന്നു."
+    },
+    {
+     "title": "WHERE THEY CAME FROM",
+     "accent": "CAME",
+     "query": "Olavanna panchayat",
+     "en": "All cards belong to residents of Olavanna panchayat and were issued before 2015.",
+     "ml": "ഈ കാര്‍ഡുകള്‍ എല്ലാം ഒലവണ്ണാ ഗ്രാമപഞ്ചായത്തിലെ ആളുകളുടെതാണ്, 2015‑മുമ്പ് നല്‍കിയവ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "voter document disposal",
+     "en": "Old cards linger because outdated electoral documents aren’t properly shredded.",
+     "ml": "പഴയ കാര്‍ഡുകള്‍ ഇനിയും നിലനില്‍ക്കുന്നത്, പഴയ തെരഞ്ഞെടുപ്പ് രേഖകള്‍ ശരിയായി നശിപ്പിക്കാത്തതുകൊണ്ടാണ്."
+    },
+    {
+     "title": "YOUR TURN",
+     "accent": "TURN",
+     "query": "young voter update",
+     "en": "Young voters, check your EPIC now and update it if needed.",
+     "ml": "യുവജനങ്ങളേ, നിങ്ങളുടെ EPIC പരിശോധിച്ച്, ആവശ്യമുണ്ടെങ്കില്‍ അപ്ഡേറ്റ് ചെയ്യൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "30bf5784f8bd",
+  "created": "2026-11-29T02:30:30+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/lok-sabha-seats-of-97-mps-changed-as-dmk-backs-delimitation-bill-12390534#publisher=newsstand",
+  "headline": "DMK backs bill to redraw Lok Sabha seats for 97 MPs",
+  "hook": "Your future MP could shift as seats get reshuffled",
+  "what": "The Delimitation Bill, which proposes redrawing Lok Sabha constituencies, received support from the DMK. As a result, the seats of 97 members of parliament are set to be altered, using population data from 1971.",
+  "why": "Changes in constituency boundaries can affect representation and election outcomes, influencing policies that impact youth. Stay informed about your future constituency.",
+  "tags": [
+   "delimitation",
+   "LokSabha",
+   "DMK",
+   "politics",
+   "youth"
+  ]
+ },
+ {
   "id": "656aae3aa5ed",
   "created": "2026-11-29T01:34:26+05:30",
   "category": "headlines",
@@ -2124,84 +2204,5 @@
    ],
    "ml_ok": false
   }
- },
- {
-  "id": "58625fbcb1b8",
-  "created": "2026-11-28T03:10:08+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Sheep Esports",
-  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1FjeFlJa24wUWFLN2ZYM0RidWZxdW1UN2dxOGREdU5VZTNBVHpLcFdCUUFmSzJCbWJEaHIwTTJ5b3loWVQ1STNJc05mSUFPdXJhWVJ2Nm04anNwWDhXNk9tNjY3UkVUaWJ0bkktemRsdDFPcWZvR3JrdDRXc3NncFF1cGcxSGZra0E?oc=5",
-  "headline": "Asian Games Qualifier Begins",
-  "hook": "Big opportunity for Indian gamers to shine internationally",
-  "what": "The Asian Games 2026 Qualifier has started, with Sheep Esports participating. This event is a chance for teams to secure a spot in the upcoming Asian Games. The qualifier will determine which teams move forward.",
-  "why": "This matters to young Indian gamers as it's a chance to represent their country on a global stage. They should follow the event to stay updated on the latest developments.",
-  "tags": [
-   "Asian Games",
-   "Gaming",
-   "Esports",
-   "Qualifier"
-  ],
-  "beats": {
-   "cover": "INDIA TAKES ON ASIA",
-   "cover_accent": "ASIA",
-   "beats": [
-    {
-     "title": "BIG OPPORTUNITY",
-     "accent": "OPPORTUNITY",
-     "query": "gamers playing",
-     "en": "A big opportunity has arrived for Indian gamers to shine internationally. The Asian Games 2026 Qualifier has started.",
-     "ml": "Indian gamers-kk, international level-il shine cheyyan ulla oru velaayittam nadakkunnu, Asian Games 2026 Qualifier start cheythittund."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "esports tournament",
-     "en": "But actually, this event is a chance for teams to secure a spot in the upcoming Asian Games.",
-     "ml": "Pakshe, Asian Games-il oru spot secure cheyyan ulla oru avasaravum aayittund."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "teams competing",
-     "en": "The qualifier will determine which teams move forward, with Sheep Esports participating.",
-     "ml": "Qualifier, epadi teams forward-il poyi, Sheep Esports um participating aayirunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young gamers watching",
-     "en": "This matters to young Indian gamers as it's a chance to represent their country on a global stage.",
-     "ml": "Young Indian gamers-ne, ithu oru chance anu, global stage-il country-e represent cheyyan."
-    },
-    {
-     "title": "STAY UPDATED",
-     "accent": "UPDATED",
-     "query": "news on phone",
-     "en": "They should follow the event to stay updated on the latest developments.",
-     "ml": "Latest developments-ar um, event follow cheyth, updated aakkam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "324db666305c",
-  "created": "2026-11-27T19:57:39+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Business Standard",
-  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2Rxa3ZhSURvcGpZQnp1R1VQRHMwQ05oc2cwSHRBQTNIZS14US1WcXh0R0xLWjVuU1FIRGZjV1lEVWRkV3hoUDh3QXEzMmsyV2VVSUFEVktERlE5ckp3VWV2LUF4NTZMam80OE1fd1hEaTcybGlEcXNYNUx5YU56MFlCc3ZJRUM0MFFrRTRDZDZDWXVIaG5lWWVKQjhJX1F2SnR1LVc5Qm4xa3NhZlJXM2VkQkNSajBaTFVVaEhwbmJVT3d1azZRNDc0bnA2NkhpWFMwTnB3MVFTZ9IB3wFBVV95cUxNdDZaQWV6ZjViQmE4OVk3NDVaY0xUcExUM3dmRnROTWR0SFNRbnFqaHZaVUl6QXpPZ1QwS3FXaGlQMUJxd2RFUnp2cXByUFpTLVRvTW9Ud2s0UXdxZXlORHVCUnM0cEd5OG1hVVZGdVg0VERPcFhEeUQ5R0U3RHlrZG9nejNKQ3lVUG9aX2kwc29Rd29uQXFzVTQ2M0p1eUlxbEVndkM1Xy16OUh3S0k5dVhNR3dMN0wxTkp5Ri1HSEg4U1pkQkp5Nm5tQzRLWVNIU2U5S0RDQkd4MDNhcVZz?oc=5",
-  "headline": "New OTT titles drop this week: Hanuman Ansh, Spider‑Man",
-  "hook": "Fresh streams to binge right now!",
-  "what": "This week’s online streaming line‑up includes the series Hanuman Ansh and a Spider‑Man release, among other titles. All are available on various OTT platforms.",
-  "why": "Young viewers can catch the latest releases without waiting for TV, adding fresh content for weekend binge‑watching.",
-  "tags": [
-   "OTT",
-   "newreleases",
-   "binge",
-   "streaming",
-   "GenZ"
-  ]
  }
 ]
