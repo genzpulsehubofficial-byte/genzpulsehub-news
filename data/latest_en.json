@@ -1,5 +1,92 @@
 [
  {
+  "id": "656aae3aa5ed",
+  "created": "2026-11-29T01:34:26+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/backing-delimitation-doesnt-mean-tie-up-with-bjp-says-dmks-kanimozhi-101795887241218.html",
+  "headline": "DMK's Kanimozhi denies alliance talks after meeting Amit Shah",
+  "hook": "She says supporting delimitation isn’t a BJP partnership.",
+  "what": "DMK leader Kanimozhi met Union Home Minister Amit Shah in Delhi. After the meeting she told reporters that her party’s backing of delimitation does not signal a tie‑up with the BJP.",
+  "why": "The clarification shows the DMK may stay independent of the ruling party, a factor that could shape policies affecting young Indians. Keep an eye on how parties position themselves before upcoming elections.",
+  "tags": [
+   "DMK",
+   "politics",
+   "delimitation",
+   "India",
+   "youth"
+  ],
+  "beats": {
+   "cover": "CAN A MEETING CHANGE POLITICS?",
+   "cover_accent": "MEETING",
+   "beats": [
+    {
+     "title": "MEETING SHAH?",
+     "accent": "SHAH",
+     "query": "politicians handshake",
+     "en": "Did Kanimozhi’s meeting with Union Home Minister Amit Shah hint at a new alliance?",
+     "ml": "Kanimozhi Amit Shah-നെ കണ്ടു, ഇതു പുതിയ കൂട്ടുകെട്ട് സൂചിപ്പിക്കുന്നുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "press conference mic",
+     "en": "But actually, she said the meeting doesn’t mean a BJP partnership.",
+     "ml": "പക്ഷേ, അവൾ പറഞ്ഞത്, ഈ കൂടിക്കാഴ്ച BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതല്ല."
+    },
+    {
+     "title": "DELIMITATION BACKING",
+     "accent": "DELIMITATION",
+     "query": "electoral map lines",
+     "en": "Kanimozhi clarified that DMK supports delimitation – the redrawing of constituency borders.",
+     "ml": "Kanimozhi പറഞ്ഞത്, DMK delimitation‑നെ പിന്തുണക്കുന്നു, അതായത് വോട്ടിംഗ് മേഖലകളുടെ പുനർവിന്യാസം."
+    },
+    {
+     "title": "NO BJP TIE‑UP",
+     "accent": "BJP",
+     "query": "party symbols",
+     "en": "She stressed that backing delimitation isn’t a signal of a BJP tie‑up.",
+     "ml": "Delimitation‑നെ പിന്തുണക്കുന്നത് BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതിന്റെ അടയാളമല്ലെന്ന് അവൾ ഊന്നി പറഞ്ഞു."
+    },
+    {
+     "title": "IMPACT ON YOUTH",
+     "accent": "YOUTH",
+     "query": "young voters smartphone",
+     "en": "Keeping DMK independent could shape policies that affect Indian teens like you.",
+     "ml": "DMK സ്വതന്ത്രമായി തുടരുന്നത്, നിങ്ങളുടെ പോലുള്ള ഇന്ത്യൻ യുവാക്കൾക്ക് ബാധകമായ നയങ്ങളെ സ്വാധീനിക്കാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing politics",
+     "en": "Watch how these party moves may influence the upcoming elections and your everyday life.",
+     "ml": "ഇവയുടെ രാഷ്ട്രീയ നീക്കങ്ങൾ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിനെയും, നിങ്ങളുടെ ദിനംപ്രതി ജീവിതത്തെയും എങ്ങനെ ബാധിക്കും എന്ന് ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "5b05da654ec5",
+  "created": "2026-11-29T01:34:34+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/netanyahu-offers-to-let-rival-gadi-eisenkot-be-pm-first-in-rotation-deal-12390290#publisher=newsstand",
+  "headline": "Netanyahu proposes PM rotation, Eisenkot to lead first",
+  "hook": "A power‑share plan could reshape Israel’s leadership.",
+  "what": "Prime Minister Benjamin Netanyahu said he would step aside for rival Benny Eisenkot under a rotation agreement, letting Eisenkot serve as prime minister first. Eisenkot has claimed the Likud party is delaying coalition talks to force fresh elections.",
+  "why": "Such a move may affect regional politics and could influence India‑Israel ties, so stay informed about foreign policy shifts.",
+  "tags": [
+   "Israel",
+   "politics",
+   "PMrotation",
+   "global",
+   "youth"
+  ]
+ },
+ {
   "id": "4c3d16148498",
   "created": "2026-11-29T00:41:15+05:30",
   "category": "entertainment",
@@ -2115,44 +2202,6 @@
    "binge",
    "streaming",
    "GenZ"
-  ]
- },
- {
-  "id": "4e0e3d555651",
-  "created": "2026-11-27T19:57:49+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/seats-to-be-increased-by-50-will-remain-frozen-till-2051-centre-clears-amendments-to-delimitation-and-womens-quota-bill-12384204#publisher=newsstand",
-  "headline": "Centre proposes 50% more seats after 25-year freeze",
-  "hook": "More lawmakers could reshape policies that affect your future",
-  "what": "The central government is pushing a delimitation plan that would raise the number of parliamentary seats by half, ending a 25‑year suspension. The move seeks to align representation with population while addressing states that have kept their populations stable.",
-  "why": "Changes in seat allocation can influence how resources and youth‑focused programs are distributed, so staying aware before the next elections matters.",
-  "tags": [
-   "politics",
-   "elections",
-   "youth",
-   "India",
-   "delimitation"
-  ]
- },
- {
-  "id": "1ad035895eb8",
-  "created": "2026-11-27T19:57:57+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/kerala-hc-adjourns-pil-seeking-stay-on-mission-chakkakomban/article71750250.ece",
-  "headline": "Kerala High Court Rejects PIL Against Mission Chakkakomban",
-  "hook": "Court says the petition was just a bid for personal publicity.",
-  "what": "The division bench of the Kerala High Court dismissed a public interest litigation that sought to halt the Mission Chakkakomban programme. The bench observed that the petitioner appeared motivated by a desire for media attention.",
-  "why": "The ruling lets the mission proceed and signals that courts will not entertain suits driven by self‑promotion. Young readers should note that legal challenges need genuine public interest to succeed.",
-  "tags": [
-   "Kerala",
-   "HighCourt",
-   "MissionChakkakomban",
-   "PIL",
-   "LegalNews"
   ]
  }
 ]

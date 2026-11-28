@@ -1,0 +1,46 @@
+{
+ "id": "5b05da654ec5",
+ "created": "2026-11-29T01:34:34+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/world-news/netanyahu-offers-to-let-rival-gadi-eisenkot-be-pm-first-in-rotation-deal-12390290#publisher=newsstand",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Netanyahu proposes PM rotation, Eisenkot to lead first",
+  "hook": "A power‑share plan could reshape Israel’s leadership.",
+  "what": "Prime Minister Benjamin Netanyahu said he would step aside for rival Benny Eisenkot under a rotation agreement, letting Eisenkot serve as prime minister first. Eisenkot has claimed the Likud party is delaying coalition talks to force fresh elections.",
+  "why": "Such a move may affect regional politics and could influence India‑Israel ties, so stay informed about foreign policy shifts.",
+  "tags": [
+   "Israel",
+   "politics",
+   "PMrotation",
+   "global",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "നെതൻയാഹു പ്രധാനമന്ത്രി റൊട്ടേഷൻ, ഐസൻകോട്ട് ആദ്യം",
+  "hook": "പവർ-ഷെയർ പദ്ധതി ഇസ്രായേലിന്റെ നേതൃസ്ഥാനം മാറ്റാൻ കഴിയും.",
+  "what": "പ്രധാനമന്ത്രി ബെഞ്ചമിൻ നെതൻയാഹു, റൊട്ടേഷൻ കരാറിൽ ഐസൻകോട്ട് ആദ്യം പ്രധാനമന്ത്രിയായിരിക്കും എന്ന് പ്രഖ്യാപിച്ചു. ഐസൻകോട്ട്, ലിക്വിഡ് കൂട്ടായ്മ ചർച്ചകൾ വൈകിപ്പിച്ച് പുതിയ തിരഞ്ഞെടുപ്പുകൾ നടത്താൻ ശ്രമിക്കുന്നു എന്ന് ആരോപിച്ചു.",
+  "why": "ഇത് പ്രാദേശിക രാഷ്ട്രീയത്തെ ബാധിക്കും, ഇന്ത്യ-ഇസ്രായേൽ ബന്ധങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും; അതിനാൽ വിദേശ നയങ്ങളിലെ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
+  "tags": [
+   "ഇസ്രായേൽ",
+   "രാഷ്ട്രീയം",
+   "PMറൊട്ടേഷൻ",
+   "ഗ്ലോബൽ",
+   "യുവാക്കൾ"
+  ],
+  "say": "പവർ-ഷെയർ പദ്ധതി ഇസ്രായേലിന്റെ നേതൃസ്ഥാനം മാറ്റാൻ കഴിയും. പ്രധാനമന്ത്രി ബെഞ്ചമിൻ നെതൻയാഹു, റൊട്ടേഷൻ കരാറിൽ ഐസൻകോട്ട് ആദ്യം പ്രധാനമന്ത്രിയായിരിക്കും എന്ന് പ്രഖ്യാപിച്ചു. ഐസൻകോട്ട്, ലിക്വിഡ് കൂട്ടായ്മ ചർച്ചകൾ വൈകിപ്പിച്ച് പുതിയ തിരഞ്ഞെടുപ്പുകൾ നടത്താൻ ശ്രമിക്കുന്നു എന്ന് ആരോപിച്ചു. ഇത് പ്രാദേശിക രാഷ്ട്രീയത്തെ ബാധിക്കും, ഇന്ത്യ-ഇസ്രായേൽ ബന്ധങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും. അതിനാൽ വിദേശ നയങ്ങളിലെ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
+  "ok": true,
+  "tags_en": [
+   "Israel",
+   "politics",
+   "PMrotation",
+   "global",
+   "youth"
+  ]
+ }
+}
