@@ -1399,6 +1399,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18104462456390701",
    "facebook": "fb:2422328811653891"
+  },
+  "656aae3aa5ed": {
+   "at": "2026-11-29 09:05",
+   "youtube": "https://youtube.com/shorts/tAQyrx-2Bfw",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "skipped (daily cap/pause)"
   }
  }
 }
