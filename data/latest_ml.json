@@ -1,5 +1,152 @@
 [
  {
+  "id": "86398462d4e2",
+  "created": "2026-11-29T11:10:10+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+  "headline": "ഡെലിമിറ്റേഷൻ ബില്ലിന് കോൺഗ്രസ്സ് സ്റ്റാലിനും പവറുമായുള്ള കൂടിക്കാഴ്ചകൾ",
+  "hook": "ബിൽ മുന്നേറുമ്പോൾ, എല്ലാ പാർട്ടികളും പിന്തുണ നേടാൻ ശ്രമിക്കുന്നു.",
+  "what": "ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ചയിൽ, കോൺഗ്രസ്സ് നേതാക്കൾ തമിഴ്നാട് പ്രധാനമന്ത്രിയായ എം കെ സ്റ്റാലിനും ഷരദ് പവറുമായി കൂടിക്കാഴ്ച നടത്താൻ പദ്ധതിയിടുന്നു. അതേ സമയം DMK ഇതിനകം BJP സർക്കാരിന് പിന്തുണ പ്രഖ്യാപിച്ചു, അവരുടെ എംപികൾ ഹോം മിനിസ്ട്രി അമിത് ഷാഹുമായി കൂടി ബില്ലിന് പിന്തുണ നൽകി.",
+  "why": "ഈ ബിൽ തിരഞ്ഞെടുപ്പുകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതിനാൽ, ഭാവി തെരഞ്ഞെടുപ്പുകളും പ്രതിനിധിത്വവും ബാധിക്കാം; അതിനാൽ യുവജനങ്ങൾ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
+  "tags": [
+   "ഡെലിമിറ്റേഷൻ",
+   "രാഷ്ട്രീയം",
+   "യുവാക്കൾ",
+   "ഇന്ത്യ",
+   "തിരഞ്ഞെടുപ്പ്"
+  ],
+  "say": "ഡെലിമിറ്റേഷൻ ബിൽ മുന്നേറുമ്പോൾ, എല്ലാ പാർട്ടികളും പിന്തുണ തേടുന്നു. കോൺഗ്രസ്സ് നേതാക്കൾ തമിഴ്നാട് പ്രധാനമന്ത്രിയായ എം കെ സ്റ്റാലിനും ഷരദ് പവറുമായി കൂടിക്കാഴ്ച നടത്താൻ പദ്ധതിയിടുന്നു. അതേ സമയം DMK ഇതിനകം BJP സർക്കാരിന് പിന്തുണ പ്രഖ്യാപിച്ചു. അവരുടെ എംപികൾ ഹോം മിനിസ്ട്രി അമിത് ഷാഹുമായി കൂടി ബില്ലിന് പിന്തുണ നൽകി. ഈ ബിൽ തിരഞ്ഞെടുപ്പുകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതിനാൽ, ഭാവി തെരഞ്ഞെടുപ്പുകളും പ്രതിനിധിത്വവും ബാധിക്കാം. അതിനാൽ യുവജനങ്ങൾ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
+  "ok": true,
+  "tags_en": [
+   "delimitation",
+   "politics",
+   "youth",
+   "India",
+   "elections"
+  ],
+  "beats": {
+   "cover": "WHO WILL REDRAW INDIA'S MAP?",
+   "cover_accent": "REDRAW",
+   "beats": [
+    {
+     "title": "WHO WILL REDRAW?",
+     "accent": "REDRAW",
+     "query": "parliament building",
+     "en": "A new Delimitation Bill is set to reshape India's electoral map. But who’s really pulling the strings?",
+     "ml": "ഒരു പുതിയ ഡിലിമിറ്റേഷൻ ബിൽ ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് മാപ്പ് മാറ്റാൻ പോകുന്നു. പക്ഷേ, ഇതിന് പിന്നിൽ ആരാണ്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians handshake",
+     "en": "It’s not just the BJP; Congress is reaching out to Tamil Nadu’s M.K. Stalin and veteran Sharad Pawar for support.",
+     "ml": "ഇത് വെറും ബി.ജെ.ഡി മാത്രമല്ല; കോൺഗ്രസ് ടി.എൻ.യുടെ എം.കെ. സ്റ്റാലിനും സീനിയർ ശർദ് പവറിനും പിന്തുണ തേടുകയാണ്."
+    },
+    {
+     "title": "CONGRESS SEEKING ALLIES",
+     "accent": "ALLIES",
+     "query": "Stalin meeting",
+     "en": "Congress leaders are planning meetings with Stalin and Pawar to win their backing for the bill.",
+     "ml": "കോൺഗ്രസ് നേതാക്കൾ സ്റ്റാലിനും പവറിനും കൂടിക്കാഴ്ചകൾ ക്രമീകരിച്ച് ബില്ലിന് പിന്തുണ നേടാൻ ശ്രമിക്കുന്നു."
+    },
+    {
+     "title": "DMK BACKS BJP",
+     "accent": "DMK",
+     "query": "DMK MPs",
+     "en": "Meanwhile, the DMK has already pledged support, with its MPs meeting Home Minister Amit Shah.",
+     "ml": "അതേസമയം, ഡി.എം.കെ. ഇതിനകം പിന്തുണ പ്രഖ്യാപിച്ചു, അവരുടെ എം.പിമാർ ഹോം മിനിസ്ട്രർ അമിത് ഷാഹുമായി കൂടിക്കാഴ്ച നടത്തി."
+    },
+    {
+     "title": "BILL IMPACT",
+     "accent": "IMPACT",
+     "query": "voting booth map",
+     "en": "If passed, the bill will redraw constituency boundaries, changing how votes are counted in future elections.",
+     "ml": "ബിൽ അംഗീകരിക്കപ്പെടുകയാണെങ്കിൽ, തിരഞ്ഞെടുപ്പ് മേഖലയുടെ അതിർത്തികൾ വീണ്ടും വരയ്ക്കപ്പെടും, ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ വോട്ടുകൾ എങ്ങനെ എണ്ണപ്പെടും എന്ന് മാറ്റം വരും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For Indian teens, these shifts could decide who represents you and which issues reach Parliament.",
+     "ml": "ഇന്ത്യൻ ടെൻ‌എജ്‌കൾക്ക്, ഈ മാറ്റങ്ങൾ നിങ്ങൾക്ക് ആരാണ് പ്രതിനിധി ആകുന്നത്, ഏത് വിഷയങ്ങൾ പാർലമെന്റിൽ എത്തുന്നു എന്നതിനെ ബാധിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d64572bbf68a",
+  "created": "2026-11-29T11:10:20+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/power-axes-are-shifting-rajnath-singh-tells-nda-cadets-to-shift-from-manpower-to-technology-101795929029064.html",
+  "headline": "രാജ്നാഥ് സിംഗ് NDA ക്യാഡറ്റുകൾക്ക് സാങ്കേതികതയ്ക്ക് മുൻഗണന നൽകാൻ ആവശ്യപ്പെട്ടു",
+  "hook": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും.",
+  "what": "രാജ്നാഥ് സിംഗ് ദേശീയ പ്രതിരോധ അക്കാദമി (NDA) ക്യാഡറ്റുകൾക്ക് സംസാരിച്ച്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റണമെന്ന് പറഞ്ഞു. ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കേണ്ടതുണ്ട് എന്ന് അദ്ദേഹം ഊന്നി.",
+  "why": "പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഈ മാറ്റം പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. ബന്ധപ്പെട്ട സാങ്കേതിക കഴിവുകൾ വികസിപ്പിക്കുന്നത് ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ സഹായിക്കും.",
+  "tags": [
+   "പ്രതിരോധം",
+   "സാങ്കേതികം",
+   "ക്യാഡറ്റുകൾ",
+   "കരിയർ",
+   "ഭാവി"
+  ],
+  "say": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും. രാജ്നാഥ് സിംഗ്, NDA ക്യാഡറ്റുകൾക്ക്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റാൻ ആവശ്യപ്പെട്ടു. കൂടാതെ, ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കണം എന്ന് അദ്ദേഹം ഊന്നി. പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. സാങ്കേതിക കഴിവുകൾ വികസിപ്പിച്ചാൽ ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ കഴിയും.",
+  "ok": true,
+  "tags_en": [
+   "defence",
+   "technology",
+   "NDA",
+   "career",
+   "India"
+  ],
+  "beats": {
+   "cover": "BATTLES NEED TECH?",
+   "cover_accent": "TECH",
+   "beats": [
+    {
+     "title": "FUTURE BATTLES?",
+     "accent": "BATTLES",
+     "query": "drone coastline sunrise",
+     "en": "Future battles will rely more on gadgets than sheer numbers.",
+     "ml": "ഭാവിയിലെ യുദ്ധങ്ങൾ ഗതാഗതങ്ങളെ ആശ്രയിക്കും. എണ്ണം കൂടിയതല്ല."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "army base parade",
+     "en": "But actually, future battles are going high-tech.",
+     "ml": "പക്ഷേ, ഭാവിയിലെ യുദ്ധങ്ങൾ ഉയർന്ന സാങ്കേതികവിദ്യയിലാണ്."
+    },
+    {
+     "title": "RAJNATH SPEAKS",
+     "accent": "RAJNATH",
+     "query": "defence academy cadets",
+     "en": "Rajnath Singh urged NDA cadets to prioritize tech over manpower.",
+     "ml": "റാജ്നാഥ് സിംഗ് NDA ആയിരക്കാർക്ക് സമവാക്യം പറഞ്ഞു. ടെക്കോളജിയെ മുൻഗണമാക്കണം."
+    },
+    {
+     "title": "TECH OVER MANPOWER",
+     "accent": "TECH",
+     "query": "soldier tablet training",
+     "en": "Rajnath urged a shift from manpower to advanced technology. He warned India’s changing demographic profile should not become a barrier.",
+     "ml": "അദ്ദേഹം മനുഷ്യശേഖരത്തിൽ നിന്ന് ടെക്കോളജിയിലേക്ക് മാറണം. ഇന്ത്യയുടെ മാറിക്കൊണ്ടിരിക്കുന്ന ജനസംഖ്യാ വിഭജനം പ്രഗതിയെ തടയരുത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "student coding defence",
+     "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
+     "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "fddbe6df552a",
   "created": "2026-11-29T04:47:11+05:30",
   "category": "headlines",
@@ -1668,106 +1815,5 @@
    "note taking",
    "transcription"
   ]
- },
- {
-  "id": "9b3734271cf7",
-  "created": "2026-11-28T13:47:36+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/chakkakomban-radio-collaring-operation-suspended-shibu-baby-john-ptinikik5gj",
-  "headline": "ചക്കാക്കോമ്പൻ ഓപ്പറേഷൻ നിർത്തിയത്",
-  "hook": "കേരളത്തിൽ വന ഓപ്പറേഷൻ വിവാദത്തിലേക്ക്",
-  "what": "ചിന്നക്കനാലിലെ ചക്കാക്കോമ്പൻ റേഡിയോ കൊള്ള ഓപ്പറേഷൻ 3 ദിവസത്തിന് ശേഷം നിർത്തി. വനം വകുപ്പ് മന്ത്രി ഓപ്പറേഷനും ഉദ്യോഗസ്ഥരും ന്യായീകരിച്ചു. ചില കാരണങ്ങളാൽ റേഡിയോ കൊള്ള നിർത്തിയതാണ്.",
-  "why": "ഇന്ത്യയിലെ വന്യജീവി സംരക്ഷണ ശ്രമങ്ങളെ കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അറിയേണ്ടത് ഈ വികസനം. അത്തരം ഓപ്പറേഷനുകളിൽ ഗവൺമെന്റ് ഉദ്യോഗസ്ഥരുടെ പങ്ക് എടുത്തുകാണിക്കുന്നു.",
-  "tags": [
-   "വന്യജീവി സംരക്ഷണം",
-   "കേരള വാർത്ത",
-   "വന വകുപ്പ്"
-  ],
-  "say": "കേരളത്തിൽ ഒരു വന ഓപ്പറേഷൻ വിവാദത്തിലേക്ക് കടന്നു. ചിന്നക്കനാലിലെ ചക്കാക്കോമ്പൻ റേഡിയോ കൊള്ള ഓപ്പറേഷൻ. 3 ദിവസത്തിന് ശേഷം ഇത് നിർത്തി. വനം വകുപ്പ് മന്ത്രി, ഓപ്പറേഷൻ, ഉദ്യോഗസ്ഥർ, എല്ലാം ന്യായീകരിച്ചു. ചില കാരണങ്ങളാൽ റേഡിയോ കൊള്ള നിർത്തിയതാണ്. ഇന്ത്യയിലെ വന്യജീവി സംരക്ഷണ ശ്രമങ്ങളെ കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അറിയേണ്ടത്, ഈ വികസനം. ഗവൺമെന്റ് ഉദ്യോഗസ്ഥരുടെ പങ്ക് എടുത്തുകാണിക്കുന്നു, അത്തരം ഓപ്പറേഷനുകളിൽ.",
-  "ok": true,
-  "tags_en": [
-   "wildlife conservation",
-   "Kerala news",
-   "forest department"
-  ]
- },
- {
-  "id": "eeb43ec3d292",
-  "created": "2026-11-28T05:04:49+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "The Washington Post",
-  "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFBJSlcySmFjbUdaNDJpYXUtX1N1ZXNtSFFWaEFpUkdIUms0ME1QSm8wV2Z0YWRoM0lYb2hITnpuTXMyMDVXVDVRQVd2RVhlYmljdWRGTVlpNTUzZmlGZHF6V2RVZ3E3ZkM0aV9vUldabDJJcDRxZ2dHcWRIVThpUG9KekI0bXFqWlpLVUNnVU8xaS1QYWtaSFRQRDdzVFFGTmRzYXh6Wl9NaHRpNFE?oc=5",
-  "headline": "GTA VI റിലീസ് കൊണ്ട് PS5 ലോകവ്യാപകമായി തീർന്നു",
-  "hook": "പുതിയ ഗെയിം പുറത്തിറങ്ങിയതോടെ ഗെയിമർമാർ PS5 കണ്ടെത്താൻ തിരക്കിലാണു.",
-  "what": "GTA VI പുറത്തിറക്കിയതോടെ PlayStation 5 കൺസോളുകൾ ലോകമെമ്പാടും വേഗത്തിൽ തീർന്നു. കടകളിൽ ശൂന്യമായ ഷെൽഫുകൾ കാണാം.",
-  "why": "പുതിയ ഗെയിം കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് കൺസോൾ ലഭിക്കാൻ കാത്തിരിക്കേണ്ടി വരാം, അല്ലെങ്കിൽ മറ്റെ പ്ലാറ്റ്ഫോം പരിഗണിക്കാം. റീസ്റ്റോക്കുകൾക്കും ഓൺലൈൻ ലിസ്റ്റിംഗുകൾക്കും ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "ഗെയിമിംഗ്",
-   "PS5",
-   "GTA6",
-   "ഷോർട്ടേജ്",
-   "ടെക്"
-  ],
-  "say": "പുതിയ ഗെയിം പുറത്തിറങ്ങിയതോടെ, ഗെയിമർമാർ PS5 കണ്ടെത്താൻ തിരക്കിലാണു. GTA VI പുറത്തിറക്കിയതോടെ PlayStation 5 കൺസോളുകൾ ലോകമെമ്പാടും വേഗത്തിൽ തീർന്നു. കടകളിൽ ശൂന്യമായ ഷെൽഫുകൾ കാണാം. പുതിയ ഗെയിം കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് കൺസോൾ കിട്ടാൻ കാത്തിരിക്കേണ്ടി വരാം, അല്ലെങ്കിൽ മറ്റെ പ്ലാറ്റ്ഫോം പരിഗണിക്കാം. റീസ്റ്റോക്കുകൾക്കും ഓൺലൈൻ ലിസ്റ്റിംഗുകൾക്കും ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "gaming",
-   "PS5",
-   "GTA6",
-   "shortage",
-   "tech"
-  ],
-  "beats": {
-   "cover": "PS5 VANISHES AFTER GTA VI",
-   "cover_accent": "PS5",
-   "beats": [
-    {
-     "title": "WHERE DID PS5 GO?",
-     "accent": "PS5",
-     "query": "empty store shelves",
-     "en": "Gamers are scrambling as PS5 consoles disappear from every store.",
-     "ml": "Gamers-um PS5-ഉം കടകളിൽ നിന്ന് അപ്രത്യക്ഷമായി, എല്ലാവരും തിരക്കിലാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "gta vi launch news",
-     "en": "But actually, the new GTA VI launch is the reason.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, പുതിയ GTA VI റിലീസ് ഇതിന്റെ കാരണമാണ്."
-    },
-    {
-     "title": "GTA VI TRIGGER",
-     "accent": "GTA",
-     "query": "gta vi game release crowd",
-     "en": "When GTA VI dropped, fans rushed to buy a PS5 to play it.",
-     "ml": "GTA VI പുറത്തിറങ്ങിയപ്പോൾ, ഫാൻമാർ അത് കളിക്കാൻ PS5 വാങ്ങാൻ തിരക്കിലായി."
-    },
-    {
-     "title": "GLOBAL SCRAMBLE",
-     "accent": "GLOBAL",
-     "query": "people online shopping consoles",
-     "en": "Stores worldwide reported empty shelves within hours.",
-     "ml": "ലോകമെമ്പാടുമുള്ള കടകൾ മണിക്കൂറുകൾക്കുള്ളിൽ ശൂന്യമായി."
-    },
-    {
-     "title": "WHAT TO DO?",
-     "accent": "DO",
-     "query": "restock alert phone",
-     "en": "If you’re waiting, set alerts, check online listings, or consider other platforms.",
-     "ml": "നിങ്ങൾ കാത്തിരിക്കുകയാണെങ്കിൽ, അലർട്ടുകൾ സജ്ജമാക്കുക, ഓൺലൈൻ ലിസ്റ്റുകൾ നോക്കുക, അല്ലെങ്കിൽ മറ്റൊരു പ്ലാറ്റ്ഫോം പരിഗണിക്കുക."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen gamer frustration",
-     "en": "Missing out means missing the hype, so stay sharp to grab your console.",
-     "ml": "മിസ്സ് ചെയ്താൽ ഹൈപ്പ് നഷ്ടമാകും, അതിനാൽ നിങ്ങളുടെ കൺസോൾ പിടിക്കാൻ ജാഗ്രതയോടെ ഇരിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

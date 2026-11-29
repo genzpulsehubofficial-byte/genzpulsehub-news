@@ -1,0 +1,88 @@
+{
+ "id": "d64572bbf68a",
+ "created": "2026-11-29T11:10:20+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/power-axes-are-shifting-rajnath-singh-tells-nda-cadets-to-shift-from-manpower-to-technology-101795929029064.html",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Rajnath urges NDA to prioritize tech over manpower",
+  "hook": "Future battles will rely more on gadgets than sheer numbers.",
+  "what": "Rajnath Singh addressed National Defence Academy cadets, urging a shift from relying on manpower to embracing advanced technology. He warned that India's changing demographic profile should not become a barrier to progress.",
+  "why": "For youngsters eyeing defence or tech careers, this highlights growing demand for skills in emerging technologies. Building expertise in these areas can align with the sector’s new direction.",
+  "tags": [
+   "defence",
+   "technology",
+   "NDA",
+   "career",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "രാജ്നാഥ് സിംഗ് NDA ക്യാഡറ്റുകൾക്ക് സാങ്കേതികതയ്ക്ക് മുൻഗണന നൽകാൻ ആവശ്യപ്പെട്ടു",
+  "hook": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും.",
+  "what": "രാജ്നാഥ് സിംഗ് ദേശീയ പ്രതിരോധ അക്കാദമി (NDA) ക്യാഡറ്റുകൾക്ക് സംസാരിച്ച്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റണമെന്ന് പറഞ്ഞു. ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കേണ്ടതുണ്ട് എന്ന് അദ്ദേഹം ഊന്നി.",
+  "why": "പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഈ മാറ്റം പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. ബന്ധപ്പെട്ട സാങ്കേതിക കഴിവുകൾ വികസിപ്പിക്കുന്നത് ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ സഹായിക്കും.",
+  "tags": [
+   "പ്രതിരോധം",
+   "സാങ്കേതികം",
+   "ക്യാഡറ്റുകൾ",
+   "കരിയർ",
+   "ഭാവി"
+  ],
+  "say": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും. രാജ്നാഥ് സിംഗ്, NDA ക്യാഡറ്റുകൾക്ക്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റാൻ ആവശ്യപ്പെട്ടു. കൂടാതെ, ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കണം എന്ന് അദ്ദേഹം ഊന്നി. പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. സാങ്കേതിക കഴിവുകൾ വികസിപ്പിച്ചാൽ ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ കഴിയും.",
+  "ok": true,
+  "tags_en": [
+   "defence",
+   "technology",
+   "NDA",
+   "career",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "BATTLES NEED TECH?",
+  "cover_accent": "TECH",
+  "beats": [
+   {
+    "title": "FUTURE BATTLES?",
+    "accent": "BATTLES",
+    "query": "drone coastline sunrise",
+    "en": "Future battles will rely more on gadgets than sheer numbers.",
+    "ml": "ഭാവിയിലെ യുദ്ധങ്ങൾ ഗതാഗതങ്ങളെ ആശ്രയിക്കും. എണ്ണം കൂടിയതല്ല."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "army base parade",
+    "en": "But actually, future battles are going high-tech.",
+    "ml": "പക്ഷേ, ഭാവിയിലെ യുദ്ധങ്ങൾ ഉയർന്ന സാങ്കേതികവിദ്യയിലാണ്."
+   },
+   {
+    "title": "RAJNATH SPEAKS",
+    "accent": "RAJNATH",
+    "query": "defence academy cadets",
+    "en": "Rajnath Singh urged NDA cadets to prioritize tech over manpower.",
+    "ml": "റാജ്നാഥ് സിംഗ് NDA ആയിരക്കാർക്ക് സമവാക്യം പറഞ്ഞു. ടെക്കോളജിയെ മുൻഗണമാക്കണം."
+   },
+   {
+    "title": "TECH OVER MANPOWER",
+    "accent": "TECH",
+    "query": "soldier tablet training",
+    "en": "Rajnath urged a shift from manpower to advanced technology. He warned India’s changing demographic profile should not become a barrier.",
+    "ml": "അദ്ദേഹം മനുഷ്യശേഖരത്തിൽ നിന്ന് ടെക്കോളജിയിലേക്ക് മാറണം. ഇന്ത്യയുടെ മാറിക്കൊണ്ടിരിക്കുന്ന ജനസംഖ്യാ വിഭജനം പ്രഗതിയെ തടയരുത്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "student coding defence",
+    "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
+    "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}
