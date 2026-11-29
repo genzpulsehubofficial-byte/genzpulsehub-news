@@ -605,6 +605,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1496914899204191"
+  },
+  "4fe299b13f68": {
+   "at": "2026-11-29 04:44",
+   "youtube": "https://youtube.com/shorts/9YwxL55XaEQ",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2070023903715804"
+  },
+  "d7f1f646868f": {
+   "at": "2026-11-29 04:45",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1158104073270277"
   }
  },
  "ml": {
@@ -1309,6 +1321,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1197881112889789"
+  },
+  "b6c362a3b66a": {
+   "at": "2026-11-29 04:46",
+   "youtube": "https://youtube.com/shorts/LfQGuYGQWTY",
+   "instagram": "ig:17904300939387072",
+   "facebook": "fb:4656310254697647"
+  },
+  "2a08ce3fbfe3": {
+   "at": "2026-11-29 04:46",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2317165559017591"
   }
  }
 }
