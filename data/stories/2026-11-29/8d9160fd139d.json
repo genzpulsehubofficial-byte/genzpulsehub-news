@@ -1,0 +1,82 @@
+{
+ "id": "8d9160fd139d",
+ "created": "2026-11-29T21:52:36+05:30",
+ "category": "trending",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/32-million-views-and-counting-not-ai-or-photoshop-meet-malayali-behind-viral-floating-ship-video-omqumhnn",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Viral Video Shows Ship Floating",
+  "hook": "You won't believe what's behind this mind-blowing video",
+  "what": "A video of a ship appearing to float has gone viral. The video was taken off the coast of Ajman. A photographer from Kerala is behind the video.",
+  "why": "The video showcases a rare optical phenomenon that can be interesting for young Indians to learn about. It's a great example of how nature can create amazing illusions.",
+  "tags": [
+   "viral video",
+   "optical illusion",
+   "Kerala talent"
+  ]
+ },
+ "ml": {
+  "headline": "ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ",
+  "hook": "ഈ അത്ഭുത വീഡിയോയുടെ പിന്നിലുള്ളത് നിങ്ങൾക്ക് വിശ്വസിക്കില്ല.",
+  "what": "അജ്മാനിന്റെ തീരത്തുള്ള ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ ആയി. കേരളത്തുകാരനായ ഒരു ഫോട്ടോഗ്രാഫറാണ് ഈ വീഡിയോ എടുത്തത്.",
+  "why": "പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് പഠിക്കാൻ ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ വീഡിയോ ഒരു മികച്ച ഉദാഹരണമാണ്. ഒപ്റ്റിക്കൽ മായകൾ എങ്ങനെ സൃഷ്ടിക്കപ്പെടുന്നു എന്ന് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കുന്നു.",
+  "tags": [
+   "വൈറൽ വീഡിയോ",
+   "ഒപ്റ്റിക്കൽ മായ",
+   "കേരള പ്രതിഭ"
+  ],
+  "say": "അജ്മാനിന്റെ തീരത്ത് ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പ് കണ്ടു. ഇത് വളരെ അത്ഭുതകരമായി തോന്നുന്നു. കേരളത്തിൽ നിന്നുള്ള ഒരു ഫോട്ടോഗ്രാഫർ ഈ വീഡിയോ എടുത്തു. ഇത് വൈറൽ ആയി. പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ ഇത് നമ്മൾക്ക് സഹായിക്കുന്നു. ഒപ്റ്റിക്കൽ മായകൾ, അതിനർത്ഥം പ്രകാശം സൃഷ്ടിക്കുന്ന മായകൾ, എങ്ങനെ ഉണ്ടാകുന്നു എന്ന് ഇത് പഠിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "viral video",
+   "optical illusion",
+   "Kerala talent"
+  ]
+ },
+ "beats": {
+  "cover": "SHIP FLOATS IN AIR",
+  "cover_accent": "FLOATS",
+  "beats": [
+   {
+    "title": "MIND BLOWING VIDEO",
+    "accent": "BLOWING",
+    "query": "viral video clips",
+    "en": "You won't believe what's behind this mind-blowing video. A ship appears to be floating in the air!",
+    "ml": "Ithu kaniyunnathu, ennu ninnu manassilaakkiyilla. Oru kappal akashe float cheyyunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "optical illusion examples",
+    "en": "But actually, it's not magic, it's a rare optical phenomenon. The video was taken off the coast of Ajman.",
+    "ml": "Pakshe, ithu mahiya illa, oru durlabhamaya optical phenomenon anu. Ajman tinne kanal oru photographer, Keralayil ninnu, ithu video edukkunnu."
+   },
+   {
+    "title": "THE SCIENCE BEHIND",
+    "accent": "SCIENCE",
+    "query": "light refraction animation",
+    "en": "The science behind this phenomenon is quite interesting. It's an example of how light can play tricks on our eyes.",
+    "ml": "Ithu pichakkeriyathinte science valare interesting aanu. Light refraction udaharanam, ningalude kannukalude munnil kuravukal undakkunnathu."
+   },
+   {
+    "title": "WHO IS BEHIND",
+    "accent": "BEHIND",
+    "query": "photographer at work",
+    "en": "A photographer from Kerala is behind this amazing video. His camera captured the perfect shot.",
+    "ml": "Keralayil ninnu oru photographer, ithu viral video edukkunnu. Athde camera, perfect shot edukkunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students learning science",
+    "en": "This video is a great example of how nature can create amazing illusions. It's interesting for young Indians to learn about.",
+    "ml": "Ithu video, prakrithi, amazing illusions undaakkan, oru udaharanam aanu. Young Indians, ithu padikkenda, valare interesting aanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

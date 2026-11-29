@@ -1,0 +1,85 @@
+{
+ "id": "8a2a2423a4d2",
+ "created": "2026-11-29T21:51:51+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Kadapa sees 78% turnout in second gram panchayat vote",
+  "hook": "Nearly eight out of ten voters stayed in line till voting ended",
+  "what": "In the second phase of gram panchayat elections, Kadapa district recorded a 77.66% voter turnout. Most polling stations reported steady crowds from the opening hour, with voters remaining in queue until voting closed.",
+  "why": "The high participation shows strong interest in local governance, urging young people to stay informed and consider voting in future elections.",
+  "tags": [
+   "Kadapa",
+   "elections",
+   "voterTurnout",
+   "GramPanchayat"
+  ]
+ },
+ "ml": {
+  "headline": "കടപ്പയിൽ രണ്ടാം ഗ്രാമപഞ്ചായത്ത് വോട്ടിൽ 78% പങ്കേറ്റു",
+  "hook": "എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു",
+  "what": "ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിന്റെ രണ്ടാം ഘട്ടത്തിൽ, കടപ്പയിൽ 77.66% വോട്ട് പങ്കേറ്റു. പല വോട്ടെടുപ്പ് കേന്ദ്രങ്ങളിലും തുറക്കുന്നതോടെ തന്നെ ആളുകൾ വരിയിൽ കാത്തിരുന്നു, വോട്ട് അവസാനിക്കുന്നത് വരെ കാത്തിരുന്നു.",
+  "why": "ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഭാവിയിൽ വോട്ട് ചെയ്യാൻ പ്രോത്സാഹനം നൽകുന്നു.",
+  "tags": [
+   "കടപ്പ",
+   "തിരഞ്ഞെടുപ്പ്",
+   "വോട്ടർടേൺഔട്ട്",
+   "ഗ്രാമപഞ്ചായത്ത്"
+  ],
+  "say": "കടപ്പയിലെ ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിൽ 78% പേർ വോട്ട് ചെയ്തു. എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു. ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഇത് പ്രോത്സാഹനം നൽകുന്നു, ഭാവിയിൽ വോട്ട് ചെയ്യാൻ.",
+  "ok": true,
+  "tags_en": [
+   "Kadapa",
+   "elections",
+   "voterTurnout",
+   "GramPanchayat"
+  ]
+ },
+ "beats": {
+  "cover": "ELECTION FEVER HITS KADAPA",
+  "cover_accent": "ELECTION",
+  "beats": [
+   {
+    "title": "DID THEY VOTE?",
+    "accent": "VOTE",
+    "query": "voters in queue",
+    "en": "In Kadapa, a surprising 78% of voters showed up to cast their ballots. Nearly eight out of ten voters stayed in line till voting ended.",
+    "ml": "Kadapayil, 78% voter maaree. 10-il 8 perum voter ukkadam thurannu voting samayam thammil."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "polling station crowds",
+    "en": "But actually, the high turnout wasn't a surprise, as most polling stations reported steady crowds from the opening hour.",
+    "ml": "Pinne, actuallay, ippol ee turnout surprise aayirunnu. Polling station ukkadam, adu opening hour muthal steady crowd umayirunnu."
+   },
+   {
+    "title": "HOW IT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "voters waiting patiently",
+    "en": "Voters remained in queue until voting closed, showing their strong interest in the gram panchayat elections.",
+    "ml": "Voter ukkadam, voting thammil varé adu queue il niré. Gram panchayat election il umma interest umayirunnu."
+   },
+   {
+    "title": "WHAT IT MEANS",
+    "accent": "MEANS",
+    "query": "young voters thinking",
+    "en": "The high participation rate shows that people care about local governance, and it's a signal to young people to stay informed.",
+    "ml": "Turnout ippol, lokam local governance ine interest umayirunnu. Youngster ukkam, informed aayirikkanam ennée signal umayirunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing politics",
+    "en": "So, why does it matter to you? It's because your vote can shape the future of your community, and it's essential to consider voting in future elections.",
+    "ml": "Ningalude vote, ningalude community yude future ine shape cheyyum. Future election il vote consider cheyyanam ennée important umayirunnu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

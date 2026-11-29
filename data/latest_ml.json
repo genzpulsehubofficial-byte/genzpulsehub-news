@@ -1,5 +1,180 @@
 [
  {
+  "id": "b059cd713d1b",
+  "created": "2026-11-29T21:51:27+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+  "headline": "ഇന്ത്യാ ബ്ലോക്ക് നേതാക്കൾ മുംബൈയിൽ ആശുപത്രിയിൽ ചികിത്സയിലിരിക്കുന്ന ശർദ് പവറുമായി കൂടാൻ എത്തിയു",
+  "hook": "DMK-യുമായി ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ച പരാജയപ്പെട്ടതിന് ശേഷം, നേതാക്കൾ പവറിനെ കാണാൻ മുമ്പേ പോയി",
+  "what": "ഇന്ത്യാ ബ്ലോക്ക് നേതാക്കൾ മുംബൈയിൽ എത്തി, ആശുപത്രിയിൽ ചികിത്സയിലിരിക്കുന്ന NCP (SP) പ്രസിഡന്റ് ശർദ് പവറുമായി കൂടാൻ ശ്രമിക്കുന്നു. ഡെലിമിറ്റേഷൻ ബിൽ സംബന്ധിച്ച് DMK-യുമായുള്ള ചർച്ച വിജയിച്ചില്ല",
+  "why": "ഈ കൂടിക്കാഴ്ച ഡെലിമിറ്റേഷൻ ബിലിനുള്ള അവരുടെ നിലപാട് വ്യക്തമാക്കാൻ സഹായിക്കും, അതിനാൽ യുവ വോട്ടർമാർക്ക് അതിന്റെ ഫലങ്ങൾ ശ്രദ്ധിക്കണം",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "SharadPawar",
+   "Mumbai"
+  ],
+  "say": "DMK-യുമായി ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ച പരാജയപ്പെട്ടതിന് ശേഷം, ഇന്ത്യാ ബ്ലോക്ക് നേതാക്കൾ മുംബൈയിലേക്ക് പോയി. അവിടെ അവർ ആശുപത്രിയിൽ ചികിത്സയിലിരിക്കുന്ന NCP (SP) പ്രസിഡന്റ് ശർദ് പവറുമായി കൂടാൻ ശ്രമിച്ചു. ഈ കൂടിക്കാഴ്ച ഡെലിമിറ്റേഷൻ ബിലിനുള്ള അവരുടെ നിലപാട് വ്യക്തമാക്കാൻ സഹായിക്കും, അതിനാൽ യുവ വോട്ടർമാർക്ക് അതിന്റെ ഫലങ്ങൾ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "IndiaBloc",
+   "Delimitation",
+   "SharadPawar",
+   "Mumbai"
+  ],
+  "beats": {
+   "cover": "WHY IS PAWAR'S HOSPITAL VISIT CRITICAL?",
+   "cover_accent": "CRITICAL",
+   "beats": [
+    {
+     "title": "INDIA BLOC ARRIVES",
+     "accent": "INDIA",
+     "query": "airport arrival Mumbai",
+     "en": "Why did the whole INDIA alliance rush to Mumbai this week?",
+     "ml": "ഇന്ന് മുഴുവൻ INDIA ബ്ലോക്ക് മുംബൈയിലേക്കെന്തിന് വേഗം വന്നത്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "hospital corridor",
+     "en": "They're not there for a rally – they’re visiting a sick leader, Sharad Pawar, in hospital.",
+     "ml": "ഇവരെല്ലാം റാലി varten അല്ല – അവർ ആശുപത്രിയിൽ രോഗാവസ്ഥയിലിരിക്കുന്ന ഷറദ് പവറിനെ കാണാൻ വന്നതാണ്."
+    },
+    {
+     "title": "DMK TALK FAIL",
+     "accent": "DMK",
+     "query": "political meeting room",
+     "en": "Earlier talks with the DMK on the Delimitation Bill fell apart, leaving the alliance searching for a new direction.",
+     "ml": "ഡെലിമിറ്റേഷൻ ബിൽ സംബന്ധിച്ച് DMK‑യുമായുള്ള മുൻ ചർച്ചകൾ തകർന്നു, ബ്ലോക്കിന് പുതിയ വഴിയൊരുക്കേണ്ടി വന്നു."
+    },
+    {
+     "title": "MEETING PURPOSE",
+     "accent": "PURPOSE",
+     "query": "politicians shaking hands",
+     "en": "The leaders gathered to decide how the alliance will handle the Delimitation Bill now that DMK is out.",
+     "ml": "DMK പുറത്തായതിനാൽ, ഡെലിമിറ്റേഷൻ ബിൽ എങ്ങനെ കൈകാര്യം ചെയ്യണം എന്ന് തീരുമാനിക്കാൻ നേതാക്കൾ കൂടിയിരിക്കുന്നു."
+    },
+    {
+     "title": "STAKES FOR YOUTH",
+     "accent": "YOUTH",
+     "query": "young voters using phones",
+     "en": "The outcome could reshape constituency boundaries, affecting who wins seats in the next elections.",
+     "ml": "ഫലമായി തിരഞ്ഞെടുപ്പ് മേഖലകൾ പുനർവിന്യാസം ചെയ്യപ്പെടാം, അടുത്ത തിരഞ്ഞെടുപ്പിൽ ആരാണ് സീറ്റ് നേടുക എന്നതിൽ ഇത് സ്വാധീനം ചെലുത്തും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers scrolling social media",
+     "en": "So stay tuned – the alliance’s next move could decide the political landscape you’ll vote in.",
+     "ml": "അതിനാൽ ശ്രദ്ധിക്കൂ – ബ്ലോക്കിന്റെ അടുത്ത ചുവടു നിങ്ങളുടെ ഭാവി വോട്ടിംഗ് രംഗത്തെ നിർണ്ണയിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "8a2a2423a4d2",
+  "created": "2026-11-29T21:51:51+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
+  "headline": "കടപ്പയിൽ രണ്ടാം ഗ്രാമപഞ്ചായത്ത് വോട്ടിൽ 78% പങ്കേറ്റു",
+  "hook": "എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു",
+  "what": "ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിന്റെ രണ്ടാം ഘട്ടത്തിൽ, കടപ്പയിൽ 77.66% വോട്ട് പങ്കേറ്റു. പല വോട്ടെടുപ്പ് കേന്ദ്രങ്ങളിലും തുറക്കുന്നതോടെ തന്നെ ആളുകൾ വരിയിൽ കാത്തിരുന്നു, വോട്ട് അവസാനിക്കുന്നത് വരെ കാത്തിരുന്നു.",
+  "why": "ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഭാവിയിൽ വോട്ട് ചെയ്യാൻ പ്രോത്സാഹനം നൽകുന്നു.",
+  "tags": [
+   "കടപ്പ",
+   "തിരഞ്ഞെടുപ്പ്",
+   "വോട്ടർടേൺഔട്ട്",
+   "ഗ്രാമപഞ്ചായത്ത്"
+  ],
+  "say": "കടപ്പയിലെ ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിൽ 78% പേർ വോട്ട് ചെയ്തു. എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു. ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഇത് പ്രോത്സാഹനം നൽകുന്നു, ഭാവിയിൽ വോട്ട് ചെയ്യാൻ.",
+  "ok": true,
+  "tags_en": [
+   "Kadapa",
+   "elections",
+   "voterTurnout",
+   "GramPanchayat"
+  ]
+ },
+ {
+  "id": "8d9160fd139d",
+  "created": "2026-11-29T21:52:36+05:30",
+  "category": "trending",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/32-million-views-and-counting-not-ai-or-photoshop-meet-malayali-behind-viral-floating-ship-video-omqumhnn",
+  "headline": "ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ",
+  "hook": "ഈ അത്ഭുത വീഡിയോയുടെ പിന്നിലുള്ളത് നിങ്ങൾക്ക് വിശ്വസിക്കില്ല.",
+  "what": "അജ്മാനിന്റെ തീരത്തുള്ള ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ ആയി. കേരളത്തുകാരനായ ഒരു ഫോട്ടോഗ്രാഫറാണ് ഈ വീഡിയോ എടുത്തത്.",
+  "why": "പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് പഠിക്കാൻ ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ വീഡിയോ ഒരു മികച്ച ഉദാഹരണമാണ്. ഒപ്റ്റിക്കൽ മായകൾ എങ്ങനെ സൃഷ്ടിക്കപ്പെടുന്നു എന്ന് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കുന്നു.",
+  "tags": [
+   "വൈറൽ വീഡിയോ",
+   "ഒപ്റ്റിക്കൽ മായ",
+   "കേരള പ്രതിഭ"
+  ],
+  "say": "അജ്മാനിന്റെ തീരത്ത് ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പ് കണ്ടു. ഇത് വളരെ അത്ഭുതകരമായി തോന്നുന്നു. കേരളത്തിൽ നിന്നുള്ള ഒരു ഫോട്ടോഗ്രാഫർ ഈ വീഡിയോ എടുത്തു. ഇത് വൈറൽ ആയി. പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ ഇത് നമ്മൾക്ക് സഹായിക്കുന്നു. ഒപ്റ്റിക്കൽ മായകൾ, അതിനർത്ഥം പ്രകാശം സൃഷ്ടിക്കുന്ന മായകൾ, എങ്ങനെ ഉണ്ടാകുന്നു എന്ന് ഇത് പഠിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "viral video",
+   "optical illusion",
+   "Kerala talent"
+  ]
+ },
+ {
+  "id": "0382f3a6e0cf",
+  "created": "2026-11-29T21:53:06+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "BBC",
+  "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oMGZucW51VE5JSkd4eUI0QnpldWV6TDBYOFNjYUdUdHQycm5FRzRzOGM0SFhlVW1SOUdTa2tyM0dRdVY1Yjg1cnlRa1R1a3VxOFBxR1BBV2piN0xNeWtXQw?oc=5",
+  "headline": "ഡേവിസ് കപ്പ് ഫൈനൽ: ഇറ്റലി vs സ്പെയിൻ",
+  "hook": "ടെന്നീസിലെ വലിയ മത്സരം ഇറ്റലിയും സ്പെയ്നും തമ്മിൽ തുടങ്ങി",
+  "what": "ഡേവിസ് കപ്പ് ഫൈനൽ തുടങ്ങി. ഇറ്റലി സ്പെയ്നുമായി മത്സരിക്കുന്നു. ഇപ്പോൾ ആദ്യ സിംഗിൾസ് മത്സരം നടക്കുന്നു.",
+  "why": "ഇന്ത്യൻ ടെന്നീസ് ആരാധകർക്ക് പ്രധാനപ്പെട്ട ഈ മത്സരം ലോകത്തിലെ മികച്ച കളിക്കാരെ കാണാൻ പഠിക്കാൻ അവസരം നൽകുന്നു.",
+  "tags": [
+   "ഡേവിസ് കപ്പ്",
+   "ടെന്നീസ്",
+   "ഇറ്റലി",
+   "സ്പെയിൻ"
+  ],
+  "say": "ഡേവിസ് കപ്പ് ഫൈനൽ തുടങ്ങി. ഇറ്റലി, സ്പെയിൻ ടീമുകൾ തമ്മിൽ മത്സരിക്കുന്നു. ഇപ്പോൾ സിംഗിൾസ് മത്സരം നടക്കുന്നു. ടെന്നീസ് പ്രേമികൾക്ക് ഇത് ഒരു മികച്ച അവസരമാണ്. ലോകത്തിലെ മികച്ച കളിക്കാർ കളിക്കുന്നത് കാണാൻ പഠിക്കാൻ.",
+  "ok": true,
+  "tags_en": [
+   "Davis Cup",
+   "Tennis",
+   "Italy",
+   "Spain"
+  ]
+ },
+ {
+  "id": "35d3b14416ea",
+  "created": "2026-11-29T21:54:15+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+  "headline": "Aakasamlo Oka Tara വലിയ ഹിറ്റായി",
+  "hook": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു",
+  "what": "Aakasamlo Oka Tara ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. ചിത്രത്തിന്റെ ശേഖരം മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു",
+  "why": "ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം",
+  "tags": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ],
+  "say": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു. Aakasamlo Oka Tara എന്ന സിനിമയാണ് ഇത്. ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു. ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം.",
+  "ok": true,
+  "tags_en": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ]
+ },
+ {
   "id": "973bd42b62a3",
   "created": "2026-11-29T20:58:43+05:30",
   "category": "headlines",
@@ -1552,184 +1727,5 @@
    "Desert Vipers",
    "MI Emirates"
   ]
- },
- {
-  "id": "3d87c5347fda",
-  "created": "2026-11-28T21:13:48+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
-  "headline": "ഫുഡ് ബ്രാൻഡുകൾക്ക് മുന്നറിയിപ്പ് ലേബൽ",
-  "hook": "നിങ്ങളുടെ 'ആരോഗ്യകരമായ' സ്നാക്സുകൾ യഥാർത്തത്തിൽ ആരോഗ്യകരമല്ല എന്ന് തോന്നുന്നുണ്ടോ?",
-  "what": "തങ്ങളുടെ ഉത്പന്നങ്ങളെ 'ആരോഗ്യകരമായ'എന്ന് പ്രചരിപ്പിക്കുന്ന ഫുഡ് ബ്രാൻഡുകൾക്ക് ഇനി മുന്നറിയിപ്പ് ലേബൽ പ്രദർശിപ്പിക്കേണ്ടതായി വരും. ഉയർന്ന ഉപ്പ് അടങ്ങിയിരിക്കുന്ന സ്നാക്സുകൾ ഇതിൽ ഉൾപ്പെടുന്നു. ഈ ലേബൽ ഉപഭോക്താക്കളെ അറിവുള്ള തീരുമാനങ്ങൾ എടുക്കാൻ സഹായിക്കും.",
-  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് ഇത് പ്രസക്തമാണ്. കാരണം, ഇത് അവർ ദൈനംദിനം കഴിക്കുന്ന ഭക്ഷണത്തെ ബാധിക്കുന്നു. മെച്ചപ്പെട്ട തീരുമാനങ്ങൾ എടുക്കുന്നതിന് അവർ എന്താണ് കഴിക്കുന്നതെന്ന് ബോധവാന്മാരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "tags": [
-   "ഭക്ഷ്യ സുരക്ഷ",
-   "ആരോഗ്യകരമായ ഓപ്ഷനുകൾ",
-   "മുന്നറിയിപ്പ് ലേബൽ",
-   "ഉപഭോക്തൃ ബോധവൽക്കരണം"
-  ],
-  "say": "നിങ്ങളുടെ ആരോഗ്യകരമായ സ്നാക്സുകൾ യഥാർത്തത്തിൽ ആരോഗ്യകരമാണോ എന്ന് ചിന്തിക്കുന്നുണ്ടോ. ഫുഡ് ബ്രാൻഡുകൾക്ക് ഇനി മുന്നറിയിപ്പ് ലേബൽ വേണം. ഉയർന്ന ഉപ്പ് അടങ്ങിയ സ്നാക്സുകളും ഇതിൽ പെടും. നിങ്ങൾക്ക് എന്താണ് കഴിക്കുന്നതെന്ന് അറിയാൻ ഈ ലേബൽ സഹായിക്കും. ഇന്ത്യൻ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. നിങ്ങൾ ദൈനംദിനം കഴിക്കുന്ന ഭക്ഷണത്തെ ഇത് ബാധിക്കുന്നു. നിങ്ങൾക്ക് എന്താണ് കഴിക്കുന്നതെന്ന് ബോധവാന്മാരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "food safety",
-   "healthier options",
-   "warning labels",
-   "consumer awareness"
-  ]
- },
- {
-  "id": "25ee423a2a5a",
-  "created": "2026-11-28T20:18:02+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/think-about-the-country-rahul-gandhi-on-dmks-support-for-delimitation-12389716#publisher=newsstand",
-  "headline": "രാജു ഗാന്ധി ഡിഎംകെയെ രാജ്യത്തെക്കുറിച്ച് ചിന്തിക്കാൻ ആഹ്വാനം ചെയ്തു",
-  "hook": "കംഗ്ലസ് നേതാവ് ഡിഎംകെയുടെ സീമാ പുനർവിതരണത്തെ ചോദ്യം ചെയ്തു",
-  "what": "രാജു ഗാന്ധി ഡിഎംകെയെ delimitation‑നെക്കുറിച്ച് രാജ്യത്തെക്കുറിച്ച് ചിന്തിക്കാൻ അഭ്യർത്ഥിച്ചു. അടുത്തുള്ള കൂട്ടുകാരനായ എൻ.സി.പി (എസ്.പി)യും delimitation‑നെ പിന്തുണയ്ക്കുന്നുവെന്ന് അദ്ദേഹം ചൂണ്ടിക്കാട്ടി.",
-  "why": "delimitation തിരഞ്ഞെടുപ്പുകളുടെ സീമകൾ മാറ്റാൻ സാധ്യതയുണ്ട്, ഇത് യുവജനങ്ങളുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും. അതിനാൽ യുവാക്കൾക്ക് ഇതിനെക്കുറിച്ച് അറിവ് കൈവരിക്കാൻ വേണ്ടിയാണ്.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "youth",
-   "India",
-   "elections"
-  ],
-  "say": "കംഗ്ലസ് നേതാവ് ഡിഎംകെയുടെ സീമാ പുനർവിതരണത്തെ ചോദ്യം ചെയ്തു. രാജു ഗാന്ധി ഡിഎംകെയെ delimitation‑നെക്കുറിച്ച് രാജ്യത്തെക്കുറിച്ച് ചിന്തിക്കാൻ അഭ്യർത്ഥിച്ചു. അദ്ദേഹം എൻ.സി.പി (എസ്.പി)യും delimitation‑നെ പിന്തുണയ്ക്കുന്നുവെന്ന് ചൂണ്ടിക്കാട്ടി. delimitation തിരഞ്ഞെടുപ്പുകളുടെ സീമകൾ മാറ്റാൻ സാധ്യതയുണ്ട്, അതു യുവജനങ്ങളുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും. അതിനാൽ യുവാക്കൾക്ക് ഇതിനെക്കുറിച്ച് അറിവ് നേടണം.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "delimitation",
-   "youth",
-   "India",
-   "elections"
-  ]
- },
- {
-  "id": "c8c6d056ceb0",
-  "created": "2026-11-28T20:18:18+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj?oc=5",
-  "headline": "റാമായണ part 1 ₹1,800 ക്രോഡ്, $30 മില്യൺ NA റെക്കോർഡ്",
-  "hook": "ഇത് ഇന്ത്യയിലെ മൂന്നാമത്തെ വലിയ സിനിമയായി.",
-  "what": "23‑ാം ദിവസത്തിൽ, രൺബിർ കപൂർ നയിച്ച ‘റാമായണ part 1’ ലോകവ്യാപകമായി ₹1,800 ക്രോഡിൽ കൂടുതൽ വരുമാനം നേടി, ഉത്തര അമേരിക്കയിൽ $30 മില്യൺ നേടി പുതിയ റെക്കോർഡ് സ്ഥാപിച്ചു. ‘Yeh Prem Mol Liya’യുടെ ആദ്യദിന വരുമാനം മറികടന്ന്, ബാഹുബലി 2‑നെക്കാൾ ഉയർന്നതോടെ ഇന്ത്യൻ സിനിമകളിൽ മൂന്നാമത്തെ സ്ഥാനത്ത് എത്തിയിരിക്കുന്നു.",
-  "why": "ഇന്ത്യയിൽ ₹1,000 ക്രോഡ് നെറ്റ് കടന്ന്, സീക്വൽ അല്ലാത്ത ആദ്യ സിനിമയായി, യുവജനങ്ങളിൽ വലിയ താല്പര്യം സൃഷ്ടിക്കുന്നു; ഫ്രാഞ്ചൈസി തുടർന്നുള്ള ഭാഗങ്ങൾക്കായി കാത്തിരിക്കുക.",
-  "tags": [
-   "റാമായണ",
-   "ബോക്സോഫീസ്",
-   "റെക്കോർഡ്",
-   "ബോളിവുഡ്",
-   "ടീൻ"
-  ],
-  "ok": true,
-  "tags_en": [
-   "Ramayana",
-   "BoxOffice",
-   "Record",
-   "Bollywood",
-   "TeenMovies"
-  ]
- },
- {
-  "id": "a39e9ff54c81",
-  "created": "2026-11-28T19:27:45+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/in-supreme-court-appointed-judges-presence-deepam-lit-on-madurai-hilltop-pillar-12389046#publisher=newsstand",
-  "headline": "സുപ്രീം കോടതി ജഡ്ജിമാര്‍ മദുരൈ മലമുകളില്‍ ദീപം തെളിച്ചു",
-  "hook": "ജഡ്ജിമാരുടെ സാന്നിധ്യത്തില്‍ ഒരു പവിത്ര ജ്വാല മലമുകളില്‍ തെളിഞ്ഞു",
-  "what": "മദുരൈയിലെ ഡീപത്തൂണില്‍ ഒരു കല്ലു സ്തംഭത്തില്‍ ദീപം തെളിയിച്ചു. സുപ്രീം കോടതി നിയോഗിച്ച ജഡ്ജിമാര്‍ അവിടെ ഉണ്ടായിരുന്നു, ആരാധകര്‍ 'വെട്രിവേല്‍ മുരുഗന്‍' പോലുള്ള ചൊല്ലുകള്‍ ചൊല്ലി.",
-  "why": "ഇത് പ്രദേശിക സാംസ്കാരിക ആചാരങ്ങളും സമൂഹത്തില്‍ കോടതിയുടെ പങ്കും കാണിക്കുന്നു. യുവാക്കള്‍ക്ക് പ്രദേശിക ഉത്സവങ്ങളെയും വൈവിധ്യത്തെയും മനസ്സിലാക്കാന്‍ സഹായിക്കും.",
-  "tags": [
-   "മദുരൈ",
-   "സംസ്‌കാരം",
-   "പാരമ്പര്യം",
-   "ന്യായവ്യവസ്ഥ",
-   "ഉത്സവം"
-  ],
-  "say": "ജഡ്ജിമാരുടെ സാന്നിധ്യത്തില്‍ ഒരു പവിത്ര ജ്വാല മലമുകളില്‍ തെളിഞ്ഞു. മദുരൈയിലെ ഡീപത്തൂണില്‍ ഒരു കല്ലു സ്തംഭത്തില്‍ ദീപം തെളിയിച്ചു. സുപ്രീം കോടതി നിയോഗിച്ച ജഡ്ജിമാര്‍ അവിടെ ഉണ്ടായിരുന്നു. ആരാധകര്‍ 'വെട്രിവേല്‍ മുരുഗന്‍' എന്ന ചൊല്ല് ചൊല്ലി. ഇത് പ്രദേശിക സാംസ്കാരിക ആചാരങ്ങളും സമൂഹത്തില്‍ കോടതിയുടെ പങ്കും കാണിക്കുന്നു. യുവാക്കള്‍ക്ക് പ്രദേശിക ഉത്സവങ്ങളെയും വൈവിധ്യത്തെയും മനസ്സിലാക്കാന്‍ ഇത് സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "madurai",
-   "culture",
-   "tradition",
-   "judiciary",
-   "festival"
-  ]
- },
- {
-  "id": "ec175934bd6b",
-  "created": "2026-11-28T19:35:36+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/our-3-mps-will-vote-in-favour-brs-announces-support-for-delimitation-bill-12389126#publisher=newsstand",
-  "headline": "BRS പ്രഖ്യാപിച്ചു, ഡെലിമിറ്റർ ബിൽ മൂന്ന് Rajya Sabha അംഗങ്ങൾ പിന്തുണ",
-  "hook": "മൂന്ന് Upper House MP അംഗങ്ങൾ പ്രധാന തിരഞ്ഞെടുപ്പ് നിയമം അംഗീകരിക്കാൻ തയ്യാറാണ്.",
-  "what": "BRS തന്റെ മൂന്ന് Rajya Sabha അംഗങ്ങളെ ഡെലിമിറ്റർ ബിൽ പിന്തുണ നൽകുമെന്ന് അറിയിച്ചു. പാർട്ടിക്ക് Lok Sabha അംഗങ്ങളില്ല.",
-  "why": "ഈ വോട്ട് ഡെലിമിറ്റർ ബിൽ ഫലത്തെ പാർലമെന്റിന് സ്വാധീനിക്കാം. യുവവോട്ടർമാരെ അതിന്റെ പുരോഗതി ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "BRS",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ],
-  "say": "ഇന്ന് ഒരു പ്രഖ്യാപനം. BRS പ്രഖ്യാപിച്ചു. മൂന്ന് Upper House MP പിന്തുണ തയ്യാറാണ്. BRS തന്റെ മൂന്ന് Rajya Sabha അംഗങ്ങളെ ഡെലിമിറ്റർ ബിൽ പിന്തുണ നൽകുമെന്ന് അറിയിച്ചു. പാർട്ടിക്ക് Lok Sabha അംഗങ്ങളില്ല. ഈ വോട്ട് ഡെലിമിറ്റർ ബിൽ ഫലത്തെ പാർലമെന്റിന് സ്വാധീനം. യുവവോട്ടർമാരെ അതിന്റെ പുരോഗതി ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "BRS",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "THREE VOTES THAT COULD REDRAW INDIA",
-   "cover_accent": "VOTES",
-   "beats": [
-    {
-     "title": "WHO WILL REDRAW?",
-     "accent": "REDRAW",
-     "query": "parliament interior",
-     "en": "Three upper‑house MPs could decide how India’s electoral map looks.",
-     "ml": "മൂന്ന് രാജ്യസഭാ എംപികളാണ് ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് മാപ്പ് എങ്ങനെ മാറും എന്ന് തീരുമാനിക്കാൻ കഴിയും."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "It’s not the big national parties – it’s the Bharat Rashtra Samithi, with just three Rajya Sabha seats.",
-     "ml": "വലിയ പാർട്ടികളല്ല, മൂന്ന് രാജ്യസഭാ സീറ്റുകൾ മാത്രം ഉള്ള ഭാരത് രാഷ്‌ട്ര സമിതി ആണ്."
-    },
-    {
-     "title": "BRS'S PLEDGE",
-     "accent": "PLEDGE",
-     "query": "BRS meeting",
-     "en": "BRS has publicly pledged that all three of its members will vote in favour of the delimitation bill.",
-     "ml": "ഭാരത് രാഷ്‌ട്ര സമിതി അവരുടെ മൂന്ന് അംഗങ്ങളും ഡെലിമിറ്റേഷൻ ബിൽക്ക് പിന്തുണ നൽകുമെന്ന് പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "NO LOK SABHA",
-     "accent": "LOK",
-     "query": "empty parliament",
-     "en": "The party has zero MPs in the Lok Sabha, so its influence rests entirely on those three upper‑house votes.",
-     "ml": "ഭാരത് രാഷ്‌ട്ര സമിതിക്ക് ലോക്ക് സഭയിൽ അംഗങ്ങളില്ല, അതിനാൽ അവരുടെ സ്വാധീനം മുഴുവൻ മൂന്ന് രാജ്യസഭാ വോട്ടുകളിലാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers phone",
-     "en": "For young voters, the delimitation bill will redraw constituency boundaries, affecting who represents you in the next elections.",
-     "ml": "യുവജനങ്ങൾക്ക്, ഡെലിമിറ്റേഷൻ ബിൽ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങൾ പുനർവിന്യാസം ചെയ്യുന്നു, അതിനാൽ അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങളെ ആരാണ് പ്രതിനിധീകരിക്കുകയെന്ന് ഇത് ബാധിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

@@ -1,0 +1,82 @@
+{
+ "id": "35d3b14416ea",
+ "created": "2026-11-29T21:54:15+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Sacnilk",
+ "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Aakasamlo Oka Tara Hits Big",
+  "hook": "A new movie is taking the box office by storm",
+  "what": "Aakasamlo Oka Tara has done well at the box office, crossing a major milestone worldwide. The movie's collection has surpassed that of another film, Lucky Bhaskar, on its ninth day. The film's success is being talked about",
+  "why": "This news matters to young Indians who are interested in the film industry and its latest developments. They can stay updated on the movie's performance and its impact on the industry",
+  "tags": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ]
+ },
+ "ml": {
+  "headline": "Aakasamlo Oka Tara വലിയ ഹിറ്റായി",
+  "hook": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു",
+  "what": "Aakasamlo Oka Tara ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. ചിത്രത്തിന്റെ ശേഖരം മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു",
+  "why": "ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം",
+  "tags": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ],
+  "say": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു. Aakasamlo Oka Tara എന്ന സിനിമയാണ് ഇത്. ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു. ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം.",
+  "ok": true,
+  "tags_en": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ]
+ },
+ "beats": {
+  "cover": "NEW MOVIE SENSATION",
+  "cover_accent": "MOVIE",
+  "beats": [
+   {
+    "title": "BOX OFFICE HIT",
+    "accent": "HIT",
+    "query": "box office counter",
+    "en": "A new movie is taking the box office by storm. Aakasamlo Oka Tara has done amazingly well.",
+    "ml": "Oru puthiya cinema box officeil storm ichathu. Aakasamlo Oka Tara valare nannayittundu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "comparing graphs",
+    "en": "But actually, its collection has surpassed that of another film, Lucky Bhaskar, on its ninth day.",
+    "ml": "Pakshe, Lucky Bhaskar cinemayude collectionine Aakasamlo Oka Tara 9am nadathil melo kazhinju."
+   },
+   {
+    "title": "HOW IT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "movie tickets selling",
+    "en": "The film's success is being talked about, with its worldwide collection crossing a major milestone.",
+    "ml": "Cinemayude prashasthalam porulum, lokavype collection oru valiya milestone kazhinju."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching movie",
+    "en": "This news matters to young Indians who are interested in the film industry and its latest developments.",
+    "ml": "Ee varththa young Indiansine cinemayum, athinte latest news um prasaktharayaanu."
+   },
+   {
+    "title": "STAY UPDATED",
+    "accent": "UPDATED",
+    "query": "iPhone with news app",
+    "en": "They can stay updated on the movie's performance and its impact on the industry.",
+    "ml": "Avar movieyude performance um, athynte industryil sthane um updated avukaam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

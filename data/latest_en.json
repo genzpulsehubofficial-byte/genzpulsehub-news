@@ -1,5 +1,317 @@
 [
  {
+  "id": "b059cd713d1b",
+  "created": "2026-11-29T21:51:27+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+  "headline": "INDIA bloc heads land in Mumbai to see hospitalized Sharad Pawar",
+  "hook": "After talks with DMK fell through, leaders head to meet Pawar.",
+  "what": "Leaders of the INDIA alliance arrived in Mumbai to meet NCP (SP) President Sharad Pawar, who is in hospital. Their earlier discussion with DMK on the Delimitation Bill did not succeed.",
+  "why": "The meeting could shape the alliance’s stance on the Delimitation Bill, a key political issue. Young voters should watch for any announcements that may affect future elections.",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "SharadPawar",
+   "Mumbai"
+  ],
+  "beats": {
+   "cover": "WHY IS PAWAR'S HOSPITAL VISIT CRITICAL?",
+   "cover_accent": "CRITICAL",
+   "beats": [
+    {
+     "title": "INDIA BLOC ARRIVES",
+     "accent": "INDIA",
+     "query": "airport arrival Mumbai",
+     "en": "Why did the whole INDIA alliance rush to Mumbai this week?",
+     "ml": "ഇന്ന് മുഴുവൻ INDIA ബ്ലോക്ക് മുംബൈയിലേക്കെന്തിന് വേഗം വന്നത്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "hospital corridor",
+     "en": "They're not there for a rally – they’re visiting a sick leader, Sharad Pawar, in hospital.",
+     "ml": "ഇവരെല്ലാം റാലി varten അല്ല – അവർ ആശുപത്രിയിൽ രോഗാവസ്ഥയിലിരിക്കുന്ന ഷറദ് പവറിനെ കാണാൻ വന്നതാണ്."
+    },
+    {
+     "title": "DMK TALK FAIL",
+     "accent": "DMK",
+     "query": "political meeting room",
+     "en": "Earlier talks with the DMK on the Delimitation Bill fell apart, leaving the alliance searching for a new direction.",
+     "ml": "ഡെലിമിറ്റേഷൻ ബിൽ സംബന്ധിച്ച് DMK‑യുമായുള്ള മുൻ ചർച്ചകൾ തകർന്നു, ബ്ലോക്കിന് പുതിയ വഴിയൊരുക്കേണ്ടി വന്നു."
+    },
+    {
+     "title": "MEETING PURPOSE",
+     "accent": "PURPOSE",
+     "query": "politicians shaking hands",
+     "en": "The leaders gathered to decide how the alliance will handle the Delimitation Bill now that DMK is out.",
+     "ml": "DMK പുറത്തായതിനാൽ, ഡെലിമിറ്റേഷൻ ബിൽ എങ്ങനെ കൈകാര്യം ചെയ്യണം എന്ന് തീരുമാനിക്കാൻ നേതാക്കൾ കൂടിയിരിക്കുന്നു."
+    },
+    {
+     "title": "STAKES FOR YOUTH",
+     "accent": "YOUTH",
+     "query": "young voters using phones",
+     "en": "The outcome could reshape constituency boundaries, affecting who wins seats in the next elections.",
+     "ml": "ഫലമായി തിരഞ്ഞെടുപ്പ് മേഖലകൾ പുനർവിന്യാസം ചെയ്യപ്പെടാം, അടുത്ത തിരഞ്ഞെടുപ്പിൽ ആരാണ് സീറ്റ് നേടുക എന്നതിൽ ഇത് സ്വാധീനം ചെലുത്തും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers scrolling social media",
+     "en": "So stay tuned – the alliance’s next move could decide the political landscape you’ll vote in.",
+     "ml": "അതിനാൽ ശ്രദ്ധിക്കൂ – ബ്ലോക്കിന്റെ അടുത്ത ചുവടു നിങ്ങളുടെ ഭാവി വോട്ടിംഗ് രംഗത്തെ നിർണ്ണയിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "8a2a2423a4d2",
+  "created": "2026-11-29T21:51:51+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
+  "headline": "Kadapa sees 78% turnout in second gram panchayat vote",
+  "hook": "Nearly eight out of ten voters stayed in line till voting ended",
+  "what": "In the second phase of gram panchayat elections, Kadapa district recorded a 77.66% voter turnout. Most polling stations reported steady crowds from the opening hour, with voters remaining in queue until voting closed.",
+  "why": "The high participation shows strong interest in local governance, urging young people to stay informed and consider voting in future elections.",
+  "tags": [
+   "Kadapa",
+   "elections",
+   "voterTurnout",
+   "GramPanchayat"
+  ],
+  "beats": {
+   "cover": "ELECTION FEVER HITS KADAPA",
+   "cover_accent": "ELECTION",
+   "beats": [
+    {
+     "title": "DID THEY VOTE?",
+     "accent": "VOTE",
+     "query": "voters in queue",
+     "en": "In Kadapa, a surprising 78% of voters showed up to cast their ballots. Nearly eight out of ten voters stayed in line till voting ended.",
+     "ml": "Kadapayil, 78% voter maaree. 10-il 8 perum voter ukkadam thurannu voting samayam thammil."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "polling station crowds",
+     "en": "But actually, the high turnout wasn't a surprise, as most polling stations reported steady crowds from the opening hour.",
+     "ml": "Pinne, actuallay, ippol ee turnout surprise aayirunnu. Polling station ukkadam, adu opening hour muthal steady crowd umayirunnu."
+    },
+    {
+     "title": "HOW IT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "voters waiting patiently",
+     "en": "Voters remained in queue until voting closed, showing their strong interest in the gram panchayat elections.",
+     "ml": "Voter ukkadam, voting thammil varé adu queue il niré. Gram panchayat election il umma interest umayirunnu."
+    },
+    {
+     "title": "WHAT IT MEANS",
+     "accent": "MEANS",
+     "query": "young voters thinking",
+     "en": "The high participation rate shows that people care about local governance, and it's a signal to young people to stay informed.",
+     "ml": "Turnout ippol, lokam local governance ine interest umayirunnu. Youngster ukkam, informed aayirikkanam ennée signal umayirunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing politics",
+     "en": "So, why does it matter to you? It's because your vote can shape the future of your community, and it's essential to consider voting in future elections.",
+     "ml": "Ningalude vote, ningalude community yude future ine shape cheyyum. Future election il vote consider cheyyanam ennée important umayirunnu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "8d9160fd139d",
+  "created": "2026-11-29T21:52:36+05:30",
+  "category": "trending",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/32-million-views-and-counting-not-ai-or-photoshop-meet-malayali-behind-viral-floating-ship-video-omqumhnn",
+  "headline": "Viral Video Shows Ship Floating",
+  "hook": "You won't believe what's behind this mind-blowing video",
+  "what": "A video of a ship appearing to float has gone viral. The video was taken off the coast of Ajman. A photographer from Kerala is behind the video.",
+  "why": "The video showcases a rare optical phenomenon that can be interesting for young Indians to learn about. It's a great example of how nature can create amazing illusions.",
+  "tags": [
+   "viral video",
+   "optical illusion",
+   "Kerala talent"
+  ],
+  "beats": {
+   "cover": "SHIP FLOATS IN AIR",
+   "cover_accent": "FLOATS",
+   "beats": [
+    {
+     "title": "MIND BLOWING VIDEO",
+     "accent": "BLOWING",
+     "query": "viral video clips",
+     "en": "You won't believe what's behind this mind-blowing video. A ship appears to be floating in the air!",
+     "ml": "Ithu kaniyunnathu, ennu ninnu manassilaakkiyilla. Oru kappal akashe float cheyyunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "optical illusion examples",
+     "en": "But actually, it's not magic, it's a rare optical phenomenon. The video was taken off the coast of Ajman.",
+     "ml": "Pakshe, ithu mahiya illa, oru durlabhamaya optical phenomenon anu. Ajman tinne kanal oru photographer, Keralayil ninnu, ithu video edukkunnu."
+    },
+    {
+     "title": "THE SCIENCE BEHIND",
+     "accent": "SCIENCE",
+     "query": "light refraction animation",
+     "en": "The science behind this phenomenon is quite interesting. It's an example of how light can play tricks on our eyes.",
+     "ml": "Ithu pichakkeriyathinte science valare interesting aanu. Light refraction udaharanam, ningalude kannukalude munnil kuravukal undakkunnathu."
+    },
+    {
+     "title": "WHO IS BEHIND",
+     "accent": "BEHIND",
+     "query": "photographer at work",
+     "en": "A photographer from Kerala is behind this amazing video. His camera captured the perfect shot.",
+     "ml": "Keralayil ninnu oru photographer, ithu viral video edukkunnu. Athde camera, perfect shot edukkunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students learning science",
+     "en": "This video is a great example of how nature can create amazing illusions. It's interesting for young Indians to learn about.",
+     "ml": "Ithu video, prakrithi, amazing illusions undaakkan, oru udaharanam aanu. Young Indians, ithu padikkenda, valare interesting aanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "0382f3a6e0cf",
+  "created": "2026-11-29T21:53:06+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "BBC",
+  "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oMGZucW51VE5JSkd4eUI0QnpldWV6TDBYOFNjYUdUdHQycm5FRzRzOGM0SFhlVW1SOUdTa2tyM0dRdVY1Yjg1cnlRa1R1a3VxOFBxR1BBV2piN0xNeWtXQw?oc=5",
+  "headline": "Italy vs Spain Davis Cup Final",
+  "hook": "Big tennis showdown begins with Italy and Spain facing off",
+  "what": "The Davis Cup final has started with Italy taking on Spain. The first singles match is underway. Italy and Spain are competing for the top prize in the tournament.",
+  "why": "This event is important for young Indian tennis fans as it showcases top-level tennis. They can watch and learn from the best players in the world.",
+  "tags": [
+   "Davis Cup",
+   "Tennis",
+   "Italy",
+   "Spain"
+  ],
+  "beats": {
+   "cover": "BIG TENNIS SHOWDOWN",
+   "cover_accent": "SHOWDOWN",
+   "beats": [
+    {
+     "title": "BIG TENNIS MATCH",
+     "accent": "TENNIS",
+     "query": "tennis stadium crowd",
+     "en": "The Davis Cup final has started with Italy taking on Spain. The first singles match is underway.",
+     "ml": "Davis Cup final aarambichu, Italy um Spain um ayakku samaram aavashyamundu, aadhyam singles match aarambichu."
+    },
+    {
+     "title": "WHO IS PLAYING",
+     "accent": "PLAYING",
+     "query": "Italy Spain tennis players",
+     "en": "Italy and Spain are competing for the top prize in the tournament.",
+     "ml": "Italy um Spain um tournament ile ullu top prize kayyil aavi, samaram nadannu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "young tennis players watching",
+     "en": "But what's more interesting is that this event is important for young Indian tennis fans.",
+     "ml": "Pakshe, Indian tennis pranayaali kalakkarude ullu, ariyunnathu, ithu importantly anu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students watching tennis match",
+     "en": "They can watch and learn from the best players in the world.",
+     "ml": "Avarkk uddeshichathu, lokathile best players ode polum, avarkk kayyil ninnu padikkam, kothikkam."
+    },
+    {
+     "title": "LEARN FROM BEST",
+     "accent": "BEST",
+     "query": "tennis coaching session",
+     "en": "This event showcases top-level tennis, a great opportunity for young fans to learn.",
+     "ml": "Ithu top-level tennis ode kanichu, young fans ode ullu, padikkan avasaanam anu."
+    },
+    {
+     "title": "FOLLOW THE ACTION",
+     "accent": "ACTION",
+     "query": "live tennis match score",
+     "en": "So, let's follow the action and cheer for our favorite team.",
+     "ml": "Albhutham, action inu, nammude ishtam aanu team inu, cheer chayyum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "35d3b14416ea",
+  "created": "2026-11-29T21:54:15+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
+  "headline": "Aakasamlo Oka Tara Hits Big",
+  "hook": "A new movie is taking the box office by storm",
+  "what": "Aakasamlo Oka Tara has done well at the box office, crossing a major milestone worldwide. The movie's collection has surpassed that of another film, Lucky Bhaskar, on its ninth day. The film's success is being talked about",
+  "why": "This news matters to young Indians who are interested in the film industry and its latest developments. They can stay updated on the movie's performance and its impact on the industry",
+  "tags": [
+   "box office",
+   "movies",
+   "entertainment news"
+  ],
+  "beats": {
+   "cover": "NEW MOVIE SENSATION",
+   "cover_accent": "MOVIE",
+   "beats": [
+    {
+     "title": "BOX OFFICE HIT",
+     "accent": "HIT",
+     "query": "box office counter",
+     "en": "A new movie is taking the box office by storm. Aakasamlo Oka Tara has done amazingly well.",
+     "ml": "Oru puthiya cinema box officeil storm ichathu. Aakasamlo Oka Tara valare nannayittundu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "comparing graphs",
+     "en": "But actually, its collection has surpassed that of another film, Lucky Bhaskar, on its ninth day.",
+     "ml": "Pakshe, Lucky Bhaskar cinemayude collectionine Aakasamlo Oka Tara 9am nadathil melo kazhinju."
+    },
+    {
+     "title": "HOW IT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "movie tickets selling",
+     "en": "The film's success is being talked about, with its worldwide collection crossing a major milestone.",
+     "ml": "Cinemayude prashasthalam porulum, lokavype collection oru valiya milestone kazhinju."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students watching movie",
+     "en": "This news matters to young Indians who are interested in the film industry and its latest developments.",
+     "ml": "Ee varththa young Indiansine cinemayum, athinte latest news um prasaktharayaanu."
+    },
+    {
+     "title": "STAY UPDATED",
+     "accent": "UPDATED",
+     "query": "iPhone with news app",
+     "en": "They can stay updated on the movie's performance and its impact on the industry.",
+     "ml": "Avar movieyude performance um, athynte industryil sthane um updated avukaam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "973bd42b62a3",
   "created": "2026-11-29T20:58:43+05:30",
   "category": "headlines",
@@ -1879,282 +2191,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "3d87c5347fda",
-  "created": "2026-11-28T21:13:48+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
-  "headline": "Warning Labels For Food Brands",
-  "hook": "Your 'healthy' snacks may not be so healthy after all",
-  "what": "Food brands marketing their products as 'healthier' may now have to display warning labels. This includes snacks that are high in salt or sugar. These labels will help consumers make informed choices.",
-  "why": "This move matters to young Indians as it affects the food they eat every day. It's essential to be aware of what they're consuming to make better choices.",
-  "tags": [
-   "food safety",
-   "healthier options",
-   "warning labels",
-   "consumer awareness"
-  ],
-  "beats": {
-   "cover": "IS YOUR SNACK HEALTHY?",
-   "cover_accent": "HEALTHY",
-   "beats": [
-    {
-     "title": "HEALTHY SNACKS?",
-     "accent": "HEALTHY",
-     "query": "packaged food aisle",
-     "en": "Your 'healthy' snacks may not be so healthy after all. Many food brands market their products as healthier options.",
-     "ml": "Ningalude 'healthy' snacks healthy alla, ennund. Chilavu food brands avare ethokke healthier option aayithu market cheyyunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "sugar and salt packets",
-     "en": "But actually, some of these snacks are high in salt or sugar. This can be misleading for consumers.",
-     "ml": "Pakshe, ethokke snacks salt um sugar um kovila und. Ithu consumersne thallunu."
-    },
-    {
-     "title": "WARNING LABELS",
-     "accent": "WARNING",
-     "query": "warning label on packaging",
-     "en": "To address this issue, food brands may now have to display warning labels on their products.",
-     "ml": "Ithine samadhanam aayi, food brands avare warning labels display cheyyan pattum."
-    },
-    {
-     "title": "INFORMED CHOICES",
-     "accent": "INFORMED",
-     "query": "students reading food labels",
-     "en": "These labels will help consumers make informed choices about the food they eat.",
-     "ml": "Ithu labels consumersne food ethu eat cheyyunnu ennu informed choices edukkum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young indians eating snacks",
-     "en": "This move matters to young Indians as it affects the food they eat every day.",
-     "ml": "Ithu young Indiansne kurichu, ivalude daily food affect cheyyunnu."
-    },
-    {
-     "title": "MAKE BETTER CHOICES",
-     "accent": "BETTER",
-     "query": "person choosing healthy snack",
-     "en": "It's essential to be aware of what you're consuming to make better choices.",
-     "ml": "Ningal consume cheyyunna ethu aware aayi better choices edukkenda."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "25ee423a2a5a",
-  "created": "2026-11-28T20:18:02+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/think-about-the-country-rahul-gandhi-on-dmks-support-for-delimitation-12389716#publisher=newsstand",
-  "headline": "Rahul Gandhi urges DMK to think about the country",
-  "hook": "A top Congress leader calls out a regional party on redrawing maps",
-  "what": "Rahul Gandhi said the DMK should consider the nation while supporting delimitation. He also pointed out that the Congress ally NCP (SP) has announced its backing for delimitation.",
-  "why": "Delimitation could reshape electoral boundaries, influencing future representation. Young voters should stay aware of how such changes may affect their votes.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "youth",
-   "India",
-   "elections"
-  ],
-  "beats": {
-   "cover": "WHO REDEFINES INDIA'S MAP?",
-   "cover_accent": "MAP",
-   "beats": [
-    {
-     "title": "WHO REDEFINES MAPS?",
-     "accent": "MAPS",
-     "query": "political map",
-     "en": "Who decides the lines on India's electoral map?",
-     "ml": "India-ude election map-inde lines yaar decide cheyyunnu?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "congress leader speaking",
-     "en": "Actually, Congress leader Rahul Gandhi just challenged the DMK on this.",
-     "ml": "Vastavathil, Congress leader Rahul Gandhi DMK-ney redrawing maps-ine kurichu challenge cheythu."
-    },
-    {
-     "title": "GANDHI'S CALL",
-     "accent": "CALL",
-     "query": "rahul gandhi speech",
-     "en": "He urged the DMK to think about the nation, not just regional gains, while supporting delimitation.",
-     "ml": "Avan DMK-ney desham kurichu, regional benefit alla, delimitation support cheyyunna pole, think cheyyan request cheythu."
-    },
-    {
-     "title": "ALLIES BACKING",
-     "accent": "ALLIES",
-     "query": "ncp support",
-     "en": "Even the Congress ally NCP (SP) has announced its backing for delimitation.",
-     "ml": "Congress-ude ally NCP (SP) um delimitation-ine support cheyyunnu ennu announce cheythu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "Delimitation can reshape constituencies, affecting who represents you—so stay aware of these changes.",
-     "ml": "Delimitation constituencies-ine reshape cheyyum, ningalude representation-ine affect cheyyum—athukondu ee changes kurichu aware aakuka."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "c8c6d056ceb0",
-  "created": "2026-11-28T20:18:18+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj?oc=5",
-  "headline": "Ramayana Part 1 Hits ₹1,800 cr, Sets $30 m NA Record",
-  "hook": "The epic is now India's third‑biggest film ever.",
-  "what": "On its 23rd day, the Ranbir Kapoor‑led ‘Ramayana Part 1’ grossed over ₹1,800 crore worldwide and earned $30 million in North America, a new record. It also surpassed the opening‑day earnings of ‘Yeh Prem Mol Liya’ and moved past Baahubali 2 to rank third among Indian movies.",
-  "why": "Crossing the ₹1,000 crore mark in India makes it the first non‑sequel to do so, showing huge teen interest in big‑budget mythological sagas; fans can expect more releases in the franchise.",
-  "tags": [
-   "Ramayana",
-   "BoxOffice",
-   "Record",
-   "Bollywood",
-   "TeenMovies"
-  ]
- },
- {
-  "id": "a39e9ff54c81",
-  "created": "2026-11-28T19:27:45+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/in-supreme-court-appointed-judges-presence-deepam-lit-on-madurai-hilltop-pillar-12389046#publisher=newsstand",
-  "headline": "Supreme Court judges witness lamp lit on Madurai hilltop",
-  "hook": "A sacred flame was ignited on a hill as judges looked on",
-  "what": "In Madurai, a lamp was lit on the Deepathoon stone pillar atop a hill. The ceremony took place in the presence of judges appointed by the Supreme Court, with devotees chanting traditional slogans.",
-  "why": "The event showcases local cultural traditions and the judiciary’s role in community gatherings. Young people can learn about regional festivals and respect diverse practices.",
-  "tags": [
-   "madurai",
-   "culture",
-   "tradition",
-   "judiciary",
-   "festival"
-  ],
-  "beats": {
-   "cover": "SUPREME COURT ON A HILL",
-   "cover_accent": "COURT",
-   "beats": [
-    {
-     "title": "JUDGES ON HILL?",
-     "accent": "JUDGES",
-     "query": "madurai hill",
-     "en": "Did you know Supreme Court judges once watched a sacred flame being lit on a hilltop?",
-     "ml": "Supreme Court judges-um oru hilltop-il lamp lit cheyyunna ceremony kaanan pattiyirunnu ennariyamo?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "lamp ceremony",
-     "en": "But actually, it was a traditional ritual, not a courtroom event.",
-     "ml": "Pakshe, ithu oru court case alla – ithu oru paramparika pooja aanu."
-    },
-    {
-     "title": "DEEPATHOON PILLAR",
-     "accent": "DEEPATHOON",
-     "query": "stone pillar",
-     "en": "The lamp was placed on the Deepathoon stone pillar, a historic marker on the hill.",
-     "ml": "Lamp Deepathoon enna stone pillar-ilekku vechathu, athu hill-inde oru itihasa chihnam aanu."
-    },
-    {
-     "title": "JUDGES PRESENT",
-     "accent": "JUDGES",
-     "query": "judges watching",
-     "en": "Supreme Court judges were invited, showing respect for local customs.",
-     "ml": "Supreme Court judges-um ivide varichu, sthalika samskarangalude snehathode."
-    },
-    {
-     "title": "CHANTING DEVOTEES",
-     "accent": "CHANTING",
-     "query": "devotees chanting",
-     "en": "Devotees chanted traditional slogans, filling the air with devotion.",
-     "ml": "Devotees traditional slogans chant cheythu, aakasham snehathode nirayum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young people",
-     "en": "It reminds us that even the highest courts can honor cultural heritage, a lesson for every young Indian.",
-     "ml": "Ithu nammal ellam manasilakkanam – Supreme Court pole valiya institutions-um samskaram snehikkam, ithu nammalude future-ine affect cheyyum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "ec175934bd6b",
-  "created": "2026-11-28T19:35:36+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/our-3-mps-will-vote-in-favour-brs-announces-support-for-delimitation-bill-12389126#publisher=newsstand",
-  "headline": "BRS pledges support for delimitation bill with three Rajya Sabha votes",
-  "hook": "Three upper house MPs are set to back a key electoral reform.",
-  "what": "The Bharat Rashtra Samithi said its three members in the Rajya Sabha will vote in favour of the delimitation bill. The party has no members in the Lok Sabha.",
-  "why": "The vote could shape the outcome of the delimitation bill in Parliament. Young voters should keep an eye on its progress.",
-  "tags": [
-   "BRS",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "THREE VOTES THAT COULD REDRAW INDIA",
-   "cover_accent": "VOTES",
-   "beats": [
-    {
-     "title": "WHO WILL REDRAW?",
-     "accent": "REDRAW",
-     "query": "parliament interior",
-     "en": "Three upper‑house MPs could decide how India’s electoral map looks.",
-     "ml": "മൂന്ന് രാജ്യസഭാ എംപികളാണ് ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് മാപ്പ് എങ്ങനെ മാറും എന്ന് തീരുമാനിക്കാൻ കഴിയും."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "It’s not the big national parties – it’s the Bharat Rashtra Samithi, with just three Rajya Sabha seats.",
-     "ml": "വലിയ പാർട്ടികളല്ല, മൂന്ന് രാജ്യസഭാ സീറ്റുകൾ മാത്രം ഉള്ള ഭാരത് രാഷ്‌ട്ര സമിതി ആണ്."
-    },
-    {
-     "title": "BRS'S PLEDGE",
-     "accent": "PLEDGE",
-     "query": "BRS meeting",
-     "en": "BRS has publicly pledged that all three of its members will vote in favour of the delimitation bill.",
-     "ml": "ഭാരത് രാഷ്‌ട്ര സമിതി അവരുടെ മൂന്ന് അംഗങ്ങളും ഡെലിമിറ്റേഷൻ ബിൽക്ക് പിന്തുണ നൽകുമെന്ന് പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "NO LOK SABHA",
-     "accent": "LOK",
-     "query": "empty parliament",
-     "en": "The party has zero MPs in the Lok Sabha, so its influence rests entirely on those three upper‑house votes.",
-     "ml": "ഭാരത് രാഷ്‌ട്ര സമിതിക്ക് ലോക്ക് സഭയിൽ അംഗങ്ങളില്ല, അതിനാൽ അവരുടെ സ്വാധീനം മുഴുവൻ മൂന്ന് രാജ്യസഭാ വോട്ടുകളിലാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers phone",
-     "en": "For young voters, the delimitation bill will redraw constituency boundaries, affecting who represents you in the next elections.",
-     "ml": "യുവജനങ്ങൾക്ക്, ഡെലിമിറ്റേഷൻ ബിൽ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങൾ പുനർവിന്യാസം ചെയ്യുന്നു, അതിനാൽ അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങളെ ആരാണ് പ്രതിനിധീകരിക്കുകയെന്ന് ഇത് ബാധിക്കും."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]
