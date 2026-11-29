@@ -1,5 +1,156 @@
 [
  {
+  "id": "e26b1629b963",
+  "created": "2026-11-29T22:48:20+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+  "headline": "ഇന്ത്യാ ബ്ലോക്ക് നവംബർ 30-ന് delimitation ബില്ലുകൾ ചർച്ച ചെയ്യും",
+  "hook": "വോട്ടിന് മുമ്പുള്ള അവസാന ശ്രമം opposition ഒരുക്കുന്നു.",
+  "what": "ഇന്ത്യാ ബ്ലോക്കിന്റെ നേതാക്കൾ നവംബർ 30-ന് രാവിലെ കൂടിയെത്തി, അവരുടെ എണ്ണം എണ്ണി തന്ത്രം രൂപപ്പെടുത്തും. അവർ 2026-ലെ Constitution (132nd Amendment) Bill‑നെതിരെ ശക്തമായ പ്രതിരോധം നടത്താൻ ലക്ഷ്യമിടുന്നു.",
+  "why": "ഇത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പുനർവിതരണം ബാധിക്കും, ഭാവിയിലെ തിരഞ്ഞെടുപ്പുകളിൽ യുവവോട്ടർമാർക്ക് നേരിട്ട് സ്വാധീനം ചെലുത്തും. അതിനാൽ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ],
+  "say": "വോട്ടിന് മുമ്പുള്ള അവസാന ശ്രമം opposition ഒരുക്കുന്നു. ഇന്ത്യാ ബ്ലോക്കിന്റെ നേതാക്കൾ നവംബർ 30-ന് രാവിലെ കൂടിയെത്തി, അവരുടെ എണ്ണം എണ്ണി തന്ത്രം രൂപപ്പെടുത്തും. അവർ 2026-ലെ Constitution (132nd Amendment) Bill‑നെതിരെ ശക്തമായ പ്രതിരോധം നടത്താൻ ലക്ഷ്യമിടുന്നു. ഇത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പുനർവിതരണം ബാധിക്കും, ഭാവിയിലെ തിരഞ്ഞെടുപ്പുകളിൽ യുവവോട്ടർമാർക്ക് നേരിട്ട് സ്വാധീനം ചെലുത്തും. അതിനാൽ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "THE DAY BOUNDARIES CHANGE",
+   "cover_accent": "BOUNDARIES",
+   "beats": [
+    {
+     "title": "BOUNDARY SHOCK?",
+     "accent": "SHOCK",
+     "query": "parliament building",
+     "en": "What if the lines that decide your vote change before you even turn 18?",
+     "ml": "നിങ്ങൾ 18 വയസ്സ് തികയ്ക്കുന്നതിന് മുമ്പേ, നിങ്ങളുടെ വോട്ട് തീരുമാനിക്കുന്ന അതിർത്തികൾ മാറിയാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians meeting",
+     "en": "The INDIA alliance is meeting on Nov 30 to plot a fight against the 132nd Amendment.",
+     "ml": "ഇന്ത്യാ കൂട്ടായ്മയുടെ നേതാക്കൾ നവംബർ 30-ന് കൂടിയിട്ട് 132‑ാം Amendment‑നോട് പോരാടാൻ പദ്ധതിയിടുന്നു."
+    },
+    {
+     "title": "NUMBERS REVIEW",
+     "accent": "NUMBERS",
+     "query": "data analysis",
+     "en": "First, they’ll crunch the latest constituency data to see where the new map could hurt them.",
+     "ml": "ആദ്യം, അവർ പുതിയ മാപ്പ് എവിടെ അവരുടെ സ്ഥാനത്തെ ബാധിക്കുമെന്ന് കാണാൻ തിരഞ്ഞെടുപ്പ് ഡാറ്റ വിശകലനം ചെയ്യും."
+    },
+    {
+     "title": "STRATEGY FORM",
+     "accent": "STRATEGY",
+     "query": "strategy board",
+     "en": "Then, they’ll draft a parliamentary amendment to block or reshape the delimitation bill.",
+     "ml": "പിന്നീട്, അവർ ഡെലിമിറ്റേഷൻ ബില്ലിനെ തടയാൻ അല്ലെങ്കിൽ മാറ്റാൻ ഒരു ഭേദഗതി കരട് തയ്യാറാക്കും."
+    },
+    {
+     "title": "VOTE IMPACT",
+     "accent": "VOTE",
+     "query": "young voters",
+     "en": "The final decision will redraw electoral boundaries, deciding which seats you’ll vote for in the next elections.",
+     "ml": "അവസാനമായി, അതിർത്തികൾ വീണ്ടും വരച്ചാൽ, അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങൾക്ക് ഏത് സീറ്റ് വോട്ട് ചെയ്യണം എന്ന് നിശ്ചയിക്കും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For you, it means the next time you head to the polls, the contest could look completely different.",
+     "ml": "നിങ്ങൾ അടുത്ത തവണ വോട്ട് ചെയ്യുമ്പോൾ, മത്സരത്തിന്റെ രൂപം മുഴുവനായും മാറിയിരിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "84c4576dcb3c",
+  "created": "2026-11-29T22:48:31+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
+  "headline": "ലോകസഭ തിങ്കളാഴ്ച delimitation‑ന് പ്രത്യേക യോഗം നടത്തും",
+  "hook": "പാർലമെന്റിന്റെ ഈ പ്രത്യേക യോഗം രാജ്യത്തെ തിരഞ്ഞെടുപ്പ് മേഖലകളെ മാറ്റാൻ ഇടയാക്കാം.",
+  "what": "ലോകസഭ തിങ്കളാഴ്ച ഒരു പ്രത്യേക സത്രം നടത്താൻ തിരികെ വരുന്നു. മുമ്പ്, എംഡി‌കെ, രാഹുൽ ഗാന്ധിയുടെ സംഘം മുംബൈയിൽ ശ്രദ് പാവറുമായി കൂടിക്കാഴ്ച നടത്താൻ ശ്രമിച്ചെങ്കിലും വിജയിച്ചില്ല.",
+  "why": "വിതരണ പരിധികളുടെ മാറ്റം ഭാവി തിരഞ്ഞെടുപ്പുകളും യുവജനങ്ങളെ ബാധിക്കുന്ന നയങ്ങളും സ്വാധീനിക്കും. delimitation പ്രക്രിയയുടെ ഫലങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ലോകസഭ",
+   "വിതരണനിയമം",
+   "ഇന്ത്യ",
+   "യുവജനങ്ങൾ"
+  ],
+  "ok": true,
+  "tags_en": [
+   "LokSabha",
+   "Delimitation",
+   "India",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "CAN MAPS CHANGE YOUR FUTURE?",
+   "cover_accent": "MAPS",
+   "beats": [
+    {
+     "title": "SPECIAL SESSION?",
+     "accent": "SESSION",
+     "query": "parliament exterior",
+     "en": "Did you know the Lok Sabha is meeting this Monday for a special session?",
+     "ml": "Lok Sabha ഈ തിങ്കളാഴ്ച ഒരു സ്പെഷ്യൽ സെഷന്‍ കൂടാന്‍ പോകുന്നതെന്ന് നിങ്ങള്‍ അറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians handshake",
+     "en": "But actually, it’s not just routine – they’re set to discuss delimitation, the redrawing of constituency maps.",
+     "ml": "പക്ഷേ, ഇത് സാധാരണ മീറ്റിംഗ് അല്ല – അവർ ഡെലിമിറ്റേഷൻ, അഥവാ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ പുനർവിതരണം, ചർച്ച ചെയ്യാൻ പോകുന്നു."
+    },
+    {
+     "title": "WHAT IS DELIM?",
+     "accent": "DELIM",
+     "query": "map lines redrawing",
+     "en": "Delimitation means redrawing the boundaries of parliamentary seats based on the latest census.",
+     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് ഏറ്റവും പുതിയ സെൻസസ് അടിസ്ഥാനമാക്കി പാർലമെന്റ് സീറ്റുകളുടെ അതിർത്തികൾ പുനർവിതരണം ചെയ്യുന്നതാണ്."
+    },
+    {
+     "title": "POLITICAL PLAY",
+     "accent": "PLAY",
+     "query": "politicians meeting",
+     "en": "Earlier, attempts to bring the DMK and Rahul Gandhi’s team together with Sharad Pawar in Mumbai fell flat.",
+     "ml": "മുമ്പ്, DMK, രാഹുൽ ഗാന്ധിയുടെ ടീം, ശർദ് പവറിനെ മുംബൈയിൽ കാണാൻ നടത്തിയ ശ്രമം വിജയിച്ചില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters phone",
+     "en": "Redrawing maps can shift which party wins a seat, affecting policies on education, jobs, and tech that matter to you.",
+     "ml": "മാപ്പുകൾ മാറ്റുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടുമെന്ന് മാറ്റാം, അതിലൂടെ വിദ്യാഭ്യാസം, ജോലികൾ, iPhone, AI പോലുള്ള നിങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും."
+    },
+    {
+     "title": "STAY ALERT",
+     "accent": "ALERT",
+     "query": "teenager scrolling phone",
+     "en": "So keep an eye on the delimitation outcome – it could shape the next election you’ll vote in.",
+     "ml": "അതിനാൽ, ഡെലിമിറ്റേഷൻ ഫലത്തെ ശ്രദ്ധിക്കുക – അത് നിങ്ങൾ അടുത്ത തിരഞ്ഞെടുപ്പിൽ വോട്ട് ചെയ്യുന്നതിനെ ബാധിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "b059cd713d1b",
   "created": "2026-11-29T21:51:27+05:30",
   "category": "headlines",
@@ -1672,60 +1823,6 @@
    "politics",
    "youth",
    "India"
-  ]
- },
- {
-  "id": "7cbd629489f1",
-  "created": "2026-11-28T21:12:17+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-  "headline": "റാംമയണ ചിത്രം വലിയ മൈല്‌ക്കല്ല് കടന്നു",
-  "hook": "ഒരു ബോളിവുഡ് സിനിമ ലോകമെമ്പാടും റെക്കോർഡുകൾ തകർക്കുന്നു",
-  "what": "റാംമയണത്തെ അടിസ്ഥാനമാക്കിയുള്ള ഒരു ചിത്രം ഒരു വലിയ ബോക്സ് ഓഫീസ് മൈല്‌ക്കല്ല് കടന്നു. ഇന്ത്യയിലും വടക്കേ അമേരിക്കയിലും ഗണ്യമായ തുക സമ്പാദിച്ചു. സിനിമയുടെ ശേഖരം മറ്റ് വലിയ സിനിമകളുമായി താരതമ്യം ചെയ്യപ്പെടുന്നു",
-  "why": "ബോളിവുഡ് സിനിമകൾക്ക് ഇഷ്ടമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനം പരിശോധിക്കാം, മറ്റ് ജനപ്രിയ സിനിമകളുമായി താരതമ്യം ചെയ്യാം",
-  "tags": [
-   "ബോളിവുഡ്",
-   "റാംമയണ",
-   "ബോക്സ് ഓഫീസ്",
-   "സിനിമ",
-   "ഇന്ത്യ"
-  ],
-  "say": "ഒരു ബോളിവുഡ് സിനിമ ലോകമെമ്പാടും റെക്കോർഡുകൾ തകർക്കുന്നു. റാംമയണത്തെ അടിസ്ഥാനമാക്കിയുള്ള ഒരു ചിത്രം ഒരു വലിയ ബോക്സ് ഓഫീസ് മൈല്‌ക്കല്ല് കടന്നു. ഇന്ത്യയിലും വടക്കേ അമേരിക്കയിലും ഗണ്യമായ തുക സമ്പാദിച്ചു. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രസക്തമാണ്. കാരണം, ബോളിവുഡ് സിനിമകൾക്ക് ഇഷ്ടമുള്ളവർക്ക് സിനിമയുടെ പ്രകടനം പരിശോധിക്കാം, മറ്റ് ജനപ്രിയ സിനിമകളുമായി താരതമ്യം ചെയ്യാം.",
-  "ok": true,
-  "tags_en": [
-   "Bollywood",
-   "Ramayana",
-   "Box Office",
-   "Movies",
-   "India"
-  ]
- },
- {
-  "id": "114dd5129b78",
-  "created": "2026-11-28T21:13:00+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2Y1eXMzWXN1QXlMYzcxTmI2T2VQNWZ1OF9VbkNsYVROTk9xa2N4LUV0NklsZnBMQk5hNFdmMEt6S2l4VWpZQUdNdFd3MVowcG9oRHo3QXVYNVhDOFB3clo0LXlWak1Kcnp3MlNwaXB3dElwSHhnX0ZXZzFmMDc3U18wOGFOM2ly?oc=5",
-  "headline": "ഡെസേർട്ട് വൈപ്പറുകൾ vs MI എമിറേറ്റ്സ്",
-  "hook": "അന്താരാഷ്ട്ര ലീഗ് T20 മത്സരം കാണാം",
-  "what": "ഡെസേർട്ട് വൈപ്പറുകൾ 8 ഓവറിൽ 62/2 എത്തിയിരിക്കുന്നു, എമിറേറ്റ്സ് 186/4 സ്കോർ ചെയ്തിട്ടുണ്ട്. മത്സരം തുടരുന്നു.",
-  "why": "ഇന്ത്യയിലെ യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് ഇത് കാണാൻ തക്ക മത്സരമാണ്, അന്താരാഷ്ട്ര ലീഗ് T20 2026-ൽ മികച്ച ടീമുകൾ മത്സരിക്കുന്നു.",
-  "tags": [
-   "അന്താരാഷ്ട്ര ലീഗ് T20",
-   "ക്രിക്കറ്റ്",
-   "ഡെസേർട്ട് വൈപ്പറുകൾ",
-   "MI എമിറേറ്റ്സ്"
-  ],
-  "say": "ഡെസേർട്ട് വൈപ്പറുകൾക്കും MI എമിറേറ്റ്സിനും ഇടയിൽ ഒരു മത്സരം നടക്കുന്നു. ഡെസേർട്ട് വൈപ്പറുകൾ 8 ഓവറിൽ 62/2 എത്തിയിരിക്കുന്നു. എമിറേറ്റ്സ് 186/4 സ്കോർ ചെയ്തിട്ടുണ്ട്. ഇന്ത്യയിലെ യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് ഇത് കാണാൻ തക്ക മത്സരമാണ്. 2026-ലെ അന്താരാഷ്ട്ര ലീഗ് T20-ൽ മികച്ച ടീമുകൾ മത്സരിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "International League T20",
-   "cricket",
-   "Desert Vipers",
-   "MI Emirates"
   ]
  }
 ]

@@ -1,0 +1,91 @@
+{
+ "id": "84c4576dcb3c",
+ "created": "2026-11-29T22:48:31+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Lok Sabha to meet Monday for special session on delimitation",
+  "hook": "Parliament's special meeting could reshape constituency maps across India.",
+  "what": "The Lok Sabha will reconvene on Monday for a special sitting. Earlier, efforts to get the DMK and Rahul Gandhi’s team in Mumbai to meet Sharad Pawar did not succeed.",
+  "why": "Redrawing constituency boundaries can influence future elections and policies that affect young people. Keep an eye on the outcomes of the delimitation process.",
+  "tags": [
+   "LokSabha",
+   "Delimitation",
+   "India",
+   "Youth"
+  ]
+ },
+ "ml": {
+  "headline": "ലോകസഭ തിങ്കളാഴ്ച delimitation‑ന് പ്രത്യേക യോഗം നടത്തും",
+  "hook": "പാർലമെന്റിന്റെ ഈ പ്രത്യേക യോഗം രാജ്യത്തെ തിരഞ്ഞെടുപ്പ് മേഖലകളെ മാറ്റാൻ ഇടയാക്കാം.",
+  "what": "ലോകസഭ തിങ്കളാഴ്ച ഒരു പ്രത്യേക സത്രം നടത്താൻ തിരികെ വരുന്നു. മുമ്പ്, എംഡി‌കെ, രാഹുൽ ഗാന്ധിയുടെ സംഘം മുംബൈയിൽ ശ്രദ് പാവറുമായി കൂടിക്കാഴ്ച നടത്താൻ ശ്രമിച്ചെങ്കിലും വിജയിച്ചില്ല.",
+  "why": "വിതരണ പരിധികളുടെ മാറ്റം ഭാവി തിരഞ്ഞെടുപ്പുകളും യുവജനങ്ങളെ ബാധിക്കുന്ന നയങ്ങളും സ്വാധീനിക്കും. delimitation പ്രക്രിയയുടെ ഫലങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ലോകസഭ",
+   "വിതരണനിയമം",
+   "ഇന്ത്യ",
+   "യുവജനങ്ങൾ"
+  ],
+  "ok": true,
+  "tags_en": [
+   "LokSabha",
+   "Delimitation",
+   "India",
+   "Youth"
+  ]
+ },
+ "beats": {
+  "cover": "CAN MAPS CHANGE YOUR FUTURE?",
+  "cover_accent": "MAPS",
+  "beats": [
+   {
+    "title": "SPECIAL SESSION?",
+    "accent": "SESSION",
+    "query": "parliament exterior",
+    "en": "Did you know the Lok Sabha is meeting this Monday for a special session?",
+    "ml": "Lok Sabha ഈ തിങ്കളാഴ്ച ഒരു സ്പെഷ്യൽ സെഷന്‍ കൂടാന്‍ പോകുന്നതെന്ന് നിങ്ങള്‍ അറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "politicians handshake",
+    "en": "But actually, it’s not just routine – they’re set to discuss delimitation, the redrawing of constituency maps.",
+    "ml": "പക്ഷേ, ഇത് സാധാരണ മീറ്റിംഗ് അല്ല – അവർ ഡെലിമിറ്റേഷൻ, അഥവാ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ പുനർവിതരണം, ചർച്ച ചെയ്യാൻ പോകുന്നു."
+   },
+   {
+    "title": "WHAT IS DELIM?",
+    "accent": "DELIM",
+    "query": "map lines redrawing",
+    "en": "Delimitation means redrawing the boundaries of parliamentary seats based on the latest census.",
+    "ml": "ഡെലിമിറ്റേഷൻ എന്നത് ഏറ്റവും പുതിയ സെൻസസ് അടിസ്ഥാനമാക്കി പാർലമെന്റ് സീറ്റുകളുടെ അതിർത്തികൾ പുനർവിതരണം ചെയ്യുന്നതാണ്."
+   },
+   {
+    "title": "POLITICAL PLAY",
+    "accent": "PLAY",
+    "query": "politicians meeting",
+    "en": "Earlier, attempts to bring the DMK and Rahul Gandhi’s team together with Sharad Pawar in Mumbai fell flat.",
+    "ml": "മുമ്പ്, DMK, രാഹുൽ ഗാന്ധിയുടെ ടീം, ശർദ് പവറിനെ മുംബൈയിൽ കാണാൻ നടത്തിയ ശ്രമം വിജയിച്ചില്ല."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young voters phone",
+    "en": "Redrawing maps can shift which party wins a seat, affecting policies on education, jobs, and tech that matter to you.",
+    "ml": "മാപ്പുകൾ മാറ്റുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടുമെന്ന് മാറ്റാം, അതിലൂടെ വിദ്യാഭ്യാസം, ജോലികൾ, iPhone, AI പോലുള്ള നിങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും."
+   },
+   {
+    "title": "STAY ALERT",
+    "accent": "ALERT",
+    "query": "teenager scrolling phone",
+    "en": "So keep an eye on the delimitation outcome – it could shape the next election you’ll vote in.",
+    "ml": "അതിനാൽ, ഡെലിമിറ്റേഷൻ ഫലത്തെ ശ്രദ്ധിക്കുക – അത് നിങ്ങൾ അടുത്ത തിരഞ്ഞെടുപ്പിൽ വോട്ട് ചെയ്യുന്നതിനെ ബാധിക്കാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

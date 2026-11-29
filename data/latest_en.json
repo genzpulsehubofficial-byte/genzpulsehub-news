@@ -1,5 +1,140 @@
 [
  {
+  "id": "e26b1629b963",
+  "created": "2026-11-29T22:48:20+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+  "headline": "India bloc set to meet on Delimitation Bills on Nov 30",
+  "hook": "Opposition gears up for a final push before the vote.",
+  "what": "Leaders of the INDIA alliance will gather on the morning of November 30 to review their numbers and plan their approach. They aim to present a strong challenge to the Constitution (132nd Amendment) Bill, 2026 concerning delimitation.",
+  "why": "The outcome will affect how electoral boundaries are redrawn, impacting future elections that young voters will experience. Stay informed and watch for updates on the party’s stance.",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "THE DAY BOUNDARIES CHANGE",
+   "cover_accent": "BOUNDARIES",
+   "beats": [
+    {
+     "title": "BOUNDARY SHOCK?",
+     "accent": "SHOCK",
+     "query": "parliament building",
+     "en": "What if the lines that decide your vote change before you even turn 18?",
+     "ml": "നിങ്ങൾ 18 വയസ്സ് തികയ്ക്കുന്നതിന് മുമ്പേ, നിങ്ങളുടെ വോട്ട് തീരുമാനിക്കുന്ന അതിർത്തികൾ മാറിയാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians meeting",
+     "en": "The INDIA alliance is meeting on Nov 30 to plot a fight against the 132nd Amendment.",
+     "ml": "ഇന്ത്യാ കൂട്ടായ്മയുടെ നേതാക്കൾ നവംബർ 30-ന് കൂടിയിട്ട് 132‑ാം Amendment‑നോട് പോരാടാൻ പദ്ധതിയിടുന്നു."
+    },
+    {
+     "title": "NUMBERS REVIEW",
+     "accent": "NUMBERS",
+     "query": "data analysis",
+     "en": "First, they’ll crunch the latest constituency data to see where the new map could hurt them.",
+     "ml": "ആദ്യം, അവർ പുതിയ മാപ്പ് എവിടെ അവരുടെ സ്ഥാനത്തെ ബാധിക്കുമെന്ന് കാണാൻ തിരഞ്ഞെടുപ്പ് ഡാറ്റ വിശകലനം ചെയ്യും."
+    },
+    {
+     "title": "STRATEGY FORM",
+     "accent": "STRATEGY",
+     "query": "strategy board",
+     "en": "Then, they’ll draft a parliamentary amendment to block or reshape the delimitation bill.",
+     "ml": "പിന്നീട്, അവർ ഡെലിമിറ്റേഷൻ ബില്ലിനെ തടയാൻ അല്ലെങ്കിൽ മാറ്റാൻ ഒരു ഭേദഗതി കരട് തയ്യാറാക്കും."
+    },
+    {
+     "title": "VOTE IMPACT",
+     "accent": "VOTE",
+     "query": "young voters",
+     "en": "The final decision will redraw electoral boundaries, deciding which seats you’ll vote for in the next elections.",
+     "ml": "അവസാനമായി, അതിർത്തികൾ വീണ്ടും വരച്ചാൽ, അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങൾക്ക് ഏത് സീറ്റ് വോട്ട് ചെയ്യണം എന്ന് നിശ്ചയിക്കും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For you, it means the next time you head to the polls, the contest could look completely different.",
+     "ml": "നിങ്ങൾ അടുത്ത തവണ വോട്ട് ചെയ്യുമ്പോൾ, മത്സരത്തിന്റെ രൂപം മുഴുവനായും മാറിയിരിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "84c4576dcb3c",
+  "created": "2026-11-29T22:48:31+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
+  "headline": "Lok Sabha to meet Monday for special session on delimitation",
+  "hook": "Parliament's special meeting could reshape constituency maps across India.",
+  "what": "The Lok Sabha will reconvene on Monday for a special sitting. Earlier, efforts to get the DMK and Rahul Gandhi’s team in Mumbai to meet Sharad Pawar did not succeed.",
+  "why": "Redrawing constituency boundaries can influence future elections and policies that affect young people. Keep an eye on the outcomes of the delimitation process.",
+  "tags": [
+   "LokSabha",
+   "Delimitation",
+   "India",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "CAN MAPS CHANGE YOUR FUTURE?",
+   "cover_accent": "MAPS",
+   "beats": [
+    {
+     "title": "SPECIAL SESSION?",
+     "accent": "SESSION",
+     "query": "parliament exterior",
+     "en": "Did you know the Lok Sabha is meeting this Monday for a special session?",
+     "ml": "Lok Sabha ഈ തിങ്കളാഴ്ച ഒരു സ്പെഷ്യൽ സെഷന്‍ കൂടാന്‍ പോകുന്നതെന്ന് നിങ്ങള്‍ അറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians handshake",
+     "en": "But actually, it’s not just routine – they’re set to discuss delimitation, the redrawing of constituency maps.",
+     "ml": "പക്ഷേ, ഇത് സാധാരണ മീറ്റിംഗ് അല്ല – അവർ ഡെലിമിറ്റേഷൻ, അഥവാ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ പുനർവിതരണം, ചർച്ച ചെയ്യാൻ പോകുന്നു."
+    },
+    {
+     "title": "WHAT IS DELIM?",
+     "accent": "DELIM",
+     "query": "map lines redrawing",
+     "en": "Delimitation means redrawing the boundaries of parliamentary seats based on the latest census.",
+     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് ഏറ്റവും പുതിയ സെൻസസ് അടിസ്ഥാനമാക്കി പാർലമെന്റ് സീറ്റുകളുടെ അതിർത്തികൾ പുനർവിതരണം ചെയ്യുന്നതാണ്."
+    },
+    {
+     "title": "POLITICAL PLAY",
+     "accent": "PLAY",
+     "query": "politicians meeting",
+     "en": "Earlier, attempts to bring the DMK and Rahul Gandhi’s team together with Sharad Pawar in Mumbai fell flat.",
+     "ml": "മുമ്പ്, DMK, രാഹുൽ ഗാന്ധിയുടെ ടീം, ശർദ് പവറിനെ മുംബൈയിൽ കാണാൻ നടത്തിയ ശ്രമം വിജയിച്ചില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters phone",
+     "en": "Redrawing maps can shift which party wins a seat, affecting policies on education, jobs, and tech that matter to you.",
+     "ml": "മാപ്പുകൾ മാറ്റുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടുമെന്ന് മാറ്റാം, അതിലൂടെ വിദ്യാഭ്യാസം, ജോലികൾ, iPhone, AI പോലുള്ള നിങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും."
+    },
+    {
+     "title": "STAY ALERT",
+     "accent": "ALERT",
+     "query": "teenager scrolling phone",
+     "en": "So keep an eye on the delimitation outcome – it could shape the next election you’ll vote in.",
+     "ml": "അതിനാൽ, ഡെലിമിറ്റേഷൻ ഫലത്തെ ശ്രദ്ധിക്കുക – അത് നിങ്ങൾ അടുത്ത തിരഞ്ഞെടുപ്പിൽ വോട്ട് ചെയ്യുന്നതിനെ ബാധിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "b059cd713d1b",
   "created": "2026-11-29T21:51:27+05:30",
   "category": "headlines",
@@ -2067,127 +2202,6 @@
      "query": "person reading news",
      "en": "Stay aware, stay informed, and make your voice heard in the democratic process.",
      "ml": "Awareness unda, informed aya, democratic processile shabdam ulla."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "7cbd629489f1",
-  "created": "2026-11-28T21:12:17+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmo4MHJ6TmlDMXdlYTkzV1ZobXp3Y1FOaDZPNmNvRTJONUJ1QXgyYV9OQnhYU09VNDdXQVRmdTRaQzhZblBkMDhOeE0yRWFSMDNuY2djaUktWFpZdGNHNGtrbUJ3Uzl6clFqMkE1N1ZBVXZKNmtWa1gwMk01eFBoZDQ3U2lQbkZyUmxzTGs2UWJGS3hkX3lyaWNrRWxibkhuQ29GVXZpMTFIZkJTbGVjck02VklTeU1PWXVmOFRUc2dLZWN0ajdvQnd3a0x3bHAzdnRuT3BGZHVMSHhMU2Rj0gHmAUFVX3lxTE9XVkE1ZlprRjRCYU1HSWp1N3NrTDVGb1dPaUZfcmZwazBHUFF2dlNHdjBUbXQ4aUc1SWJqR1ZSNkRfZlFCS3kySVNrMDlpVUdBMnNZanFkaDVLTXdxMjNvY0R0WFQ5dnNNemp2b0ctWTViclZ5ZFY4RmpreElRak02UXhSd21tbE15dnFzWEhrdzRPRkNkWklEUlF3TkFEWkRUY1hkS1Z0ZHB6YzZpbGVZcVg1ZXFUR2duZGJfbkozZWJkenBnM3BMalozU1phMTNCdWJha3M2NnJBOXhWbGV0ZTVqWVJB?oc=5",
-  "headline": "Ramayana Film Hits Big Milestone",
-  "hook": "A Bollywood movie is breaking records worldwide",
-  "what": "A film based on Ramayana has crossed a major box office milestone. It has earned a significant amount in India and North America. The movie's collection is being compared to other big films",
-  "why": "This matters to young Indians who enjoy Bollywood movies and are interested in epic stories. They can check out the film's performance and compare it to other popular movies",
-  "tags": [
-   "Bollywood",
-   "Ramayana",
-   "Box Office",
-   "Movies",
-   "India"
-  ],
-  "beats": {
-   "cover": "BOLLYWOOD FILM RECORDS",
-   "cover_accent": "BOLLYWOOD",
-   "beats": [
-    {
-     "title": "BIG BOX OFFICE",
-     "accent": "BOX",
-     "query": "movie tickets counter",
-     "en": "A Bollywood movie is breaking records worldwide. It has earned a significant amount in India and North America.",
-     "ml": "Bollywood ile ett oru cinema, lokathinte record il break cheyyunnu. India, North America il ninnu ett oru amount kasu earn cheythittundu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial map India North America",
-     "en": "But actually, it's a film based on Ramayana that has crossed a major box office milestone.",
-     "ml": "Pakshe, actualliy, Ramayana athinte adhipadethile ett cinema aye box office ile ett oru milestone cross cheythittundu."
-    },
-    {
-     "title": "WHY SO BIG",
-     "accent": "BIG",
-     "query": "students watching movie",
-     "en": "The movie's collection is being compared to other big films.",
-     "ml": "Cinemale ett oru collection undu, athine vere big films onnumay compare cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young people watching Bollywood movie",
-     "en": "This matters to young Indians who enjoy Bollywood movies and are interested in epic stories.",
-     "ml": "Ett young Indians ine, Bollywood cinemal onnum ishtappeduthu, epic stories ine ishtappeduthu, avarelle ithu matter todu."
-    },
-    {
-     "title": "CHECK IT OUT",
-     "accent": "OUT",
-     "query": "iPhone showing movie ratings",
-     "en": "They can check out the film's performance and compare it to other popular movies.",
-     "ml": "Avare film ile performance check cheyyam, vere popular cinemal odum compare cheyyam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "114dd5129b78",
-  "created": "2026-11-28T21:13:00+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2Y1eXMzWXN1QXlMYzcxTmI2T2VQNWZ1OF9VbkNsYVROTk9xa2N4LUV0NklsZnBMQk5hNFdmMEt6S2l4VWpZQUdNdFd3MVowcG9oRHo3QXVYNVhDOFB3clo0LXlWak1Kcnp3MlNwaXB3dElwSHhnX0ZXZzFmMDc3U18wOGFOM2ly?oc=5",
-  "headline": "Desert Vipers vs MI Emirates",
-  "hook": "Catch the thrilling International League T20 match",
-  "what": "Desert Vipers are currently at 62/2 in 8 overs, while MI Emirates have scored 186/4. The match is underway with exciting moments.",
-  "why": "This match is a must-watch for young cricket fans in India, with top teams competing in the International League T20 2026.",
-  "tags": [
-   "International League T20",
-   "cricket",
-   "Desert Vipers",
-   "MI Emirates"
-  ],
-  "beats": {
-   "cover": "CRICKET THRILL AHEAD",
-   "cover_accent": "THRILL",
-   "beats": [
-    {
-     "title": "BIG MATCH",
-     "accent": "MATCH",
-     "query": "cricket stadium",
-     "en": "The Desert Vipers are taking on MI Emirates in a thrilling International League T20 match. The score is currently 62/2 in 8 overs for Desert Vipers.",
-     "ml": "Desert Vipers, MI Emirates ine Thrilling International League T20 match ile. Desert Vipers 8 overs il 62/2 aayi score undu."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "scoreboard display",
-     "en": "But actually, MI Emirates are leading with a score of 186/4. The match is getting intense with exciting moments.",
-     "ml": "Pakshe, MI Emirates 186/4 enna score odittenne lead cheyyunnu. Match exciting moments odikkanam."
-    },
-    {
-     "title": "MATCH UPDATE",
-     "accent": "UPDATE",
-     "query": "cricket players playing",
-     "en": "The match is underway with both teams giving their best. The Desert Vipers are trying to catch up with MI Emirates' score.",
-     "ml": "Match underway aayi, randu teams um best performance kettitundu. Desert Vipers MI Emirates ine score pokkandaanu try cheyyunnu."
-    },
-    {
-     "title": "WHY WATCH",
-     "accent": "WATCH",
-     "query": "young cricket fans",
-     "en": "This match is a must-watch for young cricket fans in India, with top teams competing in the International League T20 2026.",
-     "ml": "India ile young cricket fans ine, top teams International League T20 2026 ile compete cheyyunnavarude match aayi, must-watch aanu."
-    },
-    {
-     "title": "FOLLOW LIVE",
-     "accent": "LIVE",
-     "query": "live cricket streaming",
-     "en": "So, follow the match live and catch all the exciting moments. Don't miss out on the thrill of the game!",
-     "ml": "Aa match live follow cheythu, exciting moments ellam pokku. Game ile thrill miss cheyyatha, athu kondu varan!"
     }
    ],
    "ml_ok": false

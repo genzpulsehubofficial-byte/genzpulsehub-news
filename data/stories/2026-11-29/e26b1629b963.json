@@ -1,0 +1,95 @@
+{
+ "id": "e26b1629b963",
+ "created": "2026-11-29T22:48:20+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "India bloc set to meet on Delimitation Bills on Nov 30",
+  "hook": "Opposition gears up for a final push before the vote.",
+  "what": "Leaders of the INDIA alliance will gather on the morning of November 30 to review their numbers and plan their approach. They aim to present a strong challenge to the Constitution (132nd Amendment) Bill, 2026 concerning delimitation.",
+  "why": "The outcome will affect how electoral boundaries are redrawn, impacting future elections that young voters will experience. Stay informed and watch for updates on the party’s stance.",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യാ ബ്ലോക്ക് നവംബർ 30-ന് delimitation ബില്ലുകൾ ചർച്ച ചെയ്യും",
+  "hook": "വോട്ടിന് മുമ്പുള്ള അവസാന ശ്രമം opposition ഒരുക്കുന്നു.",
+  "what": "ഇന്ത്യാ ബ്ലോക്കിന്റെ നേതാക്കൾ നവംബർ 30-ന് രാവിലെ കൂടിയെത്തി, അവരുടെ എണ്ണം എണ്ണി തന്ത്രം രൂപപ്പെടുത്തും. അവർ 2026-ലെ Constitution (132nd Amendment) Bill‑നെതിരെ ശക്തമായ പ്രതിരോധം നടത്താൻ ലക്ഷ്യമിടുന്നു.",
+  "why": "ഇത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പുനർവിതരണം ബാധിക്കും, ഭാവിയിലെ തിരഞ്ഞെടുപ്പുകളിൽ യുവവോട്ടർമാർക്ക് നേരിട്ട് സ്വാധീനം ചെലുത്തും. അതിനാൽ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ],
+  "say": "വോട്ടിന് മുമ്പുള്ള അവസാന ശ്രമം opposition ഒരുക്കുന്നു. ഇന്ത്യാ ബ്ലോക്കിന്റെ നേതാക്കൾ നവംബർ 30-ന് രാവിലെ കൂടിയെത്തി, അവരുടെ എണ്ണം എണ്ണി തന്ത്രം രൂപപ്പെടുത്തും. അവർ 2026-ലെ Constitution (132nd Amendment) Bill‑നെതിരെ ശക്തമായ പ്രതിരോധം നടത്താൻ ലക്ഷ്യമിടുന്നു. ഇത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പുനർവിതരണം ബാധിക്കും, ഭാവിയിലെ തിരഞ്ഞെടുപ്പുകളിൽ യുവവോട്ടർമാർക്ക് നേരിട്ട് സ്വാധീനം ചെലുത്തും. അതിനാൽ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "IndiaBloc",
+   "Delimitation",
+   "Constitution",
+   "Amendment",
+   "Youth"
+  ]
+ },
+ "beats": {
+  "cover": "THE DAY BOUNDARIES CHANGE",
+  "cover_accent": "BOUNDARIES",
+  "beats": [
+   {
+    "title": "BOUNDARY SHOCK?",
+    "accent": "SHOCK",
+    "query": "parliament building",
+    "en": "What if the lines that decide your vote change before you even turn 18?",
+    "ml": "നിങ്ങൾ 18 വയസ്സ് തികയ്ക്കുന്നതിന് മുമ്പേ, നിങ്ങളുടെ വോട്ട് തീരുമാനിക്കുന്ന അതിർത്തികൾ മാറിയാൽ എന്താകും?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "politicians meeting",
+    "en": "The INDIA alliance is meeting on Nov 30 to plot a fight against the 132nd Amendment.",
+    "ml": "ഇന്ത്യാ കൂട്ടായ്മയുടെ നേതാക്കൾ നവംബർ 30-ന് കൂടിയിട്ട് 132‑ാം Amendment‑നോട് പോരാടാൻ പദ്ധതിയിടുന്നു."
+   },
+   {
+    "title": "NUMBERS REVIEW",
+    "accent": "NUMBERS",
+    "query": "data analysis",
+    "en": "First, they’ll crunch the latest constituency data to see where the new map could hurt them.",
+    "ml": "ആദ്യം, അവർ പുതിയ മാപ്പ് എവിടെ അവരുടെ സ്ഥാനത്തെ ബാധിക്കുമെന്ന് കാണാൻ തിരഞ്ഞെടുപ്പ് ഡാറ്റ വിശകലനം ചെയ്യും."
+   },
+   {
+    "title": "STRATEGY FORM",
+    "accent": "STRATEGY",
+    "query": "strategy board",
+    "en": "Then, they’ll draft a parliamentary amendment to block or reshape the delimitation bill.",
+    "ml": "പിന്നീട്, അവർ ഡെലിമിറ്റേഷൻ ബില്ലിനെ തടയാൻ അല്ലെങ്കിൽ മാറ്റാൻ ഒരു ഭേദഗതി കരട് തയ്യാറാക്കും."
+   },
+   {
+    "title": "VOTE IMPACT",
+    "accent": "VOTE",
+    "query": "young voters",
+    "en": "The final decision will redraw electoral boundaries, deciding which seats you’ll vote for in the next elections.",
+    "ml": "അവസാനമായി, അതിർത്തികൾ വീണ്ടും വരച്ചാൽ, അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങൾക്ക് ഏത് സീറ്റ് വോട്ട് ചെയ്യണം എന്ന് നിശ്ചയിക്കും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers using phone",
+    "en": "For you, it means the next time you head to the polls, the contest could look completely different.",
+    "ml": "നിങ്ങൾ അടുത്ത തവണ വോട്ട് ചെയ്യുമ്പോൾ, മത്സരത്തിന്റെ രൂപം മുഴുവനായും മാറിയിരിക്കാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}
