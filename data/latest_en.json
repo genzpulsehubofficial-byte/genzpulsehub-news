@@ -1,5 +1,280 @@
 [
  {
+  "id": "973bd42b62a3",
+  "created": "2026-11-29T20:58:43+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
+  "headline": "Modi meets BJP panel, ministers host dinner for lawmakers",
+  "hook": "Lawmakers gather early to shape the upcoming parliamentary session.",
+  "what": "Prime Minister Narendra Modi met with the BJP parliamentary panel ahead of a scheduled special session. After the meeting, several Union ministers organized a dinner with legislators from various states to discuss preparations for the session.",
+  "why": "The talks could influence policies that affect youth, so staying updated helps teens understand upcoming changes.",
+  "tags": [
+   "politics",
+   "parliament",
+   "session",
+   "youth",
+   "India"
+  ],
+  "beats": {
+   "cover": "WHAT'S NEXT FOR INDIA?",
+   "cover_accent": "NEXT",
+   "beats": [
+    {
+     "title": "WHY GATHER EARLY?",
+     "accent": "EARLY",
+     "query": "parliament building",
+     "en": "Lawmakers are meeting before the session even starts—why the rush?",
+     "ml": "Lawmakers session തുടങ്ങുന്നതിന് മുമ്പേ കൂടിയിരിക്കുന്നു, എന്തുകൊണ്ട്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "prime minister meeting",
+     "en": "Prime Minister Modi sat down with the BJP parliamentary panel to set the agenda.",
+     "ml": "Prime Minister Modi, BJP parliamentary panel-നൊപ്പം agenda ചർച്ച ചെയ്തു."
+    },
+    {
+     "title": "STRATEGY DINNER",
+     "accent": "DINNER",
+     "query": "dinner banquet",
+     "en": "After the meeting, union ministers hosted a dinner, inviting legislators from across states to hash out plans.",
+     "ml": "Meeting കഴിഞ്ഞ്, Union ministers-ന് dinner-ൽ വിവിധ സംസ്ഥാനങ്ങളിലെ legislators-നെ ക്ഷണിച്ചു, plans ചർച്ച ചെയ്തു."
+    },
+    {
+     "title": "SESSION PREP",
+     "accent": "SESSION",
+     "query": "parliament session",
+     "en": "The discussions focus on policies that will be debated in the upcoming special session of Parliament.",
+     "ml": "ഇവിടെ ചർച്ച ചെയ്യുന്ന policies, Parliament-ന്റെ special session-ൽ debate ചെയ്യും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers smartphone",
+     "en": "These policy choices could shape education, jobs, and digital services that affect every Indian teen.",
+     "ml": "ഈ policies education, jobs, digital services പോലുള്ള youth-യുടെ ജീവിതം മാറ്റും, അതിനാൽ അറിയണം."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "20f7c09086fd",
+  "created": "2026-11-29T20:59:05+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVM4RHAtOF80RlRDbmRhNmpqZnlxSzc5WEhPQVpab254SVNmRVM4U3VHREdqZ1l6cXpjSFBzVGtYMzVmcnNkMDNwd1RmSjE1dTFWUGFLbDFjUzFMOWlQYm1USm5MM3NHRG1ZVE04bmJJaDZ2MWFXNHh0LUdUUlBuUUQyNEJmSlBOWVFZZEpNY3k0VTM5ZllnaA?oc=5",
+  "headline": "K Sudhakaran leaves Dubai hospital, returns to Parliament Monday",
+  "hook": "He’s back in India after treatment abroad.",
+  "what": "The Kerala minister was released from a Dubai medical centre and is expected to be in New Delhi by Monday.",
+  "why": "His presence in Parliament could shape upcoming debates, so watch for his statements.",
+  "tags": [
+   "Kerala",
+   "Parliament",
+   "Dubai",
+   "health",
+   "politics"
+  ],
+  "beats": {
+   "cover": "MINISTER RETURNS TO INDIA",
+   "cover_accent": "RETURNS",
+   "beats": [
+    {
+     "title": "WHO IS BACK",
+     "accent": "BACK",
+     "query": "politician portrait",
+     "en": "K Sudhakaran, the Kerala minister, is back in India after treatment abroad.",
+     "ml": "K Sudhakaran, Kerala minister, abroad ile treatment innu India ile return cheythu."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "Dubai cityscape",
+     "en": "But actually, he was in a Dubai hospital for medical treatment.",
+     "ml": "Pakshe, Dubai ile hospital ile medical treatment undayirunnu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "hospital exterior",
+     "en": "He was released from a Dubai medical centre and is expected to be in New Delhi by Monday.",
+     "ml": "Dubai medical centre ile release cheythittu, Monday aayiram New Delhi il reach cheyyanam ennundu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "Parliament building",
+     "en": "His presence in Parliament could shape upcoming debates, so watch for his statements.",
+     "ml": "Parliament ile adyam undaykum, upcoming debates ine swayam cheythu, so avarude statements watch cheyyamo."
+    },
+    {
+     "title": "NEXT STEPS",
+     "accent": "STEPS",
+     "query": "New Delhi street",
+     "en": "Now, he will be back in action in New Delhi, and his statements will be closely watched.",
+     "ml": "Ippol, New Delhi ile adyam undaykum, avarude statements closely watch cheyyapetto."
+    },
+    {
+     "title": "STAY TUNED",
+     "accent": "TUNED",
+     "query": "news ticker",
+     "en": "Stay tuned for more updates on this story and its impact on Indian politics.",
+     "ml": "Story um, Indian politics ine impact um more updates know cheyyan, stay tuned."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "480d915b9515",
+  "created": "2026-11-29T21:00:10+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-pilgrims-hearse-ambulance-charges-pathanamthitta-2026-27-ptinnambpi0",
+  "headline": "Fare Caps For Deceased Pilgrims",
+  "hook": "New rules for ferrying deceased Sabarimala pilgrims",
+  "what": "The Pathanamthitta district administration has capped hearse ambulance fares for deceased Sabarimala pilgrims. The fares apply to both AC and non-AC vehicles. The administration has also specified where to file complaints.",
+  "why": "This move aims to regulate hearse ambulance services and provide relief to families of deceased pilgrims. Pilgrims and their families should be aware of the capped fares to avoid overcharging.",
+  "tags": [
+   "Sabarimala",
+   "Pilgrims",
+   "FareCaps",
+   "Kerala"
+  ]
+ },
+ {
+  "id": "1356f5ea9fdc",
+  "created": "2026-11-29T21:01:51+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Sportstar",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOME45MklfT013NlptQTJacDdzOGM5TnRPeGV4dnB5MWV6d1BibzB3bnU4N1V2cjFNQ3NhcHR6c1JDcW5sUWlnV3VIbUZFOFFyMjlqTFA4YVd5VkJTYjdCbTQ4cmhjdGRzNjJLdmxuR2xnWmRGeHNnX0tKVkZ6QmxaekpUbEx6eWQyc2NHSHhaalhzZlZmM0NEREF3OGxmQlBJOXRZNWhZOFJHZHMzU1VaZmUxSV9SLVo2WWN2N09FNEhHQVRJVmtqa0pEWksxdHVRT3NYdVRWV3IwOU5ZU0laSS130gHoAUFVX3lxTE9UQm5FY3EwcWgtTE9BWndDc2dSZjRuZGJfbW5scGdhLVVDT2hPc2pXLXBMWnpCNmU2czlKMjkyMHFPR2RkTUN0RUwyTFA3eXhwcVl5R1gxeXplY1JhWTBFSjZGckVtcUpwMkx2bV9TLWxMR2ljRVhzN1FJMWNqU1I1UDEyZ3JIWWtGbDRSYUJmM2tfd0lRQ0JSSEY4anFqREYxbU5CYThkODJQX3lnNUFzTU5WaWljeU9wcVlZcnNKbVdKNGlXV1F0b21EY2xnVnRwVGpjWm81S05hbENHLTZBMjRpSk8zelY?oc=5",
+  "headline": "Kolkata Derby Kicks Off",
+  "hook": "The biggest match in Indian football is underway",
+  "what": "East Bengal and Mohun Bagan are facing off in the Indian Super League. The first half ended with no goals scored. Both teams had chances to score but couldn't convert them.",
+  "why": "This match is important for young Indian football fans as it's a highly anticipated derby. They can watch the live streaming and telecast in India to catch the action.",
+  "tags": [
+   "ISL",
+   "Kolkata Derby",
+   "Indian Football",
+   "East Bengal",
+   "Mohun Bagan"
+  ],
+  "beats": {
+   "cover": "BIGGEST MATCH STARTS",
+   "cover_accent": "BIGGEST",
+   "beats": [
+    {
+     "title": "BIGGEST MATCH",
+     "accent": "BIGGEST",
+     "query": "football stadium",
+     "en": "The biggest match in Indian football is underway, with East Bengal and Mohun Bagan facing off. The excitement is palpable!",
+     "ml": "Indian football ile biggest match tarttichu, East Bengal um Mohun Bagan um face off cheyyunnu. Excitement palppaliyaa!"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "football players running",
+     "en": "But actually, the first half ended with no goals scored, despite both teams having chances. The tension is building!",
+     "ml": "Pakshe, actually, first half il goal illa, randum teamskum chances undayirunnu. Tension build cheyyunnu!"
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "football players missing goal",
+     "en": "Both teams had chances to score, but couldn't convert them into goals. The crowd is on the edge!",
+     "ml": "Randum teamskum score cheyyan chances undayirunnu, pakshe goal aakkan illa. Crowd edge ilekku!"
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young football fans",
+     "en": "This match is important for young Indian football fans, who can watch the live streaming and telecast in India. Don't miss it!",
+     "ml": "Young Indian football fans nu ettam match important aanu, live streaming um telecast um India ile kandu kaanikkam. Miss cheyyaruthu!"
+    },
+    {
+     "title": "CATCH THE ACTION",
+     "accent": "ACTION",
+     "query": "TV live streaming",
+     "en": "Catch the action live, and be a part of this thrilling experience! The Kolkata Derby is a must-watch!",
+     "ml": "Live action kandu kaanikkam, thrilling experience ine uzhhaykkam! Kolkata Derby must-watch aanu!"
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "bae134ae3e50",
+  "created": "2026-11-29T21:02:45+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnM5aktjWmdYU0Qzd2VsYnAxcU5qMHNFTkVScjdnTkFtY3kzdWcxeG9ERTV2TzN6WFVCbmNTOHNaRlItMVBVZEZJY05aMDlmS2t6VkNEd2I3YUlLakU0ZVlSanpvS2RLVkxFb0J1QTZ6ZFdKOHdGeTc0OS0xLUllcjJublRIVEtxejAtYUR3dkhUZkE5Y2RsUU1Fa0FKRlpwRVFDVWhmaXFUckhNM3M3Qmw4OFU4MTI2eTRtdThJQmw3eUxrN1Bv?oc=5",
+  "headline": "Syed Mushtaq Ali Trophy Begins",
+  "hook": "India's top cricketers face off in the Super League",
+  "what": "The Syed Mushtaq Ali Trophy Elite 2026 has started with matches in Group A and Group B. Baroda is playing against Delhi, while Rajasthan is playing against Punjab. Other teams like Kerala and Vidarbha are also participating.",
+  "why": "This tournament is a great opportunity for young Indian cricketers to showcase their skills and potentially get selected for higher levels of competition. Fans can follow the matches to support their favorite teams and players.",
+  "tags": [
+   "Syed Mushtaq Ali Trophy",
+   "cricket",
+   "Super League",
+   "Indian cricket"
+  ],
+  "beats": {
+   "cover": "CRICKET FEVER HITS INDIA",
+   "cover_accent": "CRICKET",
+   "beats": [
+    {
+     "title": "BIG LEAGUE CRICKET",
+     "accent": "LEAGUE",
+     "query": "cricket stadium",
+     "en": "India's top cricketers are facing off in the Super League. The Syed Mushtaq Ali Trophy Elite 2026 has begun.",
+     "ml": "Indiaile top cricketers Super Leagueil aavashyamundu. Syed Mushtaq Ali Trophy Elite 2026 aarambichu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket teams logo",
+     "en": "But actually, it's not just the big names, many young players are also participating. Teams like Kerala and Vidarbha are in the mix.",
+     "ml": "Pakshe, actually, veendum big names alla, young playersumundu. Kerala, Vidarbha pole teamsumundu."
+    },
+    {
+     "title": "GROUP MATCHES",
+     "accent": "MATCHES",
+     "query": "live cricket match",
+     "en": "The tournament has started with matches in Group A and Group B. Baroda is playing against Delhi, and Rajasthan is playing against Punjab.",
+     "ml": "Tournament Group A, B pole matchesodoppam aarambichu. Baroda Delhiine, Rajasthan Punjabine aavashyamundu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "cricket fans cheering",
+     "en": "This tournament is a great opportunity for young Indian cricketers to showcase their skills. Fans can follow the matches to support their favorite teams and players.",
+     "ml": "Young Indian cricketersine skills showcase cheyyan avasaanamundu. Fans favorite teams, playersine support cheyyan matches follow cheyyam."
+    },
+    {
+     "title": "FUTURE STARS",
+     "accent": "STARS",
+     "query": "young cricketers training",
+     "en": "Who knows, we might discover the next big star in Indian cricket. The Syed Mushtaq Ali Trophy is a platform for them to shine.",
+     "ml": "Arae, next big star Indian cricketile ethu tournamentilundu. Syed Mushtaq Ali Trophy avasanamundu."
+    },
+    {
+     "title": "GET READY",
+     "accent": "READY",
+     "query": "cricket scoreboard",
+     "en": "So, get ready to cheer for your favorite team. The tournament has just begun, and it's going to be an exciting ride.",
+     "ml": "Arae, favorite teamine cheer cheyyan ready aavoo. Tournament aarambichu, exciting aavum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "86398462d4e2",
   "created": "2026-11-29T11:10:10+05:30",
   "category": "headlines",
@@ -1880,278 +2155,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "c9dd6dff817e",
-  "created": "2026-11-28T19:35:47+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Gadgets360",
-  "source_url": "https://www.gadgets360.com/games/features/gta-6-cheat-codes-for-ps5-and-xbox-series-x-s-all-working-cheats-how-to-unlock-and-use-them-12381206",
-  "headline": "GTA 6 cheat codes now available for PS5 and Xbox",
-  "hook": "Unlock hidden powers in the new GTA 6 on your console.",
-  "what": "A list of working cheat codes for GTA 6 on PlayStation 5 and Xbox Series X/S has been released. The codes can be used to unlock various in‑game features.",
-  "why": "Gamers can experiment with shortcuts and fun tricks, enhancing gameplay. Check the official guide to apply the codes safely.",
-  "tags": [
-   "GTA6",
-   "cheats",
-   "gaming",
-   "PS5",
-   "Xbox"
-  ]
- },
- {
-  "id": "59d8e334e835",
-  "created": "2026-11-28T13:45:42+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/parliament-special-session-boost-to-centre-as-dmk-declares-support-for-delimitation-bill-12387945#publisher=newsstand",
-  "headline": "DMK backs Delimitation Bill, adds 22 MPs to govt side",
-  "hook": "The ruling coalition gets a fresh boost in Parliament.",
-  "what": "The Dravida Munnetra Kazhagam announced its support for the Delimitation Bill. Its 22 members of Parliament will now vote with the ruling alliance, increasing its strength.",
-  "why": "A stronger government may push reforms faster, affecting policies that impact youth. Keep an eye on upcoming legislative changes.",
-  "tags": [
-   "DMK",
-   "Delimitation",
-   "Parliament",
-   "India"
-  ],
-  "beats": {
-   "cover": "DMK'S SURPRISE POWER BOOST",
-   "cover_accent": "POWER",
-   "beats": [
-    {
-     "title": "SURPRISING SHIFT?",
-     "accent": "SHIFT",
-     "query": "parliament floor",
-     "en": "Did you know the opposition just switched sides in Parliament?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, എതിർ പാർട്ടി ഇപ്പോൾ പാർലമെന്റിൽ വശം മാറ്റിയിട്ടുണ്ടെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "But actually, the DMK has thrown its weight behind the Delimitation Bill.",
-     "ml": "പക്ഷേ, വാസ്തവത്തിൽ DMK ഡെലിമിറ്റേഷൻ ബില്ലിന് പിന്തുണ നൽകി."
-    },
-    {
-     "title": "DMK SUPPORTS BILL",
-     "accent": "SUPPORTS",
-     "query": "DMK logo",
-     "en": "The Dravida Munnetra Kazhagam announced its support, adding 22 MPs to the ruling coalition.",
-     "ml": "ഡ്രാവിഡാ മുന്മെത്ര കജഗം (DMK) അവരുടെ പിന്തുണ പ്രഖ്യാപിച്ചു, 22 MPs-കളെയും സർക്കാർ കൂട്ടത്തിൽ ചേർത്തു."
-    },
-    {
-     "title": "22 NEW VOTES",
-     "accent": "NEW",
-     "query": "parliament seats",
-     "en": "Those 22 members will now vote with the government, boosting its numbers.",
-     "ml": "ഈ 22 അംഗങ്ങൾ ഇനി സർക്കാരിനൊപ്പം വോട്ട് ചെയ്യും, അതിനാൽ സർക്കാർ ശക്തി വർധിക്കും."
-    },
-    {
-     "title": "YOUTH IMPACT",
-     "accent": "IMPACT",
-     "query": "young people tech",
-     "en": "A stronger government can push reforms faster, shaping policies that affect your education, jobs, and tech future.",
-     "ml": "ശക്തി കൂടിയാൽ, സർക്കാർ റീഫോംസ് വേഗത്തിൽ നടപ്പാക്കാം, അത് നിങ്ങളുടെ വിദ്യാഭ്യാസം, ജോലി, AI ആപ്പുകൾ എന്നിവയെ ബാധിക്കും."
-    },
-    {
-     "title": "STAY ALERT",
-     "accent": "ALERT",
-     "query": "phone notification",
-     "en": "Keep an eye on upcoming legislative changes—they could change your daily life.",
-     "ml": "അതിനാൽ, വരാനിരിക്കുന്ന നിയമ മാറ്റങ്ങളെ ശ്രദ്ധിക്കുക—അത് നിങ്ങളുടെ ജീവിതത്തെ മാറ്റാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "dce22e82664b",
-  "created": "2026-11-28T13:45:50+05:30",
-  "category": "health",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/bisleri-water-fails-lab-tests-coliform-bacteria-found-in-one-sample-report-12386738#publisher=newsstand",
-  "headline": "Coliform detected in Bisleri water; regulator bans one batch",
-  "hook": "Your bottled water might not be as pure as you think",
-  "what": "A sample of Bisleri bottled water tested positive for coliform bacteria. The food safety regulator stopped the sale of the specific batch on August 12, 2026. Bisleri says its product remains safe for consumers.",
-  "why": "Contaminated water can cause health issues, so check batch numbers before buying. Stay informed and choose trusted sources.",
-  "tags": [
-   "water safety",
-   "bisleri",
-   "health",
-   "regulation",
-   "india"
-  ],
-  "beats": {
-   "cover": "YOUR BOTTLED WATER LIES?",
-   "cover_accent": "LIES",
-   "beats": [
-    {
-     "title": "IS WATER PURE?",
-     "accent": "PURE",
-     "query": "bottled water shelf",
-     "en": "Ever wondered if the water you sip from a bottle is truly pure?",
-     "ml": "നിങ്ങൾ കുടിക്കുന്ന ബോട്ടിൽ വെള്ളം യഥാർത്ഥത്തിൽ ശുദ്ധമാണോ എന്ന് നിങ്ങൾ ഒരിക്കൽ ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "lab test water",
-     "en": "A recent test found coliform bacteria in a Bisleri batch.",
-     "ml": "പുതുതായി നടത്തിയ പരിശോധനയിൽ ബിസ്ലേറിയുടെ ഒരു ബാച്ചിൽ കൊളിഫോം ബാക്ടീരിയ കണ്ടെത്തി."
-    },
-    {
-     "title": "WHAT IS COLIFORM?",
-     "accent": "COLIFORM",
-     "query": "microscopic bacteria",
-     "en": "Coliforms are indicator germs that signal possible contamination.",
-     "ml": "കൊളിഫോം ബാക്ടീരിയകൾ മലിനീകരണം സൂചിപ്പിക്കുന്ന സൂചനാ ജീർണങ്ങളാണ്."
-    },
-    {
-     "title": "REGULATOR STEPS IN",
-     "accent": "REGULATOR",
-     "query": "food safety office",
-     "en": "India’s food safety regulator halted sales of that batch on August 12, 2026.",
-     "ml": "ഇന്ത്യയുടെ ഫുഡ് സേഫ്റ്റി റെഗുലേറ്റർ ആ ബാച്ചിന്റെ വിൽപ്പന 12 ഓഗസ്റ്റ് 2026 ന് നിർത്തി."
-    },
-    {
-     "title": "WHAT TO DO?",
-     "accent": "DO",
-     "query": "checking bottle batch",
-     "en": "Check the batch number before buying, and stick to trusted brands.",
-     "ml": "വാങ്ങുന്നതിന് മുമ്പ് ബാച്ച് നമ്പർ പരിശോധിക്കുക, വിശ്വസനീയമായ ബ്രാൻഡുകൾ മാത്രം തിരഞ്ഞെടുക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "cf384ccc3cab",
-  "created": "2026-11-28T13:46:03+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/crime/kozhikode-two-arrested-sexual-assault-woman-thamarassery-ptiyhnlqol5",
-  "headline": "Two bus staff arrested for assaulting woman in Kozhikode",
-  "hook": "A serious crime has been reported in Thamarassery.",
-  "what": "Police in Kozhikode arrested two bus employees for the repeated sexual assault of a 20-year-old woman. The accused allegedly used drugs and blackmail to commit these acts.",
-  "why": "This incident highlights the importance of personal safety and awareness in public transport.",
-  "tags": [
-   "kozhikode",
-   "kerala news",
-   "safety awareness"
-  ],
-  "beats": {
-   "cover": "CRIME ON WHEELS",
-   "cover_accent": "WHEELS",
-   "beats": [
-    {
-     "title": "SERIOUS CRIME REPORTED",
-     "accent": "CRIME",
-     "query": "aerial cityscape",
-     "en": "A serious crime has been reported in Thamarassery. What could have happened?",
-     "ml": "Thamarasseryyil oru gauravamaya crime report aayi, engane nadannnu poyi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police station exterior",
-     "en": "But actually, it's a shocking story of assault and blackmail. Two bus staff were arrested for their involvement.",
-     "ml": "Pakshe, oru shocking story aanu, assault um blackmail um. 2 bus staff arreested aayirunnu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "bus interior",
-     "en": "The accused allegedly used drugs and blackmail to repeatedly assault a 20-year-old woman.",
-     "ml": "20 varsham prayaam oru penkuttiye repeated sexual assault cheythu, drugs um blackmail um use cheythu ennayirunnu."
-    },
-    {
-     "title": "POLICE ACTION",
-     "accent": "ACTION",
-     "query": "police arresting someone",
-     "en": "Police in Kozhikode took swift action and arrested the two bus employees.",
-     "ml": "Kozhikode police swift action eduthu 2 bus employees arreested aayirunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in public transport",
-     "en": "This incident highlights the importance of personal safety and awareness in public transport.",
-     "ml": "I incident ile personal safety um awareness ile importance prakasam aavunnu, public transport il."
-    },
-    {
-     "title": "STAY SAFE",
-     "accent": "SAFE",
-     "query": "young woman on bus",
-     "en": "So, let's be aware of our surroundings and stay safe, especially in public transport.",
-     "ml": "Angane, ningalde surroundings ine aware aayi, public transport il especially safe aayi irikkukkaam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "053cc386d97e",
-  "created": "2026-11-28T13:46:58+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Gadgets360",
-  "source_url": "https://www.gadgets360.com/apps/news/ai-meeting-note-taking-apps-hindi-and-english-transcription-12376523",
-  "headline": "AI Note Takers",
-  "hook": "Get meeting notes automatically with these apps",
-  "what": "Some apps can transcribe meetings in Hindi and English. They use AI to take notes. Otter.ai is one such app with a paid plan.",
-  "why": "These apps can be useful for students and professionals who want to focus on discussions without taking notes. They can help with organization and review.",
-  "tags": [
-   "AI apps",
-   "note taking",
-   "transcription"
-  ],
-  "beats": {
-   "cover": "MEET AI NOTE TAKERS",
-   "cover_accent": "NOTE",
-   "beats": [
-    {
-     "title": "NO MORE NOTES",
-     "accent": "MORE",
-     "query": "students exam hall",
-     "en": "Are you tired of taking notes in class or meetings? Some apps can now do it for you.",
-     "ml": "Class-ilum note edukkenda, meeting-ilum note edukkenda ennu ninnu rasichath? Ippol some apps note edukkum."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "iPhone with app",
-     "en": "But actually, these apps use AI to transcribe meetings in Hindi and English.",
-     "ml": "Pakshe, actually, ithu pole ullappai, AI use cheyyunna apps meeting transcribe cheyyunnu, Hindi-ilum, English-ilum."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "aerial coding",
-     "en": "One such app is Otter.ai, which has a paid plan to take notes using AI.",
-     "ml": "Ithu pole ullappai, Otter.ai enna app undu, paid plan undu, AI use cheyyunna note edukkum."
-    },
-    {
-     "title": "WHO BENEFITS",
-     "accent": "BENEFITS",
-     "query": "students discussing",
-     "en": "These apps can be useful for students and professionals who want to focus on discussions.",
-     "ml": "Ithu pole ullappai, students-um, professionals-um, discussion-il focus cheyyenda aakumpol ithu upayogichu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "UPI payment",
-     "en": "They can help with organization and review, saving you time and effort.",
-     "ml": "Ithu organization-um, review-um help cheyyum, ningalude samayam, shramam save aakum."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
