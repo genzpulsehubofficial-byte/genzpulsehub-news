@@ -1,0 +1,95 @@
+{
+ "id": "5b5e0c90c568",
+ "created": "2026-11-30T03:18:35+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/pm-modi-meets-top-bjp-ministers-ahead-of-parliament-session-on-delimitation-12393424#publisher=newsstand",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "PM Modi meets over 30 BJP leaders before delimitation session",
+  "hook": "Big BJP gathering could shape future election maps.",
+  "what": "Prime Minister Narendra Modi met with more than 30 members of parliament and senior BJP ministers. The meeting took place ahead of the upcoming parliamentary session on delimitation.",
+  "why": "Delimitation will redraw constituency boundaries, affecting future elections and representation. Young voters should stay informed about how these changes might impact their local politics.",
+  "tags": [
+   "PMModi",
+   "BJP",
+   "Delimitation",
+   "Politics",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "PM മോഡി 30‑ത്തിലധികം BJP നേതാക്കളുമായി ഡെലിമിറ്റേഷൻ സെഷന്‍ മുമ്പ് കൂടിക്കാഴ്ച",
+  "hook": "വലിയ BJP മീറ്റിംഗ്, ഭാവി തിരഞ്ഞെടുപ്പുകളുടെ മാപ്പുകൾ രൂപപ്പെടുത്താം",
+  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി 30‑ത്തിലധികം MP-കളും മുതിർന്ന BJP നേതാക്കളും കൂടി കൂടിയിരുന്നു. ഈ കൂടിക്കാഴ്ച delimitation സംബന്ധിച്ച Parliament സെഷന്‍ മുമ്പാണ് നടന്നത്.",
+  "why": "delimitation തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ മാറ്റി, ഭാവി തിരഞ്ഞെടുപ്പുകൾക്ക് സ്വാധീനം ചെലുത്തും. യുവ വോട്ടർമാർക്ക് ഈ മാറ്റങ്ങൾ അവരുടെ പ്രദേശത്തെ രാഷ്ട്രീയത്തെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "PMModi",
+   "BJP",
+   "Delimitation",
+   "Politics",
+   "India"
+  ],
+  "say": "വലിയ BJP മീറ്റിംഗ്, ഭാവി തിരഞ്ഞെടുപ്പുകളുടെ മാപ്പുകൾ രൂപപ്പെടുത്താം. PM മോഡി 30‑ത്തിലധികം MP-കളും മുതിർന്ന BJP നേതാക്കളും കൂടി കൂടിയിരുന്നു. ഈ കൂടിക്കാഴ്ച delimitation സംബന്ധിച്ച Parliament സെഷന്‍ മുമ്പാണ് നടന്നത്. delimitation തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ മാറ്റി, ഭാവി തിരഞ്ഞെടുപ്പുകൾക്ക് സ്വാധീനം ചെലുത്തും. യുവ വോട്ടർമാർക്ക് ഈ മാറ്റങ്ങൾ അവരുടെ പ്രദേശത്തെ രാഷ്ട്രീയത്തെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയണം.",
+  "ok": true,
+  "tags_en": [
+   "PMModi",
+   "BJP",
+   "Delimitation",
+   "Politics",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "BJP MEETING THAT COULD REDRAW MAPS",
+  "cover_accent": "MAPS",
+  "beats": [
+   {
+    "title": "BIG BJP GATHERING?",
+    "accent": "BIG",
+    "query": "politicians meeting",
+    "en": "Did you know a massive BJP meeting could redraw India's election map?",
+    "ml": "നിങ്ങൾക്ക് അറിയാമോ, ഒരു വലിയ BJP കൂടിക്കാഴ്ച ഇന്ത്യയുടെ തെരഞ്ഞെടുപ്പ് മാപ്പ് വീണ്ടും വരയ്ക്കാൻ കാരണമാകാം?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "prime minister handshake",
+    "en": "But actually, it was Prime Minister Narendra Modi himself meeting over 30 MPs and senior ministers.",
+    "ml": "എന്നാൽ, യഥാർത്ഥത്തിൽ, പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡി തന്നെ 30-ലധികം എംപികളെയും മുതിർന്ന മന്ത്രികളെയും കണ്ടുമുട്ടി."
+   },
+   {
+    "title": "WHAT IS DELIM?",
+    "accent": "DELIM",
+    "query": "parliament interior",
+    "en": "They gathered ahead of a parliamentary session on delimitation – the process that redraws constituency boundaries.",
+    "ml": "അവർ ഡെലിമിറ്റേഷൻ സെഷന്‍ മുൻപ് കൂടിക്കാഴ്ച നടത്തി – ഇത് തെരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ അതിരുകൾ വീണ്ടും വരയ്ക്കുന്ന പ്രക്രിയയാണ്."
+   },
+   {
+    "title": "WHY CHANGE?",
+    "accent": "WHY",
+    "query": "voters polling booth",
+    "en": "Changing boundaries can shift which party wins a seat, affecting representation for millions of voters.",
+    "ml": "അറ്റിരുകൾ മാറുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടും എന്നതിനെ മാറ്റി, ലക്ഷക്കണക്കിന് വോട്ടർമാരുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും."
+   },
+   {
+    "title": "WHY YOU CARE?",
+    "accent": "YOU",
+    "query": "teenagers using phone",
+    "en": "So, stay tuned – the new map could decide which issues matter most in your hometown.",
+    "ml": "അതിനാൽ, ശ്രദ്ധിക്കുക – പുതിയ മാപ്പ് നിങ്ങളുടെ നാട്ടിലെ പ്രധാന വിഷയങ്ങൾ എന്താണെന്ന് തീരുമാനിക്കും."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "social media scrolling",
+    "en": "Follow reliable news and use apps like UPI to see how delimitation will affect your next vote.",
+    "ml": "വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരുക, UPI പോലുള്ള ആപ്പുകൾ ഉപയോഗിച്ച് ഡെലിമിറ്റേഷൻ നിങ്ങളുടെ അടുത്ത വോട്ടിനെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

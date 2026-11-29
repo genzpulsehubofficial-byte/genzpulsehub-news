@@ -1,5 +1,73 @@
 [
  {
+  "id": "5b5e0c90c568",
+  "created": "2026-11-30T03:18:35+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/pm-modi-meets-top-bjp-ministers-ahead-of-parliament-session-on-delimitation-12393424#publisher=newsstand",
+  "headline": "PM Modi meets over 30 BJP leaders before delimitation session",
+  "hook": "Big BJP gathering could shape future election maps.",
+  "what": "Prime Minister Narendra Modi met with more than 30 members of parliament and senior BJP ministers. The meeting took place ahead of the upcoming parliamentary session on delimitation.",
+  "why": "Delimitation will redraw constituency boundaries, affecting future elections and representation. Young voters should stay informed about how these changes might impact their local politics.",
+  "tags": [
+   "PMModi",
+   "BJP",
+   "Delimitation",
+   "Politics",
+   "India"
+  ],
+  "beats": {
+   "cover": "BJP MEETING THAT COULD REDRAW MAPS",
+   "cover_accent": "MAPS",
+   "beats": [
+    {
+     "title": "BIG BJP GATHERING?",
+     "accent": "BIG",
+     "query": "politicians meeting",
+     "en": "Did you know a massive BJP meeting could redraw India's election map?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, ഒരു വലിയ BJP കൂടിക്കാഴ്ച ഇന്ത്യയുടെ തെരഞ്ഞെടുപ്പ് മാപ്പ് വീണ്ടും വരയ്ക്കാൻ കാരണമാകാം?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "prime minister handshake",
+     "en": "But actually, it was Prime Minister Narendra Modi himself meeting over 30 MPs and senior ministers.",
+     "ml": "എന്നാൽ, യഥാർത്ഥത്തിൽ, പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡി തന്നെ 30-ലധികം എംപികളെയും മുതിർന്ന മന്ത്രികളെയും കണ്ടുമുട്ടി."
+    },
+    {
+     "title": "WHAT IS DELIM?",
+     "accent": "DELIM",
+     "query": "parliament interior",
+     "en": "They gathered ahead of a parliamentary session on delimitation – the process that redraws constituency boundaries.",
+     "ml": "അവർ ഡെലിമിറ്റേഷൻ സെഷന്‍ മുൻപ് കൂടിക്കാഴ്ച നടത്തി – ഇത് തെരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ അതിരുകൾ വീണ്ടും വരയ്ക്കുന്ന പ്രക്രിയയാണ്."
+    },
+    {
+     "title": "WHY CHANGE?",
+     "accent": "WHY",
+     "query": "voters polling booth",
+     "en": "Changing boundaries can shift which party wins a seat, affecting representation for millions of voters.",
+     "ml": "അറ്റിരുകൾ മാറുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടും എന്നതിനെ മാറ്റി, ലക്ഷക്കണക്കിന് വോട്ടർമാരുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും."
+    },
+    {
+     "title": "WHY YOU CARE?",
+     "accent": "YOU",
+     "query": "teenagers using phone",
+     "en": "So, stay tuned – the new map could decide which issues matter most in your hometown.",
+     "ml": "അതിനാൽ, ശ്രദ്ധിക്കുക – പുതിയ മാപ്പ് നിങ്ങളുടെ നാട്ടിലെ പ്രധാന വിഷയങ്ങൾ എന്താണെന്ന് തീരുമാനിക്കും."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "social media scrolling",
+     "en": "Follow reliable news and use apps like UPI to see how delimitation will affect your next vote.",
+     "ml": "വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരുക, UPI പോലുള്ള ആപ്പുകൾ ഉപയോഗിച്ച് ഡെലിമിറ്റേഷൻ നിങ്ങളുടെ അടുത്ത വോട്ടിനെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "53fd5c5dabd6",
   "created": "2026-11-30T02:29:47+05:30",
   "category": "tech",
@@ -2087,74 +2155,6 @@
      "query": "teenagers watching film",
      "en": "For Gen Z, this epic run proves the unmatched appeal of mythic stories. It might just decide your next movie plan.",
      "ml": "Gen Z-ന് ഇത് പുരാണ കഥകൾക്കുള്ള വൻ സ്വീകാര്യത തെളിയിക്കുന്നു. നിങ്ങളുടെ അടുത്ത മൂവി പ്ലാൻ തീരുമാനിക്കാനും ഇത് സഹായിച്ചേക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "40247f3f6434",
-  "created": "2026-11-29T00:41:35+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/vd-satheesan-questions-bjp-delimitation-exercise-2026-pti63rhy5ke",
-  "headline": "Kerala CM doubts BJP's intent in delimitation proposal",
-  "hook": "Is the new map plan a power play or a democratic risk?",
-  "what": "Kerala Chief Minister V D Satheesan raised concerns about the BJP's proposed delimitation, saying it could weaken federalism and reduce the state's representation.",
-  "why": "Changes to constituency boundaries can affect how young voters are heard, so staying aware of the process matters.",
-  "tags": [
-   "politics",
-   "Kerala",
-   "delimitation",
-   "youth",
-   "democracy"
-  ],
-  "beats": {
-   "cover": "NEW MAP, NEW POWER?",
-   "cover_accent": "POWER",
-   "beats": [
-    {
-     "title": "POWER PLAY?",
-     "accent": "POWER",
-     "query": "political map animation",
-     "en": "Is the new map plan a power play or a democratic risk?",
-     "ml": "പുതിയ മാപ്പ് പ്ലാൻ ഒരു പവർ പ്ലേ ആണോ, ജനാധിപത്യ അപകടമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Kerala CM speaking",
-     "en": "Kerala’s chief minister says the BJP’s delimitation push could weaken federalism.",
-     "ml": "കേരളം ചീഫ് മിനിസ്ട്രി പറയുന്നു, BJPയുടെ ഡെലിമിറ്റേഷൻ ശ്രമം ഫെഡറലിസം ദുർബലമാക്കാം."
-    },
-    {
-     "title": "WHAT IS DELIMITATION?",
-     "accent": "DELIMITATION",
-     "query": "constituency boundaries",
-     "en": "Delimitation redraws constituency borders, deciding how many seats each state gets.",
-     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ പുനഃരൂപപ്പെടുത്തുന്നത്, ഓരോ സംസ്ഥാനത്തിനും എത്ര സീറ്റുകൾ ലഭിക്കും എന്ന് നിശ്ചയിക്കുന്നു."
-    },
-    {
-     "title": "KERALA'S STAKE",
-     "accent": "KERALA",
-     "query": "Kerala map seats",
-     "en": "If boundaries shift, Kerala could lose seats, reducing its voice in Parliament.",
-     "ml": "അറ്റിരുകൾ മാറുകയാണെങ്കിൽ, കേരളം സീറ്റുകൾ നഷ്ടപ്പെടാം, പാർലമെന്റിലെ അതിന്റെ ശബ്ദം കുറയും."
-    },
-    {
-     "title": "YOUR VOTE MATTERS",
-     "accent": "VOTE",
-     "query": "young voters phones",
-     "en": "For young voters, fewer seats mean less chance to push issues like education and jobs.",
-     "ml": "യുവവോട്ടർമാർക്ക്, സീറ്റുകൾ കുറയുന്നത് വിദ്യാഭ്യാസം, ജോലി തുടങ്ങിയ വിഷയങ്ങൾ മുന്നോട്ട് കൊണ്ടുപോകാൻ അവസരം കുറയ്ക്കും."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "social media news",
-     "en": "Keep an eye on the delimitation debate – your future representation depends on it.",
-     "ml": "ഡെലിമിറ്റേഷൻ ചർച്ചകളിൽ ശ്രദ്ധ പുലർത്തൂ, നിങ്ങളുടെ ഭാവി പ്രതിനിധാനം അതിൽ ആശ്രയിച്ചിരിക്കുന്നു."
     }
    ],
    "ml_ok": true
