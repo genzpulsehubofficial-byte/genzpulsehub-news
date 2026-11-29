@@ -1,0 +1,45 @@
+{
+ "id": "e3e992f8d686",
+ "created": "2026-11-30T01:40:06+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "SpaceX says Starlink not used by Iran against US",
+  "hook": "SpaceX pushes back on claims about its satellite internet in warfare",
+  "what": "SpaceX has publicly denied reports that its Starlink system was employed by the Iranian military in attacks against the United States. The company said the allegations are inaccurate.",
+  "why": "Knowing how satellite internet can be involved in conflicts helps young people understand tech's global impact and the need to verify such claims.",
+  "tags": [
+   "SpaceX",
+   "Starlink",
+   "Iran",
+   "US",
+   "Tech"
+  ]
+ },
+ "ml": {
+  "headline": "SpaceX പറയുന്നു Starlink ഇറാനി സൈന്യം ഉപയോഗിച്ചില്ല",
+  "hook": "SpaceX‑ന് Iran‑US സംഘര്‍ഷത്തില്‍ Starlink‑ന്റെ പങ്ക് സംബന്ധിച്ച്‍ ആരോപണങ്ങള്‍ നിരാകരിച്ചു",
+  "what": "SpaceX ഔദ്യോഗികമായി Starlink ഇറാനി സൈന്യം യു.എസ്.‑ക്കെതിരായ ആക്രമണത്തില്‍ ഉപയോഗിച്ചുവെന്ന് ഉള്ള റിപ്പോര്‍ട്ടുകള്‍ തെറ്റാണെന്ന് അറിയിച്ചു. കമ്പനി ഈ അവകാശവാദങ്ങള്‍ നിരാകരിച്ചു.",
+  "why": "സാറ്റലൈറ്റ് ഇന്റര്‍നെറ്റിന്റെ സൈനിക ഉപയോഗം മനസ്സിലാക്കുന്നത് സാങ്കേതികതയുടെ ആഗോള സ്വാധീനം കാണാന്‍ സഹായിക്കും, കൂടാതെ പ്ലാറ്റ്ഫോം സംബന്ധിച്ച വിവരങ്ങള്‍ പരിശോധിച്ച്‍ വിശ്വസിക്കണം.",
+  "tags": [
+   "SpaceX",
+   "Starlink",
+   "Iran",
+   "US",
+   "Tech"
+  ],
+  "ok": true,
+  "tags_en": [
+   "SpaceX",
+   "Starlink",
+   "Iran",
+   "US",
+   "Tech"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "f12dd59d32a4",
+ "created": "2026-11-30T01:39:56+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "INDIA bloc can't sway Stalin, Pawar on delimitation bills",
+  "hook": "Even top leaders stay firm on the delimitation issue.",
+  "what": "The INDIA alliance tried to win over M.K. Stalin and Sharad Pawar against the delimitation bills, but the outreach didn't change their position. Pawar gave no commitment, while Rahul Gandhi later said “It’s all good.”",
+  "why": "It shows the bloc’s limited influence over key regional figures, a sign for young voters to watch upcoming electoral reforms.",
+  "tags": [
+   "politics",
+   "delimitation",
+   "INDIAbloc",
+   "Stalin",
+   "Pawar"
+  ]
+ },
+ "ml": {
+  "headline": "INDIA ബ്ലോക്ക് സ്റ്റാലിനും പവറിനും ഡെലിമിറ്റേഷൻ ബിൽസ്മേൽ സ്വാധീനം ചെലുത്താൻ പരാജയപ്പെട്ടു",
+  "hook": "മുൻനിര നേതാക്കൾ ഡെലിമിറ്റേഷൻ വിഷയത്തിൽ ഉറച്ച നിലപാട് തുടരുന്നു.",
+  "what": "INDIA കൂട്ടായ്മ M.K. സ്റ്റാലിനും ശാരദ് പവറിനും ഡെലിമിറ്റേഷൻ ബിൽസിനെതിരെ സമ്മതിപ്പിക്കാൻ ശ്രമിച്ചു, പക്ഷേ അവരുടെ നിലപാട് മാറിയില്ല. പവറിന് ഉറപ്പില്ല, രാഹുൽ ഗാന്ധി “എല്ലാം സുഖം” എന്ന് പറഞ്ഞു.",
+  "why": "കൂട്ടായ്മയുടെ പ്രധാന പ്രദേശിക നേതാക്കളിലേക്കുള്ള സ്വാധീനം പരിമിതമാണെന്ന് ഇത് കാണിക്കുന്നു, വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിൽ യുവ വോട്ടർമാർ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "രാഷ്ട്രീയം",
+   "ഡെലിമിറ്റേഷൻ",
+   "INDIAബ്ലോക്ക്",
+   "സ്റ്റാലിൻ",
+   "പവറു"
+  ],
+  "say": "മുൻനിര നേതാക്കൾ ഡെലിമിറ്റേഷൻ വിഷയത്തിൽ ഉറച്ച നിലപാട് തുടരുന്നു. INDIA കൂട്ടായ്മ M.K. സ്റ്റാലിനും ശാരദ് പവറിനും ബിൽസിനെതിരെ സമ്മതിപ്പിക്കാൻ ശ്രമിച്ചു, പക്ഷേ അവരുടെ നിലപാട് മാറിയില്ല. പവറിന് ഉറപ്പില്ല, രാഹുൽ ഗാന്ധി 'എല്ലാം സുഖം' എന്ന് പറഞ്ഞു. ഇതു കാണിക്കുന്നു, കൂട്ടായ്മയുടെ പ്രദേശിക നേതാക്കളിലേക്കുള്ള സ്വാധീനം പരിമിതമാണെന്ന്. വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിൽ യുവ വോട്ടർമാർ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "delimitation",
+   "INDIAbloc",
+   "Stalin",
+   "Pawar"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA ALLIANCE CAN’T MOVE STALIN?",
+  "cover_accent": "STALIN",
+  "beats": [
+   {
+    "title": "CAN DELHI CONTROL?",
+    "accent": "CONTROL",
+    "query": "political meeting",
+    "en": "Can the central government sway regional powerhouses like M.K. Stalin on the delimitation debate?",
+    "ml": "Delhi central government M.K. Stalin‑നെ delimitation ചർച്ചയിൽ സ്വാധീനിക്കാനാകുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "stubborn leader",
+    "en": "But actually, Stalin stayed firm, and even Sharad Pawar gave no commitment.",
+    "ml": "പക്ഷേ, Stalin ഉറപ്പായി നിലകൊണ്ടു, Sharad Pawar‑യും വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ."
+   },
+   {
+    "title": "INDIA'S PITCH",
+    "accent": "PITCH",
+    "query": "political outreach",
+    "en": "The INDIA alliance launched a high‑profile outreach, hoping to win their votes on the delimitation bills.",
+    "ml": "INDIA കൂട്ടായ്മ delimitation ബില്ലുകളിൽ അവരുടെ വോട്ട് നേടാൻ ഒരു വലിയ ഔട്രീച്ച് നടത്തി."
+   },
+   {
+    "title": "NO COMMITMENT",
+    "accent": "COMMITMENT",
+    "query": "Pawar shaking head",
+    "en": "Pawar listened but walked away without promising any support.",
+    "ml": "Pawar കേട്ടു, പക്ഷേ പിന്തുണയുടെ വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ പോയി."
+   },
+   {
+    "title": "RAHUL'S REACTION",
+    "accent": "REACTION",
+    "query": "Rahul Gandhi speaking",
+    "en": "Later Rahul Gandhi shrugged, saying “It’s all good,” accepting the setback.",
+    "ml": "പിന്നീട് Rahul Gandhi ചുമ്മി, “It’s all good” എന്ന് പറഞ്ഞു, പരാജയം അംഗീകരിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young voters",
+    "en": "For you, it shows the bloc’s limited influence, meaning upcoming electoral reforms could reshape power dynamics.",
+    "ml": "ഇത് നിങ്ങളുടെ jaoks, bloc‑ന്റെ സ്വാധീനം പരിമിതമാണെന്ന് കാണിക്കുന്നു, അതിനാൽ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പ് പരിഷ്കാരങ്ങൾ ശക്തി സമത്വം മാറ്റാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

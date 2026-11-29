@@ -1,5 +1,92 @@
 [
  {
+  "id": "f12dd59d32a4",
+  "created": "2026-11-30T01:39:56+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+  "headline": "INDIA bloc can't sway Stalin, Pawar on delimitation bills",
+  "hook": "Even top leaders stay firm on the delimitation issue.",
+  "what": "The INDIA alliance tried to win over M.K. Stalin and Sharad Pawar against the delimitation bills, but the outreach didn't change their position. Pawar gave no commitment, while Rahul Gandhi later said “It’s all good.”",
+  "why": "It shows the bloc’s limited influence over key regional figures, a sign for young voters to watch upcoming electoral reforms.",
+  "tags": [
+   "politics",
+   "delimitation",
+   "INDIAbloc",
+   "Stalin",
+   "Pawar"
+  ],
+  "beats": {
+   "cover": "INDIA ALLIANCE CAN’T MOVE STALIN?",
+   "cover_accent": "STALIN",
+   "beats": [
+    {
+     "title": "CAN DELHI CONTROL?",
+     "accent": "CONTROL",
+     "query": "political meeting",
+     "en": "Can the central government sway regional powerhouses like M.K. Stalin on the delimitation debate?",
+     "ml": "Delhi central government M.K. Stalin‑നെ delimitation ചർച്ചയിൽ സ്വാധീനിക്കാനാകുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "stubborn leader",
+     "en": "But actually, Stalin stayed firm, and even Sharad Pawar gave no commitment.",
+     "ml": "പക്ഷേ, Stalin ഉറപ്പായി നിലകൊണ്ടു, Sharad Pawar‑യും വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ."
+    },
+    {
+     "title": "INDIA'S PITCH",
+     "accent": "PITCH",
+     "query": "political outreach",
+     "en": "The INDIA alliance launched a high‑profile outreach, hoping to win their votes on the delimitation bills.",
+     "ml": "INDIA കൂട്ടായ്മ delimitation ബില്ലുകളിൽ അവരുടെ വോട്ട് നേടാൻ ഒരു വലിയ ഔട്രീച്ച് നടത്തി."
+    },
+    {
+     "title": "NO COMMITMENT",
+     "accent": "COMMITMENT",
+     "query": "Pawar shaking head",
+     "en": "Pawar listened but walked away without promising any support.",
+     "ml": "Pawar കേട്ടു, പക്ഷേ പിന്തുണയുടെ വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ പോയി."
+    },
+    {
+     "title": "RAHUL'S REACTION",
+     "accent": "REACTION",
+     "query": "Rahul Gandhi speaking",
+     "en": "Later Rahul Gandhi shrugged, saying “It’s all good,” accepting the setback.",
+     "ml": "പിന്നീട് Rahul Gandhi ചുമ്മി, “It’s all good” എന്ന് പറഞ്ഞു, പരാജയം അംഗീകരിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For you, it shows the bloc’s limited influence, meaning upcoming electoral reforms could reshape power dynamics.",
+     "ml": "ഇത് നിങ്ങളുടെ jaoks, bloc‑ന്റെ സ്വാധീനം പരിമിതമാണെന്ന് കാണിക്കുന്നു, അതിനാൽ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പ് പരിഷ്കാരങ്ങൾ ശക്തി സമത്വം മാറ്റാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "e3e992f8d686",
+  "created": "2026-11-30T01:40:06+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "headline": "SpaceX says Starlink not used by Iran against US",
+  "hook": "SpaceX pushes back on claims about its satellite internet in warfare",
+  "what": "SpaceX has publicly denied reports that its Starlink system was employed by the Iranian military in attacks against the United States. The company said the allegations are inaccurate.",
+  "why": "Knowing how satellite internet can be involved in conflicts helps young people understand tech's global impact and the need to verify such claims.",
+  "tags": [
+   "SpaceX",
+   "Starlink",
+   "Iran",
+   "US",
+   "Tech"
+  ]
+ },
+ {
   "id": "9a863ac27991",
   "created": "2026-11-30T00:46:17+05:30",
   "category": "headlines",
@@ -2079,92 +2166,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "c68e7d69cdab",
-  "created": "2026-11-28T22:52:29+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy/article71754026.ece",
-  "headline": "Opposition urges parties to block delimitation bills, warns democracy at risk",
-  "hook": "Lok Sabha’s opposition chief calls the delimitation push a threat to democracy.",
-  "what": "The Leader of Opposition in the Lok Sabha addressed Gen Z, asking all parties, even those in the NDA, to oppose the Centre’s delimitation proposals. In a meeting, the opposition bloc also discussed the positions of NCP‑SP and DMK.",
-  "why": "Young voters need to understand how changes to constituency boundaries can affect representation, so staying informed and voicing opinions matters.",
-  "tags": [
-   "delimitation",
-   "opposition",
-   "democracy",
-   "genz",
-   "politics"
-  ],
-  "beats": {
-   "cover": "YOUR VOTE IS AT STAKE",
-   "cover_accent": "VOTE",
-   "beats": [
-    {
-     "title": "DEMOCRACY AT RISK?",
-     "accent": "RISK",
-     "query": "parliament protest",
-     "en": "The opposition chief says the delimitation push could endanger our democracy.",
-     "ml": "Opposition chief പറയുന്നത് delimitation push നമ്മുടെ ജനാധിപത്യം അപകടത്തിലാക്കാമെന്ന്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "political debate",
-     "en": "But actually, delimitation is just redrawing constituency maps, not a coup.",
-     "ml": "പക്ഷേ, delimitation എന്നത് constituency മാപ്പുകൾ പുനഃരേഖപ്പെടുത്തുന്നതാണ്, ഒരു കൂപ്പ് അല്ല."
-    },
-    {
-     "title": "WHAT IS DELIMITATION?",
-     "accent": "DELIMITATION",
-     "query": "map lines",
-     "en": "Delimitation means adjusting the boundaries of Lok Sabha seats based on population changes.",
-     "ml": "Delimitation എന്നത് ജനസംഖ്യ മാറ്റം അനുസരിച്ച് Lok Sabha സീറ്റുകളുടെ അതിർത്തികൾ പുനഃക്രമീകരിക്കുകയാണ്."
-    },
-    {
-     "title": "CALL TO GEN Z",
-     "accent": "GEN",
-     "query": "young voters",
-     "en": "The Leader of Opposition addressed Gen Z directly, urging every party, even those in the NDA, to vote against the bills.",
-     "ml": "Leader of Opposition Gen Z-നെ നേരിട്ട് അഭിസംബോധന ചെയ്തു, NDA-യിലുള്ള പാർട്ടികളുൾപ്പെടെ എല്ലാ പാർട്ടികളെയും ഈ ബില്ലുകൾക്കെതിരെ വോട്ട് ചെയ്യാൻ ആവശ്യപ്പെട്ടു."
-    },
-    {
-     "title": "PARTY STANCES",
-     "accent": "STANCES",
-     "query": "party meeting",
-     "en": "In the meeting they also mapped where NCP‑SP and DMK stand on the proposals.",
-     "ml": "അവരുടെ മീറ്റിംഗിൽ NCP‑SP, DMK എന്നിവയുടെ സ്ഥാനങ്ങൾ എവിടെയെന്ന് കൂടി ചർച്ച ചെയ്തു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussion",
-     "en": "Because shifting boundaries can change who represents you, staying informed and speaking up is crucial for your future.",
-     "ml": "അതിർത്തികൾ മാറ്റുന്നത് നിങ്ങളുടെ പ്രതിനിധി ആരാകും എന്നത് മാറ്റാം, അതിനാൽ അറിയുകയും നിങ്ങളുടെ അഭിപ്രായം പറയുകയും ചെയ്യുന്നത് നിങ്ങളുടെ ഭാവിക്ക് അത്യാവശ്യമാണ്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b973275e42be",
-  "created": "2026-11-28T22:52:41+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-accident-death-toll-updates/article71755407.ece",
-  "headline": "Eight dead, including seven women, after vehicle plunges in Uttarakhand gorge",
-  "hook": "A tragic crash in the hills leaves eight dead, most of them women.",
-  "what": "A vehicle carrying twelve people fell into a 300‑metre gorge in Pauri, Uttarakhand. Eight people died, including seven women, and the driver was also among the dead. Police and SDRF teams have recovered the bodies and are conducting rescue operations.",
-  "why": "Travel in mountainous areas can be risky, especially during monsoon season. Stay updated on weather alerts and avoid risky routes.",
-  "tags": [
-   "Uttarakhand",
-   "gorge",
-   "accident",
-   "travelSafety",
-   "news"
-  ]
  }
 ]
