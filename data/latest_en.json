@@ -1,5 +1,92 @@
 [
  {
+  "id": "c78803d6f01e",
+  "created": "2026-11-30T04:10:07+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
+  "headline": "Kolkata Hosts Second Bengal Biennale Art Showcase",
+  "hook": "Fresh global art now on display in the city.",
+  "what": "The Bengal Biennale’s second edition is running across Kolkata and Shantiniketan. It features works from Indian and overseas artists spanning different age groups. Exhibitions are set up in galleries, heritage sites and unconventional venues.",
+  "why": "Young creatives can draw inspiration and network with artists from around the world. Visiting the events can broaden cultural outlook and spark ideas for projects.",
+  "tags": [
+   "BengalBiennale",
+   "KolkataArt",
+   "YoungArtists",
+   "CulturalScene",
+   "Explore"
+  ],
+  "beats": {
+   "cover": "KOLKATA'S ART REVOLUTION",
+   "cover_accent": "ART",
+   "beats": [
+    {
+     "title": "GLOBAL ART ARRIVES?",
+     "accent": "ART",
+     "query": "city skyline",
+     "en": "Did you know Kolkata just became a hotspot for fresh global art?",
+     "ml": "Kolkata-ൽ ഇപ്പോൾ ലോകത്തെ പുതിയ കലകൾ എത്തി എന്ന് നിങ്ങൾക്കറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "art exhibition hall",
+     "en": "But actually, it’s the second edition of the Bengal Biennale spreading across the city and Shantiniketan.",
+     "ml": "എങ്കിലും, ഇത് ബെംഗാൾ ബിയെന്നേലയുടെ രണ്ടാം പതിപ്പ്, കൊല്കത്തിലും ശാന്തിനികേതനിലും വ്യാപിച്ചു കൊണ്ടിരിക്കുകയാണ്."
+    },
+    {
+     "title": "UNCONVENTIONAL SPACES",
+     "accent": "SPACES",
+     "query": "heritage building interior",
+     "en": "The shows pop up in galleries, heritage sites and even unconventional venues.",
+     "ml": "ഗാലറികളിലും, പൈതൃക സ്ഥലങ്ങളിലും, അപ്രതീക്ഷിത സ്ഥലങ്ങളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു."
+    },
+    {
+     "title": "WORLDWIDE TALENT",
+     "accent": "TALENT",
+     "query": "diverse artists",
+     "en": "Artists from India and abroad, of all ages, are showcasing their work.",
+     "ml": "ഇന്ത്യയിലും വിദേശത്തുമുള്ള, എല്ലാ വയസ്സുകാരും, വിവിധ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു."
+    },
+    {
+     "title": "GET INSPIRED",
+     "accent": "INSPIRED",
+     "query": "teenagers at art",
+     "en": "Young creators can meet these artists, get inspired and spark new projects.",
+     "ml": "യുവ സൃഷ്ടിക്കാർക്ക് ഇവിടെയെത്തി, പ്രചോദനം നേടാനും, പുതിയ പ്രോജക്റ്റുകൾക്ക് ചിന്തകൾ ഉണർത്താനും കഴിയും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students exploring art",
+     "en": "So grab your iPhone, head out, and experience the art wave reshaping Kolkata.",
+     "ml": "അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത്, പുറത്ത് പോയി, കൊല്കത്തിനെ മാറ്റുന്ന ഈ കലാ തരംഗം അനുഭവിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "cc89761acfdc",
+  "created": "2026-11-30T04:10:19+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "headline": "Startups Aim to Put Electronics on Eyes and Skin",
+  "hook": "Your next gadget could sit right on your eyeball or wound.",
+  "what": "Two new companies are developing devices that attach electronic components directly to the eye and to the skin. The eye‑focused product is a contact lens with built‑in sensors, while the skin‑focused one is a bandage that can monitor health data.",
+  "why": "Such tech could change how teens track health or interact with digital content, so keep an eye on upcoming product launches and app updates.",
+  "tags": [
+   "wearables",
+   "techinnovation",
+   "futuregadgets",
+   "healthtech",
+   "startup"
+  ]
+ },
+ {
   "id": "5b5e0c90c568",
   "created": "2026-11-30T03:18:35+05:30",
   "category": "headlines",
@@ -2075,86 +2162,6 @@
      "query": "students discussing politics",
      "en": "Watch how these party moves may influence the upcoming elections and your everyday life.",
      "ml": "ഇവയുടെ രാഷ്ട്രീയ നീക്കങ്ങൾ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിനെയും, നിങ്ങളുടെ ദിനംപ്രതി ജീവിതത്തെയും എങ്ങനെ ബാധിക്കും എന്ന് ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "5b05da654ec5",
-  "created": "2026-11-29T01:34:34+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/netanyahu-offers-to-let-rival-gadi-eisenkot-be-pm-first-in-rotation-deal-12390290#publisher=newsstand",
-  "headline": "Netanyahu proposes PM rotation, Eisenkot to lead first",
-  "hook": "A power‑share plan could reshape Israel’s leadership.",
-  "what": "Prime Minister Benjamin Netanyahu said he would step aside for rival Benny Eisenkot under a rotation agreement, letting Eisenkot serve as prime minister first. Eisenkot has claimed the Likud party is delaying coalition talks to force fresh elections.",
-  "why": "Such a move may affect regional politics and could influence India‑Israel ties, so stay informed about foreign policy shifts.",
-  "tags": [
-   "Israel",
-   "politics",
-   "PMrotation",
-   "global",
-   "youth"
-  ]
- },
- {
-  "id": "4c3d16148498",
-  "created": "2026-11-29T00:41:15+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWM5RmVKVXRmdlB0VnAzdnRpUWFpWFBEZ1Nac2hKZm85RTV5a21oZXM4VXk0MjJjS1RaWm1idEtlYTBLNnI3YlV0dWgySDFvXzZtbTg1aDRFLXYwbi1La1ZWb0Y5V3RRZ3g3OEpIZVpDYml5Mk9rZ2ctdGk1UmtubUg4d2ZPcXV0emJz?oc=5",
-  "headline": "Ramayana Stays Strong at Box Office on Day 24",
-  "hook": "The epic keeps pulling crowds even after three weeks.",
-  "what": "Ramayana posted an 81% rise and hovered around Rs 8.73 crore on its 22nd day. Godzilla Minus Zero just passed Rs 1 crore but later fell to about Rs 35 lakh, while OM, Gunmaaster G9 and Bhogi are also in theatres.",
-  "why": "For Gen Z, the film’s endurance highlights the appeal of mythic stories and may guide their next movie pick.",
-  "tags": [
-   "Ramayana",
-   "BoxOffice",
-   "Bollywood",
-   "Movies",
-   "GenZ"
-  ],
-  "beats": {
-   "cover": "RAMAYANA CRUSHES DAY 24",
-   "cover_accent": "CRUSHES",
-   "beats": [
-    {
-     "title": "UNSTOPPABLE AT CINEMAS?",
-     "accent": "UNSTOPPABLE",
-     "query": "crowded movie theater",
-     "en": "Most movies fade out quickly. But can an epic keep pulling massive crowds even after three weeks?",
-     "ml": "ഒട്ടുമിക്ക സിനിമകളും പെട്ടെന്ന് തന്നെ തിയേറ്റർ വിടും. എന്നാൽ മൂന്ന് ആഴ്ച കഴിഞ്ഞിട്ടും വൻ ജനക്കൂട്ടത്തെ ആകർഷിക്കാൻ ഒരു സിനിമയ്ക്ക് കഴിയുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cinema screen audience",
-     "en": "Ramayana is completely defying the odds, staying rock solid at the box office on Day 24.",
-     "ml": "But actually, Ramayana തീയേറ്ററുകളിൽ ഇപ്പോഴും ശക്തമായി തുടരുകയാണ്, അതും 24-ാം ദിവസത്തിൽ."
-    },
-    {
-     "title": "MASSIVE 81% RISE",
-     "accent": "RISE",
-     "query": "box office cash",
-     "en": "On its 22nd day, the film saw an 81% jump, pulling in around Rs 8.73 crore.",
-     "ml": "22-ാം ദിവസത്തിൽ 81% വർധനവോടെ ചിത്രം നേടിയത് Rs 8.73 crore രൂപയാണ്."
-    },
-    {
-     "title": "THE COMPETITION FADES",
-     "accent": "COMPETITION",
-     "query": "movie poster cinema",
-     "en": "Godzilla Minus Zero just passed Rs 1 crore before dropping to Rs 35 lakh, while OM, Gunmaaster G9 and Bhogi are also playing.",
-     "ml": "OM, Gunmaaster G9, Bhogi എന്നിവ തീയേറ്ററുകളിലുണ്ട്. Godzilla Minus Zero ആകട്ടെ Rs 1 crore പിന്നിട്ടെങ്കിലും പിന്നീട് Rs 35 lakh രൂപയിലേക്ക് വീണു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching film",
-     "en": "For Gen Z, this epic run proves the unmatched appeal of mythic stories. It might just decide your next movie plan.",
-     "ml": "Gen Z-ന് ഇത് പുരാണ കഥകൾക്കുള്ള വൻ സ്വീകാര്യത തെളിയിക്കുന്നു. നിങ്ങളുടെ അടുത്ത മൂവി പ്ലാൻ തീരുമാനിക്കാനും ഇത് സഹായിച്ചേക്കാം."
     }
    ],
    "ml_ok": true

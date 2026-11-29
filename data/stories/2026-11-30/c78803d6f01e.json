@@ -1,0 +1,95 @@
+{
+ "id": "c78803d6f01e",
+ "created": "2026-11-30T04:10:07+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Kolkata Hosts Second Bengal Biennale Art Showcase",
+  "hook": "Fresh global art now on display in the city.",
+  "what": "The Bengal Biennale’s second edition is running across Kolkata and Shantiniketan. It features works from Indian and overseas artists spanning different age groups. Exhibitions are set up in galleries, heritage sites and unconventional venues.",
+  "why": "Young creatives can draw inspiration and network with artists from around the world. Visiting the events can broaden cultural outlook and spark ideas for projects.",
+  "tags": [
+   "BengalBiennale",
+   "KolkataArt",
+   "YoungArtists",
+   "CulturalScene",
+   "Explore"
+  ]
+ },
+ "ml": {
+  "headline": "കൊല്കത്തയിൽ രണ്ടാം ബെംഗാൾ ബിയെന്നാൽ കലാ പ്രദർശനം",
+  "hook": "പുതിയ അന്താരാഷ്ട്ര കലാ പ്രദർശനങ്ങൾ നഗരത്തിൽ തുറക്കുന്നു.",
+  "what": "ബെംഗാൾ ബിയെന്നാൽയുടെ രണ്ടാം പതിപ്പ് കൊല്കത്തയും ശാന്തിനികേതന്‍ മുഴുവന്‍ നടക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള വിവിധ തലമുറകളിലെ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു. ഗാലറികളും പൈതൃക സ്ഥലങ്ങളും വിവിധ വേദികളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു.",
+  "why": "യുവ സൃഷ്ടിപരന്മാർക്ക് ലോകം മുഴുവൻ കലാകാരന്മാർ നിന്ന് പ്രചോദനം നേടാൻ ഇത് ഒരു അവസരമാണ്. ഇവിടെ വരിക, സാംസ്കാരിക ദർശനം വിപുലീകരിച്ച്, നിങ്ങളുടെ സ്വന്തം പ്രോജക്റ്റുകൾക്ക് പുതിയ ആശയങ്ങൾ കണ്ടെത്തൂ.",
+  "tags": [
+   "BengalBiennale",
+   "KolkataArt",
+   "YoungArtists",
+   "CulturalScene",
+   "Explore"
+  ],
+  "say": "പുതിയ അന്താരാഷ്ട്ര കലാ പ്രദർശനങ്ങൾ നഗരത്തിൽ തുറക്കുന്നു. ബെംഗാൾ ബിയെന്നാൽയുടെ രണ്ടാം പതിപ്പ് കൊല്കത്തയും ശാന്തിനികേതന്‍ മുഴുവന്‍ നടക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള വിവിധ തലമുറകളിലെ കലാകാരന്മാർ അവരുടെ കൃതികൾ കാണിക്കുന്നു. ഗാലറികളും പൈതൃക സ്ഥലങ്ങളും വിവിധ വേദികളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു. യുവ സൃഷ്ടിപരന്മാർക്ക് ലോകം മുഴുവൻ കലാകാരന്മാർ നിന്ന് പ്രചോദനം നേടാൻ ഇത് ഒരു അവസരമാണ്. ഇവിടെ വരിക, സാംസ്കാരിക ദർശനം വിപുലീകരിച്ച്, നിങ്ങളുടെ സ്വന്തം പ്രോജക്റ്റുകൾക്ക് പുതിയ ആശയങ്ങൾ കണ്ടെത്തൂ.",
+  "ok": true,
+  "tags_en": [
+   "BengalBiennale",
+   "KolkataArt",
+   "YoungArtists",
+   "CulturalScene",
+   "Explore"
+  ]
+ },
+ "beats": {
+  "cover": "KOLKATA'S ART REVOLUTION",
+  "cover_accent": "ART",
+  "beats": [
+   {
+    "title": "GLOBAL ART ARRIVES?",
+    "accent": "ART",
+    "query": "city skyline",
+    "en": "Did you know Kolkata just became a hotspot for fresh global art?",
+    "ml": "Kolkata-ൽ ഇപ്പോൾ ലോകത്തെ പുതിയ കലകൾ എത്തി എന്ന് നിങ്ങൾക്കറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "art exhibition hall",
+    "en": "But actually, it’s the second edition of the Bengal Biennale spreading across the city and Shantiniketan.",
+    "ml": "എങ്കിലും, ഇത് ബെംഗാൾ ബിയെന്നേലയുടെ രണ്ടാം പതിപ്പ്, കൊല്കത്തിലും ശാന്തിനികേതനിലും വ്യാപിച്ചു കൊണ്ടിരിക്കുകയാണ്."
+   },
+   {
+    "title": "UNCONVENTIONAL SPACES",
+    "accent": "SPACES",
+    "query": "heritage building interior",
+    "en": "The shows pop up in galleries, heritage sites and even unconventional venues.",
+    "ml": "ഗാലറികളിലും, പൈതൃക സ്ഥലങ്ങളിലും, അപ്രതീക്ഷിത സ്ഥലങ്ങളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു."
+   },
+   {
+    "title": "WORLDWIDE TALENT",
+    "accent": "TALENT",
+    "query": "diverse artists",
+    "en": "Artists from India and abroad, of all ages, are showcasing their work.",
+    "ml": "ഇന്ത്യയിലും വിദേശത്തുമുള്ള, എല്ലാ വയസ്സുകാരും, വിവിധ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു."
+   },
+   {
+    "title": "GET INSPIRED",
+    "accent": "INSPIRED",
+    "query": "teenagers at art",
+    "en": "Young creators can meet these artists, get inspired and spark new projects.",
+    "ml": "യുവ സൃഷ്ടിക്കാർക്ക് ഇവിടെയെത്തി, പ്രചോദനം നേടാനും, പുതിയ പ്രോജക്റ്റുകൾക്ക് ചിന്തകൾ ഉണർത്താനും കഴിയും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students exploring art",
+    "en": "So grab your iPhone, head out, and experience the art wave reshaping Kolkata.",
+    "ml": "അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത്, പുറത്ത് പോയി, കൊല്കത്തിനെ മാറ്റുന്ന ഈ കലാ തരംഗം അനുഭവിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}
