@@ -1,5 +1,92 @@
 [
  {
+  "id": "d853b2626777",
+  "created": "2026-11-29T23:43:00+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd2xSRi0wREt1bW1PeEFFUHVaNkV3OEFCLWViMkNJVEp3cW9MMmhnZ1VRUTdiQWx5LTdCNk5fSUgtbUlxc2ZCTW14RkxWSk5zTXJQeldKc3NHVk5DRUJGVkRzWm1LYTdHd3dsU2F1dFdud2Z0NUpIblY4VjBWeTFseGhiZ3B4VVduQW95MjZBTmdEMVNqZlMzQV9VQ2dRdDlnR2xKMGhjTDdXam5nT2NjTng2eHVhdXhhLWg5YTZyNmdsa1FIZjVTY1EwWXR3bzNYRW9SNVljWUFtdzByUk00UnFPY2xLdE50STZNaNIB8wFBVV95cUxOSEN2TEhpTmZQcEdKNWJLOUxoNUtRVDdkWllZUUZhYWVzd3h5aWh4VjFEaElQN1FMeUM3eXlHNFlNNXVUYXdmOU9fTDU4VzI1U3RGSi1FZnVSWHR6N2JRMjB5S2dHYlc5bjBwYWk4Mk01bkJRMEMxLWIyZkx6ODR5emZYR0hwWmFZMk9XWVhmOGJiNUZGbmUyVDhfYVlZaTNTRmpXOWloYUhxa0hMS2NRRmhYd01xX21YRGhfa2gyV1VLaWFuSVlvb1NzVkZ6aFREb2s1RXFGYWtYRXRjc2NDVDkwLWVpVkRYcXNxVUQ2OXJETkU?oc=5",
+  "headline": "INDIA bloc meets Sharad Pawar in Mumbai over delimitation bill",
+  "hook": "Top opposition leaders gathered to press the veteran politician on a key reform.",
+  "what": "Leaders of the INDIA alliance travelled to Mumbai and met Sharad Pawar to discuss the Delimitation Bill. The AAP issued a whip directing its MPs to attend Lok Sabha sessions from November 30 to December 4. Rohit Pawar asked NCP (SP) MPs to vote against the bill.",
+  "why": "The bill could redraw electoral boundaries, influencing future elections and representation. Young voters should follow the debate to see how constituency changes may affect their vote.",
+  "tags": [
+   "delimitation",
+   "politics",
+   "INDIAbloc",
+   "SharadPawar",
+   "youthvote"
+  ],
+  "beats": {
+   "cover": "WHO WILL REDRAW YOUR VOTE?",
+   "cover_accent": "VOTE",
+   "beats": [
+    {
+     "title": "YOUR VOTE MAP?",
+     "accent": "VOTE",
+     "query": "city skyline Mumbai",
+     "en": "Ever wondered who decides the lines on your voting map?",
+     "ml": "നിങ്ങളുടെ വോട്ട് മാപ്പിന്റെ രേഖകൾ ആരാണ് തീരുമാനിക്കുന്നത് എന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians shaking hands",
+     "en": "It’s not just the Election Commission – opposition leaders are pulling the strings.",
+     "ml": "വാസ്തവത്തിൽ, ഇത് തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ മാത്രം അല്ല – വിരുദ്ധ നേതാക്കൾ തന്നെ ഈ ചക്രവാളം നിയന്ത്രിക്കുന്നു."
+    },
+    {
+     "title": "MEETING IN MUMBAI",
+     "accent": "MUMBAI",
+     "query": "Mumbai conference hall",
+     "en": "Leaders of the INDIA alliance flew to Mumbai to meet veteran Sharad Pawar about the Delimitation Bill.",
+     "ml": "ഇൻഡിയാ കൂട്ടായ്മയുടെ നേതാക്കൾ മുംബൈയിലേക്ക് പറന്ന്, ശാരദ് പാവറുമായി ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ച ചെയ്തു."
+    },
+    {
+     "title": "AAP WHIP ISSUED",
+     "accent": "WHIP",
+     "query": "parliament session",
+     "en": "The AAP even issued a whip, telling its MPs to be in the Lok Sabha from Nov 30 to Dec 4.",
+     "ml": "എ.എ.പി. ഒരു വിസിൽ പുറപ്പെടുവിച്ചു, അവരുടെ എംപികളോട് നവംബർ 30 മുതൽ ഡിസംബർ 4 വരെ ലൊക് സബയിൽ ഹാജരാകാൻ."
+    },
+    {
+     "title": "ROHIT'S CALL",
+     "accent": "ROHIT",
+     "query": "Rohit Pawar speaking",
+     "en": "Rohit Pawar urged NCP (SP) MPs to vote against the bill, aiming to block the redrawing of seats.",
+     "ml": "റോഹിത് പാവർ, എൻ.സി.പി (എസ്.പി) എംപികളോട് ബിൽക്ക് എതിർവായി വോട്ട് ചെയ്യാൻ ആഹ്വാനം ചെയ്തു, സീറ്റ്‌കളുടെ പുനർവിതരണം തടയാൻ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters using phones",
+     "en": "If the boundaries change, the next election could look very different for you – so stay tuned.",
+     "ml": "വീതി മാറിയാൽ, അടുത്ത തിരഞ്ഞെടുപ്പ് നിങ്ങളുടെ jaoks വളരെ വ്യത്യസ്തമാകും – അതിനാൽ ഈ ചർച്ച പിന്തുടരൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "5839ee174ea2",
+  "created": "2026-11-29T23:43:11+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece",
+  "headline": "Kerala MP Sudhakaran set to fly to Delhi after Dubai discharge",
+  "hook": "He’ll be in the capital for the upcoming delimitation bills debate.",
+  "what": "Congress MP from Kannur, Sudhakaran, has left the hospital in Dubai. He is expected in Delhi on Monday morning. He plans to join the Parliament session where delimitation Bills will be introduced.",
+  "why": "The bills could reshape electoral boundaries, affecting future elections that impact youth representation. Stay tuned for how the changes may influence your vote.",
+  "tags": [
+   "Kerala",
+   "Parliament",
+   "Delimitation",
+   "YouthVote",
+   "India"
+  ]
+ },
+ {
   "id": "e26b1629b963",
   "created": "2026-11-29T22:48:20+05:30",
   "category": "headlines",
@@ -2078,133 +2165,5 @@
    "investments",
    "SIP"
   ]
- },
- {
-  "id": "74c92809dbec",
-  "created": "2026-11-28T21:10:52+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-fundamentally-against-minorities-says-up-forum/article71754948.ece",
-  "headline": "Forum says Delimitation Bill sidelines minorities in UP",
-  "hook": "A rights group warns the new bill could mute minority voices.",
-  "what": "India Against Unfair Delimitation claims the BJP plans to redraw constituency borders to fit a majoritarian agenda. The group says this could render minority votes ineffective in Uttar Pradesh and other regions.",
-  "why": "If true, the changes could affect how young voters from minority communities are represented. Stay informed and watch upcoming electoral reforms.",
-  "tags": [
-   "delimitation",
-   "UP",
-   "minorities",
-   "politics"
-  ],
-  "beats": {
-   "cover": "NEW BILL MAY SILENCE MINORITIES?",
-   "cover_accent": "SILENCE",
-   "beats": [
-    {
-     "title": "MINORITY VOICES?",
-     "accent": "VOICES",
-     "query": "protest rally",
-     "en": "Can a new bill really silence minority voters in Uttar Pradesh?",
-     "ml": "പുതിയ ബില്‍ യഥാര്‍ത്ഥത്തില്‍ ഉപ്പറ प्रदेशത്തിലെ ന്യൂനപക്ഷ വോട്ടർമാരുടെ ശബ്ദം മൌനം ആക്കുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "parliament session",
-     "en": "But actually, the Delimitation Bill is about redrawing constituency borders.",
-     "ml": "പക്ഷേ, യാഥാര്‍ത്ഥ്യം ഇതാണ് – ഡെലിമിറ്റേഷന്‍ ബില്‍ തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിര്‍വരമ്പുകള്‍ പുനര്‍രേഖപ്പെടുത്തുന്നതാണ്."
-    },
-    {
-     "title": "MAJORITARIAN AGENDA?",
-     "accent": "MAJORITARIAN",
-     "query": "political map",
-     "en": "India Against Unfair Delimitation says the BJP wants the map to favour a majoritarian agenda.",
-     "ml": "ഇന്ത്യ അഗെയിന്‍സ് അണ്‍ഫെയര്‍ ഡെലിമിറ്റേഷന്‍ പറയുന്നു, ബി.ജെ.പി. മേജോറിറ്റേറിയന്‍ അജണ്ടയ്ക്കായി മാപ്പ് മാറ്റാന്‍ ശ്രമിക്കുന്നു."
-    },
-    {
-     "title": "MINORITY VOTES AT RISK",
-     "accent": "RISK",
-     "query": "young voters",
-     "en": "If the borders shift, minority votes could become ineffective in UP and nearby states.",
-     "ml": "അറ്റംമാറിയാല്‍, ന്യൂനപക്ഷ വോട്ടുകള്‍ ഉപ്പറ പ്രദേശത്തും ചുറ്റുമുള്ള സംസ്ഥാനങ്ങളിലും ഫലപ്രദമല്ലാതാകും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "For you, that means your voice might not count in the next election – stay informed.",
-     "ml": "ഇത് നിങ്ങള്‍ക്ക്‌ അര്‍ത്ഥമാക്കുന്നത്, അടുത്ത തിരഞ്ഞെടുപ്പില്‍ നിങ്ങളുടെ ശബ്ദം കണക്കാക്കപ്പെടാതെ പോകാം – വിവരത്തില്‍ നില്‍ക്കൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "e6bed1bf55cc",
-  "created": "2026-11-28T21:11:29+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/threat-to-democracy-india-bloc-to-oppose-delimitation-move-12389694#publisher=newsstand",
-  "headline": "Opposition Bloc Calls Delimitation a Threat to Democracy",
-  "hook": "Senior opposition leader warns India may turn like China",
-  "what": "The INDIA bloc said it will fight the government's delimitation plan, labeling it a danger to democratic norms. Mallikarjun Kharge warned that the move could push India toward a China‑style model.",
-  "why": "Changing constituency boundaries can influence future elections and representation, so staying aware matters for young voters. Keep an eye on the debate and discuss it with peers.",
-  "tags": [
-   "democracy",
-   "delimitation",
-   "politics",
-   "youth",
-   "India"
-  ],
-  "beats": {
-   "cover": "IS INDIA NEXT CHINA?",
-   "cover_accent": "CHINA",
-   "beats": [
-    {
-     "title": "DEMOCRACY UNDER THREAT",
-     "accent": "THREAT",
-     "query": "protest signs",
-     "en": "A senior opposition leader warns that India may turn into a China-style model, is this the end of democracy as we know it? The opposition bloc is fighting against the government's delimitation plan.",
-     "ml": "India, China model aayi, democracy umma nokkunnundu, ennu oru senior opposition leader warning kodukkunnu. Opposition bloc, governmentinte delimitation planne kurayunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial map",
-     "en": "But actually, what does this delimitation plan mean? It's about changing constituency boundaries, which can influence future elections.",
-     "ml": "Pakshe, delimitation plan ennaanu? Constituency boundaries maathram kurikkal, future electionsine influence cheyyum."
-    },
-    {
-     "title": "WHAT IS DELIMITATION",
-     "accent": "DELIMITATION",
-     "query": "voting booth",
-     "en": "Delimitation is the process of redrawing electoral boundaries, which can affect the number of seats each party gets.",
-     "ml": "Delimitation, electoral boundaries kurikku saadhikkunnathu, partykalkkulla kitto seats varum."
-    },
-    {
-     "title": "IMPACT ON ELECTIONS",
-     "accent": "ELECTIONS",
-     "query": "election results",
-     "en": "This can change the outcome of future elections and representation in the government, so it's crucial to stay informed.",
-     "ml": "Future electionsile outcome, governmentile representation, ithu maathram kurikku shakthamilla, awareness undakkaam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussion",
-     "en": "So, why does this matter to you? As a young voter, it's essential to keep an eye on this debate and discuss it with your peers.",
-     "ml": "Ningalkku ithu ennaanu? Young voter aayirunnu, debate kuraykka, peersodoppam sahaikkaam."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "person reading news",
-     "en": "Stay aware, stay informed, and make your voice heard in the democratic process.",
-     "ml": "Awareness unda, informed aya, democratic processile shabdam ulla."
-    }
-   ],
-   "ml_ok": false
-  }
  }
 ]

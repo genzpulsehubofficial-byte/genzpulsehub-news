@@ -1,0 +1,45 @@
+{
+ "id": "5839ee174ea2",
+ "created": "2026-11-29T23:43:11+05:30",
+ "category": "kerala",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala MP Sudhakaran set to fly to Delhi after Dubai discharge",
+  "hook": "He’ll be in the capital for the upcoming delimitation bills debate.",
+  "what": "Congress MP from Kannur, Sudhakaran, has left the hospital in Dubai. He is expected in Delhi on Monday morning. He plans to join the Parliament session where delimitation Bills will be introduced.",
+  "why": "The bills could reshape electoral boundaries, affecting future elections that impact youth representation. Stay tuned for how the changes may influence your vote.",
+  "tags": [
+   "Kerala",
+   "Parliament",
+   "Delimitation",
+   "YouthVote",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "കേരള എംപി സുധാകരന്‍ ദുബായ് ആശുപത്രി വിട്ടു, ഡെല്‍ഇയിലേക്ക് പറക്കും",
+  "hook": "അടുത്തിടത്തെ ഡെലിമിറ്റേഷന്‍ ബില്ലുകള്‍ ചര്‍ച്ച ചെയ്യാന്‍ അദ്ദേഹം ഡെല്‍ഇയില്‍ എത്തും.",
+  "what": "കണ്ണൂര്‍ മണ്ഡലത്തെ പ്രതിനിധീകരിക്കുന്ന കോണ്‍ഗ്രസ്സ് എംപി സുധാകരന്‍ ദുബായിലെ ആശുപത്രിയില്‍ നിന്ന് ഡിസ്ചാര്‍ജ് ചെയ്തു. അദ്ദേഹം തിങ്കളാഴ്ച രാവിലെ ഡെല്‍ഇയില്‍ എത്തുമെന്നാണ് പ്രതീക്ഷ. ഡെലിമിറ്റേഷന്‍ ബില്ലുകള്‍ അവതരിപ്പിക്കപ്പെടുന്ന പാര്‍ലമെന്റ് സെഷന്‍ അദ്ദേഹം പങ്കെടുക്കും.",
+  "why": "ഇവയുടെ ഫലമായി തിരഞ്ഞെടുപ്പുകളുടെ പരിധി മാറാം, ഇത് യുവജനങ്ങളുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും. മാറ്റങ്ങളെക്കുറിച്ച് ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "കേരളം",
+   "പാര്‍ലമെന്റ്",
+   "ഡെലിമിറ്റേഷന്‍",
+   "യുവവോട്ട്",
+   "ഇന്ത്യ"
+  ],
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "Parliament",
+   "Delimitation",
+   "YouthVote",
+   "India"
+  ]
+ }
+}
