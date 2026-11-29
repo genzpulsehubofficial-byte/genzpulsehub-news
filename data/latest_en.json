@@ -1,5 +1,402 @@
 [
  {
+  "id": "1c585cdb9a42",
+  "created": "2026-11-30T04:58:58+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "FXEmpire",
+  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+  "headline": "Gold eyes $3,690 as Dollar stays strong",
+  "hook": "Gold’s bounce could hit near‑$3.7k despite a firm dollar.",
+  "what": "Gold prices rose above $3,650 and are testing $3,689.87 as the US dollar remains steady. Silver also jumped while Wall Street recovered. Analysts note that the rally follows earlier sharp drops in both metals.",
+  "why": "For Indian teens, rising gold can affect savings and investment choices; watch market moves before deciding on any gold‑linked assets.",
+  "tags": [
+   "gold",
+   "markets",
+   "investing",
+   "india",
+   "teens"
+  ],
+  "beats": {
+   "cover": "GOLD RUSH OR DOLLAR TRAP?",
+   "cover_accent": "GOLD",
+   "beats": [
+    {
+     "title": "GOLD NEAR $3.7K?",
+     "accent": "GOLD",
+     "query": "gold bars closeup",
+     "en": "Gold is hovering just under $3,700 per ounce.",
+     "ml": "Gold ഏകദേശം $3,700 per ounce വരെ എത്തി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "dollar sign rising",
+     "en": "But the real driver is a firm US dollar holding its ground.",
+     "ml": "പക്ഷെ, ഇതിന്റെ പിന്നിൽ ഉറച്ച US ഡോളർ ആണ്."
+    },
+    {
+     "title": "DOLLAR STRENGTH",
+     "accent": "DOLLAR",
+     "query": "us dollar chart",
+     "en": "The dollar stayed steady, keeping gold prices high.",
+     "ml": "ഡോളർ സ്ഥിരമായി നിലകൊണ്ട്, ഗോൾഡിന്റെ വില ഉയർന്ന നിലയിൽ തുടരുന്നു."
+    },
+    {
+     "title": "SILVER SURGE",
+     "accent": "SILVER",
+     "query": "silver coins shining",
+     "en": "Silver jumped too, as investors shift to precious metals.",
+     "ml": "സിൽവർ കൂടി ഉയർന്നു, നിക്ഷേപകർ വിലയേറിയ ലോഹങ്ങളിലേക്കു മാറുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For Indian teens, rising gold can change how you save or invest, so watch the market before buying any gold‑linked assets.",
+     "ml": "ഇന്ത്യൻ ടീനേജർമാർക്ക്, ഗോൾഡ് വില ഉയരുന്നത് സംരക്ഷണവും നിക്ഷേപവും ബാധിക്കും, അതിനാൽ മാർക്കറ്റ് നോക്കി, ഗോൾഡ്‑ലിങ്കഡ് ആസ്തികളിൽ ചേരുന്നതിനു മുൻപ് ചിന്തിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "05377c984e6a",
+  "created": "2026-11-30T04:59:06+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
+  "headline": "Film unveiled to celebrate India's Olympic drive",
+  "hook": "A fresh movie is sparking nationwide excitement for the Olympics!",
+  "what": "Union Minister Mandaviya launched a film marking India's Olympic campaign. The launch was marked at 100 landmark spots and in every district. Over 150,000 MY Bharat volunteers rode bicycles in more than 600 districts as part of the celebrations.",
+  "why": "The event highlights the country's enthusiasm for the upcoming Games and invites young people to join sports and community activities.",
+  "tags": [
+   "olympics",
+   "film",
+   "youth",
+   "cycling",
+   "India"
+  ],
+  "beats": {
+   "cover": "OLYMPIC FEVER HITS INDIA",
+   "cover_accent": "OLYMPIC",
+   "beats": [
+    {
+     "title": "NEW OLYMPIC FILM",
+     "accent": "OLYMPIC",
+     "query": "movie trailer",
+     "en": "A new movie is sparking excitement for the Olympics across India!",
+     "ml": "Indiayile Olympic nakshatrangalude orma swayamvarikkunnu, athu pole thanne undu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "bicycle rally",
+     "en": "But actually, it's not just a movie, it's a nationwide movement!",
+     "ml": "Pakshe, athu cinemayude orma thanne alla, desiyile oru nakshatram thanne!"
+    },
+    {
+     "title": "THE LAUNCH",
+     "accent": "LAUNCH",
+     "query": "aerial coastline",
+     "en": "The film was launched at 100 landmark spots and in every district.",
+     "ml": "Cinemayude launch 100 pramukha sthalangalilum, ellam districtukalilum undu."
+    },
+    {
+     "title": "VOLUNTEERS UNITE",
+     "accent": "VOLUNTEERS",
+     "query": "students exam hall",
+     "en": "Over 150,000 MY Bharat volunteers rode bicycles in more than 600 districts.",
+     "ml": "150,000 ilayiram MY Bharat volunteers 600 ilayiram districtukalil bicycle ile undu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "iPhone sports app",
+     "en": "The event invites young people to join sports and community activities, sparking enthusiasm for the upcoming Games.",
+     "ml": "Event young generationine sports, samudayik prasnangalil chernnu aavashyapetta undu, upcoming Gamesine orma swayamvarikkunnu."
+    },
+    {
+     "title": "JOIN THE MOVEMENT",
+     "accent": "MOVEMENT",
+     "query": "UPI payment sports",
+     "en": "So, are you ready to join the Olympic drive and be a part of India's sporting revolution?",
+     "ml": "Ningal Olympic driveil chernnu Indiayude sporting krantiyile bhagavallavarkaayirikkukayo?"
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "b5557d482777",
+  "created": "2026-11-30T05:00:00+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The News Minute",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
+  "headline": "DMK Stance On Delimitation Remains Unchanged",
+  "hook": "Big meeting, but no change in DMK's delimitation stand",
+  "what": "The DMK party met with INDIA bloc leaders, but its stance on delimitation remains the same. The meeting did not lead to any changes in the party's position. Delimitation could impact the representation of certain regions in the Indian Parliament.",
+  "why": "This matters to young Indians as it could affect the voice of their region in the Parliament. It's essential to stay informed about such developments to understand their implications.",
+  "tags": [
+   "Delimitation",
+   "DMK",
+   "Indian Parliament",
+   "Politics",
+   "India"
+  ],
+  "beats": {
+   "cover": "DMK STANCE UNCHANGED",
+   "cover_accent": "UNCHANGED",
+   "beats": [
+    {
+     "title": "BIG MEETING",
+     "accent": "MEETING",
+     "query": "political party meeting",
+     "en": "A big meeting took place between DMK and INDIA bloc leaders, but what was the outcome?",
+     "ml": "DMK, INDIA bloc leaders ummayude ithu vere oru meeting undu, athinte phalam enna?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "person looking surprised",
+     "en": "But actually, the DMK's stance on delimitation remains unchanged.",
+     "ml": "Pakshe, DMK delimitation stand vereyum marakkathilla."
+    },
+    {
+     "title": "WHAT IS DELIMITATION",
+     "accent": "DELIMITATION",
+     "query": "India map with regions",
+     "en": "Delimitation is the process of redrawing boundaries, which could impact the representation of certain regions in the Indian Parliament.",
+     "ml": "Delimitation enna, nishakalakalude yathartha rekhakal marikkunna prakriya, Indian Parliament ile certain regions ne represent cheyyunna vilakkanam undakum."
+    },
+    {
+     "title": "NO CHANGE IN STANCE",
+     "accent": "STANCE",
+     "query": "person standing firm",
+     "en": "The meeting did not lead to any changes in the party's position.",
+     "ml": "Meeting undayathu party stand vereyum marakkathilla."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians discussing",
+     "en": "This matters to young Indians as it could affect the voice of their region in the Parliament.",
+     "ml": "Young Indians ne ethu swantham region Parliament ile voice undakum, athukondu matter todu."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "students reading news",
+     "en": "It's essential to stay informed about such developments to understand their implications.",
+     "ml": "Ethu pole oru vikasanam anu, athinte artham manassilakku, informed aavashyam undu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "bffeba8e8f5b",
+  "created": "2026-11-30T05:00:55+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "headline": "AI Misuse Alert",
+  "hook": "Using AI to secretly record dates is a big no",
+  "what": "A hedge fund manager used secret recordings to analyze his dates. This was done to optimize his romantic pursuits. The use of AI in this context raises concerns",
+  "why": "This incident highlights the importance of responsible AI use, especially in personal relationships. Young Indians should be aware of the potential misuse of AI",
+  "tags": [
+   "AI ethics",
+   "responsible tech",
+   "dating"
+  ],
+  "beats": {
+   "cover": "AI DATING SECRETS EXPOSED",
+   "cover_accent": "SECRETS",
+   "beats": [
+    {
+     "title": "DATE NIGHT SECRETS",
+     "accent": "SECRETS",
+     "query": "couple on date",
+     "en": "Imagine going on a date, but little do you know, you're being secretly recorded. A hedge fund manager used AI to analyze his dates.",
+     "ml": "Date ilekku poyi, pakshe nee arinjathu, ninnu rahti record cheyyunnu. Oru hedge fund manager date analize cheyyan AI use cheythu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "man looking at phone",
+     "en": "But actually, this is a big no. Using AI to secretly record someone without their consent is a serious issue.",
+     "ml": "Pakshe actually, ithu valya problem aanu. Oru aluude rahti record cheyyunna, avaruude consent ithilla, ithu seriouso aanu."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "AI algorithm animation",
+     "en": "The manager used AI to optimize his romantic pursuits, but this raises concerns about responsible AI use.",
+     "ml": "Manager AI use cheythu, romantic pursuits optimize cheyyan, pakshe ithu responsible AI use ezhupezhum concern undu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students looking at iPhone",
+     "en": "This incident highlights the importance of responsible AI use, especially in personal relationships.",
+     "ml": "Ithu incident ile, responsible AI use ezhupezhum importance parasparam relationshil aanu."
+    },
+    {
+     "title": "BE AWARE",
+     "accent": "AWARE",
+     "query": "young Indians using UPI app",
+     "en": "Young Indians should be aware of the potential misuse of AI in their personal lives.",
+     "ml": "Young Indians, AI yude potential misuse, personal life ile, aware aakkede."
+    },
+    {
+     "title": "STAY SAFE",
+     "accent": "SAFE",
+     "query": "person holding phone with AI logo",
+     "en": "So, let's stay safe and responsible while using AI in our daily lives.",
+     "ml": "Allepine, daily life ile AI use cheyyumbol, safe aaanu, responsible aaanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "73f03e307c25",
+  "created": "2026-11-30T05:01:29+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhsVDFyQXV3bXVablZHOC10a1N1ZTZyTTlVYUlXeWxHMzF6UHZxZFVlaDFrTTFReVVHQWxMOG1YOUMxdUJCYjVUWHFNaTJ6VDdvdnRBV0xWOFhHQVdiWUdPTXBPZmRwTXlINFFnSzZhb2dBQVVoUXRiS2Y3V193T0NCZEdFb1N0QWlNVHpoRDNXb19jTGk4ckhISDI0cFNqTjlGSlEtY3NhY2NBTzVsVmpLbktETm1TbWVsdjJUNHYzdlJXc1NkZy1n?oc=5",
+  "headline": "Pakistan A vs Sri Lanka A Final",
+  "hook": "Action packed final match photos revealed",
+  "what": "The final match between Pakistan A and Sri Lanka A has taken place. Photos from the match are now available. The match was a thrilling conclusion to the series.",
+  "why": "Young cricket fans can check out the exciting moments from the match. They can view the photos to see their favorite players in action.",
+  "tags": [
+   "cricket",
+   "Pakistan",
+   "Sri Lanka",
+   "sports"
+  ],
+  "beats": {
+   "cover": "CRICKET ACTION UNFOLDS",
+   "cover_accent": "ACTION",
+   "beats": [
+    {
+     "title": "BIG MATCH",
+     "accent": "MATCH",
+     "query": "cricket stadium",
+     "en": "The final match between Pakistan A and Sri Lanka A has taken place. It was a thrilling conclusion to the series.",
+     "ml": "Pakistan A, Sri Lanka A teyum final match nadannu. Series ine thrillng conclusion aayirunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket players in action",
+     "en": "But actually, the match was full of exciting moments. Photos from the match are now available.",
+     "ml": "Pakshe, actualy, match exciting moments onnum nirannu. Match ile photos ippol available aayirunnu."
+    },
+    {
+     "title": "PHOTO REVEAL",
+     "accent": "REVEAL",
+     "query": "camera clicking photos",
+     "en": "The photos from the match reveal the action-packed moments. Young cricket fans can check them out.",
+     "ml": "Match ile photos action packed moments reveal cheyyunnu. Young cricket fans aa photos check cheyyanam."
+    },
+    {
+     "title": "FAVORITE PLAYERS",
+     "accent": "PLAYERS",
+     "query": "cricket players in action",
+     "en": "They can view the photos to see their favorite players in action.",
+     "ml": "Aa photos ile, favorite players inu action ile kandu kazhikkanam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students watching cricket",
+     "en": "This is a great opportunity for young cricket fans to experience the thrill of the game.",
+     "ml": "Young cricket fans ine, game ile thrill experience cheyyan avasanam aayirunnu."
+    },
+    {
+     "title": "CHECK IT OUT",
+     "accent": "OUT",
+     "query": "iPhone with cricket app",
+     "en": "So, check out the photos and experience the excitement of the match.",
+     "ml": "Ente, photos check cheyyi, match ile excitement experience cheyyi."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "9695486ebba6",
+  "created": "2026-11-30T05:02:00+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "ESPN India",
+  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
+  "headline": "Gukesh Trails In Chess Championship",
+  "hook": "Indian chess player faces setback in crucial match",
+  "what": "Gukesh lost game 5 to Sindarov, who now leads in the championship. The game ended with Gukesh resigning after 47 moves. Sindarov takes a 3-2 lead in the match.",
+  "why": "This development is significant for young Indian chess enthusiasts, who are following the championship. The outcome of the match will determine the champion.",
+  "tags": [
+   "Chess",
+   "World Championship",
+   "Gukesh",
+   "Sindarov"
+  ],
+  "beats": {
+   "cover": "CHESS CHAMPIONSHIP UPDATE",
+   "cover_accent": "CHESS",
+   "beats": [
+    {
+     "title": "CHESS SETBACK",
+     "accent": "SETBACK",
+     "query": "chess player thinking",
+     "en": "Indian chess player Gukesh faces a crucial setback in a championship match. He lost game 5 to Sindarov.",
+     "ml": "Gukesh, Indian chess player, oru pradhaanamaya match-il setback undu. Aval 5-am game Sindarov-ine loss aayi."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "chess board pieces moving",
+     "en": "But actually, this loss is not the end for Gukesh. The match is still ongoing with Sindarov taking the lead.",
+     "ml": "Pakshe, ithu Gukesh-ine oru anthyam alla. Match innale Sindarov lead edukkunnu."
+    },
+    {
+     "title": "THE TURNING POINT",
+     "accent": "TURNING",
+     "query": "chess clock ticking",
+     "en": "The game ended with Gukesh resigning after 47 moves, giving Sindarov a 3-2 lead.",
+     "ml": "47 moves-shesham Gukesh resign cheythu, Sindarov 3-2 lead edukkunnu."
+    },
+    {
+     "title": "WHAT IT MEANS",
+     "accent": "MEANS",
+     "query": "students playing chess",
+     "en": "This development is significant for young Indian chess enthusiasts who are following the championship.",
+     "ml": "Ithu young Indian chess enthusiasts-ine pradhaanamaya oru development aanu, championship follow cheyyunnavar."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "iPhone with chess app",
+     "en": "The outcome of the match will determine the champion, and that's why it matters to all the fans.",
+     "ml": "Match-ine outcome champion-ine decide cheyyum, athukondu fans-ine ithu pradhaanamaya."
+    },
+    {
+     "title": "THE FINAL MOVE",
+     "accent": "FINAL",
+     "query": "chess championship trophy",
+     "en": "Now, all eyes are on the next move, and who will be the ultimate champion.",
+     "ml": "Ippol, all eyes next move-il, ultimate champion aaraanu ennu paathyille."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "c78803d6f01e",
   "created": "2026-11-30T04:10:07+05:30",
   "category": "entertainment",
@@ -1911,260 +2308,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "e1ea1cb1665e",
-  "created": "2026-11-29T03:59:40+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTJ6TDRTR3lJWldQS1RMTW8xeEFld2swelBORF9BcEJ5VGZkeTlZT1NsT0t2NTVjbU4yVE85dUZSQ3l0cTkxNTd5UUxJOVBMdG50Y3ZxVTBzaXA4c3lfQ2NUUDF3dnhhMW5RbG92TTVxZ1BnMzBBSWVRUElkaEZSa0xaeklpS1RxOHA0a1ZR?oc=5",
-  "headline": "Aakasamlo Oka Tara Box Office",
-  "hook": "Telugu film Aakasamlo Oka Tara gains attention",
-  "what": "Aakasamlo Oka Tara is performing at the box office. The film's director responded to a fan's comment about Telugu cinema. A notable filmmaker praised the lead actress",
-  "why": "The film's performance and the discussion around it are relevant to young Indians interested in Telugu cinema. The praise for the lead actress may inspire aspiring actors",
-  "tags": [
-   "Telugu cinema",
-   "box office",
-   "new films",
-   "Indian movies",
-   "actors"
-  ]
- },
- {
-  "id": "2a08ce3fbfe3",
-  "created": "2026-11-29T03:13:34+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/police-trace-1980s-electoral-records-in-sonia-gandhi-citizenship-case-12390524#publisher=newsstand",
-  "headline": "Police locate 1980s election records in Sonia Gandhi case",
-  "hook": "Old voting files could shape a high‑profile citizenship probe.",
-  "what": "Police have retrieved electoral records from the 1980s that are linked to the Sonia Gandhi citizenship case. The investigation has been scheduled for further hearing on December 14.",
-  "why": "The documents may influence the outcome of a prominent legal battle, showing how past political data can affect current affairs. Stay tuned for updates on the case.",
-  "tags": [
-   "politics",
-   "legal",
-   "SoniaGandhi",
-   "India",
-   "news"
-  ],
-  "beats": {
-   "cover": "OLD VOTES, NEW DRAMA?",
-   "cover_accent": "VOTES",
-   "beats": [
-    {
-     "title": "VOTING FILES FOUND?",
-     "accent": "FILES",
-     "query": "old voting records",
-     "en": "Police have uncovered election records from the 1980s that are tied to Sonia Gandhi’s citizenship case.",
-     "ml": "പോലീസ് 1980‑കളിലെ തിരഞ്ഞെടുപ്പ് ഫയലുകൾ കണ്ടെത്തി, സോണിയ ഗാൻധിയുടെ സിറ്റിസൻഷിപ്പ് കേസുമായി ബന്ധപ്പെട്ടവയാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court documents",
-     "en": "These aren’t just dusty papers – they could be the missing link in a high‑profile legal battle.",
-     "ml": "ഇവ പഴയ പേപ്പറുകൾ മാത്രം അല്ല – ഉയർന്ന പ്രൊഫൈൽ നിയമപോരാട്ടത്തിൽ നഷ്ടപ്പെട്ട കണക്ഷൻ ആയിരിക്കാം."
-    },
-    {
-     "title": "WHAT'S IN THEM?",
-     "accent": "WHAT'S",
-     "query": "voter list archive",
-     "en": "The files contain voter rolls and ballot details from the 1980s, the era when Sonia first entered politics.",
-     "ml": "ഫയലുകളിൽ 1980‑കളിലെ വോട്ടർ പട്ടികയും ബല്ലറ്റ് വിശദാംശങ്ങളും ഉണ്ട്, സോണിയ രാഷ്ട്രീയത്തിൽ പ്രവേശിച്ച കാലം."
-    },
-    {
-     "title": "NEXT HEARING SET",
-     "accent": "HEARING",
-     "query": "court hearing",
-     "en": "The investigation is set for a fresh hearing on December 14, where the documents will be examined.",
-     "ml": "അന്വേഷണം ഡിസംബർ 14 ന് വീണ്ടും കേൾപ്പിക്കപ്പെടും, അതിൽ ഈ രേഖകൾ പരിശോധിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "citizenship law",
-     "en": "If the records sway the case, they could change how citizenship and political eligibility are judged in India today.",
-     "ml": "ഈ രേഖകൾ കേസിനെ ബാധിച്ചാൽ, ഇന്ത്യയിലെ സിറ്റിസൻഷിപ്പ്, രാഷ്ട്രീയ യോഗ്യത എന്നിവയുടെ നിയമം മാറാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "STAY TUNED",
-     "accent": "TUNED",
-     "query": "news alert",
-     "en": "Keep an eye on this story – the past is shaping the future of Indian politics.",
-     "ml": "കഥയുടെ അപ്ഡേറ്റുകൾക്കായി കണക്റ്റ് ആയി ഇരിക്കുക – പഴയതെക്കുറിച്ചാണ് ഭാവി രൂപം കൊണ്ടിരിക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "362f312658f6",
-  "created": "2026-11-29T03:13:44+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "CNET",
-  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
-  "headline": "NYT releases Wordle hints and answer for Nov 29 puzzle",
-  "hook": "Stuck on today’s Wordle? Here’s the solution.",
-  "what": "The New York Times posted hints and the answer for the Wordle puzzle numbered 1989, released on Sunday, November 29. Hints were also shared for the previous day’s puzzle (#1988).",
-  "why": "Many Indian teens play Wordle daily, so the hints help them finish the game or compare strategies.",
-  "tags": [
-   "Wordle",
-   "NYT",
-   "gaming",
-   "puzzles",
-   "Nov2026"
-  ]
- },
- {
-  "id": "ffb76c89c644",
-  "created": "2026-11-29T02:30:23+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
-  "headline": "900+ old voter IDs discovered in Kozhikode sack",
-  "hook": "A sack of decades‑old voter cards was found in Kozhikode.",
-  "what": "Officials uncovered more than 900 voter ID cards in a sack in Kozhikode. The cards belong to residents of Olavanna panchayat and were issued before 2015.",
-  "why": "It highlights the need to properly dispose of outdated electoral documents. Young voters should ensure their current ID is updated.",
-  "tags": [
-   "Kozhikode",
-   "VoterID",
-   "Olavanna",
-   "Kerala",
-   "Election"
-  ],
-  "beats": {
-   "cover": "900 VOTER IDs FOUND!",
-   "cover_accent": "VOTER",
-   "beats": [
-    {
-     "title": "WHAT'S IN THE SACK?",
-     "accent": "SACK",
-     "query": "old voter cards",
-     "en": "A dusty sack in Kozhikode revealed something unexpected.",
-     "ml": "Kozhikode‑ലെ ഒരു പൊടി നിറഞ്ഞ സാക്കില്‍ അനുമാനിക്കാനാവാത്ത ഒന്നാണ് കണ്ടെത്തിയത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "voter ID pile",
-     "en": "It wasn’t treasure – it was over 900 old voter ID cards.",
-     "ml": "അത് സ്വര്‍ണ്ണം അല്ല, 900‑ലധികം പഴയ വോട്ടര്‍ ഐഡി കാര്‍ഡുകള്‍ ആയിരുന്നു."
-    },
-    {
-     "title": "WHERE THEY CAME FROM",
-     "accent": "CAME",
-     "query": "Olavanna panchayat",
-     "en": "All cards belong to residents of Olavanna panchayat and were issued before 2015.",
-     "ml": "ഈ കാര്‍ഡുകള്‍ എല്ലാം ഒലവണ്ണാ ഗ്രാമപഞ്ചായത്തിലെ ആളുകളുടെതാണ്, 2015‑മുമ്പ് നല്‍കിയവ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "voter document disposal",
-     "en": "Old cards linger because outdated electoral documents aren’t properly shredded.",
-     "ml": "പഴയ കാര്‍ഡുകള്‍ ഇനിയും നിലനില്‍ക്കുന്നത്, പഴയ തെരഞ്ഞെടുപ്പ് രേഖകള്‍ ശരിയായി നശിപ്പിക്കാത്തതുകൊണ്ടാണ്."
-    },
-    {
-     "title": "YOUR TURN",
-     "accent": "TURN",
-     "query": "young voter update",
-     "en": "Young voters, check your EPIC now and update it if needed.",
-     "ml": "യുവജനങ്ങളേ, നിങ്ങളുടെ EPIC പരിശോധിച്ച്, ആവശ്യമുണ്ടെങ്കില്‍ അപ്ഡേറ്റ് ചെയ്യൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "30bf5784f8bd",
-  "created": "2026-11-29T02:30:30+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/lok-sabha-seats-of-97-mps-changed-as-dmk-backs-delimitation-bill-12390534#publisher=newsstand",
-  "headline": "DMK backs bill to redraw Lok Sabha seats for 97 MPs",
-  "hook": "Your future MP could shift as seats get reshuffled",
-  "what": "The Delimitation Bill, which proposes redrawing Lok Sabha constituencies, received support from the DMK. As a result, the seats of 97 members of parliament are set to be altered, using population data from 1971.",
-  "why": "Changes in constituency boundaries can affect representation and election outcomes, influencing policies that impact youth. Stay informed about your future constituency.",
-  "tags": [
-   "delimitation",
-   "LokSabha",
-   "DMK",
-   "politics",
-   "youth"
-  ]
- },
- {
-  "id": "656aae3aa5ed",
-  "created": "2026-11-29T01:34:26+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/backing-delimitation-doesnt-mean-tie-up-with-bjp-says-dmks-kanimozhi-101795887241218.html",
-  "headline": "DMK's Kanimozhi denies alliance talks after meeting Amit Shah",
-  "hook": "She says supporting delimitation isn’t a BJP partnership.",
-  "what": "DMK leader Kanimozhi met Union Home Minister Amit Shah in Delhi. After the meeting she told reporters that her party’s backing of delimitation does not signal a tie‑up with the BJP.",
-  "why": "The clarification shows the DMK may stay independent of the ruling party, a factor that could shape policies affecting young Indians. Keep an eye on how parties position themselves before upcoming elections.",
-  "tags": [
-   "DMK",
-   "politics",
-   "delimitation",
-   "India",
-   "youth"
-  ],
-  "beats": {
-   "cover": "CAN A MEETING CHANGE POLITICS?",
-   "cover_accent": "MEETING",
-   "beats": [
-    {
-     "title": "MEETING SHAH?",
-     "accent": "SHAH",
-     "query": "politicians handshake",
-     "en": "Did Kanimozhi’s meeting with Union Home Minister Amit Shah hint at a new alliance?",
-     "ml": "Kanimozhi Amit Shah-നെ കണ്ടു, ഇതു പുതിയ കൂട്ടുകെട്ട് സൂചിപ്പിക്കുന്നുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "press conference mic",
-     "en": "But actually, she said the meeting doesn’t mean a BJP partnership.",
-     "ml": "പക്ഷേ, അവൾ പറഞ്ഞത്, ഈ കൂടിക്കാഴ്ച BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതല്ല."
-    },
-    {
-     "title": "DELIMITATION BACKING",
-     "accent": "DELIMITATION",
-     "query": "electoral map lines",
-     "en": "Kanimozhi clarified that DMK supports delimitation – the redrawing of constituency borders.",
-     "ml": "Kanimozhi പറഞ്ഞത്, DMK delimitation‑നെ പിന്തുണക്കുന്നു, അതായത് വോട്ടിംഗ് മേഖലകളുടെ പുനർവിന്യാസം."
-    },
-    {
-     "title": "NO BJP TIE‑UP",
-     "accent": "BJP",
-     "query": "party symbols",
-     "en": "She stressed that backing delimitation isn’t a signal of a BJP tie‑up.",
-     "ml": "Delimitation‑നെ പിന്തുണക്കുന്നത് BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതിന്റെ അടയാളമല്ലെന്ന് അവൾ ഊന്നി പറഞ്ഞു."
-    },
-    {
-     "title": "IMPACT ON YOUTH",
-     "accent": "YOUTH",
-     "query": "young voters smartphone",
-     "en": "Keeping DMK independent could shape policies that affect Indian teens like you.",
-     "ml": "DMK സ്വതന്ത്രമായി തുടരുന്നത്, നിങ്ങളുടെ പോലുള്ള ഇന്ത്യൻ യുവാക്കൾക്ക് ബാധകമായ നയങ്ങളെ സ്വാധീനിക്കാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing politics",
-     "en": "Watch how these party moves may influence the upcoming elections and your everyday life.",
-     "ml": "ഇവയുടെ രാഷ്ട്രീയ നീക്കങ്ങൾ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിനെയും, നിങ്ങളുടെ ദിനംപ്രതി ജീവിതത്തെയും എങ്ങനെ ബാധിക്കും എന്ന് ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]

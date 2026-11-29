@@ -1,5 +1,207 @@
 [
  {
+  "id": "1c585cdb9a42",
+  "created": "2026-11-30T04:58:58+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "FXEmpire",
+  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+  "headline": "ഡോളർ ഉറപ്പോടെ, ഗോൾഡ് $3,690 ലക്ഷ്യം",
+  "hook": "ഡോളർ ശക്തമായിരിക്കുമ്പോൾ, ഗോൾഡിന്റെ വില $3.7k നു സമീപം",
+  "what": "ഗോൾഡ് വില $3,650‑നെക്കാൾ ഉയർന്നു, ഇപ്പോൾ $3,689.87 വരെ എത്തിയിട്ടുണ്ട്. ഡോളർ സ്ഥിരതയോടെ തുടരുന്നു. വാൾ സ്ട്രീറ്റ് വീണ്ടെടുത്തതോടെ വെള്ളിയും കൂടിയിട്ടുണ്ട്. മുൻപ് ഉണ്ടായ വലിയ ഇടിവുകൾക്ക് ശേഷം ഈ ഉയർച്ച ശ്രദ്ധേയമാണ്.",
+  "why": "ഇത് യുവാക്കൾക്ക് സേവിംഗ്സും നിക്ഷേപങ്ങളും ബാധിക്കും; മാർക്കറ്റ് ചലനങ്ങൾ ശ്രദ്ധിച്ച് തീരുമാനമെടുക്കണം.",
+  "tags": [
+   "ഗോൾഡ്",
+   "മാർക്കറ്റ്",
+   "നിക്ഷേപം",
+   "ഇന്ത്യ",
+   "ടീൻസ്"
+  ],
+  "say": "ഡോളർ ശക്തമായിരിക്കുമ്പോൾ, ഗോൾഡിന്റെ വില $3.7k നു സമീപം. ഗോൾഡ് വില $3,650‑നെക്കാൾ ഉയർന്നു, ഇപ്പോൾ $3,689.87 വരെ എത്തിയിട്ടുണ്ട്. ഡോളർ സ്ഥിരതയോടെ തുടരുന്നു. വാൾ സ്ട്രീറ്റ് വീണ്ടെടുത്തതോടെ വെള്ളിയും കൂടിയിട്ടുണ്ട്. മുൻപ് വലിയ ഇടിവുകൾക്ക് ശേഷം ഈ ഉയർച്ച ശ്രദ്ധേയമാണ്. ഇത് യുവാക്കൾക്ക് സേവിംഗ്സും നിക്ഷേപങ്ങളും ബാധിക്കും. മാർക്കറ്റ് ചലനങ്ങൾ ശ്രദ്ധിച്ച് തീരുമാനമെടുക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "gold",
+   "markets",
+   "investing",
+   "india",
+   "teens"
+  ],
+  "beats": {
+   "cover": "GOLD RUSH OR DOLLAR TRAP?",
+   "cover_accent": "GOLD",
+   "beats": [
+    {
+     "title": "GOLD NEAR $3.7K?",
+     "accent": "GOLD",
+     "query": "gold bars closeup",
+     "en": "Gold is hovering just under $3,700 per ounce.",
+     "ml": "Gold ഏകദേശം $3,700 per ounce വരെ എത്തി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "dollar sign rising",
+     "en": "But the real driver is a firm US dollar holding its ground.",
+     "ml": "പക്ഷെ, ഇതിന്റെ പിന്നിൽ ഉറച്ച US ഡോളർ ആണ്."
+    },
+    {
+     "title": "DOLLAR STRENGTH",
+     "accent": "DOLLAR",
+     "query": "us dollar chart",
+     "en": "The dollar stayed steady, keeping gold prices high.",
+     "ml": "ഡോളർ സ്ഥിരമായി നിലകൊണ്ട്, ഗോൾഡിന്റെ വില ഉയർന്ന നിലയിൽ തുടരുന്നു."
+    },
+    {
+     "title": "SILVER SURGE",
+     "accent": "SILVER",
+     "query": "silver coins shining",
+     "en": "Silver jumped too, as investors shift to precious metals.",
+     "ml": "സിൽവർ കൂടി ഉയർന്നു, നിക്ഷേപകർ വിലയേറിയ ലോഹങ്ങളിലേക്കു മാറുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For Indian teens, rising gold can change how you save or invest, so watch the market before buying any gold‑linked assets.",
+     "ml": "ഇന്ത്യൻ ടീനേജർമാർക്ക്, ഗോൾഡ് വില ഉയരുന്നത് സംരക്ഷണവും നിക്ഷേപവും ബാധിക്കും, അതിനാൽ മാർക്കറ്റ് നോക്കി, ഗോൾഡ്‑ലിങ്കഡ് ആസ്തികളിൽ ചേരുന്നതിനു മുൻപ് ചിന്തിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "05377c984e6a",
+  "created": "2026-11-30T04:59:06+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
+  "headline": "ഒളിമ്പിക് ക്യാമ്പെയിനിനായി സിനിമ പുറത്തിറക്കി",
+  "hook": "പുതിയ സിനിമയോടെ ഒളിമ്പിക്കിനുള്ള രാജ്യത്തെ ആവേശം വർധിച്ചു!",
+  "what": "ഇന്ത്യയുടെ ഒളിമ്പിക് ക്യാമ്പെയിനിനായി ഒരു സിനിമ ലോഞ്ച് ചെയ്തു. 100 ഐക്കോണിക് സ്ഥലങ്ങളിലും, ഓരോ ജില്ലയിലും അത് കാണാൻ അവസരം ലഭിച്ചു. 1.5 ലക്ഷം കൂടുതൽ ആളുകൾ MY Bharat സ്വമേധയാ സൈക്കിൾ റാലികളിൽ, 600‑ത്തിലധികം ജില്ലകളിൽ പങ്കെടുത്തു.",
+  "why": "ഇത് വരാനിരിക്കുന്ന ഒളിമ്പിക്കിനുള്ള രാജ്യത്തിന്റെ ആവേശം കാണിക്കുന്നു, യുവാക്കൾക്ക് കായികം, സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹനം നൽകുന്നു.",
+  "tags": [
+   "olympics",
+   "film",
+   "youth",
+   "cycling",
+   "India"
+  ],
+  "say": "പുതിയ സിനിമയോടെ ഒളിമ്പിക്കിനുള്ള രാജ്യത്തെ ആവേശം വർധിച്ചു! ഇന്ത്യയുടെ ഒളിമ്പിക് ക്യാമ്പെയിനിനായി ഒരു സിനിമ പുറത്തിറക്കി. 100 ഐക്കോണിക് സ്ഥലങ്ങളിലും, ഓരോ ജില്ലയിലും അത് കാണാൻ അവസരം ലഭിച്ചു. 1.5 ലക്ഷം കൂടുതൽ ആളുകൾ MY Bharat സ്വമേധയാ സൈക്കിൾ റാലികളിൽ, 600‑ത്തിലധികം ജില്ലകളിൽ പങ്കെടുത്തു. ഇത് വരാനിരിക്കുന്ന ഒളിമ്പിക്കിനുള്ള രാജ്യത്തിന്റെ ആവേശം കാണിക്കുന്നു, യുവാക്കൾക്ക് കായികം, സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹനം നൽകുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "olympics",
+   "film",
+   "youth",
+   "cycling",
+   "India"
+  ]
+ },
+ {
+  "id": "b5557d482777",
+  "created": "2026-11-30T05:00:00+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The News Minute",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
+  "headline": "DMK യുടെ ഡിലിമിറ്റേഷൻ നിലപാട് മാറ്റമില്ല",
+  "hook": "വലിയ യോഗം, പക്ഷേ DMK യുടെ ഡിലിമിറ്റേഷൻ നിലപാടിൽ മാറ്റമില്ല",
+  "what": "DMK പാർട്ടി INDIA ബ്ലോക്ക് നേതാക്കളുമായി യോഗം ചേർന്നു. എന്നാൽ ഡിലിമിറ്റേഷനെക്കുറിച്ചുള്ള അവരുടെ നിലപാട് മാറ്റമില്ല. യോഗം പാർട്ടിയുടെ നിലപാടിൽ മാറ്റം വരുത്തിയില്ല. ഡിലിമിറ്റേഷൻ ഇന്ത്യൻ പാർലമെന്റിൽ ചില പ്രദേശങ്ങളുടെ പ്രതിനിധാനത്തെ ബാധിക്കും.",
+  "why": "ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. കാരണം, ഇത് പാർലമെന്റിൽ അവരുടെ പ്രദേശത്തിന്റെ ശബ്ദത്തെ ബാധിക്കും. അത്തരം വികസനങ്ങളുടെ അർത്ഥം മനസ്സിലാക്കുന്നതിന്, അവരെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "ഡിലിമിറ്റേഷൻ",
+   "DMK",
+   "ഇന്ത്യൻ പാർലമെന്റ്",
+   "രാഷ്ട്രീയം",
+   "ഇന്ത്യ"
+  ],
+  "say": "DMK പാർട്ടിയുടെ ഒരു വലിയ യോഗം നടന്നു. പക്ഷേ, ഡിലിമിറ്റേഷൻ എന്ന കാര്യത്തിൽ അവരുടെ നിലപാടിൽ മാറ്റമില്ല. ഇന്ത്യൻ പാർലമെന്റിൽ ചില പ്രദേശങ്ങളുടെ പ്രതിനിധാനത്തെ ഡിലിമിറ്റേഷൻ ബാധിക്കും. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. കാരണം, പാർലമെന്റിൽ അവരുടെ പ്രദേശത്തിന്റെ ശബ്ദത്തെ ഇത് ബാധിക്കും. അതിനാൽ, അത്തരം വികസനങ്ങളെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Delimitation",
+   "DMK",
+   "Indian Parliament",
+   "Politics",
+   "India"
+  ]
+ },
+ {
+  "id": "bffeba8e8f5b",
+  "created": "2026-11-30T05:00:55+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "headline": "AI ദുര്വിനിയോഗം അലാറ്റ്",
+  "hook": "ഡേറ്റകളെ രഹസ്യമായി റെക്കോർഡ് ചെയ്യാൻ AI ഉപയോഗിക്കരുത്",
+  "what": "ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ റൊമാന്റിക് തേടലുകൾ ഓപ്റ്റിമൈസ് ചെയ്യാൻ രഹസ്യമായി ഡേറ്റകൾ ശേഖരിച്ചു. ഇത് അദ്ദേഹത്തിന്റെ പ്രണയ തേടലുകളെ വിശകലനം ചെയ്യാൻ ഉപയോഗിച്ചു",
+  "why": "ഇത് AI യുടെ ഉപയോഗം എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ, ഇന്ത്യയിലെ യുവാക്കൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാൻ പ്രധാനമാണ്",
+  "tags": [
+   "AI നീതിശാസ്ത്രം",
+   "ഉത്തരവാദിത്തമുള്ള സാങ്കേതികവിദ്യ",
+   "ഡേറ്റിംഗ്"
+  ],
+  "say": "ഡേറ്റകൾ രഹസ്യമായി ശേഖരിക്കാൻ AI ഉപയോഗിക്കരുത്. ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ പ്രണയ തേടലുകൾ വിശകലനം ചെയ്യാൻ ഇങ്ങനെ ചെയ്തു. ഇത് എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. നിങ്ങൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാന് പ്രധാനമാണ്, പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ.",
+  "ok": true,
+  "tags_en": [
+   "AI ethics",
+   "responsible tech",
+   "dating"
+  ]
+ },
+ {
+  "id": "73f03e307c25",
+  "created": "2026-11-30T05:01:29+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhsVDFyQXV3bXVablZHOC10a1N1ZTZyTTlVYUlXeWxHMzF6UHZxZFVlaDFrTTFReVVHQWxMOG1YOUMxdUJCYjVUWHFNaTJ6VDdvdnRBV0xWOFhHQVdiWUdPTXBPZmRwTXlINFFnSzZhb2dBQVVoUXRiS2Y3V193T0NCZEdFb1N0QWlNVHpoRDNXb19jTGk4ckhISDI0cFNqTjlGSlEtY3NhY2NBTzVsVmpLbktETm1TbWVsdjJUNHYzdlJXc1NkZy1n?oc=5",
+  "headline": "പാകിസ്താൻ എ vs ശ്രീലങ്ക എ ഫൈനൽ",
+  "hook": "ഫൈനൽ മത്സരത്തിന്റെ ഫോട്ടോകൾ പുറത്തിറങ്ങി",
+  "what": "പാകിസ്താൻ എയും ശ്രീലങ്ക എയും തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ ലഭ്യമാണ്. പരമ്പരയുടെ ഒരു ത്രില്ലിംഗ് അവസാനമായിരുന്നു മത്സരം.",
+  "why": "യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് മത്സരത്തിലെ ഉറ്റവർദ്ധക മോമെന്റുകൾ കാണാം. അവരുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ പ്രവർത്തനത്തിൽ കാണാൻ ഫോട്ടോകൾ കാണാം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "പാകിസ്താൻ",
+   "ശ്രീലങ്ക",
+   "സ്പോർട്സ്"
+  ],
+  "say": "പാകിസ്താൻ എ, ശ്രീലങ്ക എ ടീമുകൾ തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. ഈ മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ കാണാം. ക്രിക്കറ്റ് പ്രേമികൾക്ക് ഇത് ഒരു ത്രില്ലിംഗ് അനുഭവമായിരുന്നു. നിങ്ങളുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ ആക്ഷൻ കാണാൻ ഫോട്ടോകൾ പരിശോധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "Pakistan",
+   "Sri Lanka",
+   "sports"
+  ]
+ },
+ {
+  "id": "9695486ebba6",
+  "created": "2026-11-30T05:02:00+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "ESPN India",
+  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
+  "headline": "ഗുകേഷ് ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ പിന്നിലാകുന്നു",
+  "hook": "ഇന്ത്യൻ ചെസ്സ് കളിക്കാരന് നിർണായക മത്സരത്തിൽ പരാജയപ്പെടുന്നു",
+  "what": "സിന്ദാരോവിനോട് ഗേം 5 തോറ്റ ഗുകേഷ്, ഇപ്പോൾ ചാമ്പ്യൻഷിപ്പിൽ സിന്ദാരോവിന് മുന്നിലുണ്ട്. 47 നീക്കങ്ങൾക്ക് ശേഷം ഗുകേഷ് രാജിവച്ചു. മത്സരത്തിൽ സിന്ദാരോവിന് 3-2 നിലയുണ്ട്.",
+  "why": "ചെസ്സ് ചാമ്പ്യൻഷിപ്പ് കാണുന്ന യുവ ഇന്ത്യൻ ചെസ്സ് ആരാധകർക്ക് ഈ വികസനം പ്രധാനമാണ്. മത്സരത്തിന്റെ ഫലം ചാമ്പ്യനെ നിർണ്ണയിക്കും.",
+  "tags": [
+   "ചെസ്സ്",
+   "ലോക ചാമ്പ്യൻഷിപ്പ്",
+   "ഗുകേഷ്",
+   "സിന്ദാരോവ്"
+  ],
+  "say": "ഗുകേഷ് ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ പിന്നിലാകുന്നു. സിന്ദാരോവിനോട് അവസാന മത്സരത്തിൽ പരാജയപ്പെട്ടു. 47 നീക്കങ്ങൾക്ക് ശേഷം ഗുകേഷ് രാജിവച്ചു. ഇപ്പോൾ സിന്ദാരോവിന് മുന്നിലുണ്ട്, 3-2 നിലയിൽ. യുവ ഇന്ത്യൻ ചെസ്സ് ആരാധകർക്ക് ഈ വികസനം പ്രധാനമാണ്. ചാമ്പ്യനെ നിർണ്ണയിക്കാൻ മത്സരത്തിന്റെ ഫലം സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "Chess",
+   "World Championship",
+   "Gukesh",
+   "Sindarov"
+  ]
+ },
+ {
   "id": "c78803d6f01e",
   "created": "2026-11-30T04:10:07+05:30",
   "category": "entertainment",
@@ -1478,312 +1680,5 @@
    "Sindarov",
    "Chess Championship"
   ]
- },
- {
-  "id": "e1ea1cb1665e",
-  "created": "2026-11-29T03:59:40+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTJ6TDRTR3lJWldQS1RMTW8xeEFld2swelBORF9BcEJ5VGZkeTlZT1NsT0t2NTVjbU4yVE85dUZSQ3l0cTkxNTd5UUxJOVBMdG50Y3ZxVTBzaXA4c3lfQ2NUUDF3dnhhMW5RbG92TTVxZ1BnMzBBSWVRUElkaEZSa0xaeklpS1RxOHA0a1ZR?oc=5",
-  "headline": "ആകാശത്തൊരു താര box office collection",
-  "hook": "തെലുഗു സിനിമയിലെ ആകാശത്തൊരു താര ശ്രദ്ധിക്കപ്പെടുന്നു",
-  "what": "ആകാശത്തൊരു താര ബോക്സ് ഓഫീസിൽ നന്നായി. സിനിമയുടെ ഡയറക്ടർ ഒരു ഫാനിന്റെ വ്യക്തിയിൽ നിന്നുള്ള പ്രതികരണം പറയുന്നു. ഒരു പ്രശസ്ത ഫിലിമ് മേക്കർ നായികയെ സ്തുതിക്കുന്നു",
-  "why": "സിനിമയുടെ പ്രദർശനവും തെലുഗു സിനിമയുടെ ചർച്ചയും യുവാക്കളുടെയും ഇന്ത്യൻ സിനിമാക്കാരുടെയും ശ്രദ്ധയും പ്രശംസയും നേടുന്നു. നായികയുടെ സ്തുതി ആസ്പിറിംഗ് നടന്മാർക്ക് പ്രേരണയായി",
-  "tags": [
-   "Telugu cinema",
-   "box office",
-   "puthiya cinemakal",
-   "Indian cinemakal",
-   "natanar"
-  ],
-  "say": "തെലുഗു സിനിമയിൽ ആകാശത്തൊരു താര ശ്രദ്ധിക്കപ്പെടുന്നു. ബോക്സ് ഓഫീസിൽ നന്നായി പ്രദർശനം നടക്കുന്നു. ഡയറക്ടർ ഒരു ഫാനിന്റെ അഭിപ്രായം പറയുന്നു. ഒരു പ്രശസ്ത ഫിലിമ് മേക്കർ നായികയെ സ്തുതിക്കുന്നു. ഇത് യുവാക്കളുടെയും ഇന്ത്യൻ സിനിമാക്കാരുടെയും ശ്രദ്ധയും പ്രശംസയും നേടുന്നു. നായികയുടെ സ്തുതി ആസ്പിറിംഗ് നടന്മാർക്ക് പ്രേരണയായി.",
-  "ok": true,
-  "tags_en": [
-   "Telugu cinema",
-   "box office",
-   "new films",
-   "Indian movies",
-   "actors"
-  ]
- },
- {
-  "id": "2a08ce3fbfe3",
-  "created": "2026-11-29T03:13:34+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/police-trace-1980s-electoral-records-in-sonia-gandhi-citizenship-case-12390524#publisher=newsstand",
-  "headline": "പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസിൽ കണ്ടെത്തി",
-  "hook": "പഴയ വോട്ടിംഗ് ഫയലുകൾ ഉയർന്ന പ്രൊഫൈൽ സിവിലി കേസിനെ ബാധിക്കാം.",
-  "what": "പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസുമായി ബന്ധപ്പെട്ടതായി കണ്ടെത്തി. കേസ് ഡിസംബർ 14-ന് കൂടുതൽ നടപടികളിലേക്ക് നീക്കപ്പെടും.",
-  "why": "ഈ രേഖകൾ പ്രശസ്തമായ നിയമപരമായ പോരാട്ടത്തിന്റെ ഫലത്തെ ബാധിക്കാം, പഴയ രാഷ്ട്രീയ ഡാറ്റ ഇന്നത്തെ കാര്യങ്ങളിൽ എങ്ങനെ സ്വാധീനിക്കാമെന്ന് കാണിക്കുന്നു. അപ്ഡേറ്റുകൾക്കായി കാത്തിരിക്കുക.",
-  "tags": [
-   "രാഷ്ട്രീയം",
-   "നിയമം",
-   "SoniaGandhi",
-   "ഇന്ത്യ",
-   "വാർത്ത"
-  ],
-  "say": "പഴയ വോട്ടിംഗ് ഫയലുകൾ ഉയർന്ന പ്രൊഫൈൽ സിവിലി കേസിനെ ബാധിക്കാം. പോലീസ് 1980-കളിലെ തിരഞ്ഞെടുപ്പ് രേഖകൾ Sonia Gandhi കേസുമായി ബന്ധപ്പെട്ടതായി കണ്ടെത്തി. കേസ് ഡിസംബർ 14-ന് കൂടുതൽ നടപടികളിലേക്ക് നീക്കപ്പെടും. ഈ രേഖകൾ പഴയ രാഷ്ട്രീയ ഡാറ്റ ഇന്നത്തെ നിയമ പോരാട്ടത്തെ എങ്ങനെ സ്വാധീനിക്കുമെന്നു കാണിക്കുന്നു. അപ്ഡേറ്റുകൾക്കായി കാത്തിരിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "legal",
-   "SoniaGandhi",
-   "India",
-   "news"
-  ],
-  "beats": {
-   "cover": "OLD VOTES, NEW DRAMA?",
-   "cover_accent": "VOTES",
-   "beats": [
-    {
-     "title": "VOTING FILES FOUND?",
-     "accent": "FILES",
-     "query": "old voting records",
-     "en": "Police have uncovered election records from the 1980s that are tied to Sonia Gandhi’s citizenship case.",
-     "ml": "പോലീസ് 1980‑കളിലെ തിരഞ്ഞെടുപ്പ് ഫയലുകൾ കണ്ടെത്തി, സോണിയ ഗാൻധിയുടെ സിറ്റിസൻഷിപ്പ് കേസുമായി ബന്ധപ്പെട്ടവയാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court documents",
-     "en": "These aren’t just dusty papers – they could be the missing link in a high‑profile legal battle.",
-     "ml": "ഇവ പഴയ പേപ്പറുകൾ മാത്രം അല്ല – ഉയർന്ന പ്രൊഫൈൽ നിയമപോരാട്ടത്തിൽ നഷ്ടപ്പെട്ട കണക്ഷൻ ആയിരിക്കാം."
-    },
-    {
-     "title": "WHAT'S IN THEM?",
-     "accent": "WHAT'S",
-     "query": "voter list archive",
-     "en": "The files contain voter rolls and ballot details from the 1980s, the era when Sonia first entered politics.",
-     "ml": "ഫയലുകളിൽ 1980‑കളിലെ വോട്ടർ പട്ടികയും ബല്ലറ്റ് വിശദാംശങ്ങളും ഉണ്ട്, സോണിയ രാഷ്ട്രീയത്തിൽ പ്രവേശിച്ച കാലം."
-    },
-    {
-     "title": "NEXT HEARING SET",
-     "accent": "HEARING",
-     "query": "court hearing",
-     "en": "The investigation is set for a fresh hearing on December 14, where the documents will be examined.",
-     "ml": "അന്വേഷണം ഡിസംബർ 14 ന് വീണ്ടും കേൾപ്പിക്കപ്പെടും, അതിൽ ഈ രേഖകൾ പരിശോധിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "citizenship law",
-     "en": "If the records sway the case, they could change how citizenship and political eligibility are judged in India today.",
-     "ml": "ഈ രേഖകൾ കേസിനെ ബാധിച്ചാൽ, ഇന്ത്യയിലെ സിറ്റിസൻഷിപ്പ്, രാഷ്ട്രീയ യോഗ്യത എന്നിവയുടെ നിയമം മാറാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "STAY TUNED",
-     "accent": "TUNED",
-     "query": "news alert",
-     "en": "Keep an eye on this story – the past is shaping the future of Indian politics.",
-     "ml": "കഥയുടെ അപ്ഡേറ്റുകൾക്കായി കണക്റ്റ് ആയി ഇരിക്കുക – പഴയതെക്കുറിച്ചാണ് ഭാവി രൂപം കൊണ്ടിരിക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "362f312658f6",
-  "created": "2026-11-29T03:13:44+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "CNET",
-  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
-  "headline": "NYT പുറത്തിറക്കിയ Wordle സൂചനകളും നവം 29 ലെ ഉത്തരവും",
-  "hook": "ഇന്ന്‌ Wordle‑ൽ കുടുങ്ങിയോ? ഇതാ പരിഹാരം.",
-  "what": "ന്യൂയോർക്ക്ടൈംസ് നവം 29, ഞായറാഴ്ച പുറത്തിറക്കിയ Wordle #1989‑ന് സൂചനകളും ഉത്തരവും പ്രസിദ്ധീകരിച്ചു. കഴിഞ്ഞ ദിവസത്തെ #1988‑ന്‌യും സൂചനകൾ ലഭ്യമാണ്.",
-  "why": "ഇന്ത്യയിലെ പല ടെന്‍agers-ും Wordle ദിവസേന കളിക്കുന്നതിനാൽ, ഈ സൂചനകൾ ഗെയിം പൂർത്തിയാക്കാൻ അല്ലെങ്കിൽ തന്ത്രം താരതമ്യം ചെയ്യാൻ സഹായിക്കും.",
-  "tags": [
-   "Wordle",
-   "NYT",
-   "ഗെയിമിംഗ്",
-   "പസിലുകൾ",
-   "Nov2026"
-  ],
-  "ok": true,
-  "tags_en": [
-   "Wordle",
-   "NYT",
-   "gaming",
-   "puzzles",
-   "Nov2026"
-  ]
- },
- {
-  "id": "ffb76c89c644",
-  "created": "2026-11-29T02:30:23+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
-  "headline": "900‑ത്തിലധികം പഴയ വോട്ടർ ഐഡി കാർഡുകൾ കണ്ടെത്തി കൊഴിക്കോഡ്",
-  "hook": "കൊഴിക്കോഡിൽ ഒരു സാക്കിൽ പഴയ വോട്ടർ കാർഡുകൾ കണ്ടെത്തി.",
-  "what": "900‑ത്തിലധികം വോട്ടർ ഐഡി കാർഡുകൾ കൊഴിക്കോഡിലെ ഒരു സാക്കിൽ കണ്ടെത്തി. ഇവ ഒലവന്നാ ഗ്രാമപഞ്ചായത്തിലെവരുടെവയും 2015‑മുമ്പ് ഉപയോഗിച്ചവയുമാണ്.",
-  "why": "പഴയ തെരഞ്ഞെടുപ്പ് രേഖകൾ ശരിയായി നശിപ്പിക്കേണ്ടതിന്റെ പ്രാധാന്യം ഇത് കാണിക്കുന്നു. യുവവോട്ടർമാർ അവരുടെ നിലവിലെ ഐഡി അപ്ഡേറ്റ് ചെയ്തിട്ടുണ്ടോ എന്ന് പരിശോധിക്കുക.",
-  "tags": [
-   "Kozhikode",
-   "VoterID",
-   "Olavanna",
-   "Kerala",
-   "Election"
-  ],
-  "say": "കൊഴിക്കോഡിൽ ഒരു സാക്കിൽ 900‑ത്തിലധികം പഴയ വോട്ടർ ഐഡി കാർഡുകൾ കണ്ടെത്തി. ഇവ ഒലവന്നാ ഗ്രാമപഞ്ചായത്തിലെവരുടെവയും 2015‑മുമ്പ് ഉപയോഗിച്ചവയാണ്. പഴയ തെരഞ്ഞെടുപ്പ് രേഖകൾ ശരിയായി നശിപ്പിക്കേണ്ടതിന്റെ പ്രാധാന്യം ഇതു കാണിക്കുന്നു. യുവവോട്ടർമാർ, നിങ്ങളുടെ ഐഡി ഇപ്പോഴും പഴയതാണോ? ഇപ്പോൾ തന്നെ അപ്ഡേറ്റ് ചെയ്യൂ.",
-  "ok": true,
-  "tags_en": [
-   "Kozhikode",
-   "VoterID",
-   "Olavanna",
-   "Kerala",
-   "Election"
-  ],
-  "beats": {
-   "cover": "900 VOTER IDs FOUND!",
-   "cover_accent": "VOTER",
-   "beats": [
-    {
-     "title": "WHAT'S IN THE SACK?",
-     "accent": "SACK",
-     "query": "old voter cards",
-     "en": "A dusty sack in Kozhikode revealed something unexpected.",
-     "ml": "Kozhikode‑ലെ ഒരു പൊടി നിറഞ്ഞ സാക്കില്‍ അനുമാനിക്കാനാവാത്ത ഒന്നാണ് കണ്ടെത്തിയത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "voter ID pile",
-     "en": "It wasn’t treasure – it was over 900 old voter ID cards.",
-     "ml": "അത് സ്വര്‍ണ്ണം അല്ല, 900‑ലധികം പഴയ വോട്ടര്‍ ഐഡി കാര്‍ഡുകള്‍ ആയിരുന്നു."
-    },
-    {
-     "title": "WHERE THEY CAME FROM",
-     "accent": "CAME",
-     "query": "Olavanna panchayat",
-     "en": "All cards belong to residents of Olavanna panchayat and were issued before 2015.",
-     "ml": "ഈ കാര്‍ഡുകള്‍ എല്ലാം ഒലവണ്ണാ ഗ്രാമപഞ്ചായത്തിലെ ആളുകളുടെതാണ്, 2015‑മുമ്പ് നല്‍കിയവ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "voter document disposal",
-     "en": "Old cards linger because outdated electoral documents aren’t properly shredded.",
-     "ml": "പഴയ കാര്‍ഡുകള്‍ ഇനിയും നിലനില്‍ക്കുന്നത്, പഴയ തെരഞ്ഞെടുപ്പ് രേഖകള്‍ ശരിയായി നശിപ്പിക്കാത്തതുകൊണ്ടാണ്."
-    },
-    {
-     "title": "YOUR TURN",
-     "accent": "TURN",
-     "query": "young voter update",
-     "en": "Young voters, check your EPIC now and update it if needed.",
-     "ml": "യുവജനങ്ങളേ, നിങ്ങളുടെ EPIC പരിശോധിച്ച്, ആവശ്യമുണ്ടെങ്കില്‍ അപ്ഡേറ്റ് ചെയ്യൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "30bf5784f8bd",
-  "created": "2026-11-29T02:30:30+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/lok-sabha-seats-of-97-mps-changed-as-dmk-backs-delimitation-bill-12390534#publisher=newsstand",
-  "headline": "DMK പിന്തുണയോടെ 97 എംപികളുടെ ലോക്ക്സഭ സീറ്റ് മാറ്റം",
-  "hook": "നിങ്ങളുടെ ഭാവി എംപി മാറാം; സീറ്റ് പുനർവിതരണം നടക്കുന്നു",
-  "what": "Delimitation Bill, 1971 ജനസംഖ്യാ ഡാറ്റ ഉപയോഗിച്ച്, ലോക്ക്സഭയുടെ സീറ്റ് മാറ്റം നിർദ്ദേശിച്ചു; DMK ഇതിനെ പിന്തുണച്ചു. ഇതോടെ 97 എംപികളുടെ സീറ്റ് മാറ്റം നടക്കും.",
-  "why": "ഇത് തെരഞ്ഞെടുപ്പിന്റെ പ്രതിനിധിത്വം മാറ്റി, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം ഉണ്ടാക്കാം. നിങ്ങളുടെ പ്രദേശത്തെ മാറ്റങ്ങൾ അറിയുക.",
-  "tags": [
-   "delimitation",
-   "LokSabha",
-   "DMK",
-   "politics",
-   "youth"
-  ],
-  "say": "നിങ്ങളുടെ ഭാവി എംപി മാറാം! Delimitation Bill, 1971‑ലെ ജനസംഖ്യാ ഡാറ്റ ഉപയോഗിച്ച്, ലോക്ക്സഭയുടെ സീറ്റ് മാറ്റം നിർദ്ദേശിച്ചു. DMK ഇതിനെ പിന്തുണച്ചു. ഇതോടെ 97 എംപികളുടെ സീറ്റ് മാറ്റം വരും. അതിനാൽ തെരഞ്ഞെടുപ്പിന്റെ പ്രതിനിധിത്വം മാറും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. നിങ്ങളുടെ പ്രദേശത്തെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "delimitation",
-   "LokSabha",
-   "DMK",
-   "politics",
-   "youth"
-  ]
- },
- {
-  "id": "656aae3aa5ed",
-  "created": "2026-11-29T01:34:26+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/backing-delimitation-doesnt-mean-tie-up-with-bjp-says-dmks-kanimozhi-101795887241218.html",
-  "headline": "DMKയുടെ കനിമോജി, delimitation‑ക്ക് പിന്തുണ, BJP കൂട്ടുകെട്ടല്ലെന്ന്",
-  "hook": "അമിത് ഷാഹുമായി കൂടിക്കാഴ്ച കഴിഞ്ഞു, കൂട്ടുകെട്ടില്ലെന്ന് അവൾ ഉറപ്പിച്ചു.",
-  "what": "DMK നേതാവായ കനിമോജി delimitation‑ക്ക് പിന്തുണ നൽകുന്നു, പക്ഷേ അത് BJP‑യുമായി ബന്ധമല്ലെന്ന് ഡെലിയിൽ മാധ്യമങ്ങൾക്ക് പറഞ്ഞു.",
-  "why": "യുവജനങ്ങൾക്ക് രാഷ്ട്രീയ ഭാവി മനസ്സിലാക്കാൻ, തിരഞ്ഞെടുപ്പുകൾക്കുമുമ്പ് പാർട്ടികളുടെ നിലപാട് അറിയണം.",
-  "tags": [
-   "DMK",
-   "rajneeti",
-   "delimitation",
-   "Bharat",
-   "youth"
-  ],
-  "say": "അമിത് ഷാഹുമായി കൂടിക്കാഴ്ച കഴിഞ്ഞു, കൂട്ടുകെട്ടില്ലെന്ന് അവൾ ഉറപ്പിച്ചു. DMK നേതാവായ കനിമോജി delimitation‑ക്ക് പിന്തുണ നൽകുന്നു, പക്ഷേ അത് BJP‑യുമായി ബന്ധമല്ലെന്ന് ഡെലിയിൽ മാധ്യമങ്ങൾക്ക് പറഞ്ഞു. യുവജനങ്ങൾക്ക് രാഷ്ട്രീയ ഭാവി മനസ്സിലാക്കാൻ, തിരഞ്ഞെടുപ്പുകൾക്കുമുമ്പ് പാർട്ടികളുടെ നിലപാട് അറിയണം.",
-  "ok": true,
-  "tags_en": [
-   "DMK",
-   "politics",
-   "delimitation",
-   "India",
-   "youth"
-  ],
-  "beats": {
-   "cover": "CAN A MEETING CHANGE POLITICS?",
-   "cover_accent": "MEETING",
-   "beats": [
-    {
-     "title": "MEETING SHAH?",
-     "accent": "SHAH",
-     "query": "politicians handshake",
-     "en": "Did Kanimozhi’s meeting with Union Home Minister Amit Shah hint at a new alliance?",
-     "ml": "Kanimozhi Amit Shah-നെ കണ്ടു, ഇതു പുതിയ കൂട്ടുകെട്ട് സൂചിപ്പിക്കുന്നുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "press conference mic",
-     "en": "But actually, she said the meeting doesn’t mean a BJP partnership.",
-     "ml": "പക്ഷേ, അവൾ പറഞ്ഞത്, ഈ കൂടിക്കാഴ്ച BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതല്ല."
-    },
-    {
-     "title": "DELIMITATION BACKING",
-     "accent": "DELIMITATION",
-     "query": "electoral map lines",
-     "en": "Kanimozhi clarified that DMK supports delimitation – the redrawing of constituency borders.",
-     "ml": "Kanimozhi പറഞ്ഞത്, DMK delimitation‑നെ പിന്തുണക്കുന്നു, അതായത് വോട്ടിംഗ് മേഖലകളുടെ പുനർവിന്യാസം."
-    },
-    {
-     "title": "NO BJP TIE‑UP",
-     "accent": "BJP",
-     "query": "party symbols",
-     "en": "She stressed that backing delimitation isn’t a signal of a BJP tie‑up.",
-     "ml": "Delimitation‑നെ പിന്തുണക്കുന്നത് BJP‑യുമായി കൂട്ടുകെട്ട് എന്നതിന്റെ അടയാളമല്ലെന്ന് അവൾ ഊന്നി പറഞ്ഞു."
-    },
-    {
-     "title": "IMPACT ON YOUTH",
-     "accent": "YOUTH",
-     "query": "young voters smartphone",
-     "en": "Keeping DMK independent could shape policies that affect Indian teens like you.",
-     "ml": "DMK സ്വതന്ത്രമായി തുടരുന്നത്, നിങ്ങളുടെ പോലുള്ള ഇന്ത്യൻ യുവാക്കൾക്ക് ബാധകമായ നയങ്ങളെ സ്വാധീനിക്കാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing politics",
-     "en": "Watch how these party moves may influence the upcoming elections and your everyday life.",
-     "ml": "ഇവയുടെ രാഷ്ട്രീയ നീക്കങ്ങൾ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിനെയും, നിങ്ങളുടെ ദിനംപ്രതി ജീവിതത്തെയും എങ്ങനെ ബാധിക്കും എന്ന് ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

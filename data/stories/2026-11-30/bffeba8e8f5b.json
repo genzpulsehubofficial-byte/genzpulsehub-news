@@ -1,0 +1,89 @@
+{
+ "id": "bffeba8e8f5b",
+ "created": "2026-11-30T05:00:55+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "AI Misuse Alert",
+  "hook": "Using AI to secretly record dates is a big no",
+  "what": "A hedge fund manager used secret recordings to analyze his dates. This was done to optimize his romantic pursuits. The use of AI in this context raises concerns",
+  "why": "This incident highlights the importance of responsible AI use, especially in personal relationships. Young Indians should be aware of the potential misuse of AI",
+  "tags": [
+   "AI ethics",
+   "responsible tech",
+   "dating"
+  ]
+ },
+ "ml": {
+  "headline": "AI ദുര്വിനിയോഗം അലാറ്റ്",
+  "hook": "ഡേറ്റകളെ രഹസ്യമായി റെക്കോർഡ് ചെയ്യാൻ AI ഉപയോഗിക്കരുത്",
+  "what": "ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ റൊമാന്റിക് തേടലുകൾ ഓപ്റ്റിമൈസ് ചെയ്യാൻ രഹസ്യമായി ഡേറ്റകൾ ശേഖരിച്ചു. ഇത് അദ്ദേഹത്തിന്റെ പ്രണയ തേടലുകളെ വിശകലനം ചെയ്യാൻ ഉപയോഗിച്ചു",
+  "why": "ഇത് AI യുടെ ഉപയോഗം എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ, ഇന്ത്യയിലെ യുവാക്കൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാൻ പ്രധാനമാണ്",
+  "tags": [
+   "AI നീതിശാസ്ത്രം",
+   "ഉത്തരവാദിത്തമുള്ള സാങ്കേതികവിദ്യ",
+   "ഡേറ്റിംഗ്"
+  ],
+  "say": "ഡേറ്റകൾ രഹസ്യമായി ശേഖരിക്കാൻ AI ഉപയോഗിക്കരുത്. ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ പ്രണയ തേടലുകൾ വിശകലനം ചെയ്യാൻ ഇങ്ങനെ ചെയ്തു. ഇത് എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. നിങ്ങൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാന് പ്രധാനമാണ്, പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ.",
+  "ok": true,
+  "tags_en": [
+   "AI ethics",
+   "responsible tech",
+   "dating"
+  ]
+ },
+ "beats": {
+  "cover": "AI DATING SECRETS EXPOSED",
+  "cover_accent": "SECRETS",
+  "beats": [
+   {
+    "title": "DATE NIGHT SECRETS",
+    "accent": "SECRETS",
+    "query": "couple on date",
+    "en": "Imagine going on a date, but little do you know, you're being secretly recorded. A hedge fund manager used AI to analyze his dates.",
+    "ml": "Date ilekku poyi, pakshe nee arinjathu, ninnu rahti record cheyyunnu. Oru hedge fund manager date analize cheyyan AI use cheythu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "man looking at phone",
+    "en": "But actually, this is a big no. Using AI to secretly record someone without their consent is a serious issue.",
+    "ml": "Pakshe actually, ithu valya problem aanu. Oru aluude rahti record cheyyunna, avaruude consent ithilla, ithu seriouso aanu."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "AI algorithm animation",
+    "en": "The manager used AI to optimize his romantic pursuits, but this raises concerns about responsible AI use.",
+    "ml": "Manager AI use cheythu, romantic pursuits optimize cheyyan, pakshe ithu responsible AI use ezhupezhum concern undu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students looking at iPhone",
+    "en": "This incident highlights the importance of responsible AI use, especially in personal relationships.",
+    "ml": "Ithu incident ile, responsible AI use ezhupezhum importance parasparam relationshil aanu."
+   },
+   {
+    "title": "BE AWARE",
+    "accent": "AWARE",
+    "query": "young Indians using UPI app",
+    "en": "Young Indians should be aware of the potential misuse of AI in their personal lives.",
+    "ml": "Young Indians, AI yude potential misuse, personal life ile, aware aakkede."
+   },
+   {
+    "title": "STAY SAFE",
+    "accent": "SAFE",
+    "query": "person holding phone with AI logo",
+    "en": "So, let's stay safe and responsible while using AI in our daily lives.",
+    "ml": "Allepine, daily life ile AI use cheyyumbol, safe aaanu, responsible aaanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

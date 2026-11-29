@@ -1,0 +1,92 @@
+{
+ "id": "73f03e307c25",
+ "created": "2026-11-30T05:01:29+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricinfo",
+ "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhsVDFyQXV3bXVablZHOC10a1N1ZTZyTTlVYUlXeWxHMzF6UHZxZFVlaDFrTTFReVVHQWxMOG1YOUMxdUJCYjVUWHFNaTJ6VDdvdnRBV0xWOFhHQVdiWUdPTXBPZmRwTXlINFFnSzZhb2dBQVVoUXRiS2Y3V193T0NCZEdFb1N0QWlNVHpoRDNXb19jTGk4ckhISDI0cFNqTjlGSlEtY3NhY2NBTzVsVmpLbktETm1TbWVsdjJUNHYzdlJXc1NkZy1n?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Pakistan A vs Sri Lanka A Final",
+  "hook": "Action packed final match photos revealed",
+  "what": "The final match between Pakistan A and Sri Lanka A has taken place. Photos from the match are now available. The match was a thrilling conclusion to the series.",
+  "why": "Young cricket fans can check out the exciting moments from the match. They can view the photos to see their favorite players in action.",
+  "tags": [
+   "cricket",
+   "Pakistan",
+   "Sri Lanka",
+   "sports"
+  ]
+ },
+ "ml": {
+  "headline": "പാകിസ്താൻ എ vs ശ്രീലങ്ക എ ഫൈനൽ",
+  "hook": "ഫൈനൽ മത്സരത്തിന്റെ ഫോട്ടോകൾ പുറത്തിറങ്ങി",
+  "what": "പാകിസ്താൻ എയും ശ്രീലങ്ക എയും തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ ലഭ്യമാണ്. പരമ്പരയുടെ ഒരു ത്രില്ലിംഗ് അവസാനമായിരുന്നു മത്സരം.",
+  "why": "യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് മത്സരത്തിലെ ഉറ്റവർദ്ധക മോമെന്റുകൾ കാണാം. അവരുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ പ്രവർത്തനത്തിൽ കാണാൻ ഫോട്ടോകൾ കാണാം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "പാകിസ്താൻ",
+   "ശ്രീലങ്ക",
+   "സ്പോർട്സ്"
+  ],
+  "say": "പാകിസ്താൻ എ, ശ്രീലങ്ക എ ടീമുകൾ തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. ഈ മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ കാണാം. ക്രിക്കറ്റ് പ്രേമികൾക്ക് ഇത് ഒരു ത്രില്ലിംഗ് അനുഭവമായിരുന്നു. നിങ്ങളുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ ആക്ഷൻ കാണാൻ ഫോട്ടോകൾ പരിശോധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "Pakistan",
+   "Sri Lanka",
+   "sports"
+  ]
+ },
+ "beats": {
+  "cover": "CRICKET ACTION UNFOLDS",
+  "cover_accent": "ACTION",
+  "beats": [
+   {
+    "title": "BIG MATCH",
+    "accent": "MATCH",
+    "query": "cricket stadium",
+    "en": "The final match between Pakistan A and Sri Lanka A has taken place. It was a thrilling conclusion to the series.",
+    "ml": "Pakistan A, Sri Lanka A teyum final match nadannu. Series ine thrillng conclusion aayirunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cricket players in action",
+    "en": "But actually, the match was full of exciting moments. Photos from the match are now available.",
+    "ml": "Pakshe, actualy, match exciting moments onnum nirannu. Match ile photos ippol available aayirunnu."
+   },
+   {
+    "title": "PHOTO REVEAL",
+    "accent": "REVEAL",
+    "query": "camera clicking photos",
+    "en": "The photos from the match reveal the action-packed moments. Young cricket fans can check them out.",
+    "ml": "Match ile photos action packed moments reveal cheyyunnu. Young cricket fans aa photos check cheyyanam."
+   },
+   {
+    "title": "FAVORITE PLAYERS",
+    "accent": "PLAYERS",
+    "query": "cricket players in action",
+    "en": "They can view the photos to see their favorite players in action.",
+    "ml": "Aa photos ile, favorite players inu action ile kandu kazhikkanam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching cricket",
+    "en": "This is a great opportunity for young cricket fans to experience the thrill of the game.",
+    "ml": "Young cricket fans ine, game ile thrill experience cheyyan avasanam aayirunnu."
+   },
+   {
+    "title": "CHECK IT OUT",
+    "accent": "OUT",
+    "query": "iPhone with cricket app",
+    "en": "So, check out the photos and experience the excitement of the match.",
+    "ml": "Ente, photos check cheyyi, match ile excitement experience cheyyi."
+   }
+  ],
+  "ml_ok": false
+ }
+}
