@@ -1,0 +1,45 @@
+{
+ "id": "264f175bcb12",
+ "created": "2026-11-30T00:46:28+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Uddhav Thackeray calls support for Delimitation Bill a betrayal",
+  "hook": "The Shiv Sena chief slams allies for backing a controversial bill",
+  "what": "Uddhav Thackeray said supporting the Delimitation Bill betrays Tamil Nadu. He asked the DMK leader to rethink the stance and told Sharad Pawar to prioritize state and national interests over party lines. The Shiv Sena (UBT) whip now includes six MPs who shifted to Eknath Shinde's camp.",
+  "why": "The debate could reshape political alliances ahead of upcoming elections, affecting policies that impact youth. Stay informed about party positions and upcoming votes.",
+  "tags": [
+   "politics",
+   "TamilNadu",
+   "Delimitation",
+   "ShivSena",
+   "DMK"
+  ]
+ },
+ "ml": {
+  "headline": "ഉദ്ദവ് തക്കറേയ്‌ക്ക്‌ ഡെലിമിറ്റേഷൻ ബില്‍ പിന്തുണ ‘വഞ്ചന’ എന്ന്",
+  "hook": "ഷിവ് സെനയുടെ നേതാവ്, കൂട്ടുകാരുടെ പിന്തുണയെ വിമര്‍ശിച്ചു",
+  "what": "ഉദ്ദവ് തക്കറേയ്‌ക്ക്‌ ഡെലിമിറ്റേഷൻ ബില്‍ പിന്തുണ നല്‍കുന്നത് തമിഴ്നാട്‌ക്ക്‌ വഞ്ചനയാണെന്ന് പറഞ്ഞു. അദ്ദേഹം ഡി.എം.കെ. നേതാവിനോട് നിലപാട് തിരുത്താന്‍ ആവശ്യപ്പെട്ടു, ശ്രദ്‌ പാവറോട് പാര്‍ട്ടി താല്‍പര്യങ്ങള്‍ക്കു പകരം സംസ്ഥാന‑രാജ്യത്തിന്റെ ഹിതം പരിഗണിക്കണമെന്ന് ഓര്‍മിപ്പിച്ചു. ഷിവ് സെന (UBT)യുടെ വിഹ്വല്‍ പട്ടികയില്‍ എക്നത്ത് ഷിന്‍ഡെയുടെ കൂട്ടത്തില്‍ ചേരുന്ന ആറ് എംപികള്‍ ഉള്‍പ്പെടുത്തിയിട്ടുണ്ട്.",
+  "why": "ഈ ചര്‍ച്ചയിലൂടെ രാഷ്ട്രീയ കൂട്ടുകെട്ടുകള്‍ മാറാന്‍ സാധ്യതയുണ്ട്, ഇത് യുവജനങ്ങളുടെ തൊഴില്‍, വിദ്യാഭ്യാസ നയങ്ങള്‍ എന്നിവയെ ബാധിക്കും. അതിനാല്‍ രാഷ്ട്രീയ വികസനങ്ങളെക്കുറിച്ച് അറിയാന്‍ ശ്രമിക്കുക.",
+  "tags": [
+   "politics",
+   "TamilNadu",
+   "Delimitation",
+   "ShivSena",
+   "DMK"
+  ],
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "TamilNadu",
+   "Delimitation",
+   "ShivSena",
+   "DMK"
+  ]
+ }
+}
