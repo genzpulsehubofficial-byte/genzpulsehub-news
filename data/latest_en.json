@@ -1,5 +1,295 @@
 [
  {
+  "id": "c0ddecf7b418",
+  "created": "2026-12-01T05:09:14+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-makes-gayatri-mantra-recitation-mandatory-during-morning-assembly-in-govt-schools/article71762365.ece",
+  "headline": "Uttarakhand orders Gayatri Mantra in school assemblies",
+  "hook": "Your school morning could now include a mantra chant.",
+  "what": "The Uttarakhand state government has directed that the Gayatri Mantra be recited during the morning assembly in all government schools. Chief Minister Pushkar Singh Dhami said participation will not be forced on students.",
+  "why": "The decision brings religious practice into public education, so students and parents should know their rights about joining the chant.",
+  "tags": [
+   "Uttarakhand",
+   "schoolpolicy",
+   "GayatriMantra",
+   "education"
+  ],
+  "beats": {
+   "cover": "YOUR SCHOOL MAY CHANT",
+   "cover_accent": "CHANT",
+   "beats": [
+    {
+     "title": "MORNING MANTRA?",
+     "accent": "MANTRA",
+     "query": "school assembly",
+     "en": "Imagine walking into your school assembly and hearing a chant you’ve never heard before.",
+     "ml": "നിങ്ങൾ സ്കൂൾ പ്രഭാത അസംബ്ലിയിൽ പ്രവേശിച്ച്, മുമ്പ് കേട്ടിട്ടില്ലാത്ത ഒരു മന്ത്രം കേൾക്കാൻ സാധ്യതയുണ്ട്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government order",
+     "en": "The Uttarakhand government has officially ordered the Gayatri Mantra to be recited in every government school’s morning assembly.",
+     "ml": "ഉത്തരാഖണ്ഡ് സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം ചൊല്ലാൻ നിർദ്ദേശം നൽകി."
+    },
+    {
+     "title": "WHAT IS GAYATRI?",
+     "accent": "GAYATRI",
+     "query": "Gayatri mantra",
+     "en": "The Gayatri Mantra is a 24‑syllable Vedic hymn praising the sun, traditionally sung at sunrise.",
+     "ml": "ഗായത്രി മന്ത്രം 24 അക്ഷരങ്ങളുള്ള ഒരു വേദിക സങ്കീർത്തനമാണ്, സൂര്യനെ സ്തുതിച്ച് പ്രഭാതത്തിൽ പാടപ്പെടുന്നു."
+    },
+    {
+     "title": "VOLUNTARY OR NOT?",
+     "accent": "VOLUNTARY",
+     "query": "students choosing",
+     "en": "Chief Minister Pushkar Singh Dhami says students won’t be forced, but the chant will be on the official agenda.",
+     "ml": "മുഖ്യമന്ത്രി പുഷ്കർ സിംഗ് ധാമി പറയുന്നു, വിദ്യാർത്ഥികളെ നിർബന്ധിക്കില്ല, പക്ഷേ മന്ത്രം ഔദ്യോഗിക ക്രമത്തിൽ ഉൾപ്പെടും."
+    },
+    {
+     "title": "YOUR RIGHTS?",
+     "accent": "RIGHTS",
+     "query": "parents protest",
+     "en": "Parents and students can voice concerns, as mixing religion with public education raises legal questions.",
+     "ml": "മാതാപിതാക്കളും വിദ്യാർത്ഥികളും അവരുടെ ആശങ്കകൾ പ്രകടിപ്പിക്കാൻ കഴിയും, കാരണം മതം പൊതു വിദ്യാഭ്യാസത്തിൽ ചേർക്കുന്നത് നിയമപരമായ ചോദ്യങ്ങൾ ഉയർത്തുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young people",
+     "en": "Knowing this policy helps you protect your freedom to speak, pray, or stay silent in school.",
+     "ml": "ഈ നയം അറിയുന്നത്, സ്കൂളിൽ നിങ്ങൾക്ക് സംസാരിക്കാനും, പ്രാർത്ഥിക്കാനും, അല്ലെങ്കിൽ മൗനം പാലിക്കാനും ഉള്ള സ്വാതന്ത്ര്യം സംരക്ഷിക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "a63aa8addda2",
+  "created": "2026-12-01T05:09:24+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/nagaland/skeletal-remains-of-39-naga-ancestors-buried-in-kohima-after-decades-in-uk-museum/article71761906.ece",
+  "headline": "39 Naga ancestors' remains returned from UK, buried in Kohima",
+  "hook": "A piece of history finally comes home after years abroad.",
+  "what": "Skeletal remains of 39 Naga ancestors kept at the Pitt Rivers Museum in the UK were brought back to India and interred in Kohima. A delegation member said they will not trace individual lineages, viewing the remains as collectively belonging to the Nagas.",
+  "why": "The repatriation highlights respect for indigenous heritage and encourages young Indians to learn about their cultural roots.",
+  "tags": [
+   "Naga heritage",
+   "repatriation",
+   "IndiaUK",
+   "cultural roots",
+   "history"
+  ],
+  "beats": {
+   "cover": "HISTORY COMES HOME",
+   "cover_accent": "HOME",
+   "beats": [
+    {
+     "title": "A PIECE MISSING",
+     "accent": "MISSING",
+     "query": "old museum storage",
+     "en": "For years, a part of India's history was missing. It was kept abroad, far from its people.",
+     "ml": "Varshangalku, India yennothoru charithra bhagam illathu, adu vilayirunnu, janangalude idattu dhoorathu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "aerial UK museum",
+     "en": "But actually, it was in the UK, at the Pitt Rivers Museum, where 39 Naga ancestors' remains were stored.",
+     "ml": "Pinne, adu UK il, Pitt Rivers Museum il, 39 Naga purathakargalude avasheshangal snehikamundu."
+    },
+    {
+     "title": "THE JOURNEY BACK",
+     "accent": "BACK",
+     "query": "flight landing",
+     "en": "These remains were brought back to India and taken to Kohima for a final rest.",
+     "ml": "Itha avasheshangal India ilekku Paradekki, anthyavishramam kodukkane Kohima ilekku."
+    },
+    {
+     "title": "WHY NO TRACING",
+     "accent": "TRACING",
+     "query": "family tree",
+     "en": "The delegation decided not to trace individual lineages, considering the remains as a collective heritage of the Nagas.",
+     "ml": "Prathinidhanam oru oru vamsavali trace cheyyathirikkathe, Naga purathakargalude samuhika parampara yennothu parigana."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students cultural event",
+     "en": "This repatriation highlights the importance of respecting indigenous heritage and encourages young Indians to learn about their roots.",
+     "ml": "Itha pratyavaranam swadeshi parampara snehikka pradhana importance kanichu, yuvavargal swantham moolam manasilaakki parichayam cheythu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "e147b32a9522",
+  "created": "2026-12-01T05:10:29+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+  "headline": "Insurance Firm Hit By Tech Outage",
+  "hook": "A major insurer's systems are still down after a week",
+  "what": "A big insurance company is facing a tech outage that has lasted for over a week. Some systems are coming back online, but the cause is still unknown. Employees are seeking help on Reddit.",
+  "why": "This outage matters because it affects how the company operates and serves its customers. Young Indians should be aware of the potential impact on services they use.",
+  "tags": [
+   "tech outage",
+   "insurance",
+   "system failure"
+  ]
+ },
+ {
+  "id": "45b85183f4d8",
+  "created": "2026-12-01T05:11:35+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+  "headline": "Cool European Gadgets",
+  "hook": "Find the perfect tech gift this holiday season",
+  "what": "Some cool European gadgets were found at a consumer gadgets show. These gadgets could make great gifts for tech lovers. They were discovered at IFA Berlin.",
+  "why": "These gadgets are worth considering for gift ideas. They might be a great fit for the tech enthusiast in your life.",
+  "tags": [
+   "European gadgets",
+   "tech gifts",
+   "gadgets show",
+   "holiday season",
+   "tech lovers"
+  ],
+  "beats": {
+   "cover": "EUROPEAN GADGETS UNCOVERED",
+   "cover_accent": "UNCOVERED",
+   "beats": [
+    {
+     "title": "PERFECT TECH GIFT",
+     "accent": "PERFECT",
+     "query": "holiday gift shopping",
+     "en": "Are you looking for the perfect tech gift this holiday season? Look no further!",
+     "ml": "Holiday season il, perfect tech gift anayirikkukayaanu? Veruthe pokko!"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "consumer gadgets show",
+     "en": "But actually, some cool European gadgets were found at a consumer gadgets show.",
+     "ml": "Pakshe, oru consumer gadgets show il, cool European gadgets kannan kazhiyathu."
+    },
+    {
+     "title": "COOL GADGETS FOUND",
+     "accent": "FOUND",
+     "query": "IFA Berlin exhibition",
+     "en": "These gadgets were discovered at IFA Berlin, a popular consumer gadgets show.",
+     "ml": "IFA Berlin il, ithu gadgets kannan kazhiyathu, a popular consumer gadgets show."
+    },
+    {
+     "title": "GREAT GIFT IDEAS",
+     "accent": "GIFT",
+     "query": "tech lovers using gadgets",
+     "en": "These gadgets could make great gifts for tech lovers, perfect for the holiday season.",
+     "ml": "Ithu gadgets, tech lovers inu kendayaanu, holiday season inu perfect."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "person holding iPhone",
+     "en": "These gadgets are worth considering for gift ideas, they might be a great fit for the tech enthusiast in your life.",
+     "ml": "Ithu gadgets, gift ideas inu parichintaanam, ninggaalude tech enthusiast inu great fit aakum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "006030af9c7d",
+  "created": "2026-12-01T05:12:07+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Vi",
+  "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETE5Sd05UQTd0RG41b0I3SGxTcWJvLXk0QlRZWFp0XzJDeHMxZU9UMUtpZ0dhb1JMcFdzcWJXRWRRX1ZYYjd2SUtfTVdKaGM4ZkpzWW14bjNkNFk?oc=5",
+  "headline": "New Shows On OTT",
+  "hook": "Check out the latest releases on your favorite streaming platforms",
+  "what": "Several new shows are being released on OTT platforms this week. The releases include a variety of content. Users can stream these shows from 28th Nov to 4th Dec.",
+  "why": "Young viewers can look forward to watching new content on OTT platforms. They can explore different genres and shows on various platforms.",
+  "tags": [
+   "OTT releases",
+   "new shows",
+   "streaming platforms"
+  ]
+ },
+ {
+  "id": "995d108e10bb",
+  "created": "2026-12-01T05:12:50+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXdteFZTZUltNzd0c1YyVFY1WE10ekk4ZTl6VnZWbWdQeXV5VGFRQ2JvRVdlcXpwRDItcHlpa2I1UnlsbFcwRnl3dW1VdmxCSDNhV3NnMTdEZDhqMUx3LVVkanRsdmRHYXdsZS0xOTdlSDM1dVMyTWExRlp2T3BCSWt2TFJZbzZLN3ZQQVlteUtkamVEV0dXekwwWlpFXzhjM3ROeE5CM0RNNG9Hd0xfeTd5aVbSAbwBQVVfeXFMTzFtS2dLdmdZLUdkRE9VZXJoRXg0MUNwbUxLNlc3Tlg1dXgwd1BWaU5ERlJGeGU4R1gzNFN2dEpCMWd4cVpzLVZiVWJxbmNWb05QQnZBa051dFFoWlpFYm90MFJtZFZFbUc2OF9LS2hIVEU2Q3hWVkd1aW95WHhwQ0x0QWJITnUzR1Ria25acnd6bVpnX2prUjFVeW1FMDZOTnlId3dLbmZzYzh2ZGNLckFKTHBlV1IyTzZqTWE?oc=5",
+  "headline": "AI Model Release Delayed",
+  "hook": "A major AI company hits the brakes on new tech",
+  "what": "Anthropic has delayed the release of its next AI model to focus on safety and security. The company is taking a step back to improve its technology. This move comes as employees express concerns over the safety of unreleased AI models.",
+  "why": "This development matters to young Indians as it highlights the importance of responsible AI development. It's essential to consider the potential impact of emerging technologies on society.",
+  "tags": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Innovation"
+  ],
+  "beats": {
+   "cover": "AI MODEL RELEASE DELAYED",
+   "cover_accent": "DELAYED",
+   "beats": [
+    {
+     "title": "NEW TECH COMING",
+     "accent": "TECH",
+     "query": "AI model demo",
+     "en": "A major AI company was set to release its next big thing, but something unexpected happened. The company hit the brakes on new tech.",
+     "ml": "Oru AI company next tech release cheythirikkukayayirunnu, pakshe oru ashcharyajanakamulla samanvayam undayirunnu. Company new tech release ayachavarathe brake idikkukayayirunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "red stop sign",
+     "en": "But actually, the delay is not a bad thing, it's a step back to focus on safety and security.",
+     "ml": "Pakshe actually, delay oru nashtamalla, safety um security um focus cheyyan avasanamulla oru step back anu."
+    },
+    {
+     "title": "WHY THE DELAY",
+     "accent": "DELAY",
+     "query": "employees meeting",
+     "en": "The company is taking this step as employees express concerns over the safety of unreleased AI models.",
+     "ml": "Company employees unreleased AI modelsinte safety koodathe ashankakal ullathukondu ithu step edukkunnu."
+    },
+    {
+     "title": "STEP BY STEP",
+     "accent": "STEP",
+     "query": "puzzle pieces falling",
+     "en": "The company wants to improve its technology, and this delay is a part of that process.",
+     "ml": "Company technology improve cheyyan thekkukayum, ithu delay aanu athinte oru bhagam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians using iPhone",
+     "en": "This development matters to young Indians as it highlights the importance of responsible AI development.",
+     "ml": "Ithu development young Indiansine ullathu, responsible AI developmentinte pradhana avashyam undaykum."
+    },
+    {
+     "title": "THE BIG PICTURE",
+     "accent": "PICTURE",
+     "query": "UPI app on smartphone",
+     "en": "It's essential to consider the potential impact of emerging technologies on society.",
+     "ml": "Emerging technologies societyine ullathu potential impact consider cheyyanam ashya avashyam anu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "06ca0df38330",
   "created": "2026-12-01T04:06:31+05:30",
   "category": "money",
@@ -1993,267 +2283,6 @@
      "query": "teenagers phone",
      "en": "Knowing the real limits of satellite internet stops misinformation and helps you spot fake news.",
      "ml": "സാറ്റലൈറ്റ് ഇന്റർനെറ്റിന്റെ യഥാർത്ഥ ശേഷി മനസ്സിലാക്കുന്നത് ഫേക്ക് ന്യൂസ്‌നെ തിരിച്ചറിയാൻ സഹായിക്കും, especially for you."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "485a4fd4a180",
-  "created": "2026-11-30T02:29:58+05:30",
-  "category": "money",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/sp-group-writes-to-tata-sons-seeks-rs-25-000-crore-share-buyback-12393791#publisher=newsstand",
-  "headline": "SP Group asks Tata Sons for Rs 25,000 cr buyback, wants payment now",
-  "hook": "A massive buyback request could reshape Tata’s capital moves.",
-  "what": "The SP Group sent a letter to Tata Sons requesting a share buyback worth Rs 25,000 crore. The group also demanded that the entire amount be paid upfront.",
-  "why": "Such a large buyback could affect Tata’s stock price and market sentiment, influencing investments and job prospects. Keep an eye on corporate news if you follow the market or hold Tata shares.",
-  "tags": [
-   "Tata",
-   "Buyback",
-   "SPGroup",
-   "Markets",
-   "Finance"
-  ]
- },
- {
-  "id": "f12dd59d32a4",
-  "created": "2026-11-30T01:39:56+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-  "headline": "INDIA bloc can't sway Stalin, Pawar on delimitation bills",
-  "hook": "Even top leaders stay firm on the delimitation issue.",
-  "what": "The INDIA alliance tried to win over M.K. Stalin and Sharad Pawar against the delimitation bills, but the outreach didn't change their position. Pawar gave no commitment, while Rahul Gandhi later said “It’s all good.”",
-  "why": "It shows the bloc’s limited influence over key regional figures, a sign for young voters to watch upcoming electoral reforms.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "INDIAbloc",
-   "Stalin",
-   "Pawar"
-  ],
-  "beats": {
-   "cover": "INDIA ALLIANCE CAN’T MOVE STALIN?",
-   "cover_accent": "STALIN",
-   "beats": [
-    {
-     "title": "CAN DELHI CONTROL?",
-     "accent": "CONTROL",
-     "query": "political meeting",
-     "en": "Can the central government sway regional powerhouses like M.K. Stalin on the delimitation debate?",
-     "ml": "Delhi central government M.K. Stalin‑നെ delimitation ചർച്ചയിൽ സ്വാധീനിക്കാനാകുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "stubborn leader",
-     "en": "But actually, Stalin stayed firm, and even Sharad Pawar gave no commitment.",
-     "ml": "പക്ഷേ, Stalin ഉറപ്പായി നിലകൊണ്ടു, Sharad Pawar‑യും വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ."
-    },
-    {
-     "title": "INDIA'S PITCH",
-     "accent": "PITCH",
-     "query": "political outreach",
-     "en": "The INDIA alliance launched a high‑profile outreach, hoping to win their votes on the delimitation bills.",
-     "ml": "INDIA കൂട്ടായ്മ delimitation ബില്ലുകളിൽ അവരുടെ വോട്ട് നേടാൻ ഒരു വലിയ ഔട്രീച്ച് നടത്തി."
-    },
-    {
-     "title": "NO COMMITMENT",
-     "accent": "COMMITMENT",
-     "query": "Pawar shaking head",
-     "en": "Pawar listened but walked away without promising any support.",
-     "ml": "Pawar കേട്ടു, പക്ഷേ പിന്തുണയുടെ വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ പോയി."
-    },
-    {
-     "title": "RAHUL'S REACTION",
-     "accent": "REACTION",
-     "query": "Rahul Gandhi speaking",
-     "en": "Later Rahul Gandhi shrugged, saying “It’s all good,” accepting the setback.",
-     "ml": "പിന്നീട് Rahul Gandhi ചുമ്മി, “It’s all good” എന്ന് പറഞ്ഞു, പരാജയം അംഗീകരിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For you, it shows the bloc’s limited influence, meaning upcoming electoral reforms could reshape power dynamics.",
-     "ml": "ഇത് നിങ്ങളുടെ jaoks, bloc‑ന്റെ സ്വാധീനം പരിമിതമാണെന്ന് കാണിക്കുന്നു, അതിനാൽ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പ് പരിഷ്കാരങ്ങൾ ശക്തി സമത്വം മാറ്റാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "e3e992f8d686",
-  "created": "2026-11-30T01:40:06+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-  "headline": "SpaceX says Starlink not used by Iran against US",
-  "hook": "SpaceX pushes back on claims about its satellite internet in warfare",
-  "what": "SpaceX has publicly denied reports that its Starlink system was employed by the Iranian military in attacks against the United States. The company said the allegations are inaccurate.",
-  "why": "Knowing how satellite internet can be involved in conflicts helps young people understand tech's global impact and the need to verify such claims.",
-  "tags": [
-   "SpaceX",
-   "Starlink",
-   "Iran",
-   "US",
-   "Tech"
-  ]
- },
- {
-  "id": "9a863ac27991",
-  "created": "2026-11-30T00:46:17+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/pm-modi-takes-a-naraz-fufa-dig-at-opponents-on-eve-of-delimitation-vote-12393267#publisher=newsstand",
-  "headline": "Modi uses ‘Naraz Fufa’ jab ahead of delimitation vote",
-  "hook": "Prime Minister throws a cheeky dig at rivals before a key vote.",
-  "what": "Prime Minister Narendra Modi, while speaking at Bharat Mandapam in New Delhi, used the phrase “Naraz Fufa” aimed at his political opponents. The comment came on the eve of a parliamentary vote on delimitation.",
-  "why": "The delimitation vote could reshape constituency boundaries, affecting future elections and representation. Young Indians should stay informed about such political moves.",
-  "tags": [
-   "Modi",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "MODI'S CHEEKY DIG",
-   "cover_accent": "CHEEKY",
-   "beats": [
-    {
-     "title": "WHAT DID MODI SAY?",
-     "accent": "WHAT",
-     "query": "prime minister speech",
-     "en": "Did you catch what Prime Minister Modi shouted at the Bharat Mandapam?",
-     "ml": "Prime Minister Modi Bharat Mandapam‑il paranjathu ningal kettirikkuno?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "crowd reaction",
-     "en": "But actually, the phrase was ‘Naraz Fufa’, a cheeky jab at his rivals.",
-     "ml": "Pakshe, athu ‘Naraz Fufa’ enna phrase aanu, avarude rivals‑ine cheeky jab."
-    },
-    {
-     "title": "MEANING OF NARAZ",
-     "accent": "NARAZ",
-     "query": "text meme",
-     "en": "‘Naraz Fufa’ literally means ‘angry uncle’, used to mock opponents as grumpy.",
-     "ml": "‘Naraz Fufa’ ennu paranjal ‘angry uncle’ enna artham, opponents‑ine grumpy aayi mock cheyyunnu."
-    },
-    {
-     "title": "WHY THIS TIMING?",
-     "accent": "TIMING",
-     "query": "parliament vote",
-     "en": "He said it just before the key delimitation vote that could redraw constituencies.",
-     "ml": "Ithu avane key delimitation vote‑inu munpu paranjathu, constituency boundaries‑ine punarutharippan sadhyatha undu."
-    },
-    {
-     "title": "WHAT IS DELIMITATION?",
-     "accent": "DELIMITATION",
-     "query": "map boundaries",
-     "en": "Delimitation decides how many voters each seat gets, shaping future elections.",
-     "ml": "Delimitation ennu paranjal, oru seat‑il evide voters varum ennathu decide cheyyunnu, future elections‑ine shape cheyyum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, these changes may affect the next election you vote in, so stay informed.",
-     "ml": "Indian teens‑inekk, ithu next election‑ile vote‑ine affect cheyyum, athukondu news‑ukalil updated aayirikkuka."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "264f175bcb12",
-  "created": "2026-11-30T00:46:28+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
-  "headline": "Uddhav Thackeray calls support for Delimitation Bill a betrayal",
-  "hook": "The Shiv Sena chief slams allies for backing a controversial bill",
-  "what": "Uddhav Thackeray said supporting the Delimitation Bill betrays Tamil Nadu. He asked the DMK leader to rethink the stance and told Sharad Pawar to prioritize state and national interests over party lines. The Shiv Sena (UBT) whip now includes six MPs who shifted to Eknath Shinde's camp.",
-  "why": "The debate could reshape political alliances ahead of upcoming elections, affecting policies that impact youth. Stay informed about party positions and upcoming votes.",
-  "tags": [
-   "politics",
-   "TamilNadu",
-   "Delimitation",
-   "ShivSena",
-   "DMK"
-  ]
- },
- {
-  "id": "d853b2626777",
-  "created": "2026-11-29T23:43:00+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd2xSRi0wREt1bW1PeEFFUHVaNkV3OEFCLWViMkNJVEp3cW9MMmhnZ1VRUTdiQWx5LTdCNk5fSUgtbUlxc2ZCTW14RkxWSk5zTXJQeldKc3NHVk5DRUJGVkRzWm1LYTdHd3dsU2F1dFdud2Z0NUpIblY4VjBWeTFseGhiZ3B4VVduQW95MjZBTmdEMVNqZlMzQV9VQ2dRdDlnR2xKMGhjTDdXam5nT2NjTng2eHVhdXhhLWg5YTZyNmdsa1FIZjVTY1EwWXR3bzNYRW9SNVljWUFtdzByUk00UnFPY2xLdE50STZNaNIB8wFBVV95cUxOSEN2TEhpTmZQcEdKNWJLOUxoNUtRVDdkWllZUUZhYWVzd3h5aWh4VjFEaElQN1FMeUM3eXlHNFlNNXVUYXdmOU9fTDU4VzI1U3RGSi1FZnVSWHR6N2JRMjB5S2dHYlc5bjBwYWk4Mk01bkJRMEMxLWIyZkx6ODR5emZYR0hwWmFZMk9XWVhmOGJiNUZGbmUyVDhfYVlZaTNTRmpXOWloYUhxa0hMS2NRRmhYd01xX21YRGhfa2gyV1VLaWFuSVlvb1NzVkZ6aFREb2s1RXFGYWtYRXRjc2NDVDkwLWVpVkRYcXNxVUQ2OXJETkU?oc=5",
-  "headline": "INDIA bloc meets Sharad Pawar in Mumbai over delimitation bill",
-  "hook": "Top opposition leaders gathered to press the veteran politician on a key reform.",
-  "what": "Leaders of the INDIA alliance travelled to Mumbai and met Sharad Pawar to discuss the Delimitation Bill. The AAP issued a whip directing its MPs to attend Lok Sabha sessions from November 30 to December 4. Rohit Pawar asked NCP (SP) MPs to vote against the bill.",
-  "why": "The bill could redraw electoral boundaries, influencing future elections and representation. Young voters should follow the debate to see how constituency changes may affect their vote.",
-  "tags": [
-   "delimitation",
-   "politics",
-   "INDIAbloc",
-   "SharadPawar",
-   "youthvote"
-  ],
-  "beats": {
-   "cover": "WHO WILL REDRAW YOUR VOTE?",
-   "cover_accent": "VOTE",
-   "beats": [
-    {
-     "title": "YOUR VOTE MAP?",
-     "accent": "VOTE",
-     "query": "city skyline Mumbai",
-     "en": "Ever wondered who decides the lines on your voting map?",
-     "ml": "നിങ്ങളുടെ വോട്ട് മാപ്പിന്റെ രേഖകൾ ആരാണ് തീരുമാനിക്കുന്നത് എന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians shaking hands",
-     "en": "It’s not just the Election Commission – opposition leaders are pulling the strings.",
-     "ml": "വാസ്തവത്തിൽ, ഇത് തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ മാത്രം അല്ല – വിരുദ്ധ നേതാക്കൾ തന്നെ ഈ ചക്രവാളം നിയന്ത്രിക്കുന്നു."
-    },
-    {
-     "title": "MEETING IN MUMBAI",
-     "accent": "MUMBAI",
-     "query": "Mumbai conference hall",
-     "en": "Leaders of the INDIA alliance flew to Mumbai to meet veteran Sharad Pawar about the Delimitation Bill.",
-     "ml": "ഇൻഡിയാ കൂട്ടായ്മയുടെ നേതാക്കൾ മുംബൈയിലേക്ക് പറന്ന്, ശാരദ് പാവറുമായി ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ച ചെയ്തു."
-    },
-    {
-     "title": "AAP WHIP ISSUED",
-     "accent": "WHIP",
-     "query": "parliament session",
-     "en": "The AAP even issued a whip, telling its MPs to be in the Lok Sabha from Nov 30 to Dec 4.",
-     "ml": "എ.എ.പി. ഒരു വിസിൽ പുറപ്പെടുവിച്ചു, അവരുടെ എംപികളോട് നവംബർ 30 മുതൽ ഡിസംബർ 4 വരെ ലൊക് സബയിൽ ഹാജരാകാൻ."
-    },
-    {
-     "title": "ROHIT'S CALL",
-     "accent": "ROHIT",
-     "query": "Rohit Pawar speaking",
-     "en": "Rohit Pawar urged NCP (SP) MPs to vote against the bill, aiming to block the redrawing of seats.",
-     "ml": "റോഹിത് പാവർ, എൻ.സി.പി (എസ്.പി) എംപികളോട് ബിൽക്ക് എതിർവായി വോട്ട് ചെയ്യാൻ ആഹ്വാനം ചെയ്തു, സീറ്റ്‌കളുടെ പുനർവിതരണം തടയാൻ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters using phones",
-     "en": "If the boundaries change, the next election could look very different for you – so stay tuned.",
-     "ml": "വീതി മാറിയാൽ, അടുത്ത തിരഞ്ഞെടുപ്പ് നിങ്ങളുടെ jaoks വളരെ വ്യത്യസ്തമാകും – അതിനാൽ ഈ ചർച്ച പിന്തുടരൂ."
     }
    ],
    "ml_ok": true

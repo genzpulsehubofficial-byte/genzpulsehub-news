@@ -1,0 +1,40 @@
+{
+ "id": "006030af9c7d",
+ "created": "2026-12-01T05:12:07+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Vi",
+ "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETE5Sd05UQTd0RG41b0I3SGxTcWJvLXk0QlRZWFp0XzJDeHMxZU9UMUtpZ0dhb1JMcFdzcWJXRWRRX1ZYYjd2SUtfTVdKaGM4ZkpzWW14bjNkNFk?oc=5",
+ "source_count": 3,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "New Shows On OTT",
+  "hook": "Check out the latest releases on your favorite streaming platforms",
+  "what": "Several new shows are being released on OTT platforms this week. The releases include a variety of content. Users can stream these shows from 28th Nov to 4th Dec.",
+  "why": "Young viewers can look forward to watching new content on OTT platforms. They can explore different genres and shows on various platforms.",
+  "tags": [
+   "OTT releases",
+   "new shows",
+   "streaming platforms"
+  ]
+ },
+ "ml": {
+  "headline": "ഒടിടിയിൽ പുതിയ ഷോകൾ",
+  "hook": "നിങ്ങളുടെ ഇഷ്ടപ്പെടുന്ന ആപ്പിൽ സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകളിലെ പുതിയ റിലീസുകൾ പരിശോധിക്കുക",
+  "what": "ഈ ആഴ്ച ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ നിരവധി പുതിയ ഷോകൾ റിലീസ് ചെയ്യുന്നു. നവംബർ 28 മുതൽ ഡിസംബർ 4 വരെ ഈ ഷോകൾ സ്ട്രീമിംഗ് ചെയ്യാം.",
+  "why": "യുവ വീക്ഷകർക്ക് ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ പുതിയ കന്റന്റ് കാണാൻ കഴിയും. വിവിധ ജന്രകൾ ഉൾപ്പെടെയുള്ള വിവിധ ഷോകൾ അവർക്ക് ലഭ്യമാണ്.",
+  "tags": [
+   "ഒടിടി റിലീസുകൾ",
+   "പുതിയ ഷോകൾ",
+   "സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകൾ"
+  ],
+  "say": "നിങ്ങൾക്ക് നിങ്ങളുടെ ഫോൺ ഉപയോഗിച്ച് നിങ്ങളുടെ ഇഷ്ടപ്പെടുന്ന ആപ്പിൽ സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകൾ പരിശോധിക്കാം. അവിടെ നിരവധി പുതിയ ഷോകൾ റിലീസ് ചെയ്യുന്നു. നവംബർ 28 മുതൽ ഡിസംബർ 4 വരെ ഈ ഷോകൾ സ്ട്രീമിംഗ് ചെയ്യാം. യുവ വീക്ഷകർക്ക് ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ പുതിയ കന്ടന്റ് കാണാൻ കഴിയും. വിവിധ ജന്രകൾ ഉൾപ്പെടെയുള്ള വിവിധ ഷോകൾ അവർക്ക് ലഭ്യമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "OTT releases",
+   "new shows",
+   "streaming platforms"
+  ]
+ }
+}

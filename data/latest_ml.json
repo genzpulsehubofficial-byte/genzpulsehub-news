@@ -1,5 +1,210 @@
 [
  {
+  "id": "c0ddecf7b418",
+  "created": "2026-12-01T05:09:14+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-makes-gayatri-mantra-recitation-mandatory-during-morning-assembly-in-govt-schools/article71762365.ece",
+  "headline": "ഉത്തരാഖണ്ഡം സ്കൂളുകളിൽ ഗായത്രി മന്ത്രം നിർബന്ധിതം",
+  "hook": "നിങ്ങളുടെ സ്കൂൾ പ്രഭാതം ഇനി മന്ത്രം പാടലോടെ തുടങ്ങാം.",
+  "what": "ഉത്തരാഖണ്ഡം സംസ്ഥാന സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം വായിക്കാൻ നിർദ്ദേശിച്ചു. പ്രധാനമന്ത്രി പുഷ്കർ സിംഗ് ധാമി വിദ്യാർത്ഥികളെ ഇതിൽ നിർബന്ധിതമാക്കില്ലെന്ന് വ്യക്തമാക്കി.",
+  "why": "പൊതു വിദ്യാഭ്യാസത്തിൽ മത ചടങ്ങൾ ഉൾപ്പെടുത്തുന്നത് വിദ്യാർത്ഥികളും മാതാപിതാക്കളും അവരുടെ അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ ആവശ്യകത ഉയർത്തുന്നു.",
+  "tags": [
+   "ഉത്തരാഖണ്ഢ",
+   "പാഠശാലനയം",
+   "ഗായത്രിമന്ത്രം",
+   "വിദ്യാഭ്യാസം"
+  ],
+  "say": "നിങ്ങളുടെ സ്കൂൾ പ്രഭാതം ഇനി ഗായത്രി മന്ത്രം പാടലോടെ തുടങ്ങും. ഉത്തരാഖണ്ഡം സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം വായിക്കാൻ നിർദ്ദേശിച്ചു. പ്രധാനമന്ത്രി പുഷ്കർ സിംഗ് ധാമി വിദ്യാർത്ഥികളെ ഇതിൽ നിർബന്ധിതമാക്കില്ലെന്ന് പറഞ്ഞു. മത ചടങ്ങൾ പൊതുവിദ്യാഭ്യാസത്തിൽ ഉൾപ്പെടുത്തുന്നത്, വിദ്യാർത്ഥികളും മാതാപിതാക്കളും അവരുടെ അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ ആവശ്യം ഉയർത്തുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "Uttarakhand",
+   "schoolpolicy",
+   "GayatriMantra",
+   "education"
+  ],
+  "beats": {
+   "cover": "YOUR SCHOOL MAY CHANT",
+   "cover_accent": "CHANT",
+   "beats": [
+    {
+     "title": "MORNING MANTRA?",
+     "accent": "MANTRA",
+     "query": "school assembly",
+     "en": "Imagine walking into your school assembly and hearing a chant you’ve never heard before.",
+     "ml": "നിങ്ങൾ സ്കൂൾ പ്രഭാത അസംബ്ലിയിൽ പ്രവേശിച്ച്, മുമ്പ് കേട്ടിട്ടില്ലാത്ത ഒരു മന്ത്രം കേൾക്കാൻ സാധ്യതയുണ്ട്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government order",
+     "en": "The Uttarakhand government has officially ordered the Gayatri Mantra to be recited in every government school’s morning assembly.",
+     "ml": "ഉത്തരാഖണ്ഡ് സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം ചൊല്ലാൻ നിർദ്ദേശം നൽകി."
+    },
+    {
+     "title": "WHAT IS GAYATRI?",
+     "accent": "GAYATRI",
+     "query": "Gayatri mantra",
+     "en": "The Gayatri Mantra is a 24‑syllable Vedic hymn praising the sun, traditionally sung at sunrise.",
+     "ml": "ഗായത്രി മന്ത്രം 24 അക്ഷരങ്ങളുള്ള ഒരു വേദിക സങ്കീർത്തനമാണ്, സൂര്യനെ സ്തുതിച്ച് പ്രഭാതത്തിൽ പാടപ്പെടുന്നു."
+    },
+    {
+     "title": "VOLUNTARY OR NOT?",
+     "accent": "VOLUNTARY",
+     "query": "students choosing",
+     "en": "Chief Minister Pushkar Singh Dhami says students won’t be forced, but the chant will be on the official agenda.",
+     "ml": "മുഖ്യമന്ത്രി പുഷ്കർ സിംഗ് ധാമി പറയുന്നു, വിദ്യാർത്ഥികളെ നിർബന്ധിക്കില്ല, പക്ഷേ മന്ത്രം ഔദ്യോഗിക ക്രമത്തിൽ ഉൾപ്പെടും."
+    },
+    {
+     "title": "YOUR RIGHTS?",
+     "accent": "RIGHTS",
+     "query": "parents protest",
+     "en": "Parents and students can voice concerns, as mixing religion with public education raises legal questions.",
+     "ml": "മാതാപിതാക്കളും വിദ്യാർത്ഥികളും അവരുടെ ആശങ്കകൾ പ്രകടിപ്പിക്കാൻ കഴിയും, കാരണം മതം പൊതു വിദ്യാഭ്യാസത്തിൽ ചേർക്കുന്നത് നിയമപരമായ ചോദ്യങ്ങൾ ഉയർത്തുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young people",
+     "en": "Knowing this policy helps you protect your freedom to speak, pray, or stay silent in school.",
+     "ml": "ഈ നയം അറിയുന്നത്, സ്കൂളിൽ നിങ്ങൾക്ക് സംസാരിക്കാനും, പ്രാർത്ഥിക്കാനും, അല്ലെങ്കിൽ മൗനം പാലിക്കാനും ഉള്ള സ്വാതന്ത്ര്യം സംരക്ഷിക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "a63aa8addda2",
+  "created": "2026-12-01T05:09:24+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/nagaland/skeletal-remains-of-39-naga-ancestors-buried-in-kohima-after-decades-in-uk-museum/article71761906.ece",
+  "headline": "യുകെയിൽ നിന്നു തിരികെ വന്ന 39 നാഗാ പൂർവികരുടെ അവശിഷ്ടങ്ങൾ കൊഹിമയിൽ അടക്കം",
+  "hook": "വർഷങ്ങളോളം വിദേശത്തിരുന്ന നമ്മുടെ ചരിത്രം, ഒടുവിൽ സ്വന്തം മണ്ണിൽ ഉറങ്ങുന്നു.",
+  "what": "പിറ്റ് റിവേഴ്സ് മ്യൂസിയത്തിൽ സൂക്ഷിച്ചിരുന്ന 39 നാഗാ പൂർവികരുടെ അസ്ഥി അവശിഷ്ടങ്ങൾ, ഇന്ത്യയിലേക്ക് കൊണ്ടുവന്ന് കൊഹിമയിൽ അടക്കപ്പെട്ടു. പ്രതിനിധി സംഘം അവയുടെ വംശാവലി കണ്ടെത്താൻ ശ്രമിക്കില്ലെന്ന്, അവയെ മുഴുവൻ നാഗാ സമൂഹം സ്വന്തമെന്ന് പറഞ്ഞു.",
+  "why": "ഇത് സാംസ്കാരിക പൈതൃകത്തെ മാനിക്കുന്നതിന്റെ പ്രാധാന്യം കാണിക്കുന്നു, യുവാക്കൾക്ക് സ്വന്തം ചരിത്രത്തെക്കുറിച്ച് കൂടുതൽ അറിയാൻ പ്രചോദനമാകും.",
+  "tags": [
+   "നാഗാ",
+   "പൈതൃകം",
+   "വാപസ്‌സ്ഥാപനം",
+   "ചരിത്രം",
+   "കൊഹിമ"
+  ],
+  "say": "വർഷങ്ങളോളം വിദേശത്തിരുന്ന നമ്മുടെ ചരിത്രം, ഒടുവിൽ സ്വന്തം മണ്ണിൽ ഉറങ്ങുന്നു. പിറ്റ് റിവേഴ്സ് മ്യൂസിയത്തിൽ സൂക്ഷിച്ചിരുന്ന 39 നാഗാ പൂർവികരുടെ അസ്ഥി അവശിഷ്ടങ്ങൾ, ഇന്ത്യയിലേക്ക് കൊണ്ടുവന്ന് കൊഹിമയിൽ അടക്കപ്പെട്ടു. പ്രതിനിധി സംഘം അവയുടെ വംശാവലി കണ്ടെത്താൻ ശ്രമിക്കില്ലെന്ന്, അവയെ മുഴുവൻ നാഗാ സമൂഹം സ്വന്തമെന്ന് പറഞ്ഞു. ഇതു സാംസ്കാരിക പൈതൃകത്തെ മാനിക്കുന്നതിന്റെ പ്രാധാന്യം കാണിക്കുന്നു, യുവാക്കൾക്ക് സ്വന്തം ചരിത്രത്തെക്കുറിച്ച് കൂടുതൽ അറിയാൻ പ്രചോദനമാകും.",
+  "ok": true,
+  "tags_en": [
+   "Naga heritage",
+   "repatriation",
+   "IndiaUK",
+   "cultural roots",
+   "history"
+  ]
+ },
+ {
+  "id": "e147b32a9522",
+  "created": "2026-12-01T05:10:29+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+  "headline": "ഇൻഷുറൻസ് കമ്പനിയെ ബാധിച്ച ടെക്ക് പരാജയം",
+  "hook": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല.",
+  "what": "ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു, ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു.",
+  "why": "ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. പ്രത്യേകിച്ച് ഉപയോഗിക്കുന്ന സേവനങ്ങളിൽ സാധ്യമായ സ്വാധീനം കൊണ്ട് യുവ ഇന്ത്യക്കാർക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "tags": [
+   "ടെക്ക് പരാജയം",
+   "ഇൻഷുറൻസ്",
+   "സിസ്റ്റം പരാജയം"
+  ],
+  "say": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല. ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു. ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു. ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. നിങ്ങൾക്ക് ഇൻഷുറൻസ് പോലീസ് ഉണ്ടെങ്കിൽ, ഇത് നിങ്ങളുടെ ജോലിക്ക് സ്വാധീനം ചെലുത്തിയേക്കാം. അതുകൊണ്ട്, നിങ്ങൾക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "ok": true,
+  "tags_en": [
+   "tech outage",
+   "insurance",
+   "system failure"
+  ]
+ },
+ {
+  "id": "45b85183f4d8",
+  "created": "2026-12-01T05:11:35+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+  "headline": "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
+  "hook": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ പരിപാടി",
+  "what": "ഒരു കൺസ്യൂമർ ഗാഡ്ജറ്റ് ഷോയിൽ ചില തണുത്ത യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ കണ്ടെത്തി. ഇവ ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങളായിരിക്കും. IFA Berlin എന്ന ഇടത്താണ് ഇവയെ കണ്ടെത്തിയത്.",
+  "why": "സമ്മാന ആശയങ്ങൾക്കായി ഈ ഗാഡ്ജറ്റുകൾ പരിഗണിക്കുന്നത് നന്നായിരിക്കും. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു മികച്ച തിരഞ്ഞെടുപ്പായിരിക്കും.",
+  "tags": [
+   "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
+   "ടെക്ക് സമ്മാനങ്ങൾ",
+   "ഗാഡ്ജറ്റ് ഷോ",
+   "ഹോളിഡേ സീസൺ",
+   "ടെക്ക് പ്രിയന്മാർ"
+  ],
+  "say": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ നിങ്ങൾ തിരഞ്ഞെടുക്കാൻ പോകുന്നുണ്ട്. ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങൾ ആയിരിക്കും ഇത്. IFA Berlin എന്ന ഷോയിൽ നിന്നുള്ള ഗാഡ്ജറ്റുകൾ. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു തിരഞ്ഞെടുപ്പായിരിക്കും. സമ്മാനം ചെയ്യാൻ നിങ്ങൾക്ക് ഇത് ഒരു മികച്ച ആശയമായിരിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "European gadgets",
+   "tech gifts",
+   "gadgets show",
+   "holiday season",
+   "tech lovers"
+  ]
+ },
+ {
+  "id": "006030af9c7d",
+  "created": "2026-12-01T05:12:07+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Vi",
+  "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETE5Sd05UQTd0RG41b0I3SGxTcWJvLXk0QlRZWFp0XzJDeHMxZU9UMUtpZ0dhb1JMcFdzcWJXRWRRX1ZYYjd2SUtfTVdKaGM4ZkpzWW14bjNkNFk?oc=5",
+  "headline": "ഒടിടിയിൽ പുതിയ ഷോകൾ",
+  "hook": "നിങ്ങളുടെ ഇഷ്ടപ്പെടുന്ന ആപ്പിൽ സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകളിലെ പുതിയ റിലീസുകൾ പരിശോധിക്കുക",
+  "what": "ഈ ആഴ്ച ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ നിരവധി പുതിയ ഷോകൾ റിലീസ് ചെയ്യുന്നു. നവംബർ 28 മുതൽ ഡിസംബർ 4 വരെ ഈ ഷോകൾ സ്ട്രീമിംഗ് ചെയ്യാം.",
+  "why": "യുവ വീക്ഷകർക്ക് ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ പുതിയ കന്റന്റ് കാണാൻ കഴിയും. വിവിധ ജന്രകൾ ഉൾപ്പെടെയുള്ള വിവിധ ഷോകൾ അവർക്ക് ലഭ്യമാണ്.",
+  "tags": [
+   "ഒടിടി റിലീസുകൾ",
+   "പുതിയ ഷോകൾ",
+   "സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകൾ"
+  ],
+  "say": "നിങ്ങൾക്ക് നിങ്ങളുടെ ഫോൺ ഉപയോഗിച്ച് നിങ്ങളുടെ ഇഷ്ടപ്പെടുന്ന ആപ്പിൽ സ്ട്രീമിംഗ് പ്ലാറ്റ്‌ഫോമുകൾ പരിശോധിക്കാം. അവിടെ നിരവധി പുതിയ ഷോകൾ റിലീസ് ചെയ്യുന്നു. നവംബർ 28 മുതൽ ഡിസംബർ 4 വരെ ഈ ഷോകൾ സ്ട്രീമിംഗ് ചെയ്യാം. യുവ വീക്ഷകർക്ക് ഒടിടി പ്ലാറ്റ്‌ഫോമുകളിൽ പുതിയ കന്ടന്റ് കാണാൻ കഴിയും. വിവിധ ജന്രകൾ ഉൾപ്പെടെയുള്ള വിവിധ ഷോകൾ അവർക്ക് ലഭ്യമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "OTT releases",
+   "new shows",
+   "streaming platforms"
+  ]
+ },
+ {
+  "id": "995d108e10bb",
+  "created": "2026-12-01T05:12:50+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXdteFZTZUltNzd0c1YyVFY1WE10ekk4ZTl6VnZWbWdQeXV5VGFRQ2JvRVdlcXpwRDItcHlpa2I1UnlsbFcwRnl3dW1VdmxCSDNhV3NnMTdEZDhqMUx3LVVkanRsdmRHYXdsZS0xOTdlSDM1dVMyTWExRlp2T3BCSWt2TFJZbzZLN3ZQQVlteUtkamVEV0dXekwwWlpFXzhjM3ROeE5CM0RNNG9Hd0xfeTd5aVbSAbwBQVVfeXFMTzFtS2dLdmdZLUdkRE9VZXJoRXg0MUNwbUxLNlc3Tlg1dXgwd1BWaU5ERlJGeGU4R1gzNFN2dEpCMWd4cVpzLVZiVWJxbmNWb05QQnZBa051dFFoWlpFYm90MFJtZFZFbUc2OF9LS2hIVEU2Q3hWVkd1aW95WHhwQ0x0QWJITnUzR1Ria25acnd6bVpnX2prUjFVeW1FMDZOTnlId3dLbmZzYzh2ZGNLckFKTHBlV1IyTzZqTWE?oc=5",
+  "headline": "AI മോഡൽ പുറത്തിറക്കൽ മാറ്റിവയ്ക്കുന്നു",
+  "hook": "ഒരു പ്രമുഖ AI കമ്പനി പുതിയ സാങ്കേതികവിദ്യയിൽ ബ്രേക്ക് അമർത്തുന്നു",
+  "what": "Anthropic എന്ന കമ്പനി അതിന്റെ അടുത്ത AI മോഡൽ പുറത്തിറക്കുന്നത് മാറ്റിവയ്ക്കുകയാണ്. സുരക്ഷയും സുരക്ഷിതതയും ശ്രദ്ധിക്കാൻ കമ്പനി തങ്ങളുടെ സാങ്കേതികവിദ്യ മെച്ചപ്പെടുത്താൻ ഒരു പാഴ്സ് എടുക്കുകയാണ്. പുറത്തിറക്കാത്ത AI മോഡലുകൾ സുരക്ഷിതമല്ലാത്തതിനാൽ ജീവനക്കാർ ആശങ്കപ്പെടുന്നതിനാൽ ഈ നീക്കം വരുന്നു.",
+  "why": "നവീന സാങ്കേതികവിദ്യകളുടെ സമൂഹത്തെ ബാധിക്കാവുന്ന സാധ്യതകൾ പരിഗണിക്കേണ്ടതിനാൽ ഈ വികസനം യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. ഉത്തരവാദിത്തമുള്ള AI വികസനത്തിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "tags": [
+   "AI",
+   "സാങ്കേതികവിദ്യ",
+   "സുരക്ഷ",
+   "പുതുമ"
+  ],
+  "say": "ഒരു പ്രമുഖ AI കമ്പനി, Anthropic, പുതിയ സാങ്കേതികവിദ്യയിൽ ബ്രേക്ക് അമർത്തുന്നു. അവർ അടുത്ത AI മോഡൽ പുറത്തിറക്കുന്നത് മാറ്റിവയ്ക്കുകയാണ്. സുരക്ഷയും സുരക്ഷിതതയും ശ്രദ്ധിക്കാൻ, കമ്പനി തങ്ങളുടെ സാങ്കേതികവിദ്യ മെച്ചപ്പെടുത്താൻ ഒരു പാഴ്സ് എടുക്കുകയാണ്. പുറത്തിറക്കാത്ത AI മോഡലുകൾ സുരക്ഷിതമല്ലാത്തതിനാൽ, ജീവനക്കാർ ആശങ്കപ്പെടുന്നു. ഈ വികസനം യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. നവീന സാങ്കേതികവിദ്യകളുടെ സമൂഹത്തെ ബാധിക്കാവുന്ന സാധ്യതകൾ പരിഗണിക്കേണ്ടതിനാൽ, ഉത്തരവാദിത്തമുള്ള AI വികസനത്തിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Innovation"
+  ]
+ },
+ {
   "id": "06ca0df38330",
   "created": "2026-12-01T04:06:31+05:30",
   "category": "money",
@@ -1537,269 +1742,6 @@
      "query": "teenagers phone",
      "en": "Knowing the real limits of satellite internet stops misinformation and helps you spot fake news.",
      "ml": "സാറ്റലൈറ്റ് ഇന്റർനെറ്റിന്റെ യഥാർത്ഥ ശേഷി മനസ്സിലാക്കുന്നത് ഫേക്ക് ന്യൂസ്‌നെ തിരിച്ചറിയാൻ സഹായിക്കും, especially for you."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "485a4fd4a180",
-  "created": "2026-11-30T02:29:58+05:30",
-  "category": "money",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/sp-group-writes-to-tata-sons-seeks-rs-25-000-crore-share-buyback-12393791#publisher=newsstand",
-  "headline": "SP Group, Tata Sons‑നെ ₹ 25,000 കോടി ഷെയർ ബൈബാക്ക്, മുൻകൂട്ടി പണമടയ്ക്കാൻ ആവശ്യപ്പെട്ടു",
-  "hook": "ഇത്ര വലിയ ബൈബാക്ക് അഭ്യർത്ഥന ടാറ്റയുടെ മാർക്കറ്റിൽ മാറ്റം വരുത്താം.",
-  "what": "SP Group, Tata Sons‑ന് ₹ 25,000 കോടി ഷെയർ ബൈബാക്ക് ആവശ്യപ്പെട്ട് ഒരു കത്ത് അയച്ചു. കൂടാതെ, മുഴുവൻ തുക മുൻകൂട്ടി അടയ്ക്കണമെന്ന് അവർ ആവശ്യപ്പെട്ടു.",
-  "why": "ഇത് ടാറ്റയുടെ സ്റ്റോക്ക് വിലയും മാർക്കറ്റ് മനോഭാവവും ബാധിക്കാം, അതിനാൽ നിക്ഷേപം, ജോലികൾ എന്നിവയിൽ സ്വാധീനം ഉണ്ടാകും. മാർക്കറ്റ് വാർത്തകൾ ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "ടാറ്റ",
-   "ബൈബാക്ക്",
-   "എസ്‌പി ഗ്രൂപ്പ്",
-   "മാർക്കറ്റ്",
-   "ഫിനാൻസ്"
-  ],
-  "ok": true,
-  "tags_en": [
-   "Tata",
-   "Buyback",
-   "SPGroup",
-   "Markets",
-   "Finance"
-  ]
- },
- {
-  "id": "f12dd59d32a4",
-  "created": "2026-11-30T01:39:56+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-  "headline": "INDIA ബ്ലോക്ക് സ്റ്റാലിനും പവറിനും ഡെലിമിറ്റേഷൻ ബിൽസ്മേൽ സ്വാധീനം ചെലുത്താൻ പരാജയപ്പെട്ടു",
-  "hook": "മുൻനിര നേതാക്കൾ ഡെലിമിറ്റേഷൻ വിഷയത്തിൽ ഉറച്ച നിലപാട് തുടരുന്നു.",
-  "what": "INDIA കൂട്ടായ്മ M.K. സ്റ്റാലിനും ശാരദ് പവറിനും ഡെലിമിറ്റേഷൻ ബിൽസിനെതിരെ സമ്മതിപ്പിക്കാൻ ശ്രമിച്ചു, പക്ഷേ അവരുടെ നിലപാട് മാറിയില്ല. പവറിന് ഉറപ്പില്ല, രാഹുൽ ഗാന്ധി “എല്ലാം സുഖം” എന്ന് പറഞ്ഞു.",
-  "why": "കൂട്ടായ്മയുടെ പ്രധാന പ്രദേശിക നേതാക്കളിലേക്കുള്ള സ്വാധീനം പരിമിതമാണെന്ന് ഇത് കാണിക്കുന്നു, വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിൽ യുവ വോട്ടർമാർ ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "രാഷ്ട്രീയം",
-   "ഡെലിമിറ്റേഷൻ",
-   "INDIAബ്ലോക്ക്",
-   "സ്റ്റാലിൻ",
-   "പവറു"
-  ],
-  "say": "മുൻനിര നേതാക്കൾ ഡെലിമിറ്റേഷൻ വിഷയത്തിൽ ഉറച്ച നിലപാട് തുടരുന്നു. INDIA കൂട്ടായ്മ M.K. സ്റ്റാലിനും ശാരദ് പവറിനും ബിൽസിനെതിരെ സമ്മതിപ്പിക്കാൻ ശ്രമിച്ചു, പക്ഷേ അവരുടെ നിലപാട് മാറിയില്ല. പവറിന് ഉറപ്പില്ല, രാഹുൽ ഗാന്ധി 'എല്ലാം സുഖം' എന്ന് പറഞ്ഞു. ഇതു കാണിക്കുന്നു, കൂട്ടായ്മയുടെ പ്രദേശിക നേതാക്കളിലേക്കുള്ള സ്വാധീനം പരിമിതമാണെന്ന്. വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പിൽ യുവ വോട്ടർമാർ ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "delimitation",
-   "INDIAbloc",
-   "Stalin",
-   "Pawar"
-  ],
-  "beats": {
-   "cover": "INDIA ALLIANCE CAN’T MOVE STALIN?",
-   "cover_accent": "STALIN",
-   "beats": [
-    {
-     "title": "CAN DELHI CONTROL?",
-     "accent": "CONTROL",
-     "query": "political meeting",
-     "en": "Can the central government sway regional powerhouses like M.K. Stalin on the delimitation debate?",
-     "ml": "Delhi central government M.K. Stalin‑നെ delimitation ചർച്ചയിൽ സ്വാധീനിക്കാനാകുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "stubborn leader",
-     "en": "But actually, Stalin stayed firm, and even Sharad Pawar gave no commitment.",
-     "ml": "പക്ഷേ, Stalin ഉറപ്പായി നിലകൊണ്ടു, Sharad Pawar‑യും വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ."
-    },
-    {
-     "title": "INDIA'S PITCH",
-     "accent": "PITCH",
-     "query": "political outreach",
-     "en": "The INDIA alliance launched a high‑profile outreach, hoping to win their votes on the delimitation bills.",
-     "ml": "INDIA കൂട്ടായ്മ delimitation ബില്ലുകളിൽ അവരുടെ വോട്ട് നേടാൻ ഒരു വലിയ ഔട്രീച്ച് നടത്തി."
-    },
-    {
-     "title": "NO COMMITMENT",
-     "accent": "COMMITMENT",
-     "query": "Pawar shaking head",
-     "en": "Pawar listened but walked away without promising any support.",
-     "ml": "Pawar കേട്ടു, പക്ഷേ പിന്തുണയുടെ വാഗ്ദാനം ഒന്നും കൊടുക്കാതെ പോയി."
-    },
-    {
-     "title": "RAHUL'S REACTION",
-     "accent": "REACTION",
-     "query": "Rahul Gandhi speaking",
-     "en": "Later Rahul Gandhi shrugged, saying “It’s all good,” accepting the setback.",
-     "ml": "പിന്നീട് Rahul Gandhi ചുമ്മി, “It’s all good” എന്ന് പറഞ്ഞു, പരാജയം അംഗീകരിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For you, it shows the bloc’s limited influence, meaning upcoming electoral reforms could reshape power dynamics.",
-     "ml": "ഇത് നിങ്ങളുടെ jaoks, bloc‑ന്റെ സ്വാധീനം പരിമിതമാണെന്ന് കാണിക്കുന്നു, അതിനാൽ വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പ് പരിഷ്കാരങ്ങൾ ശക്തി സമത്വം മാറ്റാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "e3e992f8d686",
-  "created": "2026-11-30T01:40:06+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-  "headline": "SpaceX പറയുന്നു Starlink ഇറാനി സൈന്യം ഉപയോഗിച്ചില്ല",
-  "hook": "SpaceX‑ന് Iran‑US സംഘര്‍ഷത്തില്‍ Starlink‑ന്റെ പങ്ക് സംബന്ധിച്ച്‍ ആരോപണങ്ങള്‍ നിരാകരിച്ചു",
-  "what": "SpaceX ഔദ്യോഗികമായി Starlink ഇറാനി സൈന്യം യു.എസ്.‑ക്കെതിരായ ആക്രമണത്തില്‍ ഉപയോഗിച്ചുവെന്ന് ഉള്ള റിപ്പോര്‍ട്ടുകള്‍ തെറ്റാണെന്ന് അറിയിച്ചു. കമ്പനി ഈ അവകാശവാദങ്ങള്‍ നിരാകരിച്ചു.",
-  "why": "സാറ്റലൈറ്റ് ഇന്റര്‍നെറ്റിന്റെ സൈനിക ഉപയോഗം മനസ്സിലാക്കുന്നത് സാങ്കേതികതയുടെ ആഗോള സ്വാധീനം കാണാന്‍ സഹായിക്കും, കൂടാതെ പ്ലാറ്റ്ഫോം സംബന്ധിച്ച വിവരങ്ങള്‍ പരിശോധിച്ച്‍ വിശ്വസിക്കണം.",
-  "tags": [
-   "SpaceX",
-   "Starlink",
-   "Iran",
-   "US",
-   "Tech"
-  ],
-  "ok": true,
-  "tags_en": [
-   "SpaceX",
-   "Starlink",
-   "Iran",
-   "US",
-   "Tech"
-  ]
- },
- {
-  "id": "9a863ac27991",
-  "created": "2026-11-30T00:46:17+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/pm-modi-takes-a-naraz-fufa-dig-at-opponents-on-eve-of-delimitation-vote-12393267#publisher=newsstand",
-  "headline": "Modi ‘Naraz Fufa’ ജാബ്, ഡെലിമിറ്റേഷൻ വോട്ടിന് മുമ്പ്",
-  "hook": "പ്രധാനമന്ത്രി, പ്രധാന വോട്ടിന് മുമ്പ് എതിരാളികളോട് ചതിയുള്ള ഒരു കമന്റ് ചെയ്തു.",
-  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ന്യൂ ഡെലിയിൽ ഭാരത് മന്ദാപത്തിൽ സംസാരിക്കുമ്പോൾ, എതിരാളികളോട് “Naraz Fufa” എന്ന് വിളിച്ചു. ഈ പരാമർശം ഡെലിമിറ്റേഷൻ വോട്ടിന് ഒരു ദിവസം മുമ്പായിരുന്നു.",
-  "why": "ഡെലിമിറ്റേഷൻ വോട്ട് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതിനാൽ, ഭാവി തെരഞ്ഞെടുപ്പുകളിൽ വലിയ സ്വാധീനം ചെലുത്തും. യുവാക്കൾക്ക് രാഷ്ട്രീയത്തെക്കുറിച്ച് അറിവ് പുലർത്തുന്നത് പ്രധാനമാണ്.",
-  "tags": [
-   "Modi",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ],
-  "say": "പ്രധാനമന്ത്രി, പ്രധാന വോട്ടിന് മുമ്പ് എതിരാളികളോട് ചതിയുള്ള കമന്റ് ചെയ്തു. മോഡി, ന്യൂ ഡെലിയിൽ ഭാരത് മന്ദാപത്തിൽ സംസാരിക്കുമ്പോൾ, എതിരാളികളെ “Naraz Fufa” എന്ന് വിളിച്ചു. ഈ പരാമർശം ഡെലിമിറ്റേഷൻ വോട്ടിന് ഒരു ദിവസം മുമ്പായിരുന്നു. ഡെലിമിറ്റേഷൻ വോട്ട് തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതുകൊണ്ട്, ഭാവി തെരഞ്ഞെടുപ്പുകളിൽ വലിയ സ്വാധീനം ചെലുത്തും. അതിനാൽ യുവാക്കൾക്ക് രാഷ്ട്രീയത്തെക്കുറിച്ച് അറിവ് പുലർത്തണം.",
-  "ok": true,
-  "tags_en": [
-   "Modi",
-   "Delimitation",
-   "Politics",
-   "India",
-   "Youth"
-  ]
- },
- {
-  "id": "264f175bcb12",
-  "created": "2026-11-30T00:46:28+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
-  "headline": "ഉദ്ദവ് തക്കറേയ്‌ക്ക്‌ ഡെലിമിറ്റേഷൻ ബില്‍ പിന്തുണ ‘വഞ്ചന’ എന്ന്",
-  "hook": "ഷിവ് സെനയുടെ നേതാവ്, കൂട്ടുകാരുടെ പിന്തുണയെ വിമര്‍ശിച്ചു",
-  "what": "ഉദ്ദവ് തക്കറേയ്‌ക്ക്‌ ഡെലിമിറ്റേഷൻ ബില്‍ പിന്തുണ നല്‍കുന്നത് തമിഴ്നാട്‌ക്ക്‌ വഞ്ചനയാണെന്ന് പറഞ്ഞു. അദ്ദേഹം ഡി.എം.കെ. നേതാവിനോട് നിലപാട് തിരുത്താന്‍ ആവശ്യപ്പെട്ടു, ശ്രദ്‌ പാവറോട് പാര്‍ട്ടി താല്‍പര്യങ്ങള്‍ക്കു പകരം സംസ്ഥാന‑രാജ്യത്തിന്റെ ഹിതം പരിഗണിക്കണമെന്ന് ഓര്‍മിപ്പിച്ചു. ഷിവ് സെന (UBT)യുടെ വിഹ്വല്‍ പട്ടികയില്‍ എക്നത്ത് ഷിന്‍ഡെയുടെ കൂട്ടത്തില്‍ ചേരുന്ന ആറ് എംപികള്‍ ഉള്‍പ്പെടുത്തിയിട്ടുണ്ട്.",
-  "why": "ഈ ചര്‍ച്ചയിലൂടെ രാഷ്ട്രീയ കൂട്ടുകെട്ടുകള്‍ മാറാന്‍ സാധ്യതയുണ്ട്, ഇത് യുവജനങ്ങളുടെ തൊഴില്‍, വിദ്യാഭ്യാസ നയങ്ങള്‍ എന്നിവയെ ബാധിക്കും. അതിനാല്‍ രാഷ്ട്രീയ വികസനങ്ങളെക്കുറിച്ച് അറിയാന്‍ ശ്രമിക്കുക.",
-  "tags": [
-   "politics",
-   "TamilNadu",
-   "Delimitation",
-   "ShivSena",
-   "DMK"
-  ],
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "TamilNadu",
-   "Delimitation",
-   "ShivSena",
-   "DMK"
-  ]
- },
- {
-  "id": "d853b2626777",
-  "created": "2026-11-29T23:43:00+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd2xSRi0wREt1bW1PeEFFUHVaNkV3OEFCLWViMkNJVEp3cW9MMmhnZ1VRUTdiQWx5LTdCNk5fSUgtbUlxc2ZCTW14RkxWSk5zTXJQeldKc3NHVk5DRUJGVkRzWm1LYTdHd3dsU2F1dFdud2Z0NUpIblY4VjBWeTFseGhiZ3B4VVduQW95MjZBTmdEMVNqZlMzQV9VQ2dRdDlnR2xKMGhjTDdXam5nT2NjTng2eHVhdXhhLWg5YTZyNmdsa1FIZjVTY1EwWXR3bzNYRW9SNVljWUFtdzByUk00UnFPY2xLdE50STZNaNIB8wFBVV95cUxOSEN2TEhpTmZQcEdKNWJLOUxoNUtRVDdkWllZUUZhYWVzd3h5aWh4VjFEaElQN1FMeUM3eXlHNFlNNXVUYXdmOU9fTDU4VzI1U3RGSi1FZnVSWHR6N2JRMjB5S2dHYlc5bjBwYWk4Mk01bkJRMEMxLWIyZkx6ODR5emZYR0hwWmFZMk9XWVhmOGJiNUZGbmUyVDhfYVlZaTNTRmpXOWloYUhxa0hMS2NRRmhYd01xX21YRGhfa2gyV1VLaWFuSVlvb1NzVkZ6aFREb2s1RXFGYWtYRXRjc2NDVDkwLWVpVkRYcXNxVUQ2OXJETkU?oc=5",
-  "headline": "INDIA ബ്ലോക്ക് ശാരദ് പാവറുമായി മുംബൈയിൽ ഡിലിമിറ്റേഷൻ ബിൽ ചർച്ച",
-  "hook": "പ്രധാന പ്രതിപക്ഷ നേതാക്കൾ തിരഞ്ഞെടുപ്പ് നിയമം മാറ്റം ചർച്ച ചെയ്യാൻ ശാരദ് പാവറിനെ കാണാൻ മുംബൈയിലേക്ക്",
-  "what": "INDIA കൂട്ടായ്മയുടെ നേതാക്കൾ മുംബൈയിൽ ശാരദ് പാവറുമായി കൂടിക്കാഴ്ച നടത്തി, ഡിലിമിറ്റേഷൻ ബില്ലിനെക്കുറിച്ച് അഭിപ്രായം പങ്കുവച്ചു. ആമദി പാർട്ടി എംപികളോട് നവംബർ 30 മുതൽ ഡിസംബർ 4 വരെ ലോക്ക്സഭയിൽ ഹാജരാകാൻ നിർദ്ദേശിച്ചു. റോഹിത് പാവർ, എൻസി.പി (എസ്.പി.) എംപികളെ ബില്ലിനെതിരെ വോട്ട് ചെയ്യാൻ അഭ്യർത്ഥിച്ചു.",
-  "why": "ഈ ബിൽ തിരഞ്ഞെടുപ്പ് പരിധി മാറ്റും, ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ പ്രതിനിധിത്വം സ്വാധീനിക്കും; യുവാക്കൾ ഈ ചർച്ചകൾ ശ്രദ്ധിച്ച് തങ്ങളുടെ വോട്ട് അവകാശം മനസ്സിലാക്കണം.",
-  "tags": [
-   "delimitation",
-   "politics",
-   "INDIAbloc",
-   "SharadPawar",
-   "youthvote"
-  ],
-  "say": "പ്രധാന പ്രതിപക്ഷ നേതാക്കൾ തിരഞ്ഞെടുപ്പ് നിയമം മാറ്റം ചർച്ച ചെയ്യാൻ ശാരദ് പാവറിനെ കാണാൻ മുംബൈയിലേക്ക് പോയി. INDIA കൂട്ടായ്മയുടെ നേതാക്കൾ മുംബൈയിൽ ശാരദ് പാവറുമായി കൂടിക്കാഴ്ച നടത്തി. അവർ ഡിലിമിറ്റേഷൻ ബില്ലിനെക്കുറിച്ച് അഭിപ്രായം പങ്കുവച്ചു. ആമദി പാർട്ടി എംപികളോട് നവംബർ 30 മുതൽ ഡിസംബർ 4 വരെ ലോക്ക്സഭയിൽ ഹാജരാകാൻ നിർദ്ദേശിച്ചു. റോഹിത് പാവർ, എൻസി.പി (എസ്.പി.) എംപികളെ ബില്ലിനെതിരെ വോട്ട് ചെയ്യാൻ അഭ്യർത്ഥിച്ചു. ഈ ബിൽ തിരഞ്ഞെടുപ്പ് പരിധി മാറ്റും, ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ പ്രതിനിധിത്വം സ്വാധീനിക്കും. യുവാക്കൾ ഈ ചർച്ചകൾ ശ്രദ്ധിച്ച് തങ്ങളുടെ വോട്ട് അവകാശം മനസ്സിലാക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "delimitation",
-   "politics",
-   "INDIAbloc",
-   "SharadPawar",
-   "youthvote"
-  ],
-  "beats": {
-   "cover": "WHO WILL REDRAW YOUR VOTE?",
-   "cover_accent": "VOTE",
-   "beats": [
-    {
-     "title": "YOUR VOTE MAP?",
-     "accent": "VOTE",
-     "query": "city skyline Mumbai",
-     "en": "Ever wondered who decides the lines on your voting map?",
-     "ml": "നിങ്ങളുടെ വോട്ട് മാപ്പിന്റെ രേഖകൾ ആരാണ് തീരുമാനിക്കുന്നത് എന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians shaking hands",
-     "en": "It’s not just the Election Commission – opposition leaders are pulling the strings.",
-     "ml": "വാസ്തവത്തിൽ, ഇത് തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ മാത്രം അല്ല – വിരുദ്ധ നേതാക്കൾ തന്നെ ഈ ചക്രവാളം നിയന്ത്രിക്കുന്നു."
-    },
-    {
-     "title": "MEETING IN MUMBAI",
-     "accent": "MUMBAI",
-     "query": "Mumbai conference hall",
-     "en": "Leaders of the INDIA alliance flew to Mumbai to meet veteran Sharad Pawar about the Delimitation Bill.",
-     "ml": "ഇൻഡിയാ കൂട്ടായ്മയുടെ നേതാക്കൾ മുംബൈയിലേക്ക് പറന്ന്, ശാരദ് പാവറുമായി ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ച ചെയ്തു."
-    },
-    {
-     "title": "AAP WHIP ISSUED",
-     "accent": "WHIP",
-     "query": "parliament session",
-     "en": "The AAP even issued a whip, telling its MPs to be in the Lok Sabha from Nov 30 to Dec 4.",
-     "ml": "എ.എ.പി. ഒരു വിസിൽ പുറപ്പെടുവിച്ചു, അവരുടെ എംപികളോട് നവംബർ 30 മുതൽ ഡിസംബർ 4 വരെ ലൊക് സബയിൽ ഹാജരാകാൻ."
-    },
-    {
-     "title": "ROHIT'S CALL",
-     "accent": "ROHIT",
-     "query": "Rohit Pawar speaking",
-     "en": "Rohit Pawar urged NCP (SP) MPs to vote against the bill, aiming to block the redrawing of seats.",
-     "ml": "റോഹിത് പാവർ, എൻ.സി.പി (എസ്.പി) എംപികളോട് ബിൽക്ക് എതിർവായി വോട്ട് ചെയ്യാൻ ആഹ്വാനം ചെയ്തു, സീറ്റ്‌കളുടെ പുനർവിതരണം തടയാൻ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters using phones",
-     "en": "If the boundaries change, the next election could look very different for you – so stay tuned.",
-     "ml": "വീതി മാറിയാൽ, അടുത്ത തിരഞ്ഞെടുപ്പ് നിങ്ങളുടെ jaoks വളരെ വ്യത്യസ്തമാകും – അതിനാൽ ഈ ചർച്ച പിന്തുടരൂ."
     }
    ],
    "ml_ok": true

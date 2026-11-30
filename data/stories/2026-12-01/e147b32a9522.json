@@ -1,0 +1,40 @@
+{
+ "id": "e147b32a9522",
+ "created": "2026-12-01T05:10:29+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Insurance Firm Hit By Tech Outage",
+  "hook": "A major insurer's systems are still down after a week",
+  "what": "A big insurance company is facing a tech outage that has lasted for over a week. Some systems are coming back online, but the cause is still unknown. Employees are seeking help on Reddit.",
+  "why": "This outage matters because it affects how the company operates and serves its customers. Young Indians should be aware of the potential impact on services they use.",
+  "tags": [
+   "tech outage",
+   "insurance",
+   "system failure"
+  ]
+ },
+ "ml": {
+  "headline": "ഇൻഷുറൻസ് കമ്പനിയെ ബാധിച്ച ടെക്ക് പരാജയം",
+  "hook": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല.",
+  "what": "ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു, ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു.",
+  "why": "ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. പ്രത്യേകിച്ച് ഉപയോഗിക്കുന്ന സേവനങ്ങളിൽ സാധ്യമായ സ്വാധീനം കൊണ്ട് യുവ ഇന്ത്യക്കാർക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "tags": [
+   "ടെക്ക് പരാജയം",
+   "ഇൻഷുറൻസ്",
+   "സിസ്റ്റം പരാജയം"
+  ],
+  "say": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല. ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു. ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു. ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. നിങ്ങൾക്ക് ഇൻഷുറൻസ് പോലീസ് ഉണ്ടെങ്കിൽ, ഇത് നിങ്ങളുടെ ജോലിക്ക് സ്വാധീനം ചെലുത്തിയേക്കാം. അതുകൊണ്ട്, നിങ്ങൾക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "ok": true,
+  "tags_en": [
+   "tech outage",
+   "insurance",
+   "system failure"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "995d108e10bb",
+ "created": "2026-12-01T05:12:50+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXdteFZTZUltNzd0c1YyVFY1WE10ekk4ZTl6VnZWbWdQeXV5VGFRQ2JvRVdlcXpwRDItcHlpa2I1UnlsbFcwRnl3dW1VdmxCSDNhV3NnMTdEZDhqMUx3LVVkanRsdmRHYXdsZS0xOTdlSDM1dVMyTWExRlp2T3BCSWt2TFJZbzZLN3ZQQVlteUtkamVEV0dXekwwWlpFXzhjM3ROeE5CM0RNNG9Hd0xfeTd5aVbSAbwBQVVfeXFMTzFtS2dLdmdZLUdkRE9VZXJoRXg0MUNwbUxLNlc3Tlg1dXgwd1BWaU5ERlJGeGU4R1gzNFN2dEpCMWd4cVpzLVZiVWJxbmNWb05QQnZBa051dFFoWlpFYm90MFJtZFZFbUc2OF9LS2hIVEU2Q3hWVkd1aW95WHhwQ0x0QWJITnUzR1Ria25acnd6bVpnX2prUjFVeW1FMDZOTnlId3dLbmZzYzh2ZGNLckFKTHBlV1IyTzZqTWE?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "AI Model Release Delayed",
+  "hook": "A major AI company hits the brakes on new tech",
+  "what": "Anthropic has delayed the release of its next AI model to focus on safety and security. The company is taking a step back to improve its technology. This move comes as employees express concerns over the safety of unreleased AI models.",
+  "why": "This development matters to young Indians as it highlights the importance of responsible AI development. It's essential to consider the potential impact of emerging technologies on society.",
+  "tags": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Innovation"
+  ]
+ },
+ "ml": {
+  "headline": "AI മോഡൽ പുറത്തിറക്കൽ മാറ്റിവയ്ക്കുന്നു",
+  "hook": "ഒരു പ്രമുഖ AI കമ്പനി പുതിയ സാങ്കേതികവിദ്യയിൽ ബ്രേക്ക് അമർത്തുന്നു",
+  "what": "Anthropic എന്ന കമ്പനി അതിന്റെ അടുത്ത AI മോഡൽ പുറത്തിറക്കുന്നത് മാറ്റിവയ്ക്കുകയാണ്. സുരക്ഷയും സുരക്ഷിതതയും ശ്രദ്ധിക്കാൻ കമ്പനി തങ്ങളുടെ സാങ്കേതികവിദ്യ മെച്ചപ്പെടുത്താൻ ഒരു പാഴ്സ് എടുക്കുകയാണ്. പുറത്തിറക്കാത്ത AI മോഡലുകൾ സുരക്ഷിതമല്ലാത്തതിനാൽ ജീവനക്കാർ ആശങ്കപ്പെടുന്നതിനാൽ ഈ നീക്കം വരുന്നു.",
+  "why": "നവീന സാങ്കേതികവിദ്യകളുടെ സമൂഹത്തെ ബാധിക്കാവുന്ന സാധ്യതകൾ പരിഗണിക്കേണ്ടതിനാൽ ഈ വികസനം യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. ഉത്തരവാദിത്തമുള്ള AI വികസനത്തിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "tags": [
+   "AI",
+   "സാങ്കേതികവിദ്യ",
+   "സുരക്ഷ",
+   "പുതുമ"
+  ],
+  "say": "ഒരു പ്രമുഖ AI കമ്പനി, Anthropic, പുതിയ സാങ്കേതികവിദ്യയിൽ ബ്രേക്ക് അമർത്തുന്നു. അവർ അടുത്ത AI മോഡൽ പുറത്തിറക്കുന്നത് മാറ്റിവയ്ക്കുകയാണ്. സുരക്ഷയും സുരക്ഷിതതയും ശ്രദ്ധിക്കാൻ, കമ്പനി തങ്ങളുടെ സാങ്കേതികവിദ്യ മെച്ചപ്പെടുത്താൻ ഒരു പാഴ്സ് എടുക്കുകയാണ്. പുറത്തിറക്കാത്ത AI മോഡലുകൾ സുരക്ഷിതമല്ലാത്തതിനാൽ, ജീവനക്കാർ ആശങ്കപ്പെടുന്നു. ഈ വികസനം യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. നവീന സാങ്കേതികവിദ്യകളുടെ സമൂഹത്തെ ബാധിക്കാവുന്ന സാധ്യതകൾ പരിഗണിക്കേണ്ടതിനാൽ, ഉത്തരവാദിത്തമുള്ള AI വികസനത്തിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Innovation"
+  ]
+ },
+ "beats": {
+  "cover": "AI MODEL RELEASE DELAYED",
+  "cover_accent": "DELAYED",
+  "beats": [
+   {
+    "title": "NEW TECH COMING",
+    "accent": "TECH",
+    "query": "AI model demo",
+    "en": "A major AI company was set to release its next big thing, but something unexpected happened. The company hit the brakes on new tech.",
+    "ml": "Oru AI company next tech release cheythirikkukayayirunnu, pakshe oru ashcharyajanakamulla samanvayam undayirunnu. Company new tech release ayachavarathe brake idikkukayayirunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "red stop sign",
+    "en": "But actually, the delay is not a bad thing, it's a step back to focus on safety and security.",
+    "ml": "Pakshe actually, delay oru nashtamalla, safety um security um focus cheyyan avasanamulla oru step back anu."
+   },
+   {
+    "title": "WHY THE DELAY",
+    "accent": "DELAY",
+    "query": "employees meeting",
+    "en": "The company is taking this step as employees express concerns over the safety of unreleased AI models.",
+    "ml": "Company employees unreleased AI modelsinte safety koodathe ashankakal ullathukondu ithu step edukkunnu."
+   },
+   {
+    "title": "STEP BY STEP",
+    "accent": "STEP",
+    "query": "puzzle pieces falling",
+    "en": "The company wants to improve its technology, and this delay is a part of that process.",
+    "ml": "Company technology improve cheyyan thekkukayum, ithu delay aanu athinte oru bhagam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians using iPhone",
+    "en": "This development matters to young Indians as it highlights the importance of responsible AI development.",
+    "ml": "Ithu development young Indiansine ullathu, responsible AI developmentinte pradhana avashyam undaykum."
+   },
+   {
+    "title": "THE BIG PICTURE",
+    "accent": "PICTURE",
+    "query": "UPI app on smartphone",
+    "en": "It's essential to consider the potential impact of emerging technologies on society.",
+    "ml": "Emerging technologies societyine ullathu potential impact consider cheyyanam ashya avashyam anu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

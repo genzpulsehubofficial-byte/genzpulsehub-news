@@ -1,0 +1,88 @@
+{
+ "id": "45b85183f4d8",
+ "created": "2026-12-01T05:11:35+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Cool European Gadgets",
+  "hook": "Find the perfect tech gift this holiday season",
+  "what": "Some cool European gadgets were found at a consumer gadgets show. These gadgets could make great gifts for tech lovers. They were discovered at IFA Berlin.",
+  "why": "These gadgets are worth considering for gift ideas. They might be a great fit for the tech enthusiast in your life.",
+  "tags": [
+   "European gadgets",
+   "tech gifts",
+   "gadgets show",
+   "holiday season",
+   "tech lovers"
+  ]
+ },
+ "ml": {
+  "headline": "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
+  "hook": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ പരിപാടി",
+  "what": "ഒരു കൺസ്യൂമർ ഗാഡ്ജറ്റ് ഷോയിൽ ചില തണുത്ത യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ കണ്ടെത്തി. ഇവ ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങളായിരിക്കും. IFA Berlin എന്ന ഇടത്താണ് ഇവയെ കണ്ടെത്തിയത്.",
+  "why": "സമ്മാന ആശയങ്ങൾക്കായി ഈ ഗാഡ്ജറ്റുകൾ പരിഗണിക്കുന്നത് നന്നായിരിക്കും. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു മികച്ച തിരഞ്ഞെടുപ്പായിരിക്കും.",
+  "tags": [
+   "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
+   "ടെക്ക് സമ്മാനങ്ങൾ",
+   "ഗാഡ്ജറ്റ് ഷോ",
+   "ഹോളിഡേ സീസൺ",
+   "ടെക്ക് പ്രിയന്മാർ"
+  ],
+  "say": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ നിങ്ങൾ തിരഞ്ഞെടുക്കാൻ പോകുന്നുണ്ട്. ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങൾ ആയിരിക്കും ഇത്. IFA Berlin എന്ന ഷോയിൽ നിന്നുള്ള ഗാഡ്ജറ്റുകൾ. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു തിരഞ്ഞെടുപ്പായിരിക്കും. സമ്മാനം ചെയ്യാൻ നിങ്ങൾക്ക് ഇത് ഒരു മികച്ച ആശയമായിരിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "European gadgets",
+   "tech gifts",
+   "gadgets show",
+   "holiday season",
+   "tech lovers"
+  ]
+ },
+ "beats": {
+  "cover": "EUROPEAN GADGETS UNCOVERED",
+  "cover_accent": "UNCOVERED",
+  "beats": [
+   {
+    "title": "PERFECT TECH GIFT",
+    "accent": "PERFECT",
+    "query": "holiday gift shopping",
+    "en": "Are you looking for the perfect tech gift this holiday season? Look no further!",
+    "ml": "Holiday season il, perfect tech gift anayirikkukayaanu? Veruthe pokko!"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "consumer gadgets show",
+    "en": "But actually, some cool European gadgets were found at a consumer gadgets show.",
+    "ml": "Pakshe, oru consumer gadgets show il, cool European gadgets kannan kazhiyathu."
+   },
+   {
+    "title": "COOL GADGETS FOUND",
+    "accent": "FOUND",
+    "query": "IFA Berlin exhibition",
+    "en": "These gadgets were discovered at IFA Berlin, a popular consumer gadgets show.",
+    "ml": "IFA Berlin il, ithu gadgets kannan kazhiyathu, a popular consumer gadgets show."
+   },
+   {
+    "title": "GREAT GIFT IDEAS",
+    "accent": "GIFT",
+    "query": "tech lovers using gadgets",
+    "en": "These gadgets could make great gifts for tech lovers, perfect for the holiday season.",
+    "ml": "Ithu gadgets, tech lovers inu kendayaanu, holiday season inu perfect."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "person holding iPhone",
+    "en": "These gadgets are worth considering for gift ideas, they might be a great fit for the tech enthusiast in your life.",
+    "ml": "Ithu gadgets, gift ideas inu parichintaanam, ninggaalude tech enthusiast inu great fit aakum."
+   }
+  ],
+  "ml_ok": false
+ }
+}
