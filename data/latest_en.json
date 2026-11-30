@@ -1,5 +1,195 @@
 [
  {
+  "id": "717e118052c9",
+  "created": "2026-11-30T14:08:15+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
+  "headline": "Aakasamlo Oka Tara Hits 60 Cr Milestone by Day 10",
+  "hook": "The Dulquer Salmaan film is breaking records and moving stars.",
+  "what": "The movie earned roughly 60 crore worldwide by its tenth day, outpacing Lucky Bhaskar's single‑day takings. On day eleven, veteran actor Chiranjeevi invited the cast home, praised their effort and said the story brought him to tears.",
+  "why": "Its box‑office surge highlights the pull of regional cinema for young viewers; consider streaming it to see what the buzz is about.",
+  "tags": [
+   "AakasamloOkaTara",
+   "BoxOffice",
+   "DulquerSalmaan",
+   "Chiranjeevi",
+   "60Crore"
+  ],
+  "beats": {
+   "cover": "REGIONAL CINEMA SHATTERS RECORDS!",
+   "cover_accent": "SHATTERS",
+   "beats": [
+    {
+     "title": "WHAT'S THE BUZZ?",
+     "accent": "BUZZ",
+     "query": "movie theater crowd",
+     "en": "Did you know a new Dulquer Salmaan film just smashed a 60‑crore box‑office mark in just ten days?",
+     "ml": "നിങ്ങൾക്കറിയാമോ, ദുൾക്കർ സൽമാന്റെ പുതിയ സിനിമ പത്ത് ദിവസത്തിനുള്ളിൽ 60 കോടി വരുമാനം നേടി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised reaction",
+     "en": "But actually, it reached that milestone faster than any regional hit this year.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, ഈ വർഷത്തെ ഏത് പ്രാദേശിക ഹിറ്റിലും വേഗത്തിൽ ഈ ലക്ഷ്യം കൈവരിച്ചു."
+    },
+    {
+     "title": "BOX‑OFFICE SURGE",
+     "accent": "SURGE",
+     "query": "global map earnings",
+     "en": "By day ten, the film earned roughly 60 crore worldwide.",
+     "ml": "പത്ത് ദിവസത്തിൽ, ഈ സിനിമ ലോകമെമ്പാടും ഏകദേശം 60 കോടി സമ്പാദിച്ചു."
+    },
+    {
+     "title": "OUTPACING LUCKY",
+     "accent": "LUCKY",
+     "query": "lucky bhaskar poster",
+     "en": "That outpaced Lucky Bhaskar’s single‑day takings, which never crossed that figure.",
+     "ml": "ഇത് ലക്കി ഭാസ്‌കറിന്റെ ഒരു ദിവസത്തെ വരുമാനത്തെക്കാൾ കൂടുതലാണ്, അത് ഒരിക്കലും ആ സംഖ്യയിൽ എത്താനായില്ല."
+    },
+    {
+     "title": "CHIRANJEEVI PRAISES",
+     "accent": "CHIRANJEEVI",
+     "query": "veteran actor hugging cast",
+     "en": "On day eleven, veteran star Chiranjeevi invited the cast home, saying the story moved him to tears.",
+     "ml": "പതിനൊന്നാം ദിവസം, മുതിർന്ന താരമായ ചിരഞ്ജീവി കാസ്റ്റിനെ വീട്ടിലേക്ക് ക്ഷണിച്ചു, കഥ അദ്ദേഹത്തെ കണ്ണുനീർ വരുത്തി എന്ന് പറഞ്ഞു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching movie",
+     "en": "This surge shows how regional cinema can dominate the screens, so grab your iPhone and stream it to see the hype.",
+     "ml": "ഈ വളർച്ച പ്രാദേശിക സിനിമകൾ സ്ക്രീനുകൾ കൈവശംവെക്കാൻ കഴിയുമെന്ന് കാണിക്കുന്നു, അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത് സ്റ്റ്രീം ചെയ്ത് ഈ ബസ്‌റ് അനുഭവിക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d5ac9c5eeaeb",
+  "created": "2026-11-30T14:08:24+05:30",
+  "category": "jobs",
+  "breaking": false,
+  "source": "EdexLive",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2pueU9qYkFWcktQZVc0ZUdpQWNrUWRjdUE2NzBTZGozb3ZVLXpLMGN3WGp2aG1jajJVU21uLVp6ODMxdGtzUkF5LXpKWGJvaXFfVHBsVlVUcXVaZF8wLVdoSjBINmlVSlNpOExMMUtfTkhlR1F2WmFCU1FkaDVzUDNZWVlEVVdFcXFDeDMtTGVHMHBLQWJhRTZVV3E4OFZKNS1selRTV2sycmQ30gG6AUFVX3lxTE13SXFIQTlYOG1RRVZMZDVfR2hNT18zVjExVVJzWG5reEVUTVREU0VzUm13U2lUZVUyeEZ1cWVjaFpvQmZWX0ttWEF6bHJaVy1icXNBaDMzN2JVX3g2d21TZkZJakdUVjF1aS1aRGtMRk1EeHRVUlh6TW1zX1h0WC01MW5JRlV0emFrVVpNODhYakZnTWppbXNZeFJnckFDYWhIRmttTC1mQzhOMVhydW5ycmdoX1BnWnlJdw?oc=5",
+  "headline": "Minister urges vacancy forecasting before PSC exams",
+  "hook": "Plan exams around job openings, says minister",
+  "what": "Kerala minister Sunny Joseph said the state should estimate vacant posts before scheduling Public Service Commission exams. He highlighted the need for better alignment between job availability and exam dates.",
+  "why": "For students targeting government jobs, this could mean exam dates are set after vacancy lists are clear, helping them plan their preparation.",
+  "tags": [
+   "PSC",
+   "vacancies",
+   "jobs",
+   "Kerala",
+   "exams"
+  ],
+  "beats": {
+   "cover": "PLAN EXAMS FIRST",
+   "cover_accent": "RED",
+   "beats": [
+    {
+     "title": "RED EXAMS?",
+     "accent": "RED",
+     "query": "minister office kerala",
+     "en": "Kerala minister Sunny Joseph says plan exams around job openings.",
+     "ml": "മന്ത്രി സൺണി ജോസഫ് പറഞ്ഞു. പഠനം ജോലി വേണമെങ്കിൽ മുമ്പത്തെത്താം."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "psc exam hall",
+     "en": "But actually, he said estimate vacant posts before scheduling PSC exams.",
+     "ml": "പക്ഷേ, എന്നാൽ. വെറും പദവികൾ കണക്കാക്കണം. പഠനം ഷെഡ്യൂൾ ചെയ്യണം."
+    },
+    {
+     "title": "VACANCY LIST?",
+     "accent": "VACANCY",
+     "query": "government office vacancy",
+     "en": "The state should estimate vacant posts before scheduling Public Service Commission exams.",
+     "ml": "സർക്കാർ ജോലികൾ എത്രയധികമാണ് എന്ന് കണക്കാക്കണം. പഠനം ഷെഡ്യൂൾ ചെയ്യണം."
+    },
+    {
+     "title": "JOB GAP?",
+     "accent": "GAP",
+     "query": "student with books",
+     "en": "He highlighted better alignment between job availability and exam dates.",
+     "ml": "ജോലി ലഭ്യതയും പഠനവും ചേർന്ന് വേണം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students government exam",
+     "en": "For students targeting government jobs, exam dates could be set after vacancy lists are clear, helping them plan preparation.",
+     "ml": "സർക്കാർ ജോലി തേടുന്ന വിദ്യാർത്ഥികൾക്ക്, പദവി ലഭ്യത തെളിയേല്ലെങ്കിൽ പഠനം ഷെഡ്യൂൾ ചെയ്യാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "01d6ef34f5b3",
+  "created": "2026-11-30T14:10:59+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/sports/news/ancy-sojan-wins-38th-jimmy-george-foundation-award-b23wx5si",
+  "headline": "Ancy Sojan clinches Jimmy George Award with record jump",
+  "hook": "A new national record lands her a prestigious cash prize.",
+  "what": "Long jumper Ancy Sojan received the 38th Jimmy George Foundation Award of Rs 1 lakh. She earned it after setting a 6.88 m national record and winning silver at the Asian Games.",
+  "why": "Her achievement highlights Indian athletics on the global stage and inspires young athletes to aim high. Keep an eye on upcoming track events for more role models.",
+  "tags": [
+   "sports",
+   "athletics",
+   "record",
+   "JimmyGeorge",
+   "inspiration"
+  ],
+  "beats": {
+   "cover": "NATIONAL RECORD ALERT",
+   "cover_accent": "RED",
+   "beats": [
+    {
+     "title": "NATIONAL RECORD?",
+     "accent": "RED",
+     "query": "long jumper athlete",
+     "en": "Ancy Sojan jumped 6.88 meters. That's a new national record.",
+     "ml": "അൻസി സോജൻ. അവൾ 6.88 മീറ്റർ ചെത്തി. റെക്കോർഡ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "BLUE",
+     "query": "Asian Games long jump",
+     "en": "She won silver at the Asian Games. The award was Rs 1,00,000.",
+     "ml": "അവൾ ഏഷ്യൻ ഗേമ്സിൽ വെള്ളി കൊടുത്തു. അവാർഡ് രൂ. 1,00,000."
+    },
+    {
+     "title": "JIMMY GEORGE AWARD",
+     "accent": "GOLD",
+     "query": "award trophy ceremony",
+     "en": "It was the 38th Jimmy George Foundation Award. She earned it.",
+     "ml": "38-ാം ജിമ്മി ജോർജ് ഫൗണ്ടേഷൻ അവാർഡ്. അവൾ ലഭിച്ചു."
+    },
+    {
+     "title": "SIX POINT EIGHT EIGHT",
+     "accent": "SILVER",
+     "query": "measuring tape long jump",
+     "en": "Her jump measured 6.88 meters. It broke the national record.",
+     "ml": "അവളുടെ ജംപ് 6.88 മീറ്റർ. പുതിയ റെക്കോർഡ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "ORANGE",
+     "query": "young athlete running track",
+     "en": "It highlights Indian athletics on the global stage. It inspires young athletes to aim high.",
+     "ml": "ഇന്ത്യയ്ക്ക് ആറ്റ്ലെറ്റിക്സ് മികച്ചത്. ആഗോളതലത്തിൽ. ഇന്ത്യയ്ക്ക് സോയ്? ..."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "1c585cdb9a42",
   "created": "2026-11-30T04:58:58+05:30",
   "category": "money",
@@ -2112,202 +2302,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "d7f1f646868f",
-  "created": "2026-11-29T03:57:35+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
-  "headline": "Key liquor scam suspect arrested after UAE deportation",
-  "hook": "The main accused in a big liquor fraud was caught abroad and brought back.",
-  "what": "Vikas Agrawal, a primary suspect in the Chhattisgarh liquor scam, was deported from the UAE and placed in the Economic Offences Wing's custody. He had fled to Dubai with his family in October 2022 after the investigation began.",
-  "why": "The arrest shows that authorities are pursuing fraud cases across borders, reminding young people to avoid illegal schemes.",
-  "tags": [
-   "liquor scam",
-   "Chhattisgarh",
-   "arrest",
-   "UAE",
-   "EOW"
-  ],
-  "beats": {
-   "cover": "LIQUOR SCAM SUSPECT CAUGHT",
-   "cover_accent": "CAUGHT",
-   "beats": [
-    {
-     "title": "BIG LIQUOR FRAUD",
-     "accent": "FRAUD",
-     "query": "liquor bottles",
-     "en": "A big liquor scam was uncovered, but the main accused was nowhere to be found. ",
-     "ml": "Oru valiya liquor fraud aanayirunnu, pakshe pradhaana aabhipraaya janam illa."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial coastline",
-     "en": "But actually, the suspect was caught abroad and brought back to India. ",
-     "ml": "Pakshe shaary, aabhipraaya janam videshatthu pidikkukkaayirunnu, India-yil thirichu vannu."
-    },
-    {
-     "title": "WHO IS VIKAS",
-     "accent": "VIKAS",
-     "query": "passport photo",
-     "en": "Vikas Agrawal, a primary suspect, had fled to Dubai with his family in October 2022. ",
-     "ml": "Vikas Agrawal, pradhaana aabhipraaya janal, October 2022-il kuttimaaya Dubai-yil poyi."
-    },
-    {
-     "title": "HOW HE WAS CAUGHT",
-     "accent": "CAUGHT",
-     "query": "handcuffs",
-     "en": "He was deported from the UAE and placed in the Economic Offences Wing's custody. ",
-     "ml": "UAE-yil ninnu deport cheythu, Economic Offences Wing-nodu custody-il vekkuka."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students exam hall",
-     "en": "The arrest shows that authorities are pursuing fraud cases across borders, reminding young people to avoid illegal schemes. ",
-     "ml": "Aabhipraaya janatte pidikkal, adhikarikalekku border-inu pore, illeegal schems-il nirarthakamaakkaan youngsters-inne remind cheyyunnu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "4fe299b13f68",
-  "created": "2026-11-29T03:58:17+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Forbes",
-  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlEY2JiUWRCUmlSRDFJSmxzWmhFSnl2RlEwdTVpaVY0NU43Q0M5enBwNGtnUFhHckg4dE13MGl4d3hJdmhOd2VhSXRvRWJGbVMwYmpMZTBfZzF0WnBmWnZyeko1Q3hLZFRpMWlzSnQ2OE4xZXBjUWtsQ1hMR0djaXBmWGdJanlQdk5qTGc0SVVsTmN1?oc=5",
-  "headline": "Black Friday Laptop Deals",
-  "hook": "Score huge discounts on laptops from top brands",
-  "what": "Several laptop deals are still available after Black Friday, offering significant savings. Discounts are available on laptops from brands like Dell, HP, and Apple. Some gaming laptops have also seen price drops.",
-  "why": "These deals can help young Indians save money on laptops from popular brands. It's a good opportunity to upgrade or buy a new laptop at a lower price.",
-  "tags": [
-   "laptops",
-   "Black Friday",
-   "deals",
-   "tech",
-   "gaming"
-  ],
-  "beats": {
-   "cover": "BLACK FRIDAY DEALS",
-   "cover_accent": "FRIDAY",
-   "beats": [
-    {
-     "title": "BIG LAPTOP SALE",
-     "accent": "SALE",
-     "query": "laptop store",
-     "en": "Are you looking for a new laptop? Score huge discounts on laptops from top brands!",
-     "ml": "Puthiya laptop inetto? Top brand kal laptop ukale choodiya discount undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "calendar black friday",
-     "en": "But actually, Black Friday is over, and you might think you've missed out on the deals.",
-     "ml": "Pakshe, Black Friday kalamallo, deal skale miss cheythitundo ariyamo."
-    },
-    {
-     "title": "STILL ON OFFER",
-     "accent": "STILL",
-     "query": "online shopping",
-     "en": "Several laptop deals are still available, offering significant savings on brands like Dell, HP, and Apple.",
-     "ml": "Dell, HP, Apple poole laptop deal ukale inna discount undu."
-    },
-    {
-     "title": "GAMING LAPTOPS TOO",
-     "accent": "GAMING",
-     "query": "gaming laptop",
-     "en": "Some gaming laptops have also seen price drops, making them more affordable.",
-     "ml": "Gaming laptop ukaleyum price ilavu, adhikam affordable aayi."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students laptop",
-     "en": "These deals can help young Indians save money on laptops from popular brands, making it a good opportunity to upgrade or buy new.",
-     "ml": "Ithu deal young Indians ine laptop ukale pani save cheyyan, upgrade cheyyanennu ariyikkum."
-    },
-    {
-     "title": "GRAB THE DEAL",
-     "accent": "DEAL",
-     "query": "online payment",
-     "en": "So, grab the deal and buy your new laptop at a lower price using UPI or other payment methods.",
-     "ml": "Anthu deal edukkede, UPI yenno payment method usich new laptop tto kotukkede."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "d112a7238e1d",
-  "created": "2026-11-29T03:59:10+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Chess.com",
-  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PNFRlUjZyb1FlQU8zcW1fWE5VVmlfNkJwSm9WbHFtSU05VFNIckRLemp6ZjFQZ3J5UzRad2hKd1M2ZDVXWFlwbWhIYVRyN1NTYnhtRDJId01ZVTM0SXpnQ3dOZ2dyeEM4RDR6bkdYNWVqTVJHUWJPUTQzLTRndw?oc=5",
-  "headline": "Gukesh, Sindarov Level After Draw",
-  "hook": "Young chess players stun with early moves in World Championship",
-  "what": "Gukesh and Sindarov played to a draw in game 4, keeping the score level. The match has seen several surprising early moves from Gukesh. The World Chess Championship continues with the two players evenly matched.",
-  "why": "This championship matters to young Indians as it showcases the country's rising talent in chess. Fans can follow the tournament to see how the competition unfolds.",
-  "tags": [
-   "World Chess",
-   "Gukesh",
-   "Sindarov",
-   "Chess Championship"
-  ],
-  "beats": {
-   "cover": "CHESS CHAMPIONSHIP HEATS UP",
-   "cover_accent": "HEATS",
-   "beats": [
-    {
-     "title": "YOUNG CHESS SENSATIONS",
-     "accent": "SENSATIONS",
-     "query": "young chess players",
-     "en": "Young chess players are stunning the world with their early moves in the World Championship. Gukesh and Sindarov are leading the pack.",
-     "ml": "Young chess players, aaraambo, World Championship ile sthira shakti kanichu. Gukesh, Sindarov aadrishyam thottu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "chess board analysis",
-     "en": "But actually, the match between Gukesh and Sindarov ended in a draw in game 4, keeping the score level.",
-     "ml": "Pakshe, Gukesh um Sindarov inu game 4 il draw aayi, score level aayi."
-    },
-    {
-     "title": "EARLY MOVES",
-     "accent": "MOVES",
-     "query": "chess pieces moving",
-     "en": "The match has seen several surprising early moves from Gukesh, leaving fans on the edge of their seats.",
-     "ml": "Match il Gukesh inu chila surprising early moves kanichu, fans inu seat inu adikku edukkunnu."
-    },
-    {
-     "title": "WHO WILL WIN",
-     "accent": "WIN",
-     "query": "tense crowd watching",
-     "en": "The World Chess Championship continues with the two players evenly matched, and fans are eagerly waiting to see who will win.",
-     "ml": "World Chess Championship continue cheyyunnu, 2 players evenly matched aayi, fans inu aaraambo, aare win cheyyum ennu kaanunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "Indian flag waving",
-     "en": "This championship matters to young Indians as it showcases the country's rising talent in chess.",
-     "ml": "India ile young generation inu, championship matters aayi, country ile rising talent inu chess ile kanichu."
-    },
-    {
-     "title": "FOLLOW THE TOURNAMENT",
-     "accent": "TOURNAMENT",
-     "query": "UPI payment online",
-     "en": "Fans can follow the tournament online and see how the competition unfolds, it's easy to stay updated.",
-     "ml": "Fans inu tournament online ile follow cheyyam, competition eppol aakunnu ennu kaanam, easy aayi update aakam."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
