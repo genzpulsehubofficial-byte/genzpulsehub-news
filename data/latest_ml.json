@@ -1,5 +1,249 @@
 [
  {
+  "id": "0cfbc24fd963",
+  "created": "2026-11-30T15:28:52+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "iDiva",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQam1nMmdpNnVNM0ZlWUpBbGFCTG5BSjNqdDlzZG1OREJKNkVkNVZVX1lyTW83VGh0ZF9Dd3dSbEJxQlFEQUxqWWY0V0ZNU2hkdWJXQWtYdXNnRnlrTEJteVVCVDRubDRRV3VvTkpYd1I1TXVFNkVxTm5ob196R0loZ3ZpREx6QTExdTdBcHE2YXdBcU44aHlFT3l0ZGVESkVrVmJkVm5udXVzdUxKX1BYaDdvYnFmSi1ZMmk3amtILV9oZWJYMWRqZDN3bmNZZHJuaWJtXzFyMjdoRlpKbHlCdjFn0gHnAUFVX3lxTE14cnVoam5SLTdLZmZxaVoybVJWT3NpODYtQTRUX3pGd1liWTBBbGxka0lFZGRLa3djdnhtSXg0QjNJVWg2VS1jQXpqN1VwZkJwSGd0VjNsZURRQnRuZzI0UjJQVFoyWkFuZi00RUtYMHM3Z2VNbGtIdHFuVmRFalZFSTRCb2xvRmEzVHdkWUk0VG5YZm0zcnB0b2JmRk9jNUNyWUdUQWFEdXJXYTM2a1hEeTVsNGFUdE9zU0lWXzdIc2U2WG5FTFhaaUk0ck0wNzNfbEw3YXNSTG0tTzc4c0dLd3B0RDF3TQ?oc=5",
+  "headline": "മാതൃഭൂമി, ഈത, പഞ്ചായത്ത് സീസൺ 5 ഉൾപ്പെടെ ആഴ്ചയിലെ 6 പുതിയ റിലീസുകൾ",
+  "hook": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇനി പുതുതായി.",
+  "what": "നവംബർ 30 മുതൽ ഡിസംബർ 6 വരെ, തിയേറ്ററിലും OTT-ലും ആഴ്ചയിൽ ആറു പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങുന്നു. ഇതിൽ മാതൃഭൂമി, ഈത, पंचायत സീസൺ 5 ഉൾപ്പെടുന്നു.",
+  "why": "പുതിയ ഉള്ളടക്കം തേടുന്ന ജെൻ Z-ക്കായി ഇവിടെയുണ്ട്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പുകളോ സിനിമാ ഹാളുകളോ പരിശോധിച്ച് കാണാം.",
+  "tags": [
+   "പുതിയറിലീസ്",
+   "ബിംജ്",
+   "പ്രാദേശികചലച്ചിത്രം",
+   "സ്റ്റ്രീമിംഗ്",
+   "പഞ്ചായത്"
+  ],
+  "say": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇനി പുതുതായി. നവംബർ 30 മുതൽ ഡിസംബർ 6 വരെ, തിയേറ്ററിലും OTT-ലും ആഴ്ചയിൽ ആറു പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങുന്നു. ഇതിൽ മാതൃഭൂമി, ഈത, पंचायत സീസൺ 5 ഉൾപ്പെടുന്നു. പുതിയ ഉള്ളടക്കം തേടുന്ന ജെൻ Z-ക്കായി ഇവിടെയുണ്ട്. നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പുകളോ സിനിമാ ഹാളുകളോ പരിശോധിച്ച് കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "newreleases",
+   "binge",
+   "regionalcinema",
+   "streaming",
+   "panchayat"
+  ],
+  "beats": {
+   "cover": "NEW KERALA BINGE ALERT",
+   "cover_accent": "BINGE",
+   "beats": [
+    {
+     "title": "WHAT'S NEW",
+     "accent": "NEW",
+     "query": "movie posters collage",
+     "en": "Your weekend binge list just got a fresh boost with six brand‑new releases.",
+     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിങ്ക് ലിസ്റ്റ് പുതിയ ആറു റിലീസുകളാൽ പുതുക്കി."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "calendar dates November December",
+     "en": "But actually, they’re not all on the same platform – some hit the big screen, others drop straight on streaming.",
+     "ml": "എങ്കിലും, എല്ലാം ഒരേ പ്ലാറ്റ്ഫോം‌മല്ല – ചിലത് സിനിമാ ഹാളുകളിൽ, മറ്റുള്ളവ OTT‑ൽ നേരിട്ട്."
+    },
+    {
+     "title": "THEATRE SHOWS",
+     "accent": "THEATRE",
+     "query": "cinema audience",
+     "en": "Maatrubhumi and Eetha open in theatres from Nov 30, giving you a fresh Malayalam cinema experience.",
+     "ml": "മാതൃഭൂമി, ഈതാ എന്നിവ നവം 30‑ന് സിനിമാ ഹാളുകളിൽ തുറക്കുന്നു, പുതിയ മലയാളം സിനിമാ അനുഭവം."
+    },
+    {
+     "title": "STREAMING DROP",
+     "accent": "STREAMING",
+     "query": "streaming app UI",
+     "en": "Meanwhile, Panchayat’s fifth season streams online from Dec 4, alongside other new series on OTT platforms.",
+     "ml": "അതേസമയം, പഞ്ചായത്തിന്റെ അഞ്ചാം സീസൺ ഡിസം 4‑ന് OTT‑ൽ സ്ട്രീം ചെയ്യും, മറ്റു പുതിയ സീരീസുകളും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching phone",
+     "en": "For Gen Z, these regional stories mean fresh content to binge, discuss, and share on socials.",
+     "ml": "ജനറേഷൻ Z‑ക്ക്, ഈ പ്രദേശിക കഥകൾ പുതിയ കണ്ടന്റ്, ബിംഗ്, ചർച്ച, സോഷ്യലിൽ ഷെയർ ചെയ്യാൻ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f33ca857c4e8",
+  "created": "2026-11-30T15:29:00+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+  "headline": "സത്നയിലെ ഡമ്പർ-ബസ് കൂട്ടിയിടിയിൽ 26 പേർ മരണം, 12 പേർക്ക് പരിക്ക്",
+  "hook": "മധ്യപ്രദേശിലെ ഒരു അപകടം നിരവധി ജീവൻ എടുത്തു; സർക്കാർ നൽകുന്ന സഹായം അറിയൂ",
+  "what": "മധ്യപ്രദേശിലെ സത്നയിൽ ഒരു ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ച്, ഡമ്പർ ബസിന്റെ മേൽ മറിഞ്ഞു. ഈ സംഭവത്തിൽ 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപയും, പരിക്കേറ്റവർക്കും 50,000 രൂപയും നൽകാൻ പ്രഖ്യാപിച്ചു.",
+  "why": "ഇത്തരത്തിലുള്ള അപകടങ്ങൾ റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം ചൂണ്ടിക്കാണിക്കുന്നു; ബാധിതരുടെ കുടുംബങ്ങൾ സർക്കാർ പ്രഖ്യാപിച്ച നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
+  "tags": [
+   "Satna",
+   "റോഡ്‌സെഫ്റ്റി",
+   "എക്‌സ്‌ഗ്രാറ്റിയ",
+   "MP"
+  ],
+  "say": "മധ്യപ്രദേശിലെ സത്നയിൽ ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ചു. ഡമ്പർ ബസ്‌മേൽ മറിഞ്ഞു. 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബത്തിന് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കും 50,000 രൂപ компенсация പ്രഖ്യാപിച്ചു. ഇതു റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ബാധിത കുടുംബങ്ങൾ ഈ നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Satna",
+   "roadSafety",
+   "exGratia",
+   "MP"
+  ],
+  "beats": {
+   "cover": "SATNA TRAGEDY: WHAT HAPPENED?",
+   "cover_accent": "TRAGEDY",
+   "beats": [
+    {
+     "title": "DEADLY DUMPER CRASH?",
+     "accent": "CRASH",
+     "query": "dumper crash",
+     "en": "A massive dumper slammed into a bus in Satna, Madhya Pradesh.",
+     "ml": "Satna‑ലെ ഒരു ഡമ്പർ ബസിനോട് ഇടിഞ്ഞു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "bus overturned",
+     "en": "The dumper toppled onto the bus, crushing it and killing 26 people.",
+     "ml": "ഡമ്പർ ബസിന്റെ മേലേക്ക് വീണു, 26 പേർ മരണം."
+    },
+    {
+     "title": "INJURIES & SURVIVORS",
+     "accent": "INJURIES",
+     "query": "injured victims",
+     "en": "Twelve more were injured and rushed to hospitals.",
+     "ml": "കൂടുതൽ 12 പേർ പരിക്കേറ്റു, ആശുപത്രികളിലേക്ക് കൊണ്ടുപോയി."
+    },
+    {
+     "title": "MODI'S COMPENSATION",
+     "accent": "COMPENSATION",
+     "query": "government aid",
+     "en": "Prime Minister Modi announced ₹2 lakh for each deceased family and ₹50,000 for the injured.",
+     "ml": "പ്രധാനമന്ത്രി മോഡി, മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കു 50,000 രൂപ എന്ന സഹായം പ്രഖ്യാപിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "family claim",
+     "en": "The payout can help grieving families cover losses, but it also highlights the urgent need for better road safety.",
+     "ml": "ഈ സഹായം കുടുംബങ്ങൾക്ക് നഷ്ടം നിറയ്ക്കാൻ സഹായിക്കും, പക്ഷേ റോഡ് സുരക്ഷ മെച്ചപ്പെടുത്തണം എന്നതും വ്യക്തമാക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9b3c050cbb82",
+  "created": "2026-11-30T15:29:17+05:30",
+  "category": "trending",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/21-year-old-shot-dead-by-childhood-friend-over-last-can-of-beer-in-noida-flat/article71759957.ece",
+  "headline": "ബിയറിനെ ചൊല്ലിയുള്ള തർക്കം: നോയിഡയിൽ യുവാവിനെ സുഹൃത്ത് വെടിവെച്ചു",
+  "hook": "അവസാനത്തെ ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ ദാരുണമായ അന്ത്യത്തിൽ.",
+  "what": "സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ കൊല്ലപ്പെട്ടു. മദ്യപിക്കുന്നതിനിടയിൽ ഉണ്ടായ തർക്കത്തിൽ കുട്ടിക്കാലം മുതലുള്ള സുഹൃത്ത് അവനെ വെടിവെച്ചു. പ്രതിയെ പോലീസ് അറസ്റ്റു ചെയ്തു.",
+  "why": "പാർട്ടികളിലും മറ്റു സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "നോയിഡ",
+   "ക്രൈം",
+   "വാർത്തകൾ"
+  ],
+  "say": "ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ, ദാരുണമായ അന്ത്യത്തിൽ. നോയിഡയിലെ സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ സുഹൃത്ത് വെടിവെച്ചു. മദ്യപിച്ചുകൊണ്ടിരിക്കുമ്പോൾ തർക്കം പൊട്ടിയതോടെ, അവൻ വെടിവെച്ചു. പോലീസ് പ്രതിയെ അറസ്റ്റു ചെയ്തു. പാർട്ടികളിലും മറ്റ് സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് നമ്മെ ഓർമ്മിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "noida",
+   "crime",
+   "news"
+  ]
+ },
+ {
+  "id": "a7e1420d8510",
+  "created": "2026-11-30T15:30:35+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEVXRG1lZEVwUTR0RmhUdllsZ2Njc1dYLWt4c1ZTQ1BtTnJlYld3TnlRQ004U2p2MUdHX3NOOThpTnp6Rzc0RUswV2ZEcV8tR0ZDRnZYbFYwaVRqZHl4NDNvcm1ONEt0cVFmMjk4dVNTLXlpQUtmME92N09jTjltSlhYMnFiai0yMWo3YmthZTh5aktEb1U3aHVXamREWjZHd2dpNWd3YVd3RFp5S20zVXFDck5hdFlZNTV0X1R6S0NLY2dXMFVDbtIB0AFBVV95cUxPaVJXQU5rZzBselFkdVgyc1M0WEprSHp6a0hKVGoxbnNNb2ZOOVJMSFpiQ0pOaFlaYnBqX05fR2dILWZvMUNxRWRmV01lSHkwR3dvQ0JFcENPNmFvVC1adGgxRzFPSmxVMVpNNUtfcmRJc0tSdWZXWU9xS0xtUjhIMUJ0eGxjX0loVWdYZVpXSF9rdDFVUzA3MG41NlhUdVZFeW1ibnFzZXJtMzI4d3RZSzg4NEVqOHZISTJPdk1ScXUtMVBvSnNQSzNZSTQtdHJG?oc=5",
+  "headline": "ടിവിഎസ് കുടുംബ തർക്കം രൂക്ഷമാകുന്നു",
+  "hook": "ടിവിഎസ് കുടുംബ തർക്കത്തില്‍ സഹോദരനെതിരെ കേസ് കൊടുക്കാന്‍ കോടതി അനുമതി നല്‍കി",
+  "what": "ടിവിഎസ് കുടുംബത്തിലെ രണ്ട് സഹോദരന്മാര്‍ തമ്മിലുള്ള തർക്കത്തില്‍ ഒരു കേസ് നടത്താന്‍ കോടതി അനുമതി നല്‍കിയിരിക്കുന്നു. പങ്കിട്ട തർക്കത്തിലാണ് ഈ കേസ്. കോടതിയുടെ ഈ തീരുമാനം തുടര്‍ന്നുള്ള കുടുംബ തർക്കത്തില്‍ ഒരു പ്രധാന വികസനമാണ്.",
+  "why": "കുടുംബ ബിസിനസ്സുകളില്‍ ലിംഗ പക്ഷപാതത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങള്‍ ഈ കേസ് ഉയര്‍ത്തുന്നുണ്ട്. കുടുംബ ബിസിനസ്സുകളുടെയും നിയമപരമായ തർക്കങ്ങളുടെയും സങ്കീര്‍ണ്ണതകള്‍ മനസ്സിലാക്കാന്‍ യുവ ഇന്ത്യക്കാര്‍ക്ക് ഈ കഥ ശ്രദ്ധിക്കാം.",
+  "tags": [
+   "ടിവിഎസ്",
+   "കുടുംബ തർക്കം",
+   "കോടതി കേസ്",
+   "ബിസിനസ്സ് തർക്കം",
+   "ലിംഗ പക്ഷപാതം"
+  ],
+  "say": "ടിവിഎസ് കുടുംബത്തിലെ ഒരു തർക്കം. സഹോദരനെതിരെ കേസ് കൊടുക്കാന്‍ കോടതി അനുമതി നല്‍കി. ഇത് എന്തിനാണ്? ടിവിഎസ് കുടുംബത്തിലെ രണ്ട് സഹോദരന്മാര്‍ തമ്മിലുള്ള ഒരു തർക്കത്തിലാണ് ഈ കേസ്. കുടുംബ ബിസിനസ്സുകളില്‍ ലിംഗ പക്ഷപാതത്തെക്കുറിച്ച് ചോദ്യങ്ങള്‍ ഉയര്‍ന്നുവരുന്നു. കുടുംബ ബിസിനസ്സുകളുടെയും നിയമപരമായ തർക്കങ്ങളുടെയും സങ്കീര്‍ണ്ണതകള്‍ മനസ്സിലാക്കാന്‍ യുവ ഇന്ത്യക്കാര്‍ക്ക് ഈ കഥ പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "TVS",
+   "family feud",
+   "court case",
+   "business dispute",
+   "gender bias"
+  ]
+ },
+ {
+  "id": "93bd7355d2de",
+  "created": "2026-11-30T15:32:19+05:30",
+  "category": "trending",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-sannidhanam-selfie-point-goes-viral-bhu5waak",
+  "headline": "സബരിമല സന്നിധാനത്തെ 'സീറോ കിലോമീറ്റർ' ബോർഡ് വൈറലാകുന്നു",
+  "hook": "സബരിമലയിലെ ഒരു ലളിതമായ മൈൽകല്ല് ശ്രദ്ധേയമാകുന്നു",
+  "what": "സബരിമല സന്നിധാനത്തെ പുതുക്കി പെയിന്റ് ചെയ്ത മൈൽകല്ല് തീർത്ഥാടകർക്കിടയിൽ ഫോട്ടോകളും റീലുകളും എടുക്കാൻ പ്രിയപ്പെട്ട ഒരിടമായി മാറി. മൈൽകല്ല് സോഷ്യൽ മീഡിയയിൽ വൈറലാകുന്നു.",
+  "why": "സോഷ്യൽ മീഡിയയിൽ തീർത്ഥാടന അനുഭവം പങ്കിടാൻ ആഗ്രഹിക്കുന്ന യുവ തീർത്ഥാടകർക്ക് മൈൽകല്ല് ഒരു പ്രധാന കേന്ദ്രമായി മാറിയിരിക്കുന്നു. അവരുടെ അനുഭവം ഉറ്റവരുമായി പങ്കിടാൻ ഇത് ഒരു മികച്ച അവസരമാണ്.",
+  "tags": [
+   "സബരിമല",
+   "തീർത്ഥാടനം",
+   "വൈറൽ",
+   "സോഷ്യൽമീഡിയ",
+   "യാത്ര"
+  ],
+  "say": "സബരിമലയിലെ ഒരു മൈൽകല്ല് ശ്രദ്ധേയമാകുന്നു. സബരിമല സന്നിധാനത്തെ പുതുക്കി പെയിന്റ് ചെയ്ത മൈൽകല്ല്, തീർത്ഥാടകർക്കിടയിൽ ഫോട്ടോകളും റീലുകളും എടുക്കാൻ പ്രിയപ്പെട്ട ഒരിടമായി മാറി. സോഷ്യൽ മീഡിയയിൽ തീർത്ഥാടന അനുഭവം പങ്കിടാൻ ആഗ്രഹിക്കുന്ന യുവ തീർത്ഥാടകർക്ക്, ഈ മൈൽകല്ല് ഒരു പ്രധാന കേന്ദ്രമായി മാറിയിരിക്കുന്നു. അവരുടെ അനുഭവം ഉറ്റവരുമായി പങ്കിടാൻ, ഇത് ഒരു മികച്ച അവസരമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Sabarimala",
+   "Pilgrimage",
+   "Viral",
+   "SocialMedia",
+   "Travel"
+  ]
+ },
+ {
+  "id": "9e8fc910c94e",
+  "created": "2026-11-30T15:33:28+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-cracks-down-on-mercury-laced-fairness-creams-69-cases-registered-under-operation-soundarya-e2kam4mx",
+  "headline": "കേരളം വിഷമയമുള്ള ഫെയറ്‍നെസ് ക്രീമുകൾക്കെതിരെ നടവാദിക്കുന്നു",
+  "hook": "കേരളത്തിൽ വിഷമയമുള്ള സൗന്ദര്യ ഉത്പന്നങ്ങൾ ശ്രദ്ധയിൽപ്പെടുത്തിയിരിക്കുന്നു.",
+  "what": "നിയമവിരുദ്ധവും മിതമായതുമായ സൗന്ദര്യവസ്തുക്കൾക്കെതിരെ സംസ്ഥാനം കടുത്ത നടപടി സ്വീകരിക്കുന്നു. പാരഡായി ക്രീമുകളിൽ പാദിച്ചിരിക്കുന്ന മെർക്കുറി അടങ്ങിയിരിക്കുന്ന ഉത്പന്നങ്ങൾ ഉൾപ്പെടെ. ഇത്തരം ഉത്പന്നങ്ങളുടെ വിൽപ്പനയും ഉപയോഗവും തടയുന്നതിനുള്ള നടപടിയാണിത്.",
+  "why": "ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. അവരുടെ ആരോഗ്യവും സുരക്ഷയും ബാധിക്കുന്നു. അവർ ഉപയോഗിക്കുന്ന ഉത്പന്നങ്ങളും അവയിലെ ഘടകങ്ങളും ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "ഫെയറ്‍നെസ് ക്രീമുകള്‍",
+   "മെർക്കുറി",
+   "സൗന്ദര്യവസ്തു സുരക്ഷ",
+   "കേരളം"
+  ],
+  "say": "കേരളത്തിൽ വിഷമയമുള്ള സൗന്ദര്യ ഉത്പന്നങ്ങൾ ശ്രദ്ധയിൽപ്പെടുത്തിയിരിക്കുന്നു. നിയമവിരുദ്ധവും മിതമായതുമായ സൗന്ദര്യവസ്തുക്കൾക്കെതിരെ കടുത്ത നടപടി സ്വീകരിക്കുന്നു. പാരഡായി ക്രീമുകളിൽ പാദിച്ചിരിക്കുന്ന മെർക്കുറി അടങ്ങിയിരിക്കുന്ന ഉത്പന്നങ്ങൾ ഉൾപ്പെടെ. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. അവരുടെ ആരോഗ്യവും സുരക്ഷയും ബാധിക്കുന്നു. അവർ ഉപയോഗിക്കുന്ന ഉത്പന്നങ്ങളും അവയിലെ ഘടകങ്ങളും ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "fairness creams",
+   "mercury",
+   "cosmetic safety",
+   "Kerala"
+  ]
+ },
+ {
   "id": "717e118052c9",
   "created": "2026-11-30T14:08:15+05:30",
   "category": "entertainment",
@@ -1563,254 +1807,6 @@
      "query": "student coding defence",
      "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
      "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "fddbe6df552a",
-  "created": "2026-11-29T04:47:11+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
-  "headline": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തിന് എതിരെന്ന് BJP",
-  "hook": "രാഹുൽ ഗാന്ധിക്ക് താല്പര്യം അധികാരത്തിൽ മാത്രമാണെന്നും, അദ്ദേഹം വനിതാ സംവരണത്തെ എതിർക്കുകയാണെന്നും രവിശങ്കർ പ്രസാദ്.",
-  "what": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തെ എതിർക്കുന്ന ആളാണെന്നും പ്രധാനമന്ത്രി പദവി മാത്രമാണ് അദ്ദേഹത്തിന്റെ ലക്ഷ്യമെന്നും BJP MP രവിശങ്കർ പ്രസാദ് ആരോപിച്ചു. മറ്റ് പാർട്ടികളുടെ പിന്തുണയോടെ ബിൽ പാസാകുമെന്നും അദ്ദേഹം വ്യക്തമാക്കി.",
-  "why": "രാഷ്ട്രീയത്തിൽ സ്ത്രീകളുടെ പ്രാതിനിധ്യത്തെ ബാധിക്കുന്ന വിഷയമായതിനാൽ, യുവ വോട്ടർമാർ ഈ ചർച്ച ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
-  "tags": [
-   "രാഷ്ട്രീയം",
-   "സ്ത്രീസംവരണം",
-   "രാഹുൽഗാന്ധി",
-   "ബി‌ജെപി",
-   "കംഗ്രസ്"
-  ],
-  "say": "രാഹുൽ ഗാന്ധി വനിതാ സംവരണത്തിന് എതിരാണെന്ന് BJP ആരോപിക്കുന്നു. അദ്ദേഹത്തിന് താല്പര്യം അധികാരത്തിൽ മാത്രമാണെന്നാണ് BJP നേതാവ് രവിശങ്കർ പ്രസാദ് പറയുന്നത്. പ്രധാനമന്ത്രി പദവി മാത്രമാണ് രാഹുലിന്റെ ലക്ഷ്യമെന്നും, വനിതാ സംവരണത്തെ അദ്ദേഹം എതിർക്കുകയാണെന്നും BJP MP ആരോപിച്ചു. മറ്റ് പാർട്ടികളുടെ പിന്തുണയോടെ bill പാസാകുമെന്നും അദ്ദേഹം വ്യക്തമാക്കി. രാഷ്ട്രീയത്തിൽ സ്ത്രീകളുടെ പ്രാതിനിധ്യത്തെ നേരിട്ട് ബാധിക്കുന്ന കാര്യമാണിത്. അതുകൊണ്ട്, യുവ വോട്ടർമാർ ഈ രാഷ്ട്രീയ ചർച്ച കൃത്യമായി ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "womenreservation",
-   "RahulGandhi",
-   "BJP",
-   "Congress"
-  ],
-  "beats": {
-   "cover": "BJP VS RAHUL: WOMEN'S SEATS?",
-   "cover_accent": "WOMEN",
-   "beats": [
-    {
-     "title": "GANDHI VS WOMEN?",
-     "accent": "WOMEN",
-     "query": "political rally",
-     "en": "BJP leader Ravi Shankar Prasad just accused Rahul Gandhi of opposing women’s reservation.",
-     "ml": "BJP നേതാവ് രവി ശങ്കർ പ്രസാദ്, രാഹുൽ ഗാന്ധി സ്ത്രീകളുടെ സംവരണം എതിർക്കുന്നുവെന്ന് ആരോപിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "close-up microphone",
-     "en": "But the claim isn’t about gender bias – it’s about power politics.",
-     "ml": "എന്നാൽ, ഇത് ലിംഗപക്ഷപാതം കുറിച്ച് അല്ല, അധികാരമെന്നു ചിന്തിക്കുന്നതാണു."
-    },
-    {
-     "title": "POWER PLAY",
-     "accent": "POWER",
-     "query": "parliament floor",
-     "en": "Prasad says Gandhi wants the prime minister’s seat and is blocking the quota to boost his own chances.",
-     "ml": "പ്രസാദ് പറയുന്നു, ഗാന്ധി പ്രധാനമന്ത്രിയുടെ സ്ഥാനമെടുക്കാൻ ആഗ്രഹിക്കുന്നു, അതിനായി സംവരണം തടയുകയാണ്."
-    },
-    {
-     "title": "BILL WILL PASS",
-     "accent": "PASS",
-     "query": "party handshake",
-     "en": "He added the women’s reservation bill will still pass with help from other parties.",
-     "ml": "അദ്ദേഹം കൂടി പറയുന്നു, മറ്റു പാർട്ടികളുടെ പിന്തുണയോടെ ഈ സംവരണ ബിൽ കടന്നുപോകും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, this debate decides how many women will sit in parliament tomorrow.",
-     "ml": "ഇത് യുവജനങ്ങൾക്ക് പ്രധാനമാണ്, കാരണം ഭാവിയിലെ പാർലമെന്റിൽ എത്ര സ്ത്രീകൾ ഇരിക്കും എന്ന് ഇതാണ് നിശ്ചയിക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3a510a8ece74",
-  "created": "2026-11-29T04:48:20+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
-  "headline": "NC എംപി ഇന്ത്യാ ബ്ലോക്കിനൊപ്പം സീറ്റ് മാറ്റം പിന്തുണയ്ക്കും",
-  "hook": "540 സീറ്റുകൾ വർദ്ധിപ്പിക്കാനുള്ള ചർച്ച പ്രദേശിക ശക്തി മാറ്റാൻ ഇടയാക്കാം.",
-  "what": "ചൗദ്രി മോഹമ്മദ് റംസാൻ എംപി, വരാനിരിക്കുന്ന ഡെലിമിറ്റേഷൻ ബില്ലുകളിൽ ഇന്ത്യാ ബ്ലോക്കിന്റെ നിലപാട് പിന്തുടരുമെന്ന് അറിയിച്ചു. നിലവിലെ 540 സീറ്റുകൾ വർദ്ധിപ്പിക്കാൻ ഉള്ള പദ്ധതിയിൽ, ഏകദേശം 600 സീറ്റുകൾ വടക്കേ ഇന്ത്യക്ക്, 200 സീറ്റുകൾ മറ്റ് പ്രദേശങ്ങൾക്ക് പോകുമെന്ന ആശങ്ക ഉയർന്നതായി അദ്ദേഹം ചൂണ്ടിക്കാട്ടി.",
-  "why": "സീറ്റ് വിതരണത്തിലെ മാറ്റം പ്രദേശിക രാഷ്ട്രീയ സ്വാധീനം ബാധിക്കും; അതിനാൽ യുവജനങ്ങൾക്ക് അവരുടെ പ്രദേശത്തെ പ്രതിനിധിത്വം എങ്ങനെ മാറും എന്ന് ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "രാഷ്ട്രീയം",
-   "ഡെലിമിറ്റേഷൻ",
-   "ഇന്ത്യാ ബ്ലോക്ക്",
-   "വടക്കേ ഇന്ത്യ",
-   "പ്രതിനിധിത്വം"
-  ],
-  "say": "540 സീറ്റുകൾ വർദ്ധിപ്പിക്കാനുള്ള ചർച്ച, പ്രദേശിക ശക്തി മാറ്റാൻ ഇടയാക്കാം. ചൗദ്രി മോഹമ്മദ് റംസാൻ എംപി, വരാനിരിക്കുന്ന ഡെലിമിറ്റേഷൻ ബില്ലുകളിൽ ഇന്ത്യാ ബ്ലോക്കിന്റെ നിലപാട് പിന്തുടരുമെന്ന് അറിയിച്ചു. ഇപ്പോൾ 540 സീറ്റുകൾ വർദ്ധിപ്പിക്കാൻ പദ്ധതിയുണ്ട്. അതിൽ ഏകദേശം 600 സീറ്റുകൾ വടക്കേ ഇന്ത്യക്ക്, 200 സീറ്റുകൾ മറ്റ് പ്രദേശങ്ങൾക്ക് പോകും എന്ന് അദ്ദേഹം ചൂണ്ടിക്കാട്ടി. സീറ്റ് വിതരണത്തിലെ മാറ്റം പ്രദേശിക രാഷ്ട്രീയ സ്വാധീനം ബാധിക്കും; അതിനാൽ യുവജനങ്ങൾ അവരുടെ പ്രദേശത്തെ പ്രതിനിധിത്വം എങ്ങനെ മാറും എന്ന് ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "delimitation",
-   "IndiaBloc",
-   "NorthIndia",
-   "representation"
-  ]
- },
- {
-  "id": "7bceaa832e2d",
-  "created": "2026-11-29T04:49:12+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-  "headline": "ഇറാന്‍ സ്റ്റാർലിങ്ക് ടെക് ഉപയോഗിച്ചു",
-  "hook": "യുഎസ്നെതിരായ സൈനിക നടപടികളിൽ സ്പേസ്എക്സ് ടെക് ഉപയോഗിച്ചെന്നാണ് റിപ്പോർട്ട്.",
-  "what": "സ്പേസ്എക്സിന്റെ സ്റ്റാർലിങ്ക് സാങ്കേതികവിദ്യ ഇറാന്‍ സൈനിക നടപടികളിൽ ഉപയോഗിച്ചതായി റിപ്പോർട്ട് ചെയ്യപ്പെടുന്നു. ഈ സാങ്കേതികവിദ്യ സ്പേസ്എക്സിന്റേതാണ്. കമ്പനിയുടെ സിഇഒ ഈ ഉപയോഗത്തിൽ അസന്തുഷ്ടനായിരുന്നു.",
-  "why": "സംഘർഷങ്ങളിൽ അധുനാതന സാങ്കേതികവിദ്യ എങ്ങനെ ഉപയോഗിക്കുന്നു എന്ന കാര്യം ഈ സംഭവം ചർച്ച ചെയ്യുന്നു. പുതിയ തലമുറയ്ക്ക് സാങ്കേതികവിദ്യ വ്യത്യസ്ത രീതിയിൽ ഉപയോഗിക്കാമെന്ന് അറിയാം.",
-  "tags": [
-   "സ്പേസ്എക്സ്",
-   "സ്റ്റാർലിങ്ക്",
-   "ടെക് വാർത്ത",
-   "ഗ്ലോബൽ വിവാദം"
-  ],
-  "say": "ഇറാന്‍, യുഎസ്നെതിരായ സൈനിക നടപടികളിൽ സ്പേസ്എക്സ് ടെക് ഉപയോഗിച്ചു. സ്പേസ്എക്സിന്റെ സ്റ്റാർലിങ്ക് സാങ്കേതികവിദ്യയാണ് ഇവിടെ പറയപ്പെടുന്നത്. സ്പേസ്എക്സിന്റെ സിഇഒ, ഈ ഉപയോഗത്തിൽ അസന്തുഷ്ടനായിരുന്നു. സംഘർഷങ്ങളിൽ അധുനാതന സാങ്കേതികവിദ്യ എങ്ങനെ ഉപയോഗിക്കുന്നു എന്നത്, ഇന്ന് ഒരു ചർച്ചാവിഷയമാണ്. പുതിയ തലമുറയ്ക്ക്, സാങ്കേതികവിദ്യ വ്യത്യസ്ത രീതിയിൽ ഉപയോഗിക്കാമെന്ന് അറിയാം.",
-  "ok": true,
-  "tags_en": [
-   "SpaceX",
-   "Starlink",
-   "tech news",
-   "global conflict"
-  ]
- },
- {
-  "id": "82207b12919d",
-  "created": "2026-11-29T04:49:52+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "headline": "ചാറ്റ്ബോട്ട് ജോലി തകർക്കുന്നുവെന്ന ആരോപണം",
-  "hook": "നമ്മെ എതിരായി പ്രവർത്തിക്കുന്ന ഒരു പ്രശസ്തമായ ചാറ്റ്ബോട്ട്?",
-  "what": "ഒരു കമ്പനിയുടെ ചാറ്റ്ബോട്ട് ജോലി തകർക്കുന്നുവെന്ന ആരോപണങ്ങൾക്ക് മുകളിൽ കമ്പനി ശ്രമിക്കുന്നു. ഈ ചാറ്റ്ബോട്ട് വിവിധ ജോലികൾക്കായി ഉപയോഗിക്കുന്നു.",
-  "why": "വിവിധ ആവശ്യങ്ങൾക്കായി ചാറ്റ്ബോട്ടുകൾ ഉപയോഗിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രസക്തമാണ്. ഈ ഉപകരണങ്ങളുടെ കഴിവുകളും പരിമിതികളും അവർ അറിഞ്ഞിരിക്കണം.",
-  "tags": [
-   "ചാറ്റ്ബോട്ടുകൾ",
-   "സാങ്കേതികവിദ്യ",
-   "AI",
-   "തകർപ്പൻ"
-  ],
-  "say": "ചാറ്റ്ബോട്ട് ജോലി തകർക്കുന്നുവെന്ന ആരോപണം എന്തിനാണ്? ഒരു കമ്പനിയുടെ ചാറ്റ്ബോട്ട് ജോലി തകർക്കുന്നുവെന്ന ആരോപണങ്ങൾക്ക് മുകളിൽ കമ്പനി ശ്രമിക്കുന്നു. വിവിധ ജോലികൾക്കായി ചാറ്റ്ബോട്ട് ഉപയോഗിക്കുന്നു. യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രസക്തമാണ്, കാരണം അവർ ചാറ്റ്ബോട്ടുകൾ ഉപയോഗിക്കുന്നു. ചാറ്റ്ബോട്ടിന്റെ കഴിവുകളും പരിമിതികളും അവർ അറിഞ്ഞിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "chatbots",
-   "tech",
-   "AI",
-   "sabotage"
-  ]
- },
- {
-  "id": "ed6ad947fef4",
-  "created": "2026-11-29T04:50:41+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Olympics",
-  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5",
-  "headline": "ഇന്ത്യ വനിതാ ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി നേടി",
-  "hook": "ചൈനയെ തോല്പിച്ച് ഇന്ത്യ ചാമ്പ്യന്സ് പട്ടം നേടി",
-  "what": "2026-ലെ വനിതാ ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി ഇന്ത്യ നേടിയത് ചൈനയെ പരാജയപ്പെടുത്തിയാണ്. ഇന്ത്യൻ ടീമിന് ഇത് ഒരു പ്രധാന വിജയമാണ്. ഭോപ്പാലിൽ നടന്ന ടൂർണമെന്റിൽ ഇത് നേടി.",
-  "why": "ഇന്ത്യൻ കായികരംഗത്തെ പ്രതിഭകൾക്ക് ഈ വിജയം പ്രധാനമാണ്. ഇത് ഹോക്കിയിലെ ഇന്ത്യയുടെ ശക്തിയെ പ്രകടമാക്കുന്നു. ഇന്ത്യൻ കായിക ആരാധകർക്ക് അഭിമാനകരമായ ഒരു നിമിഷമാണ് ഇത്.",
-  "tags": [
-   "ഹോക്കി",
-   "ഇന്ത്യ",
-   "ചാമ്പ്യന്മാർ",
-   "ടൂർണമെന്റ്",
-   "കായികം"
-  ],
-  "say": "ഇന്ത്യ വനിതാ ടീം, ഏഷ്യൻ ചാമ്പ്യന്സ് ട്രോഫി 2026 നേടി. ചൈനയെ തോല്പിച്ചാണ് ഇത് നേടിയത്. ഭോപ്പാലിലാണ് മത്സരം നടന്നത്. ഇന്ത്യൻ ഹോക്കി ടീമിന് ഇത് ഒരു പ്രധാന വിജയമാണ്. കായിക രംഗത്തെ പ്രതിഭകൾക്ക് പ്രധാനമായ ഒരു വിജയം. ഇന്ത്യയുടെ ഹോക്കി ശക്തി ഇതോടെ ലോകമെമ്പാടും തെളിയിച്ചു. ഇന്ത്യൻ ആരാധകർക്ക് അഭിമാനിക്കാൻ കഴിയുന്ന ഒരു നിമിഷമാണിത്.",
-  "ok": true,
-  "tags_en": [
-   "hockey",
-   "India",
-   "champions",
-   "tournament",
-   "sports"
-  ]
- },
- {
-  "id": "b6c362a3b66a",
-  "created": "2026-11-29T03:57:08+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
-  "headline": "കണ്ണൂരിലെ MCC സമൂഹം ദേശീയ പുരസ്കാരം നേടി",
-  "hook": "നിങ്ങളുടെ പ്രദേശത്തെ കൂട്ടായ്മക്ക് രാജ്യത്തെ അംഗീകാരം!",
-  "what": "കണ്ണൂരിലെ MCC സമൂഹം അടുത്തിടെ ദേശീയ പുരസ്കാരം നേടി. ഈ വിജയം സമൂഹത്തെ അഭിമാനിപ്പിച്ചു.",
-  "why": "ഇത് യുവാക്കളെ സമൂഹ പ്രവർത്തനങ്ങളിൽ പങ്കാളികളാക്കാൻ പ്രോത്സാഹിപ്പിക്കും. നിങ്ങളുടെ പ്രദേശത്തെ പദ്ധതികളിൽ ചേരാൻ ശ്രമിക്കുക.",
-  "tags": [
-   "കണ്ണൂർ",
-   "MCC",
-   "ദേശീയപുരസ്കാരം",
-   "സമൂഹം",
-   "യുവാക്കൾ"
-  ],
-  "say": "നിങ്ങളുടെ പ്രദേശത്തെ കൂട്ടായ്മക്ക് രാജ്യത്തെ അംഗീകാരം! കണ്ണൂരിലെ MCC സമൂഹം അടുത്തിടെ ദേശീയ പുരസ്കാരം നേടി. ഈ വിജയം എല്ലാവരെയും അഭിമാനിപ്പിച്ചു. ഇത് യുവാക്കളെ സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹിപ്പിക്കും, നിങ്ങളുടെ പ്രദേശത്തെ പദ്ധതികളിലും പങ്കാളിയാകൂ.",
-  "ok": true,
-  "tags_en": [
-   "Kannur",
-   "MCC",
-   "NationalAward",
-   "Community",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "KANNUR'S COMMUNITY SHINES NATIONALLY",
-   "cover_accent": "COMMUNITY",
-   "beats": [
-    {
-     "title": "LOCAL HEROES?",
-     "accent": "HEROES",
-     "query": "Kannur community",
-     "en": "Did you know a small society in Kannur just earned a national award?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, കണ്ണൂരിലെ ഒരു ചെറിയ സമൂഹം ദേശീയ പുരസ്കാരം നേടി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "award ceremony",
-     "en": "But actually, it’s the MCC Society that’s being celebrated, not a big corporation.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, MCC സൊസൈറ്റിയാണ് ആഘോഷിക്കപ്പെടുന്നത്, വലിയ കമ്പനികളല്ല."
-    },
-    {
-     "title": "WHAT IS MCC?",
-     "accent": "MCC",
-     "query": "community meeting",
-     "en": "MCC stands for Mahila Co‑operative Credit, a grassroots group helping locals with finance and skill training.",
-     "ml": "MCC എന്നത് Mahila Co‑operative Credit എന്നതിന്റെ ചുരുക്കപ്പേരാണ്, ഇത് സാമ്പത്തികവും സ്കിൽ ട്രെയിനിംഗും നൽകുന്ന ഒരു ഗ്രാമീണ കൂട്ടായ്മയാണ്."
-    },
-    {
-     "title": "NATIONAL RECOGNITION",
-     "accent": "NATIONAL",
-     "query": "award trophy",
-     "en": "The society was announced as a national award winner this week, putting Kannur on the map.",
-     "ml": "ഈ ആഴ്ച, ഈ സമൂഹം ദേശീയ പുരസ്കാര ജേതാവായി പ്രഖ്യാപിക്കപ്പെട്ടു, കണ്ണൂരിനെ മാപ്പിൽ ഉയർത്തി."
-    },
-    {
-     "title": "JOIN THE MOVEMENT",
-     "accent": "JOIN",
-     "query": "youth volunteering",
-     "en": "That means you can be part of real change – join local groups, learn, and maybe win the next award.",
-     "ml": "ഇത് നിങ്ങളുടെ ഭാഗമാകാൻ അവസരമുണ്ട് – പ്രാദേശിക കൂട്ടങ്ങളിലേർപ്പെടൂ, പഠിക്കൂ, അടുത്ത പുരസ്കാരം നേടാം."
     }
    ],
    "ml_ok": true

@@ -1,0 +1,89 @@
+{
+ "id": "9b3c050cbb82",
+ "created": "2026-11-30T15:29:17+05:30",
+ "category": "trending",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/21-year-old-shot-dead-by-childhood-friend-over-last-can-of-beer-in-noida-flat/article71759957.ece",
+ "source_count": 2,
+ "provider": "openrouter",
+ "en": {
+  "headline": "Noida Man Shot Dead by Friend Over Beer Dispute",
+  "hook": "A fight over the last can of beer ends in tragedy.",
+  "what": "A 21-year-old was killed in a Sector 143B rented flat. His childhood friend allegedly shot him during a drinking session. The suspect is now in police custody.",
+  "why": "This highlights the danger of escalating arguments during parties.",
+  "tags": [
+   "noida",
+   "crime",
+   "news"
+  ]
+ },
+ "ml": {
+  "headline": "ബിയറിനെ ചൊല്ലിയുള്ള തർക്കം: നോയിഡയിൽ യുവാവിനെ സുഹൃത്ത് വെടിവെച്ചു",
+  "hook": "അവസാനത്തെ ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ ദാരുണമായ അന്ത്യത്തിൽ.",
+  "what": "സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ കൊല്ലപ്പെട്ടു. മദ്യപിക്കുന്നതിനിടയിൽ ഉണ്ടായ തർക്കത്തിൽ കുട്ടിക്കാലം മുതലുള്ള സുഹൃത്ത് അവനെ വെടിവെച്ചു. പ്രതിയെ പോലീസ് അറസ്റ്റു ചെയ്തു.",
+  "why": "പാർട്ടികളിലും മറ്റു സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "നോയിഡ",
+   "ക്രൈം",
+   "വാർത്തകൾ"
+  ],
+  "say": "ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ, ദാരുണമായ അന്ത്യത്തിൽ. നോയിഡയിലെ സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ സുഹൃത്ത് വെടിവെച്ചു. മദ്യപിച്ചുകൊണ്ടിരിക്കുമ്പോൾ തർക്കം പൊട്ടിയതോടെ, അവൻ വെടിവെച്ചു. പോലീസ് പ്രതിയെ അറസ്റ്റു ചെയ്തു. പാർട്ടികളിലും മറ്റ് സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് നമ്മെ ഓർമ്മിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "noida",
+   "crime",
+   "news"
+  ]
+ },
+ "beats": {
+  "cover": "BEER FIGHT TURNS DEADLY",
+  "cover_accent": "DEADLY",
+  "beats": [
+   {
+    "title": "LAST CAN STAND",
+    "accent": "LAST",
+    "query": "friends drinking beer",
+    "en": "A fight over the last can of beer ends in tragedy. Two friends, a dispute that went too far.",
+    "ml": "Oru beer can nu shesham, oru maranam. Randu per, oru samaradhana, adu valare durgamayi."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial Noida cityscape",
+    "en": "But actually, this incident happened in a rented flat in Noida's Sector 143B.",
+    "ml": "Pinne, ithu Noida 143B sectorile, oru rented flat il ninnu thanne aayi."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "police investigation scene",
+    "en": "A 21-year-old was killed by his childhood friend during a drinking session.",
+    "ml": "21 varsham prayanam ullavara, childhood friend thanne aaroode adichu kolappichu."
+   },
+   {
+    "title": "SUSPECT CAUGHT",
+    "accent": "CAUGHT",
+    "query": "handcuffed person in police custody",
+    "en": "The suspect is now in police custody, facing the consequences of his actions.",
+    "ml": "Suspect ine police custody il, athu thanne aaraadhikkunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students partying responsibly",
+    "en": "This incident highlights the danger of escalating arguments during parties.",
+    "ml": "Ithu party samayam, samaradhana escalating cheyyunna danteru kettittulla oru bhayankara samasya anu."
+   },
+   {
+    "title": "STAY SAFE",
+    "accent": "SAFE",
+    "query": "friends having fun responsibly",
+    "en": "So, let's all be responsible and look out for each other, especially during social gatherings.",
+    "ml": "Atha, nammal ellam oru responsibility koode, athyavashyam social gatherings l, oru padiyekku sahayam cheyyaam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

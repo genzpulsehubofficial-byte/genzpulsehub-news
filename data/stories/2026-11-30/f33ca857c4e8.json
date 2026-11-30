@@ -1,0 +1,85 @@
+{
+ "id": "f33ca857c4e8",
+ "created": "2026-11-30T15:29:00+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Dumper crash in Satna kills 26, injures 12",
+  "hook": "A Madhya Pradesh accident left dozens dead – see the relief announced",
+  "what": "A dumper hit a bus in Satna, Madhya Pradesh, and toppled onto it. The collision caused 26 fatalities and injured 12 people. Prime Minister Narendra Modi announced ex gratia of ₹2 lakh for each deceased family and ₹50,000 for each injured person.",
+  "why": "The incident underscores road‑safety risks; affected families can claim the announced compensation.",
+  "tags": [
+   "Satna",
+   "roadSafety",
+   "exGratia",
+   "MP"
+  ]
+ },
+ "ml": {
+  "headline": "സത്നയിലെ ഡമ്പർ-ബസ് കൂട്ടിയിടിയിൽ 26 പേർ മരണം, 12 പേർക്ക് പരിക്ക്",
+  "hook": "മധ്യപ്രദേശിലെ ഒരു അപകടം നിരവധി ജീവൻ എടുത്തു; സർക്കാർ നൽകുന്ന സഹായം അറിയൂ",
+  "what": "മധ്യപ്രദേശിലെ സത്നയിൽ ഒരു ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ച്, ഡമ്പർ ബസിന്റെ മേൽ മറിഞ്ഞു. ഈ സംഭവത്തിൽ 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപയും, പരിക്കേറ്റവർക്കും 50,000 രൂപയും നൽകാൻ പ്രഖ്യാപിച്ചു.",
+  "why": "ഇത്തരത്തിലുള്ള അപകടങ്ങൾ റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം ചൂണ്ടിക്കാണിക്കുന്നു; ബാധിതരുടെ കുടുംബങ്ങൾ സർക്കാർ പ്രഖ്യാപിച്ച നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
+  "tags": [
+   "Satna",
+   "റോഡ്‌സെഫ്റ്റി",
+   "എക്‌സ്‌ഗ്രാറ്റിയ",
+   "MP"
+  ],
+  "say": "മധ്യപ്രദേശിലെ സത്നയിൽ ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ചു. ഡമ്പർ ബസ്‌മേൽ മറിഞ്ഞു. 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബത്തിന് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കും 50,000 രൂപ компенсация പ്രഖ്യാപിച്ചു. ഇതു റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ബാധിത കുടുംബങ്ങൾ ഈ നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Satna",
+   "roadSafety",
+   "exGratia",
+   "MP"
+  ]
+ },
+ "beats": {
+  "cover": "SATNA TRAGEDY: WHAT HAPPENED?",
+  "cover_accent": "TRAGEDY",
+  "beats": [
+   {
+    "title": "DEADLY DUMPER CRASH?",
+    "accent": "CRASH",
+    "query": "dumper crash",
+    "en": "A massive dumper slammed into a bus in Satna, Madhya Pradesh.",
+    "ml": "Satna‑ലെ ഒരു ഡമ്പർ ബസിനോട് ഇടിഞ്ഞു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "bus overturned",
+    "en": "The dumper toppled onto the bus, crushing it and killing 26 people.",
+    "ml": "ഡമ്പർ ബസിന്റെ മേലേക്ക് വീണു, 26 പേർ മരണം."
+   },
+   {
+    "title": "INJURIES & SURVIVORS",
+    "accent": "INJURIES",
+    "query": "injured victims",
+    "en": "Twelve more were injured and rushed to hospitals.",
+    "ml": "കൂടുതൽ 12 പേർ പരിക്കേറ്റു, ആശുപത്രികളിലേക്ക് കൊണ്ടുപോയി."
+   },
+   {
+    "title": "MODI'S COMPENSATION",
+    "accent": "COMPENSATION",
+    "query": "government aid",
+    "en": "Prime Minister Modi announced ₹2 lakh for each deceased family and ₹50,000 for the injured.",
+    "ml": "പ്രധാനമന്ത്രി മോഡി, മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കു 50,000 രൂപ എന്ന സഹായം പ്രഖ്യാപിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "family claim",
+    "en": "The payout can help grieving families cover losses, but it also highlights the urgent need for better road safety.",
+    "ml": "ഈ സഹായം കുടുംബങ്ങൾക്ക് നഷ്ടം നിറയ്ക്കാൻ സഹായിക്കും, പക്ഷേ റോഡ് സുരക്ഷ മെച്ചപ്പെടുത്തണം എന്നതും വ്യക്തമാക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

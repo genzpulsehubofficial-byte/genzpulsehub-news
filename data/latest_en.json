@@ -1,5 +1,374 @@
 [
  {
+  "id": "0cfbc24fd963",
+  "created": "2026-11-30T15:28:52+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "iDiva",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQam1nMmdpNnVNM0ZlWUpBbGFCTG5BSjNqdDlzZG1OREJKNkVkNVZVX1lyTW83VGh0ZF9Dd3dSbEJxQlFEQUxqWWY0V0ZNU2hkdWJXQWtYdXNnRnlrTEJteVVCVDRubDRRV3VvTkpYd1I1TXVFNkVxTm5ob196R0loZ3ZpREx6QTExdTdBcHE2YXdBcU44aHlFT3l0ZGVESkVrVmJkVm5udXVzdUxKX1BYaDdvYnFmSi1ZMmk3amtILV9oZWJYMWRqZDN3bmNZZHJuaWJtXzFyMjdoRlpKbHlCdjFn0gHnAUFVX3lxTE14cnVoam5SLTdLZmZxaVoybVJWT3NpODYtQTRUX3pGd1liWTBBbGxka0lFZGRLa3djdnhtSXg0QjNJVWg2VS1jQXpqN1VwZkJwSGd0VjNsZURRQnRuZzI0UjJQVFoyWkFuZi00RUtYMHM3Z2VNbGtIdHFuVmRFalZFSTRCb2xvRmEzVHdkWUk0VG5YZm0zcnB0b2JmRk9jNUNyWUdUQWFEdXJXYTM2a1hEeTVsNGFUdE9zU0lWXzdIc2U2WG5FTFhaaUk0ck0wNzNfbEw3YXNSTG0tTzc4c0dLd3B0RDF3TQ?oc=5",
+  "headline": "Maatrubhumi, Eetha and Panchayat S5 among 6 new releases",
+  "hook": "Your weekend binge list just got a fresh boost.",
+  "what": "Six new movies and series hit theatres and streaming platforms this week, featuring titles like Maatrubhumi, Eetha and the fifth season of Panchayat. The releases span both big‑screen and OTT services between Nov 30 and Dec 6.",
+  "why": "These launches add fresh content for Gen Z looking for regional stories and new shows, so check your favorite streaming apps or local cinemas to catch them.",
+  "tags": [
+   "newreleases",
+   "binge",
+   "regionalcinema",
+   "streaming",
+   "panchayat"
+  ],
+  "beats": {
+   "cover": "NEW KERALA BINGE ALERT",
+   "cover_accent": "BINGE",
+   "beats": [
+    {
+     "title": "WHAT'S NEW",
+     "accent": "NEW",
+     "query": "movie posters collage",
+     "en": "Your weekend binge list just got a fresh boost with six brand‑new releases.",
+     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിങ്ക് ലിസ്റ്റ് പുതിയ ആറു റിലീസുകളാൽ പുതുക്കി."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "calendar dates November December",
+     "en": "But actually, they’re not all on the same platform – some hit the big screen, others drop straight on streaming.",
+     "ml": "എങ്കിലും, എല്ലാം ഒരേ പ്ലാറ്റ്ഫോം‌മല്ല – ചിലത് സിനിമാ ഹാളുകളിൽ, മറ്റുള്ളവ OTT‑ൽ നേരിട്ട്."
+    },
+    {
+     "title": "THEATRE SHOWS",
+     "accent": "THEATRE",
+     "query": "cinema audience",
+     "en": "Maatrubhumi and Eetha open in theatres from Nov 30, giving you a fresh Malayalam cinema experience.",
+     "ml": "മാതൃഭൂമി, ഈതാ എന്നിവ നവം 30‑ന് സിനിമാ ഹാളുകളിൽ തുറക്കുന്നു, പുതിയ മലയാളം സിനിമാ അനുഭവം."
+    },
+    {
+     "title": "STREAMING DROP",
+     "accent": "STREAMING",
+     "query": "streaming app UI",
+     "en": "Meanwhile, Panchayat’s fifth season streams online from Dec 4, alongside other new series on OTT platforms.",
+     "ml": "അതേസമയം, പഞ്ചായത്തിന്റെ അഞ്ചാം സീസൺ ഡിസം 4‑ന് OTT‑ൽ സ്ട്രീം ചെയ്യും, മറ്റു പുതിയ സീരീസുകളും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching phone",
+     "en": "For Gen Z, these regional stories mean fresh content to binge, discuss, and share on socials.",
+     "ml": "ജനറേഷൻ Z‑ക്ക്, ഈ പ്രദേശിക കഥകൾ പുതിയ കണ്ടന്റ്, ബിംഗ്, ചർച്ച, സോഷ്യലിൽ ഷെയർ ചെയ്യാൻ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f33ca857c4e8",
+  "created": "2026-11-30T15:29:00+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
+  "headline": "Dumper crash in Satna kills 26, injures 12",
+  "hook": "A Madhya Pradesh accident left dozens dead – see the relief announced",
+  "what": "A dumper hit a bus in Satna, Madhya Pradesh, and toppled onto it. The collision caused 26 fatalities and injured 12 people. Prime Minister Narendra Modi announced ex gratia of ₹2 lakh for each deceased family and ₹50,000 for each injured person.",
+  "why": "The incident underscores road‑safety risks; affected families can claim the announced compensation.",
+  "tags": [
+   "Satna",
+   "roadSafety",
+   "exGratia",
+   "MP"
+  ],
+  "beats": {
+   "cover": "SATNA TRAGEDY: WHAT HAPPENED?",
+   "cover_accent": "TRAGEDY",
+   "beats": [
+    {
+     "title": "DEADLY DUMPER CRASH?",
+     "accent": "CRASH",
+     "query": "dumper crash",
+     "en": "A massive dumper slammed into a bus in Satna, Madhya Pradesh.",
+     "ml": "Satna‑ലെ ഒരു ഡമ്പർ ബസിനോട് ഇടിഞ്ഞു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "bus overturned",
+     "en": "The dumper toppled onto the bus, crushing it and killing 26 people.",
+     "ml": "ഡമ്പർ ബസിന്റെ മേലേക്ക് വീണു, 26 പേർ മരണം."
+    },
+    {
+     "title": "INJURIES & SURVIVORS",
+     "accent": "INJURIES",
+     "query": "injured victims",
+     "en": "Twelve more were injured and rushed to hospitals.",
+     "ml": "കൂടുതൽ 12 പേർ പരിക്കേറ്റു, ആശുപത്രികളിലേക്ക് കൊണ്ടുപോയി."
+    },
+    {
+     "title": "MODI'S COMPENSATION",
+     "accent": "COMPENSATION",
+     "query": "government aid",
+     "en": "Prime Minister Modi announced ₹2 lakh for each deceased family and ₹50,000 for the injured.",
+     "ml": "പ്രധാനമന്ത്രി മോഡി, മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കു 50,000 രൂപ എന്ന സഹായം പ്രഖ്യാപിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "family claim",
+     "en": "The payout can help grieving families cover losses, but it also highlights the urgent need for better road safety.",
+     "ml": "ഈ സഹായം കുടുംബങ്ങൾക്ക് നഷ്ടം നിറയ്ക്കാൻ സഹായിക്കും, പക്ഷേ റോഡ് സുരക്ഷ മെച്ചപ്പെടുത്തണം എന്നതും വ്യക്തമാക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9b3c050cbb82",
+  "created": "2026-11-30T15:29:17+05:30",
+  "category": "trending",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/21-year-old-shot-dead-by-childhood-friend-over-last-can-of-beer-in-noida-flat/article71759957.ece",
+  "headline": "Noida Man Shot Dead by Friend Over Beer Dispute",
+  "hook": "A fight over the last can of beer ends in tragedy.",
+  "what": "A 21-year-old was killed in a Sector 143B rented flat. His childhood friend allegedly shot him during a drinking session. The suspect is now in police custody.",
+  "why": "This highlights the danger of escalating arguments during parties.",
+  "tags": [
+   "noida",
+   "crime",
+   "news"
+  ],
+  "beats": {
+   "cover": "BEER FIGHT TURNS DEADLY",
+   "cover_accent": "DEADLY",
+   "beats": [
+    {
+     "title": "LAST CAN STAND",
+     "accent": "LAST",
+     "query": "friends drinking beer",
+     "en": "A fight over the last can of beer ends in tragedy. Two friends, a dispute that went too far.",
+     "ml": "Oru beer can nu shesham, oru maranam. Randu per, oru samaradhana, adu valare durgamayi."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "aerial Noida cityscape",
+     "en": "But actually, this incident happened in a rented flat in Noida's Sector 143B.",
+     "ml": "Pinne, ithu Noida 143B sectorile, oru rented flat il ninnu thanne aayi."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "police investigation scene",
+     "en": "A 21-year-old was killed by his childhood friend during a drinking session.",
+     "ml": "21 varsham prayanam ullavara, childhood friend thanne aaroode adichu kolappichu."
+    },
+    {
+     "title": "SUSPECT CAUGHT",
+     "accent": "CAUGHT",
+     "query": "handcuffed person in police custody",
+     "en": "The suspect is now in police custody, facing the consequences of his actions.",
+     "ml": "Suspect ine police custody il, athu thanne aaraadhikkunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students partying responsibly",
+     "en": "This incident highlights the danger of escalating arguments during parties.",
+     "ml": "Ithu party samayam, samaradhana escalating cheyyunna danteru kettittulla oru bhayankara samasya anu."
+    },
+    {
+     "title": "STAY SAFE",
+     "accent": "SAFE",
+     "query": "friends having fun responsibly",
+     "en": "So, let's all be responsible and look out for each other, especially during social gatherings.",
+     "ml": "Atha, nammal ellam oru responsibility koode, athyavashyam social gatherings l, oru padiyekku sahayam cheyyaam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "a7e1420d8510",
+  "created": "2026-11-30T15:30:35+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEVXRG1lZEVwUTR0RmhUdllsZ2Njc1dYLWt4c1ZTQ1BtTnJlYld3TnlRQ004U2p2MUdHX3NOOThpTnp6Rzc0RUswV2ZEcV8tR0ZDRnZYbFYwaVRqZHl4NDNvcm1ONEt0cVFmMjk4dVNTLXlpQUtmME92N09jTjltSlhYMnFiai0yMWo3YmthZTh5aktEb1U3aHVXamREWjZHd2dpNWd3YVd3RFp5S20zVXFDck5hdFlZNTV0X1R6S0NLY2dXMFVDbtIB0AFBVV95cUxPaVJXQU5rZzBselFkdVgyc1M0WEprSHp6a0hKVGoxbnNNb2ZOOVJMSFpiQ0pOaFlaYnBqX05fR2dILWZvMUNxRWRmV01lSHkwR3dvQ0JFcENPNmFvVC1adGgxRzFPSmxVMVpNNUtfcmRJc0tSdWZXWU9xS0xtUjhIMUJ0eGxjX0loVWdYZVpXSF9rdDFVUzA3MG41NlhUdVZFeW1ibnFzZXJtMzI4d3RZSzg4NEVqOHZISTJPdk1ScXUtMVBvSnNQSzNZSTQtdHJG?oc=5",
+  "headline": "TVS Family Dispute Heats Up",
+  "hook": "Court gives green light to sibling lawsuit in TVS family feud",
+  "what": "A court has allowed a lawsuit to proceed in a dispute between two siblings in the TVS family. The lawsuit is related to a partition dispute. The court's decision is a significant development in the ongoing family feud.",
+  "why": "This case raises questions about gender bias in family-run businesses and is being closely watched. Young Indians may want to follow this story to understand the complexities of family businesses and legal disputes.",
+  "tags": [
+   "TVS",
+   "family feud",
+   "court case",
+   "business dispute",
+   "gender bias"
+  ],
+  "beats": {
+   "cover": "FAMILY FORTUNE FEUD",
+   "cover_accent": "FORTUNE",
+   "beats": [
+    {
+     "title": "TVS FAMILY FEUD",
+     "accent": "FAMILY",
+     "query": "family business meeting",
+     "en": "A court has given the green light to a lawsuit in a dispute between two siblings in the TVS family. The lawsuit is related to a partition dispute.",
+     "ml": "TVS kuttumbathile 2 siblingukkanal oru vivadam, aduthu court inu okay cheythu, partition dispute aanu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "courtroom drama",
+     "en": "But actually, this is not just a family dispute, it's a significant development in the ongoing family feud.",
+     "ml": "Pakshe, ithu oru kuttumbavivadam alla, nadakkunna family feud ile ullu oru significant development aanu."
+    },
+    {
+     "title": "PARTITION DISPUTE",
+     "accent": "PARTITION",
+     "query": "family property division",
+     "en": "The lawsuit is related to a partition dispute, which means the siblings are fighting over the division of family property.",
+     "ml": "Partition dispute aanu, siblings family property divide cheyyunna karyathil aanu vivadam."
+    },
+    {
+     "title": "GENDER BIAS QUESTION",
+     "accent": "GENDER",
+     "query": "women in business",
+     "en": "This case raises questions about gender bias in family-run businesses.",
+     "ml": "Ithu gender bias in family run businesses ile related aanu, chila prasnam undakunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians news",
+     "en": "Young Indians may want to follow this story to understand the complexities of family businesses and legal disputes.",
+     "ml": "Young Indians ithu story follow cheyyumo, family businesses ile legal disputes ile ullu complexities manassilakumo."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "93bd7355d2de",
+  "created": "2026-11-30T15:32:19+05:30",
+  "category": "trending",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-sannidhanam-selfie-point-goes-viral-bhu5waak",
+  "headline": "Sabarimala Zero Km Mark Goes Viral",
+  "hook": "A simple milestone is stealing the show at Sabarimala",
+  "what": "A freshly painted milestone at Sabarimala Sannidhanam has become a popular spot for pilgrims to take photos and reels. The milestone marks the starting point of the pilgrimage. It has gone viral across social media",
+  "why": "The milestone has become a must-visit spot for young pilgrims who want to capture their Sabarimala experience on social media. It's a great opportunity for them to share their pilgrimage experience with friends and family",
+  "tags": [
+   "Sabarimala",
+   "Pilgrimage",
+   "Viral",
+   "SocialMedia",
+   "Travel"
+  ],
+  "beats": {
+   "cover": "SABARIMALA GOES VIRAL",
+   "cover_accent": "VIRAL",
+   "beats": [
+    {
+     "title": "WHAT IS IT?",
+     "accent": "IT",
+     "query": "Sabarimala milestone",
+     "en": "A simple milestone at Sabarimala Sannidhanam is stealing the show, but what's so special about it?",
+     "ml": "Sabarimala Sannidhanathu, athu konduyirikkunna oru milestone, enna aanennu, athu konduyirikkunna."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "pilgrims taking photos",
+     "en": "But actually, it's the starting point of the pilgrimage, and that's what's making it so popular.",
+     "ml": "Pakshe, athu pilgrimage-ude starting point aanu, athukondu thanne aayirikkunnu."
+    },
+    {
+     "title": "THE ZERO KM MARK",
+     "accent": "ZERO",
+     "query": "Sabarimala zero km mark",
+     "en": "The freshly painted milestone marks the zero km point, and it's become a must-visit spot for young pilgrims.",
+     "ml": "Puthiya milestone, zero km mark aanu, young pilgrims-ude must-visit spot aanu."
+    },
+    {
+     "title": "SOCIAL MEDIA FRENZY",
+     "accent": "MEDIA",
+     "query": "social media trends",
+     "en": "It's gone viral across social media, with pilgrims sharing their photos and reels.",
+     "ml": "Social media-yil viral aanu, pilgrims-ode photo, reels share cheyyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students with iPhone",
+     "en": "It's a great opportunity for young pilgrims to share their experience with friends and family.",
+     "ml": "Young pilgrims-ode experience share cheyyuka, friends, family-odekku oru nalla avasarom aanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "9e8fc910c94e",
+  "created": "2026-11-30T15:33:28+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-cracks-down-on-mercury-laced-fairness-creams-69-cases-registered-under-operation-soundarya-e2kam4mx",
+  "headline": "Kerala Acts Against Toxic Fairness Creams",
+  "hook": "Toxic beauty products are under scrutiny in Kerala",
+  "what": "The state is taking action against illegal cosmetic products, including fairness creams with mercury. Cases have been registered as part of a crackdown. The move aims to curb the sale and use of such products.",
+  "why": "This matters to young Indians as it affects their health and safety. They should be aware of the products they use and their ingredients.",
+  "tags": [
+   "fairness creams",
+   "mercury",
+   "cosmetic safety",
+   "Kerala"
+  ],
+  "beats": {
+   "cover": "TOXIC BEAUTY ALERT",
+   "cover_accent": "TOXIC",
+   "beats": [
+    {
+     "title": "TOXIC BEAUTY",
+     "accent": "TOXIC",
+     "query": "beauty products shelf",
+     "en": "Toxic beauty products are under scrutiny in Kerala. What's behind this move?",
+     "ml": "Keralathil, toxic beauty products ine scrutiny ille. Enthukondu aanu ithu?"
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "mercury symbol",
+     "en": "But actually, it's about the harmful ingredients like mercury in fairness creams.",
+     "ml": "Pakshe, actually, ithu mercury pooja fairness creams ile ullathu."
+    },
+    {
+     "title": "THE CRACKDOWN",
+     "accent": "CRACKDOWN",
+     "query": "police raid store",
+     "en": "The state is taking action against illegal cosmetic products, with cases being registered.",
+     "ml": "State ile illegal cosmetic products ine action edukkunnu, cases register cheyyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using creams",
+     "en": "This matters to young Indians as it affects their health and safety.",
+     "ml": "Young Indians ine health, safety ine affect cheyyunnu, aanu ithu matters."
+    },
+    {
+     "title": "BE AWARE",
+     "accent": "AWARE",
+     "query": "girl reading label",
+     "en": "Be aware of the products you use and their ingredients, it's crucial for your well-being.",
+     "ml": "Ningal use cheyyunna products, ingredients ine aware aavo, ningalude well-being ine crucial aanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "717e118052c9",
   "created": "2026-11-30T14:08:15+05:30",
   "category": "entertainment",
@@ -1928,377 +2297,6 @@
      "query": "student coding defence",
      "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
      "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "fddbe6df552a",
-  "created": "2026-11-29T04:47:11+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
-  "headline": "BJP calls Rahul Gandhi anti‑women over reservation",
-  "hook": "Ravi Shankar Prasad says Gandhi wants power and blocks gender quota",
-  "what": "BJP MP Ravi Shankar Prasad labeled Rahul Gandhi as opposed to women’s reservation and eager to become prime minister. He added that the bill will pass with support from other parties.",
-  "why": "The issue could shape future policies on gender quotas in politics. Young voters should keep an eye on how parties discuss women’s representation.",
-  "tags": [
-   "politics",
-   "womenreservation",
-   "RahulGandhi",
-   "BJP",
-   "Congress"
-  ],
-  "beats": {
-   "cover": "BJP VS RAHUL: WOMEN'S SEATS?",
-   "cover_accent": "WOMEN",
-   "beats": [
-    {
-     "title": "GANDHI VS WOMEN?",
-     "accent": "WOMEN",
-     "query": "political rally",
-     "en": "BJP leader Ravi Shankar Prasad just accused Rahul Gandhi of opposing women’s reservation.",
-     "ml": "BJP നേതാവ് രവി ശങ്കർ പ്രസാദ്, രാഹുൽ ഗാന്ധി സ്ത്രീകളുടെ സംവരണം എതിർക്കുന്നുവെന്ന് ആരോപിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "close-up microphone",
-     "en": "But the claim isn’t about gender bias – it’s about power politics.",
-     "ml": "എന്നാൽ, ഇത് ലിംഗപക്ഷപാതം കുറിച്ച് അല്ല, അധികാരമെന്നു ചിന്തിക്കുന്നതാണു."
-    },
-    {
-     "title": "POWER PLAY",
-     "accent": "POWER",
-     "query": "parliament floor",
-     "en": "Prasad says Gandhi wants the prime minister’s seat and is blocking the quota to boost his own chances.",
-     "ml": "പ്രസാദ് പറയുന്നു, ഗാന്ധി പ്രധാനമന്ത്രിയുടെ സ്ഥാനമെടുക്കാൻ ആഗ്രഹിക്കുന്നു, അതിനായി സംവരണം തടയുകയാണ്."
-    },
-    {
-     "title": "BILL WILL PASS",
-     "accent": "PASS",
-     "query": "party handshake",
-     "en": "He added the women’s reservation bill will still pass with help from other parties.",
-     "ml": "അദ്ദേഹം കൂടി പറയുന്നു, മറ്റു പാർട്ടികളുടെ പിന്തുണയോടെ ഈ സംവരണ ബിൽ കടന്നുപോകും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, this debate decides how many women will sit in parliament tomorrow.",
-     "ml": "ഇത് യുവജനങ്ങൾക്ക് പ്രധാനമാണ്, കാരണം ഭാവിയിലെ പാർലമെന്റിൽ എത്ര സ്ത്രീകൾ ഇരിക്കും എന്ന് ഇതാണ് നിശ്ചയിക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3a510a8ece74",
-  "created": "2026-11-29T04:48:20+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
-  "headline": "NC MP says he'll back INDIA bloc on seat changes",
-  "hook": "A push to raise Lok Sabha seats could reshape regional representation.",
-  "what": "National Conference MP Chowdry Mohammad Ramzan said he will follow the INDIA coalition on the upcoming delimitation bills. He noted proposals to increase the total seats from 540, raising concerns that about 600 seats could go to North India while only around 200 would be allotted to other regions.",
-  "why": "Changes in seat allocation can shift political influence across states, affecting how young people are represented at the national level. Keep an eye on any updates that may impact your region.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "IndiaBloc",
-   "NorthIndia",
-   "representation"
-  ],
-  "beats": {
-   "cover": "SEATS OF POWER SHIFTING",
-   "cover_accent": "POWER",
-   "beats": [
-    {
-     "title": "WILL NORTH RULE",
-     "accent": "NORTH",
-     "query": "Lok Sabha building",
-     "en": "A push to raise Lok Sabha seats could reshape regional representation. The total seats might increase from 540.",
-     "ml": "Lok Sabha seatukal ariykeduthal, pradeshika pratinidhiyam marupadiykkum. 540 zila seatukal undaykkuvinu, adhikam seatukal varan chance undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial map of India",
-     "en": "But actually, the proposed increase could lead to North India getting around 600 seats, while other regions might get only 200.",
-     "ml": "Pakshe, adhikam seatukal North Indiayile 600 varan, anya pradeshukalil 200 seatukal matrame varum ennathu oru ashankha."
-    },
-    {
-     "title": "WHAT IS DELIMITATION",
-     "accent": "DELIMITATION",
-     "query": "students studying maps",
-     "en": "The delimitation bills aim to redefine the boundaries of Lok Sabha constituencies based on population changes.",
-     "ml": "Delimitation billukal, janashabdam anusarikkunna Lok Sabha nimnangalude yathartha avashyakata kanikkunnu."
-    },
-    {
-     "title": "NC MP TAKES STAND",
-     "accent": "STAND",
-     "query": "NC MP speaking",
-     "en": "National Conference MP Chowdry Mohammad Ramzan will support the INDIA coalition on the delimitation bills.",
-     "ml": "National Conference MP Chowdry Mohammad Ramzan, delimitation billukalil INDIA coalitionine support cheyyum ennathu parayunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young people protesting",
-     "en": "Changes in seat allocation can shift political influence across states, affecting how young people are represented at the national level.",
-     "ml": "Seatukalude allocationilulla maruppadi, pradeshikathode adhikarathode vyapakam varum, nattil pratinidhiyam kanichu ninnum young generationine yathakalam affect cheyyum."
-    },
-    {
-     "title": "STAY UPDATED",
-     "accent": "UPDATED",
-     "query": "news updates on phone",
-     "en": "Keep an eye on any updates that may impact your region, and stay informed about the changes in seat allocation.",
-     "ml": "Ningalude pradeshe kurichu varunna updatesil kanikkunna, seatukalude allocationilulla maruppadi kurichu theerchayayum, arivukalil abhiprayapikkunna."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "7bceaa832e2d",
-  "created": "2026-11-29T04:49:12+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-  "headline": "Iran Uses Starlink Tech",
-  "hook": "SpaceX tech allegedly used against the US",
-  "what": "Iran reportedly used Starlink technology in military operations. This technology is from SpaceX. The company's CEO was unhappy about this use.",
-  "why": "This incident raises questions about the use of advanced technology in conflicts. Young Indians should be aware of how tech can be used in different ways.",
-  "tags": [
-   "SpaceX",
-   "Starlink",
-   "tech news",
-   "global conflict"
-  ],
-  "beats": {
-   "cover": "SPACE TECH AT WAR",
-   "cover_accent": "WAR",
-   "beats": [
-    {
-     "title": "TECH AGAINST US",
-     "accent": "US",
-     "query": "military satellite",
-     "en": "Iran allegedly used SpaceX's Starlink tech against the US. But what's the story behind this?",
-     "ml": "Iran, SpaceX yude Starlink tech US ine prati upayogichu, ariyamo?, Iran SpaceX yude Starlink tech US vine prati upayogichathu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Elon Musk interview",
-     "en": "But actually, Iran used this tech in their military operations. The company's CEO wasn't happy about it.",
-     "ml": "Pakshe, Iran ithu tech swatantra military operations ile upayogichu, company yude CEO happy aayirunnu illa."
-    },
-    {
-     "title": "WHAT IS STARLINK",
-     "accent": "STARLINK",
-     "query": "satellite constellation",
-     "en": "So, what is Starlink? It's a satellite constellation developed by SpaceX.",
-     "ml": "Ente Starlink?, SpaceX vine vikasippichathu satellite constellation anu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "internet connectivity",
-     "en": "It provides internet connectivity from space, and that's what made it useful for Iran's military.",
-     "ml": "Space ile internet connectivity tharan, Iran yude military ine upayogichathu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using iPhone",
-     "en": "This incident raises questions about the use of advanced tech in conflicts. As young Indians, you should be aware of how tech can be used in different ways.",
-     "ml": "I incident advanced tech conflict ile upayogichathu chodyan ullu, ningalude tech upayogikkunna vibhinna margangal ariyuka."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "82207b12919d",
-  "created": "2026-11-29T04:49:52+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "headline": "Chatbot Accused Of Sabotage",
-  "hook": "Is a popular chatbot really working against us?",
-  "what": "A company's chatbot is facing accusations of sabotaging work. The company is trying to address these claims. The chatbot in question is used for various tasks.",
-  "why": "This matters to young Indians who use chatbots for various purposes. They should be aware of the capabilities and limitations of these tools.",
-  "tags": [
-   "chatbots",
-   "tech",
-   "AI",
-   "sabotage"
-  ],
-  "beats": {
-   "cover": "IS AI SABOTAGING US?",
-   "cover_accent": "AI",
-   "beats": [
-    {
-     "title": "CHATBOT UNDER FIRE",
-     "accent": "FIRE",
-     "query": "chatbot interface",
-     "en": "A popular chatbot is facing accusations of sabotage, but what's really going on?",
-     "ml": "Oru prasiddha chatbot ine sabotaazhe aakshayppeetta, pakshe enna ningalude karuthu?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "company headquarters",
-     "en": "The company is trying to address these claims, let's take a closer look.",
-     "ml": "Company avare ethu samadhaanam cheyyuna porylla, nammal kurach close look edukkanam."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "chatbot workflow",
-     "en": "The chatbot in question is used for various tasks, but what are its capabilities and limitations?",
-     "ml": "Chodyamulla chatbot e various tasks okke cheyyunnu, pakshe aayude capabilities um limitations enna?"
-    },
-    {
-     "title": "THE CLAIMS",
-     "accent": "CLAIMS",
-     "query": "news headlines",
-     "en": "The accusations of sabotage are serious, but are they true?",
-     "ml": "Sabotaazhe aakshayppeetta kurach serious aani, pakshe athu shariyaaano?"
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using smartphones",
-     "en": "This matters to young Indians who use chatbots for various purposes, they should be aware of the capabilities and limitations of these tools.",
-     "ml": "Ithu young Indians ine aanu chatbot okke various purposes okke usernetavare, avare ethu capabilities um limitations ine arinjittullaano."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "ed6ad947fef4",
-  "created": "2026-11-29T04:50:41+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Olympics",
-  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5",
-  "headline": "India Wins Women's Asian Champions Trophy",
-  "hook": "India defeats China to claim the championship title",
-  "what": "India has won the Women's Asian Champions Trophy 2026 title by beating China. This victory marks a significant win for the Indian team. The tournament was held in Bhopal.",
-  "why": "This win is important for young Indian athletes as it showcases the country's strength in hockey. It's a moment of pride for Indian sports fans.",
-  "tags": [
-   "hockey",
-   "India",
-   "champions",
-   "tournament",
-   "sports"
-  ],
-  "beats": {
-   "cover": "INDIA WINS BIG",
-   "cover_accent": "WINS",
-   "beats": [
-    {
-     "title": "HOCKEY UPSET?",
-     "accent": "UPSET",
-     "query": "hockey stadium",
-     "en": "India defeats China to claim the championship title, but what's the big deal?",
-     "ml": "China-yekal, India, championship title, adhigamichu, ariyamo?, engane ethu valare vazhiyaa?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "trophy award ceremony",
-     "en": "But actually, this victory marks a significant win for the Indian team, and it's a big moment for Indian sports.",
-     "ml": "Pakshe, India-yude team, valare vazhiyaa, oru mahatvapoornna jayikappettaal, Indian sports-le, oru mahatvapoornna nimisham."
-    },
-    {
-     "title": "THE TOURNAMENT",
-     "accent": "TOURNAMENT",
-     "query": "aerial Bhopal cityscape",
-     "en": "The tournament was held in Bhopal, and India took home the Women's Asian Champions Trophy 2026 title.",
-     "ml": "Tournament, Bhopal-il, nadannu, India, Women's Asian Champions Trophy 2026 title, adhigamichu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching sports on iPhone",
-     "en": "This win is important for young Indian athletes as it showcases the country's strength in hockey.",
-     "ml": "Young Indian athletes-le, ethu valare pradhanaam, India-yude hockey-le, shakti, kaanichu."
-    },
-    {
-     "title": "INDIAN PRIDE",
-     "accent": "PRIDE",
-     "query": "Indian flag waving",
-     "en": "It's a moment of pride for Indian sports fans, and a big win for the country.",
-     "ml": "Indian sports fans-le, oru abhimaanam, India-le, oru valare jayikappettaal."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "b6c362a3b66a",
-  "created": "2026-11-29T03:57:08+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
-  "headline": "Kannur’s MCC Society Bags National Award",
-  "hook": "Your local community just got national recognition!",
-  "what": "The MCC society in Kannur, Kerala, received a national award. The honor was announced recently.",
-  "why": "It shows how local groups can make a mark, encouraging youth to join community efforts.",
-  "tags": [
-   "Kannur",
-   "MCC",
-   "NationalAward",
-   "Community",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "KANNUR'S COMMUNITY SHINES NATIONALLY",
-   "cover_accent": "COMMUNITY",
-   "beats": [
-    {
-     "title": "LOCAL HEROES?",
-     "accent": "HEROES",
-     "query": "Kannur community",
-     "en": "Did you know a small society in Kannur just earned a national award?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, കണ്ണൂരിലെ ഒരു ചെറിയ സമൂഹം ദേശീയ പുരസ്കാരം നേടി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "award ceremony",
-     "en": "But actually, it’s the MCC Society that’s being celebrated, not a big corporation.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, MCC സൊസൈറ്റിയാണ് ആഘോഷിക്കപ്പെടുന്നത്, വലിയ കമ്പനികളല്ല."
-    },
-    {
-     "title": "WHAT IS MCC?",
-     "accent": "MCC",
-     "query": "community meeting",
-     "en": "MCC stands for Mahila Co‑operative Credit, a grassroots group helping locals with finance and skill training.",
-     "ml": "MCC എന്നത് Mahila Co‑operative Credit എന്നതിന്റെ ചുരുക്കപ്പേരാണ്, ഇത് സാമ്പത്തികവും സ്കിൽ ട്രെയിനിംഗും നൽകുന്ന ഒരു ഗ്രാമീണ കൂട്ടായ്മയാണ്."
-    },
-    {
-     "title": "NATIONAL RECOGNITION",
-     "accent": "NATIONAL",
-     "query": "award trophy",
-     "en": "The society was announced as a national award winner this week, putting Kannur on the map.",
-     "ml": "ഈ ആഴ്ച, ഈ സമൂഹം ദേശീയ പുരസ്കാര ജേതാവായി പ്രഖ്യാപിക്കപ്പെട്ടു, കണ്ണൂരിനെ മാപ്പിൽ ഉയർത്തി."
-    },
-    {
-     "title": "JOIN THE MOVEMENT",
-     "accent": "JOIN",
-     "query": "youth volunteering",
-     "en": "That means you can be part of real change – join local groups, learn, and maybe win the next award.",
-     "ml": "ഇത് നിങ്ങളുടെ ഭാഗമാകാൻ അവസരമുണ്ട് – പ്രാദേശിക കൂട്ടങ്ങളിലേർപ്പെടൂ, പഠിക്കൂ, അടുത്ത പുരസ്കാരം നേടാം."
     }
    ],
    "ml_ok": true

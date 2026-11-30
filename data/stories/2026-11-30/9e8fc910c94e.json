@@ -1,0 +1,85 @@
+{
+ "id": "9e8fc910c94e",
+ "created": "2026-11-30T15:33:28+05:30",
+ "category": "health",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-cracks-down-on-mercury-laced-fairness-creams-69-cases-registered-under-operation-soundarya-e2kam4mx",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Kerala Acts Against Toxic Fairness Creams",
+  "hook": "Toxic beauty products are under scrutiny in Kerala",
+  "what": "The state is taking action against illegal cosmetic products, including fairness creams with mercury. Cases have been registered as part of a crackdown. The move aims to curb the sale and use of such products.",
+  "why": "This matters to young Indians as it affects their health and safety. They should be aware of the products they use and their ingredients.",
+  "tags": [
+   "fairness creams",
+   "mercury",
+   "cosmetic safety",
+   "Kerala"
+  ]
+ },
+ "ml": {
+  "headline": "കേരളം വിഷമയമുള്ള ഫെയറ്‍നെസ് ക്രീമുകൾക്കെതിരെ നടവാദിക്കുന്നു",
+  "hook": "കേരളത്തിൽ വിഷമയമുള്ള സൗന്ദര്യ ഉത്പന്നങ്ങൾ ശ്രദ്ധയിൽപ്പെടുത്തിയിരിക്കുന്നു.",
+  "what": "നിയമവിരുദ്ധവും മിതമായതുമായ സൗന്ദര്യവസ്തുക്കൾക്കെതിരെ സംസ്ഥാനം കടുത്ത നടപടി സ്വീകരിക്കുന്നു. പാരഡായി ക്രീമുകളിൽ പാദിച്ചിരിക്കുന്ന മെർക്കുറി അടങ്ങിയിരിക്കുന്ന ഉത്പന്നങ്ങൾ ഉൾപ്പെടെ. ഇത്തരം ഉത്പന്നങ്ങളുടെ വിൽപ്പനയും ഉപയോഗവും തടയുന്നതിനുള്ള നടപടിയാണിത്.",
+  "why": "ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. അവരുടെ ആരോഗ്യവും സുരക്ഷയും ബാധിക്കുന്നു. അവർ ഉപയോഗിക്കുന്ന ഉത്പന്നങ്ങളും അവയിലെ ഘടകങ്ങളും ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "ഫെയറ്‍നെസ് ക്രീമുകള്‍",
+   "മെർക്കുറി",
+   "സൗന്ദര്യവസ്തു സുരക്ഷ",
+   "കേരളം"
+  ],
+  "say": "കേരളത്തിൽ വിഷമയമുള്ള സൗന്ദര്യ ഉത്പന്നങ്ങൾ ശ്രദ്ധയിൽപ്പെടുത്തിയിരിക്കുന്നു. നിയമവിരുദ്ധവും മിതമായതുമായ സൗന്ദര്യവസ്തുക്കൾക്കെതിരെ കടുത്ത നടപടി സ്വീകരിക്കുന്നു. പാരഡായി ക്രീമുകളിൽ പാദിച്ചിരിക്കുന്ന മെർക്കുറി അടങ്ങിയിരിക്കുന്ന ഉത്പന്നങ്ങൾ ഉൾപ്പെടെ. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. അവരുടെ ആരോഗ്യവും സുരക്ഷയും ബാധിക്കുന്നു. അവർ ഉപയോഗിക്കുന്ന ഉത്പന്നങ്ങളും അവയിലെ ഘടകങ്ങളും ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "fairness creams",
+   "mercury",
+   "cosmetic safety",
+   "Kerala"
+  ]
+ },
+ "beats": {
+  "cover": "TOXIC BEAUTY ALERT",
+  "cover_accent": "TOXIC",
+  "beats": [
+   {
+    "title": "TOXIC BEAUTY",
+    "accent": "TOXIC",
+    "query": "beauty products shelf",
+    "en": "Toxic beauty products are under scrutiny in Kerala. What's behind this move?",
+    "ml": "Keralathil, toxic beauty products ine scrutiny ille. Enthukondu aanu ithu?"
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "mercury symbol",
+    "en": "But actually, it's about the harmful ingredients like mercury in fairness creams.",
+    "ml": "Pakshe, actually, ithu mercury pooja fairness creams ile ullathu."
+   },
+   {
+    "title": "THE CRACKDOWN",
+    "accent": "CRACKDOWN",
+    "query": "police raid store",
+    "en": "The state is taking action against illegal cosmetic products, with cases being registered.",
+    "ml": "State ile illegal cosmetic products ine action edukkunnu, cases register cheyyunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students using creams",
+    "en": "This matters to young Indians as it affects their health and safety.",
+    "ml": "Young Indians ine health, safety ine affect cheyyunnu, aanu ithu matters."
+   },
+   {
+    "title": "BE AWARE",
+    "accent": "AWARE",
+    "query": "girl reading label",
+    "en": "Be aware of the products you use and their ingredients, it's crucial for your well-being.",
+    "ml": "Ningal use cheyyunna products, ingredients ine aware aavo, ningalude well-being ine crucial aanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}
