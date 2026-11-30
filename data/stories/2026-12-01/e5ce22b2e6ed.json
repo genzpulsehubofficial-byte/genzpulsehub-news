@@ -1,0 +1,92 @@
+{
+ "id": "e5ce22b2e6ed",
+ "created": "2026-12-01T04:06:39+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Managed Healthcare Executive",
+ "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmN3dExHREZkem9oMXctS3RFa1VQXzJtY2tVYmVWckQzcUlOSUp0bTYwVTg2ZC01YXl3ci1PRmY4STBvTDIxR0l4amJpLVY2TXRQT1ZVdmZqS05FRWg2a05DTTM4c1pJcnNRU3B4S0dDSlllZFpKei1UUHdoaGI1MUVXdC03OUg4QXd2d01HWDlRUDZxZ0JwdGZtU1d2OXB6amVlcXdR?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Anemia raises pregnancy heart failure risk",
+  "hook": "Low iron could threaten a pregnant heart.",
+  "what": "Studies show that pregnant women with anemia are more likely to develop heart failure. The link highlights a health risk during pregnancy.",
+  "why": "Young women should monitor iron levels and seek medical advice to prevent complications.",
+  "tags": [
+   "anemia",
+   "pregnancy",
+   "heartfailure",
+   "health"
+  ]
+ },
+ "ml": {
+  "headline": "അനീമിയാൽ ഗർഭകാല ഹൃദയവീഴ്ചയുടെ അപകടം വർദ്ധിക്കുന്നു",
+  "hook": "ഇരുമ്പ് കുറവ് ഗർഭിണിയുടെ ഹൃദയത്തെ ബാധിക്കാം.",
+  "what": "ഗർഭിണികളിൽ അനീമിയുള്ളവർക്കു ഹൃദയവീഴ്ചയുടെ സാധ്യത കൂടുതലാണെന്ന് പഠനങ്ങൾ കാണിക്കുന്നു. ഈ ബന്ധം ഗർഭകാല ആരോഗ്യത്തിൽ ഒരു അപകടം സൂചിപ്പിക്കുന്നു.",
+  "why": "ഇളയ സ്ത്രീകൾ ഇരുമ്പ് നില പരിശോധിച്ച്, ഡോക്ടറുടെ ഉപദേശം തേടി പ്രശ്നം ഒഴിവാക്കണം.",
+  "tags": [
+   "അനീമിയ",
+   "ഗർഭകാലം",
+   "ഹൃദയവീഴ്ച",
+   "ആരോഗ്യം"
+  ],
+  "say": "ഇരുമ്പ് കുറവ് ഗർഭിണിയുടെ ഹൃദയത്തെ ബാധിക്കാം. പഠനങ്ങൾ കാണിക്കുന്നത്, അനീമിയുള്ള ഗർഭിണികളിൽ ഹൃദയവീഴ്ചയുടെ സാധ്യത കൂടുതലാണെന്ന്. അതായത്, ഗർഭകാലത്തിൽ ഹൃദയ പ്രശ്നം വരാനുള്ള അപകടം ഉയരുന്നു. അതിനാൽ, യുവതികൾക്ക് ഇരുമ്പ് നില പരിശോധിച്ച്, ഡോക്ടറുടെ ഉപദേശം തേടി, ഈ പ്രശ്നം ഒഴിവാക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "anemia",
+   "pregnancy",
+   "heartfailure",
+   "health"
+  ]
+ },
+ "beats": {
+  "cover": "PREGNANCY HEART RISK",
+  "cover_accent": "HEART",
+  "beats": [
+   {
+    "title": "LOW IRON DANGER",
+    "accent": "IRON",
+    "query": "pregnant woman health check",
+    "en": "Did you know that low iron levels can put a pregnant woman's heart at risk? It's a serious condition that can lead to heart failure.",
+    "ml": "Garbhiniyude hridaya rogathinulla adhikam, iron thakarthi, enna peril? Ithu oru gauravamulla avastha aanu, hridaya thakarppu varé ullu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "medical research study",
+    "en": "But actually, studies have shown that anemia is a major contributor to this risk. Pregnant women with anemia are more likely to develop heart failure.",
+    "ml": "Pinne, anemia yenkilum hridaya thakarppinekku oru pradhana karana aanu, ennu padangali kannunnu. Garbhini anemia ullavarkku hridaya thakarppu varan sambhavana kooduthal aanu."
+   },
+   {
+    "title": "WHAT IS ANEMIA",
+    "accent": "ANEMIA",
+    "query": "blood test results",
+    "en": "So, what is anemia? It's a condition where the body doesn't have enough iron, leading to a lack of healthy red blood cells.",
+    "ml": "Anemia enna? Shariram athikam iron illathathode, arogya manushya raktama illatha oru avastha aanu."
+   },
+   {
+    "title": "HEART FAILURE RISK",
+    "accent": "FAILURE",
+    "en": "This can increase the risk of heart failure during pregnancy, which can be life-threatening.",
+    "query": "heart failure patient",
+    "ml": "Ithu garbhavasthayil hridaya thakarppinekku sambhavana vardhikkunnu, athu jeevitha visakthakaram aanu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young pregnant woman",
+    "en": "So, why does it matter? Young women should monitor their iron levels and seek medical advice to prevent complications during pregnancy.",
+    "ml": "Athanu ithu enna pradhana? Yuvati kalathu iron thakarthi theerchayum, garbhavasthayil sangata varavum vendi, vaidya salahal ennu."
+   },
+   {
+    "title": "TAKE ACTION NOW",
+    "accent": "NOW",
+    "query": "doctor consultation",
+    "en": "Take action now, consult your doctor and prioritize your health to ensure a safe and healthy pregnancy.",
+    "ml": "Ippol thanne nimisham, ninge doctor ode consult cheythu, arogyam prioritize cheythu, surakshitha garbhavastha aanayathu kondulla."
+   }
+  ],
+  "ml_ok": false
+ }
+}

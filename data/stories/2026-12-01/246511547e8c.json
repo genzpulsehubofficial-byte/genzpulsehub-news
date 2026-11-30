@@ -1,0 +1,43 @@
+{
+ "id": "246511547e8c",
+ "created": "2026-12-01T04:09:49+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Morningstar",
+ "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "GTA 6 Launch Impacts Gym Attendance",
+  "hook": "New game release keeps gamers away from gyms",
+  "what": "The launch of GTA 6 has been so big that it affected people's gym routine. Gamers seem to have preferred playing the game over going to the gym. This impact is evident in the decrease in gym attendance.",
+  "why": "The launch of popular games like GTA 6 can influence daily habits and routines, including exercise and fitness. It's essential for young gamers to maintain a balance between gaming and physical activity.",
+  "tags": [
+   "GTA6",
+   "gaming",
+   "fitness",
+   "gym"
+  ]
+ },
+ "ml": {
+  "headline": "GTA 6 ഇറക്കത്തിന്റെ സ്വാധീനം ജിം പോക്കുകാരെയും ബാധിച്ചു",
+  "hook": "പുതിയ ഗെയിം റിലീസ് ജിമ്മിൽ പോകുന്നത് തടയുന്നു",
+  "what": "GTA 6 ന്റെ ഇറക്കം ആളുകളുടെ ജിം റൂട്ടീനെയെയും ബാധിച്ചു. ഗെയ്മർമാർ ജിമ്മിൽ പോകാനുള്ള പകരം ഗെയിം കളിക്കാൻ ഇഷ്ടപ്പെട്ടു. ജിം എറ്റൻഡൻസ് കുറയുന്നതിൽ ഈ സ്വാധീനം പ്രകടമാണ്.",
+  "why": "GTA 6 പോലുള്ള പ്രശസ്തമായ ഗെയിമുകളുടെ ഇറക്കം ദൈനംദിന ശീലങ്ങളെയും അവധിക്കാല പ്രവർത്തനങ്ങളെയും സ്വാധീനിക്കുന്നു, വ്യായാമം ഉൾപ്പെടെ. ഗെയിമിംഗും ശാരീരിക പ്രവർത്തനങ്ങളും തുല്യത പാലിക്കുന്നത് യുവ ഗെയ്മർമാർക്ക് പ്രധാനമാണ്.",
+  "tags": [
+   "GTA6",
+   "ഗെയിമിംഗ്",
+   "ഫിറ്റ്നസ്",
+   "ജിം"
+  ],
+  "say": "GTA 6 പുറത്തിറങ്ങി. ആളുകൾ ജിമ്മിൽ പോകാനുള്ള പകരം, ഈ ഗെയിം കളിക്കാൻ തുടങ്ങി. ജിം എറ്റൻഡൻസ് കുറഞ്ഞു. ഇത് എന്തുകൊണ്ടാണ്. പ്രശസ്തമായ ഗെയിമുകൾ ദൈനംദിന ശീലങ്ങളെ ബാധിക്കുന്നു. ഗെയിമിംഗും വ്യായാമവും തുല്യമായി വേണം, യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "GTA6",
+   "gaming",
+   "fitness",
+   "gym"
+  ]
+ }
+}

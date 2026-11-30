@@ -1,5 +1,175 @@
 [
  {
+  "id": "06ca0df38330",
+  "created": "2026-12-01T04:06:31+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
+  "headline": "Odisha passes ₹24,150 crore budget boost, ends session early",
+  "hook": "State gets a massive cash injection just before the assembly wraps up.",
+  "what": "The Odisha Assembly wrapped up its session 24 days early after approving the second Appropriation Bill for 2026-27. The bill lets the state draw an extra ₹24,150 crore from its consolidated funds for the upcoming financial year.",
+  "why": "The added spending could fund projects that affect jobs, education and infrastructure, influencing opportunities for young people. Watch how the money is allocated.",
+  "tags": [
+   "Odisha",
+   "Budget",
+   "Youth",
+   "Finance"
+  ],
+  "beats": {
+   "cover": "ODISHA'S ₹24K CRORE SURPRISE",
+   "cover_accent": "SURPRISE",
+   "beats": [
+    {
+     "title": "MASSIVE CASH SURGE",
+     "accent": "CASH",
+     "query": "budget documents",
+     "en": "Did Odisha just get a ₹24,150 crore cash boost?",
+     "ml": "Odisha-ൽ 24,150 കോടി രൂപയുടെ വലിയ പണം ലഭിച്ചതാണോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "assembly hall",
+     "en": "The extra money came from the second Appropriation Bill, not a surprise grant.",
+     "ml": "ഈ അധികം പണം രണ്ടാമത്തെ അപ്രൊപ്രിയേഷൻ ബില്ലിൽ നിന്നാണ്, അപ്രതീക്ഷിത ഗ്രാന്റ് അല്ല."
+    },
+    {
+     "title": "SESSION ENDS EARLY",
+     "accent": "EARLY",
+     "query": "clock ticking",
+     "en": "The Odisha Assembly wrapped up its session 24 days early.",
+     "ml": "Odisha അസംബ്ലി 24 ദിവസം മുൻപേ സെഷൻ അവസാനിപ്പിച്ചു."
+    },
+    {
+     "title": "EXTRA FUNDS UNLOCKED",
+     "accent": "FUNDS",
+     "query": "money flow",
+     "en": "The bill lets the state draw an additional ₹24,150 crore from its consolidated funds for 2026‑27.",
+     "ml": "ഈ ബിൽ 2026‑27 വർഷത്തിന് സംസ്ഥാനത്തിന് 24,150 കോടി രൂപ അധികം എടുത്തു ഉപയോഗിക്കാൻ അനുവദിക്കുന്നു."
+    },
+    {
+     "title": "WHERE WILL IT GO?",
+     "accent": "GO",
+     "query": "construction site",
+     "en": "These funds could be poured into jobs, schools, roads and other infrastructure projects.",
+     "ml": "ഈ പണം ജോലികൾ, സ്കൂളുകൾ, റോഡുകൾ, മറ്റ് ഇൻഫ്രാസ്ട്രക്ചർ പദ്ധതികളിൽ ചെലവഴിക്കാം."
+    },
+    {
+     "title": "WHY YOU CARE",
+     "accent": "CARE",
+     "query": "teenagers future",
+     "en": "More money means more opportunities for you – better jobs, modern campuses, smoother commutes.",
+     "ml": "കൂടുതൽ പണം നിങ്ങളുടെ ഭാവി മെച്ചപ്പെടുത്തും – നല്ല ജോലി, ആധുനിക ക്യാമ്പസ്, സൗകര്യപ്രദമായ യാത്ര."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "e5ce22b2e6ed",
+  "created": "2026-12-01T04:06:39+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Managed Healthcare Executive",
+  "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmN3dExHREZkem9oMXctS3RFa1VQXzJtY2tVYmVWckQzcUlOSUp0bTYwVTg2ZC01YXl3ci1PRmY4STBvTDIxR0l4amJpLVY2TXRQT1ZVdmZqS05FRWg2a05DTTM4c1pJcnNRU3B4S0dDSlllZFpKei1UUHdoaGI1MUVXdC03OUg4QXd2d01HWDlRUDZxZ0JwdGZtU1d2OXB6amVlcXdR?oc=5",
+  "headline": "Anemia raises pregnancy heart failure risk",
+  "hook": "Low iron could threaten a pregnant heart.",
+  "what": "Studies show that pregnant women with anemia are more likely to develop heart failure. The link highlights a health risk during pregnancy.",
+  "why": "Young women should monitor iron levels and seek medical advice to prevent complications.",
+  "tags": [
+   "anemia",
+   "pregnancy",
+   "heartfailure",
+   "health"
+  ],
+  "beats": {
+   "cover": "PREGNANCY HEART RISK",
+   "cover_accent": "HEART",
+   "beats": [
+    {
+     "title": "LOW IRON DANGER",
+     "accent": "IRON",
+     "query": "pregnant woman health check",
+     "en": "Did you know that low iron levels can put a pregnant woman's heart at risk? It's a serious condition that can lead to heart failure.",
+     "ml": "Garbhiniyude hridaya rogathinulla adhikam, iron thakarthi, enna peril? Ithu oru gauravamulla avastha aanu, hridaya thakarppu varé ullu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "medical research study",
+     "en": "But actually, studies have shown that anemia is a major contributor to this risk. Pregnant women with anemia are more likely to develop heart failure.",
+     "ml": "Pinne, anemia yenkilum hridaya thakarppinekku oru pradhana karana aanu, ennu padangali kannunnu. Garbhini anemia ullavarkku hridaya thakarppu varan sambhavana kooduthal aanu."
+    },
+    {
+     "title": "WHAT IS ANEMIA",
+     "accent": "ANEMIA",
+     "query": "blood test results",
+     "en": "So, what is anemia? It's a condition where the body doesn't have enough iron, leading to a lack of healthy red blood cells.",
+     "ml": "Anemia enna? Shariram athikam iron illathathode, arogya manushya raktama illatha oru avastha aanu."
+    },
+    {
+     "title": "HEART FAILURE RISK",
+     "accent": "FAILURE",
+     "en": "This can increase the risk of heart failure during pregnancy, which can be life-threatening.",
+     "query": "heart failure patient",
+     "ml": "Ithu garbhavasthayil hridaya thakarppinekku sambhavana vardhikkunnu, athu jeevitha visakthakaram aanu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young pregnant woman",
+     "en": "So, why does it matter? Young women should monitor their iron levels and seek medical advice to prevent complications during pregnancy.",
+     "ml": "Athanu ithu enna pradhana? Yuvati kalathu iron thakarthi theerchayum, garbhavasthayil sangata varavum vendi, vaidya salahal ennu."
+    },
+    {
+     "title": "TAKE ACTION NOW",
+     "accent": "NOW",
+     "query": "doctor consultation",
+     "en": "Take action now, consult your doctor and prioritize your health to ensure a safe and healthy pregnancy.",
+     "ml": "Ippol thanne nimisham, ninge doctor ode consult cheythu, arogyam prioritize cheythu, surakshitha garbhavastha aanayathu kondulla."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "0e74773ea5b0",
+  "created": "2026-12-01T04:08:00+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Pan American Health Organization (PAHO)",
+  "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5",
+  "headline": "Measles deaths hit record low, vaccination gaps linger",
+  "hook": "Fewer kids are dying from measles, but missing shots could reverse it.",
+  "what": "The region has recorded the lowest number of measles deaths ever. However, gaps in immunisation remain.",
+  "why": "Staying up‑to‑date with vaccines protects you and your friends. Keep your immunisation schedule on track.",
+  "tags": [
+   "measles",
+   "vaccines",
+   "health",
+   "youth"
+  ]
+ },
+ {
+  "id": "246511547e8c",
+  "created": "2026-12-01T04:09:49+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Morningstar",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
+  "headline": "GTA 6 Launch Impacts Gym Attendance",
+  "hook": "New game release keeps gamers away from gyms",
+  "what": "The launch of GTA 6 has been so big that it affected people's gym routine. Gamers seem to have preferred playing the game over going to the gym. This impact is evident in the decrease in gym attendance.",
+  "why": "The launch of popular games like GTA 6 can influence daily habits and routines, including exercise and fitness. It's essential for young gamers to maintain a balance between gaming and physical activity.",
+  "tags": [
+   "GTA6",
+   "gaming",
+   "fitness",
+   "gym"
+  ]
+ },
+ {
   "id": "4f12a0221c61",
   "created": "2026-12-01T02:51:32+05:30",
   "category": "kerala",
@@ -2084,227 +2254,6 @@
      "query": "young voters using phones",
      "en": "If the boundaries change, the next election could look very different for you – so stay tuned.",
      "ml": "വീതി മാറിയാൽ, അടുത്ത തിരഞ്ഞെടുപ്പ് നിങ്ങളുടെ jaoks വളരെ വ്യത്യസ്തമാകും – അതിനാൽ ഈ ചർച്ച പിന്തുടരൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "5839ee174ea2",
-  "created": "2026-11-29T23:43:11+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece",
-  "headline": "Kerala MP Sudhakaran set to fly to Delhi after Dubai discharge",
-  "hook": "He’ll be in the capital for the upcoming delimitation bills debate.",
-  "what": "Congress MP from Kannur, Sudhakaran, has left the hospital in Dubai. He is expected in Delhi on Monday morning. He plans to join the Parliament session where delimitation Bills will be introduced.",
-  "why": "The bills could reshape electoral boundaries, affecting future elections that impact youth representation. Stay tuned for how the changes may influence your vote.",
-  "tags": [
-   "Kerala",
-   "Parliament",
-   "Delimitation",
-   "YouthVote",
-   "India"
-  ]
- },
- {
-  "id": "e26b1629b963",
-  "created": "2026-11-29T22:48:20+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
-  "headline": "India bloc set to meet on Delimitation Bills on Nov 30",
-  "hook": "Opposition gears up for a final push before the vote.",
-  "what": "Leaders of the INDIA alliance will gather on the morning of November 30 to review their numbers and plan their approach. They aim to present a strong challenge to the Constitution (132nd Amendment) Bill, 2026 concerning delimitation.",
-  "why": "The outcome will affect how electoral boundaries are redrawn, impacting future elections that young voters will experience. Stay informed and watch for updates on the party’s stance.",
-  "tags": [
-   "IndiaBloc",
-   "Delimitation",
-   "Constitution",
-   "Amendment",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "THE DAY BOUNDARIES CHANGE",
-   "cover_accent": "BOUNDARIES",
-   "beats": [
-    {
-     "title": "BOUNDARY SHOCK?",
-     "accent": "SHOCK",
-     "query": "parliament building",
-     "en": "What if the lines that decide your vote change before you even turn 18?",
-     "ml": "നിങ്ങൾ 18 വയസ്സ് തികയ്ക്കുന്നതിന് മുമ്പേ, നിങ്ങളുടെ വോട്ട് തീരുമാനിക്കുന്ന അതിർത്തികൾ മാറിയാൽ എന്താകും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians meeting",
-     "en": "The INDIA alliance is meeting on Nov 30 to plot a fight against the 132nd Amendment.",
-     "ml": "ഇന്ത്യാ കൂട്ടായ്മയുടെ നേതാക്കൾ നവംബർ 30-ന് കൂടിയിട്ട് 132‑ാം Amendment‑നോട് പോരാടാൻ പദ്ധതിയിടുന്നു."
-    },
-    {
-     "title": "NUMBERS REVIEW",
-     "accent": "NUMBERS",
-     "query": "data analysis",
-     "en": "First, they’ll crunch the latest constituency data to see where the new map could hurt them.",
-     "ml": "ആദ്യം, അവർ പുതിയ മാപ്പ് എവിടെ അവരുടെ സ്ഥാനത്തെ ബാധിക്കുമെന്ന് കാണാൻ തിരഞ്ഞെടുപ്പ് ഡാറ്റ വിശകലനം ചെയ്യും."
-    },
-    {
-     "title": "STRATEGY FORM",
-     "accent": "STRATEGY",
-     "query": "strategy board",
-     "en": "Then, they’ll draft a parliamentary amendment to block or reshape the delimitation bill.",
-     "ml": "പിന്നീട്, അവർ ഡെലിമിറ്റേഷൻ ബില്ലിനെ തടയാൻ അല്ലെങ്കിൽ മാറ്റാൻ ഒരു ഭേദഗതി കരട് തയ്യാറാക്കും."
-    },
-    {
-     "title": "VOTE IMPACT",
-     "accent": "VOTE",
-     "query": "young voters",
-     "en": "The final decision will redraw electoral boundaries, deciding which seats you’ll vote for in the next elections.",
-     "ml": "അവസാനമായി, അതിർത്തികൾ വീണ്ടും വരച്ചാൽ, അടുത്ത തിരഞ്ഞെടുപ്പിൽ നിങ്ങൾക്ക് ഏത് സീറ്റ് വോട്ട് ചെയ്യണം എന്ന് നിശ്ചയിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "For you, it means the next time you head to the polls, the contest could look completely different.",
-     "ml": "നിങ്ങൾ അടുത്ത തവണ വോട്ട് ചെയ്യുമ്പോൾ, മത്സരത്തിന്റെ രൂപം മുഴുവനായും മാറിയിരിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "84c4576dcb3c",
-  "created": "2026-11-29T22:48:31+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
-  "headline": "Lok Sabha to meet Monday for special session on delimitation",
-  "hook": "Parliament's special meeting could reshape constituency maps across India.",
-  "what": "The Lok Sabha will reconvene on Monday for a special sitting. Earlier, efforts to get the DMK and Rahul Gandhi’s team in Mumbai to meet Sharad Pawar did not succeed.",
-  "why": "Redrawing constituency boundaries can influence future elections and policies that affect young people. Keep an eye on the outcomes of the delimitation process.",
-  "tags": [
-   "LokSabha",
-   "Delimitation",
-   "India",
-   "Youth"
-  ],
-  "beats": {
-   "cover": "CAN MAPS CHANGE YOUR FUTURE?",
-   "cover_accent": "MAPS",
-   "beats": [
-    {
-     "title": "SPECIAL SESSION?",
-     "accent": "SESSION",
-     "query": "parliament exterior",
-     "en": "Did you know the Lok Sabha is meeting this Monday for a special session?",
-     "ml": "Lok Sabha ഈ തിങ്കളാഴ്ച ഒരു സ്പെഷ്യൽ സെഷന്‍ കൂടാന്‍ പോകുന്നതെന്ന് നിങ്ങള്‍ അറിയാമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "But actually, it’s not just routine – they’re set to discuss delimitation, the redrawing of constituency maps.",
-     "ml": "പക്ഷേ, ഇത് സാധാരണ മീറ്റിംഗ് അല്ല – അവർ ഡെലിമിറ്റേഷൻ, അഥവാ തിരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ പുനർവിതരണം, ചർച്ച ചെയ്യാൻ പോകുന്നു."
-    },
-    {
-     "title": "WHAT IS DELIM?",
-     "accent": "DELIM",
-     "query": "map lines redrawing",
-     "en": "Delimitation means redrawing the boundaries of parliamentary seats based on the latest census.",
-     "ml": "ഡെലിമിറ്റേഷൻ എന്നത് ഏറ്റവും പുതിയ സെൻസസ് അടിസ്ഥാനമാക്കി പാർലമെന്റ് സീറ്റുകളുടെ അതിർത്തികൾ പുനർവിതരണം ചെയ്യുന്നതാണ്."
-    },
-    {
-     "title": "POLITICAL PLAY",
-     "accent": "PLAY",
-     "query": "politicians meeting",
-     "en": "Earlier, attempts to bring the DMK and Rahul Gandhi’s team together with Sharad Pawar in Mumbai fell flat.",
-     "ml": "മുമ്പ്, DMK, രാഹുൽ ഗാന്ധിയുടെ ടീം, ശർദ് പവറിനെ മുംബൈയിൽ കാണാൻ നടത്തിയ ശ്രമം വിജയിച്ചില്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters phone",
-     "en": "Redrawing maps can shift which party wins a seat, affecting policies on education, jobs, and tech that matter to you.",
-     "ml": "മാപ്പുകൾ മാറ്റുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടുമെന്ന് മാറ്റാം, അതിലൂടെ വിദ്യാഭ്യാസം, ജോലികൾ, iPhone, AI പോലുള്ള നിങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും സ്വാധീനം ചെലുത്തും."
-    },
-    {
-     "title": "STAY ALERT",
-     "accent": "ALERT",
-     "query": "teenager scrolling phone",
-     "en": "So keep an eye on the delimitation outcome – it could shape the next election you’ll vote in.",
-     "ml": "അതിനാൽ, ഡെലിമിറ്റേഷൻ ഫലത്തെ ശ്രദ്ധിക്കുക – അത് നിങ്ങൾ അടുത്ത തിരഞ്ഞെടുപ്പിൽ വോട്ട് ചെയ്യുന്നതിനെ ബാധിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b059cd713d1b",
-  "created": "2026-11-29T21:51:27+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
-  "headline": "INDIA bloc heads land in Mumbai to see hospitalized Sharad Pawar",
-  "hook": "After talks with DMK fell through, leaders head to meet Pawar.",
-  "what": "Leaders of the INDIA alliance arrived in Mumbai to meet NCP (SP) President Sharad Pawar, who is in hospital. Their earlier discussion with DMK on the Delimitation Bill did not succeed.",
-  "why": "The meeting could shape the alliance’s stance on the Delimitation Bill, a key political issue. Young voters should watch for any announcements that may affect future elections.",
-  "tags": [
-   "IndiaBloc",
-   "Delimitation",
-   "SharadPawar",
-   "Mumbai"
-  ],
-  "beats": {
-   "cover": "WHY IS PAWAR'S HOSPITAL VISIT CRITICAL?",
-   "cover_accent": "CRITICAL",
-   "beats": [
-    {
-     "title": "INDIA BLOC ARRIVES",
-     "accent": "INDIA",
-     "query": "airport arrival Mumbai",
-     "en": "Why did the whole INDIA alliance rush to Mumbai this week?",
-     "ml": "ഇന്ന് മുഴുവൻ INDIA ബ്ലോക്ക് മുംബൈയിലേക്കെന്തിന് വേഗം വന്നത്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "hospital corridor",
-     "en": "They're not there for a rally – they’re visiting a sick leader, Sharad Pawar, in hospital.",
-     "ml": "ഇവരെല്ലാം റാലി varten അല്ല – അവർ ആശുപത്രിയിൽ രോഗാവസ്ഥയിലിരിക്കുന്ന ഷറദ് പവറിനെ കാണാൻ വന്നതാണ്."
-    },
-    {
-     "title": "DMK TALK FAIL",
-     "accent": "DMK",
-     "query": "political meeting room",
-     "en": "Earlier talks with the DMK on the Delimitation Bill fell apart, leaving the alliance searching for a new direction.",
-     "ml": "ഡെലിമിറ്റേഷൻ ബിൽ സംബന്ധിച്ച് DMK‑യുമായുള്ള മുൻ ചർച്ചകൾ തകർന്നു, ബ്ലോക്കിന് പുതിയ വഴിയൊരുക്കേണ്ടി വന്നു."
-    },
-    {
-     "title": "MEETING PURPOSE",
-     "accent": "PURPOSE",
-     "query": "politicians shaking hands",
-     "en": "The leaders gathered to decide how the alliance will handle the Delimitation Bill now that DMK is out.",
-     "ml": "DMK പുറത്തായതിനാൽ, ഡെലിമിറ്റേഷൻ ബിൽ എങ്ങനെ കൈകാര്യം ചെയ്യണം എന്ന് തീരുമാനിക്കാൻ നേതാക്കൾ കൂടിയിരിക്കുന്നു."
-    },
-    {
-     "title": "STAKES FOR YOUTH",
-     "accent": "YOUTH",
-     "query": "young voters using phones",
-     "en": "The outcome could reshape constituency boundaries, affecting who wins seats in the next elections.",
-     "ml": "ഫലമായി തിരഞ്ഞെടുപ്പ് മേഖലകൾ പുനർവിന്യാസം ചെയ്യപ്പെടാം, അടുത്ത തിരഞ്ഞെടുപ്പിൽ ആരാണ് സീറ്റ് നേടുക എന്നതിൽ ഇത് സ്വാധീനം ചെലുത്തും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers scrolling social media",
-     "en": "So stay tuned – the alliance’s next move could decide the political landscape you’ll vote in.",
-     "ml": "അതിനാൽ ശ്രദ്ധിക്കൂ – ബ്ലോക്കിന്റെ അടുത്ത ചുവടു നിങ്ങളുടെ ഭാവി വോട്ടിംഗ് രംഗത്തെ നിർണ്ണയിക്കും."
     }
    ],
    "ml_ok": true
