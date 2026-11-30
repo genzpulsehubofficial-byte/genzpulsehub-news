@@ -1,5 +1,322 @@
 [
  {
+  "id": "4f12a0221c61",
+  "created": "2026-12-01T02:51:32+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
+  "headline": "Kerala HC lifts suspension of CUSAT staff",
+  "hook": "Students and staff get relief as court steps in",
+  "what": "The Kerala High Court cancelled the suspension of employees at Cochin University of Science and Technology. The order restores their positions.",
+  "why": "The ruling affects many young faculty and staff, keeping their jobs secure. Those concerned should watch for any further university notices.",
+  "tags": [
+   "Kerala",
+   "Court",
+   "CUSAT",
+   "Jobs",
+   "Education"
+  ],
+  "beats": {
+   "cover": "HIGH COURT REVERSES CUSAT SUSPENSION",
+   "cover_accent": "REVERSES",
+   "beats": [
+    {
+     "title": "COURT SAVED JOBS?",
+     "accent": "COURT",
+     "query": "court building exterior",
+     "en": "Did a court just rescue hundreds of university staff?",
+     "ml": "ഒരു കോടതിയാണോ നൂറുകണക്കിന് സർവകലാശാല സ്റ്റാഫിന്റെ ജോലി രക്ഷിച്ചത്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gavel hitting block",
+     "en": "Actually, the Kerala High Court lifted their suspension.",
+     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈക്കോടതി അവരുടെ സസ്പെൻഷൻ റദ്ദാക്കി."
+    },
+    {
+     "title": "HC REVERSES SUSPENSION",
+     "accent": "REVERSES",
+     "query": "court documents being stamped",
+     "en": "The order restores every suspended employee to their original position.",
+     "ml": "ഈ ഉത്തരവിലൂടെ എല്ലാ സസ്പെൻഡ് ചെയ്ത ജീവനക്കാരെയും അവരുടെ പഴയ സ്ഥാനങ്ങളിലേക്ക് തിരിച്ചു കൊണ്ടു വരുന്നു."
+    },
+    {
+     "title": "STAFF RETURNING",
+     "accent": "RETURNING",
+     "query": "faculty walking campus",
+     "en": "Now teachers and admin staff are back on campus, ready to teach.",
+     "ml": "ഇപ്പോൾ അധ്യാപകരും അഡ്മിൻ സ്റ്റാഫും ക്യാമ്പസിലേക്ക് മടങ്ങി, ക്ലാസുകൾ ആരംഭിക്കാൻ തയ്യാറാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young faculty smiling",
+     "en": "It secures jobs for young faculty and keeps the university running smoothly.",
+     "ml": "ഇത് യുവ ഫാക്കൽറ്റിയുടെ ജോലികൾ ഉറപ്പാക്കുകയും സർവകലാശാലയുടെ പ്രവർത്തനം സുതാര്യമാക്കുകയും ചെയ്യുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d1cb4936c3f9",
+  "created": "2026-12-01T02:51:39+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "Forbes",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaG9ld0EyVDRraGVBRnNsS251Q1JfM2RvUlpqVDFBb1ZJTWhiYV92VjZuOEhNakVvTGlaTElHSkdVdEJISzNZWXBGRk1tMnRWbzFwd29DMU9vVlJ5ZFJYMU5UVHFCTGRwVWU0ajFMRXlBTldFWUh2MVRHclpKLXJlbGlFQjk5RWVqZzNtZ182UzlLd3JPbUx4b0NjQ01Ga1Q2dTZmaS00d0xjRnZiRzd5UnQtQ0h2SXZ4VFd1bjFzNjZJWXE2cWNr?oc=5",
+  "headline": "WhatsApp drops support for iOS 15.1 iPhones",
+  "hook": "Your WhatsApp might stop working if you’re on an old iPhone.",
+  "what": "From today, WhatsApp will no longer run on iPhones and iPads with iOS 15.1, iOS 15.4 or earlier. The app now requires at least iOS 15.5 (or iPadOS 15.5).",
+  "why": "If you keep an older device, you’ll lose access to chats until you update or switch phones. Check your iOS version and upgrade if possible.",
+  "tags": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "update",
+   "tech"
+  ],
+  "beats": {
+   "cover": "YOUR WHATSAPP MAY STOP!",
+   "cover_accent": "STOP",
+   "beats": [
+    {
+     "title": "WHATSAPP STOPPING?",
+     "accent": "STOPPING",
+     "query": "iPhone WhatsApp notification",
+     "en": "Ever wondered why your WhatsApp might suddenly stop working on your iPhone?",
+     "ml": "നിങ്ങൾക്ക് ഒരിക്കൽ ചിന്തിച്ചിട്ടുണ്ടോ, നിങ്ങളുടെ iPhone‑ൽ WhatsApp അപ്രതീക്ഷിതമായി നിർത്തി പോകാൻ സാധ്യതയുണ്ടെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "software update icon",
+     "en": "But actually, WhatsApp just announced it will drop support for iOS 15.1 and older.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ WhatsApp iOS 15.1 മറ്റും അതിന് മുൻപുള്ള പതിപ്പുകൾക്ക് പിന്തുണ അവസാനിപ്പിക്കുമെന്ന് പ്രഖ്യാപിച്ചു."
+    },
+    {
+     "title": "NEW MINIMUM",
+     "accent": "MINIMUM",
+     "query": "iOS 15.5 update screen",
+     "en": "From today, the app needs at least iOS 15.5 (or iPadOS 15.5) to run.",
+     "ml": "ഇന്ന് മുതൽ, ആപ്പ് പ്രവർത്തിക്കാൻ കുറഞ്ഞത് iOS 15.5 അഥവാ iPadOS 15.5 വേണം."
+    },
+    {
+     "title": "WHAT HAPPENS?",
+     "accent": "HAPPENS",
+     "query": "phone with error message",
+     "en": "If you stay on 15.1 or 15.4, WhatsApp will refuse to open and you’ll lose access to chats.",
+     "ml": "നിങ്ങൾ 15.1 അഥവാ 15.4‑ൽ തുടരുകയാണെങ്കിൽ, WhatsApp തുറക്കാൻ കഴിയില്ല, ചാറ്റുകൾക്കും ആക്‌സസ് നഷ്ടമാകും."
+    },
+    {
+     "title": "WHAT TO DO?",
+     "accent": "DO",
+     "query": "iPhone settings update",
+     "en": "Check your iOS version now and update, or consider a newer iPhone – otherwise you’ll be left out.",
+     "ml": "ഇപ്പോൾ തന്നെ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ iPhone വാങ്ങുക – ഇല്ലെങ്കിൽ നിങ്ങൾക്ക് WhatsApp‑ൽ നിന്ന് പുറത്താക്കപ്പെടും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "834245360ce3",
+  "created": "2026-12-01T02:56:14+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+  "headline": "Nvidia Weighs Board Overhaul, Report Says After CEO Row",
+  "hook": "A chip giant’s board might change hands after a CEO controversy.",
+  "what": "The semiconductor company is said to be reviewing major governance shifts. This follows a controversy tied to its top executive and Alice Huang. She faces accusations of being a Chinese spy.",
+  "why": "For young Indian tech enthusiasts, it highlights how leadership issues can draw attention in big companies. They can follow credible updates as events develop.",
+  "tags": [
+   "Nvidia",
+   "Tech",
+   "Board",
+   "Scandal",
+   "Chips"
+  ],
+  "beats": {
+   "cover": "CHIP GIANT IN TROUBLE",
+   "cover_accent": "TROUBLE",
+   "beats": [
+    {
+     "title": "CEO IN CONTROVERSY",
+     "accent": "CONTROVERSY",
+     "query": "business news screen",
+     "en": "A major chip company, Nvidia, is facing a big issue. Its CEO is in the middle of a controversy.",
+     "ml": "Nvidia enna chip company, CEO ye controversy ille, athu randu perukkum."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "split screen news",
+     "en": "But actually, it's not just about the CEO, it's about a bigger issue. A woman named Alice Huang is accused of being a Chinese spy.",
+     "ml": "Pakshe, athu CEO ye matram alla, Alice Huang enna penkuttiye Chinese spy akkiyathu."
+    },
+    {
+     "title": "GOVERNANCE SHIFT",
+     "accent": "SHIFT",
+     "query": "company boardroom table",
+     "en": "This controversy is leading to a major governance shift in the company. The board is being reviewed for a possible overhaul.",
+     "ml": "Ithu controversy Nvidia company ye governance shift ilikku, board overhaul cheyyanam ennundu."
+    },
+    {
+     "title": "WHAT IT MEANS",
+     "accent": "MEANS",
+     "query": "students looking at iPhone",
+     "en": "For young Indian tech enthusiasts, this story highlights how leadership issues can affect big companies.",
+     "ml": "Indian tech enthusiasts ye, leadership issues company ye ethra valya undu ennathu kathirikkunnu."
+    },
+    {
+     "title": "STAY UPDATED",
+     "accent": "UPDATED",
+     "query": "UPI app on phone",
+     "en": "So, follow credible sources to stay updated on this story as it develops.",
+     "ml": "Athukonde, credible sources follow cheythu, ithu story ye develop aayirunnu ennathu akamashikkuka."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in exam hall",
+     "en": "Why it matters to you is that it shows how important it is to have good leadership in big companies.",
+     "ml": "Ningalku ethra matter undu ennathu, big companies il leadership ethra valya undu ennathu kathirikkunnu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "772e1fadcbed",
+  "created": "2026-12-01T02:57:27+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "UN News",
+  "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VYll1VE1YWXpmbzNFQjgtc3FtMDc5cmZTcHN6anZOMTRzV1hBaUZCOWlUakdrcC1EWWNXNkIxbXJPaFRxczFhai1jUkw2S3kxVE5TUEs2VQ?oc=5",
+  "headline": "Access Key To Ending AIDS",
+  "hook": "UN calls for action to end AIDS through access and inclusion",
+  "what": "The UN has warned that access is crucial to ending AIDS. A call to action has been made to drive the AIDS response with access, inclusion, and rights. This comes as various events and webinars are being held to raise awareness and update communities on the global HIV situation.",
+  "why": "It matters to young Indians as they can be part of the solution by promoting access and inclusion. They should be aware of the importance of access in ending AIDS.",
+  "tags": [
+   "AIDS Awareness",
+   "Global Health",
+   "Inclusion Matters",
+   "HIV Update",
+   "Health Access"
+  ],
+  "beats": {
+   "cover": "CAN ACCESS END AIDS?",
+   "cover_accent": "ACCESS",
+   "beats": [
+    {
+     "title": "IS AIDS CURABLE?",
+     "accent": "AIDS",
+     "query": "medical research lab",
+     "en": "The UN has warned that access is crucial to ending AIDS. A call to action has been made to drive the AIDS response with access, inclusion, and rights.",
+     "ml": "AIDS curable aaniyenko? UN warning icchu, access aavashyam, AIDS end cheyyan."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "aerial cityscape",
+     "en": "But actually, it's not just about finding a cure, it's about making sure everyone has access to the resources they need.",
+     "ml": "Pakshe, actually, oru cure kandittu, ellavarkkum aavashyamulla resources undakkunnathu, athu thanne."
+    },
+    {
+     "title": "WHAT IS ACCESS?",
+     "accent": "ACCESS",
+     "query": "people using UPI app",
+     "en": "Access means making sure everyone can get the help they need, no matter who they are or where they come from.",
+     "ml": "Access entha? Ellavarkkum aavashyamulla sahayam labhichittulla, arthathu, aa oru UPI app use cheyyunna pole."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in exam hall",
+     "en": "It matters to young Indians as they can be part of the solution by promoting access and inclusion.",
+     "ml": "Ithu enna, young Indians nu? Ningal access, inclusion, pracharippichu, solution undakkum."
+    },
+    {
+     "title": "BE THE SOLUTION",
+     "accent": "SOLUTION",
+     "query": "young people volunteering",
+     "en": "You can be part of the solution by raising awareness and updating your community on the global HIV situation.",
+     "ml": "Ningal solution aakkam, awareness koottam, community undakkunnathu, global HIV situation ezhuthi."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "13c0d14606d9",
+  "created": "2026-12-01T02:58:28+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHVxck93ZDY4bHdhSkJtNXVoVzdHWVI0TGRvSWloczNVeno2WWItRUkyWFVOc2dNZE5Yc2xESkRQcVp3U3JCNTVyaUZqVXI4UFBFVE1XVmYtTWRfYzdQQ2x6QnliYl8wU2RhZjVTRjNWZkVoNXowb2lwa0FzWVFPZHdqRmRPTC1Zd1BmUkx3d2dtTjU0NFp6Y2VfczY2dlVZU3dhb0N3YjFfbVEzd0JZc3ZGN0lOWXd1WnhPZXNobWFGUnRpcVFIT0pjR29JMUJlU0lLV2o0OHExNU85Z1N5azJIYUhwM3ZTb3dR?oc=5",
+  "headline": "Kerala Sports Overhaul",
+  "hook": "Big changes coming to Kerala's sports scene",
+  "what": "A comprehensive sports bill has been introduced to change how sports are governed and disputes are resolved in Kerala. This bill aims to improve the overall sports ecosystem. It will impact the way sports are managed and run in the state.",
+  "why": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports. It's essential to stay updated on these developments to understand how they might impact local sports.",
+  "tags": [
+   "Kerala Sports",
+   "New Bill",
+   "Sports Governance"
+  ],
+  "beats": {
+   "cover": "KERALA SPORTS REVAMP",
+   "cover_accent": "REVAMP",
+   "beats": [
+    {
+     "title": "BIG CHANGES",
+     "accent": "CHANGES",
+     "query": "sports stadium",
+     "en": "Big changes are coming to Kerala's sports scene. A new era is about to begin.",
+     "ml": "Keralaile sports rashtriyile valiya maathramulla changal, puthiya yugam aarambikkunnundu."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "government meeting",
+     "en": "But actually, it's a comprehensive sports bill that's been introduced. This bill aims to change how sports are governed.",
+     "ml": "Pakshe, valiya maathramulla sports bill aayittundu, athu sports bhavananathu ezhuththiyathu."
+    },
+    {
+     "title": "WHAT IS IT",
+     "accent": "IT",
+     "query": "law books",
+     "en": "The bill will impact the way sports are managed and run in the state. It will improve the overall sports ecosystem.",
+     "ml": "Bill sports bhavananathu, nirvahikkunnathu, ellam aaswadikkum, mellam sports ecosystem valare nannayittundakum."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "sports management",
+     "en": "The new system will help resolve disputes and improve governance. It's a step towards a better sports future.",
+     "ml": "Puthiya system tikaachalukal thettittu, bhavananam valare nannayittundakum, urappulla sports bhavishyattinu oru padavum."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young athletes",
+     "en": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports.",
+     "ml": "Keralaile yuvavargalke ithu valiya arthavum, adhikam avasarangalum, infrastructureum undakum."
+    },
+    {
+     "title": "STAY UPDATED",
+     "accent": "UPDATED",
+     "query": "news on iPhone",
+     "en": "It's essential to stay updated on these developments to understand how they might impact local sports.",
+     "ml": "Ee vikasanangalude padi, local sportsine ethra prabhavikkum ennathu manassilakkan, update aakkan avashyamundu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "2f27140a242e",
   "created": "2026-11-30T21:30:48+05:30",
   "category": "headlines",
@@ -1991,312 +2308,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "8a2a2423a4d2",
-  "created": "2026-11-29T21:51:51+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
-  "headline": "Kadapa sees 78% turnout in second gram panchayat vote",
-  "hook": "Nearly eight out of ten voters stayed in line till voting ended",
-  "what": "In the second phase of gram panchayat elections, Kadapa district recorded a 77.66% voter turnout. Most polling stations reported steady crowds from the opening hour, with voters remaining in queue until voting closed.",
-  "why": "The high participation shows strong interest in local governance, urging young people to stay informed and consider voting in future elections.",
-  "tags": [
-   "Kadapa",
-   "elections",
-   "voterTurnout",
-   "GramPanchayat"
-  ],
-  "beats": {
-   "cover": "ELECTION FEVER HITS KADAPA",
-   "cover_accent": "ELECTION",
-   "beats": [
-    {
-     "title": "DID THEY VOTE?",
-     "accent": "VOTE",
-     "query": "voters in queue",
-     "en": "In Kadapa, a surprising 78% of voters showed up to cast their ballots. Nearly eight out of ten voters stayed in line till voting ended.",
-     "ml": "Kadapayil, 78% voter maaree. 10-il 8 perum voter ukkadam thurannu voting samayam thammil."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "polling station crowds",
-     "en": "But actually, the high turnout wasn't a surprise, as most polling stations reported steady crowds from the opening hour.",
-     "ml": "Pinne, actuallay, ippol ee turnout surprise aayirunnu. Polling station ukkadam, adu opening hour muthal steady crowd umayirunnu."
-    },
-    {
-     "title": "HOW IT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "voters waiting patiently",
-     "en": "Voters remained in queue until voting closed, showing their strong interest in the gram panchayat elections.",
-     "ml": "Voter ukkadam, voting thammil varé adu queue il niré. Gram panchayat election il umma interest umayirunnu."
-    },
-    {
-     "title": "WHAT IT MEANS",
-     "accent": "MEANS",
-     "query": "young voters thinking",
-     "en": "The high participation rate shows that people care about local governance, and it's a signal to young people to stay informed.",
-     "ml": "Turnout ippol, lokam local governance ine interest umayirunnu. Youngster ukkam, informed aayirikkanam ennée signal umayirunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing politics",
-     "en": "So, why does it matter to you? It's because your vote can shape the future of your community, and it's essential to consider voting in future elections.",
-     "ml": "Ningalude vote, ningalude community yude future ine shape cheyyum. Future election il vote consider cheyyanam ennée important umayirunnu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "8d9160fd139d",
-  "created": "2026-11-29T21:52:36+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/32-million-views-and-counting-not-ai-or-photoshop-meet-malayali-behind-viral-floating-ship-video-omqumhnn",
-  "headline": "Viral Video Shows Ship Floating",
-  "hook": "You won't believe what's behind this mind-blowing video",
-  "what": "A video of a ship appearing to float has gone viral. The video was taken off the coast of Ajman. A photographer from Kerala is behind the video.",
-  "why": "The video showcases a rare optical phenomenon that can be interesting for young Indians to learn about. It's a great example of how nature can create amazing illusions.",
-  "tags": [
-   "viral video",
-   "optical illusion",
-   "Kerala talent"
-  ],
-  "beats": {
-   "cover": "SHIP FLOATS IN AIR",
-   "cover_accent": "FLOATS",
-   "beats": [
-    {
-     "title": "MIND BLOWING VIDEO",
-     "accent": "BLOWING",
-     "query": "viral video clips",
-     "en": "You won't believe what's behind this mind-blowing video. A ship appears to be floating in the air!",
-     "ml": "Ithu kaniyunnathu, ennu ninnu manassilaakkiyilla. Oru kappal akashe float cheyyunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "optical illusion examples",
-     "en": "But actually, it's not magic, it's a rare optical phenomenon. The video was taken off the coast of Ajman.",
-     "ml": "Pakshe, ithu mahiya illa, oru durlabhamaya optical phenomenon anu. Ajman tinne kanal oru photographer, Keralayil ninnu, ithu video edukkunnu."
-    },
-    {
-     "title": "THE SCIENCE BEHIND",
-     "accent": "SCIENCE",
-     "query": "light refraction animation",
-     "en": "The science behind this phenomenon is quite interesting. It's an example of how light can play tricks on our eyes.",
-     "ml": "Ithu pichakkeriyathinte science valare interesting aanu. Light refraction udaharanam, ningalude kannukalude munnil kuravukal undakkunnathu."
-    },
-    {
-     "title": "WHO IS BEHIND",
-     "accent": "BEHIND",
-     "query": "photographer at work",
-     "en": "A photographer from Kerala is behind this amazing video. His camera captured the perfect shot.",
-     "ml": "Keralayil ninnu oru photographer, ithu viral video edukkunnu. Athde camera, perfect shot edukkunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students learning science",
-     "en": "This video is a great example of how nature can create amazing illusions. It's interesting for young Indians to learn about.",
-     "ml": "Ithu video, prakrithi, amazing illusions undaakkan, oru udaharanam aanu. Young Indians, ithu padikkenda, valare interesting aanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "0382f3a6e0cf",
-  "created": "2026-11-29T21:53:06+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "BBC",
-  "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oMGZucW51VE5JSkd4eUI0QnpldWV6TDBYOFNjYUdUdHQycm5FRzRzOGM0SFhlVW1SOUdTa2tyM0dRdVY1Yjg1cnlRa1R1a3VxOFBxR1BBV2piN0xNeWtXQw?oc=5",
-  "headline": "Italy vs Spain Davis Cup Final",
-  "hook": "Big tennis showdown begins with Italy and Spain facing off",
-  "what": "The Davis Cup final has started with Italy taking on Spain. The first singles match is underway. Italy and Spain are competing for the top prize in the tournament.",
-  "why": "This event is important for young Indian tennis fans as it showcases top-level tennis. They can watch and learn from the best players in the world.",
-  "tags": [
-   "Davis Cup",
-   "Tennis",
-   "Italy",
-   "Spain"
-  ],
-  "beats": {
-   "cover": "BIG TENNIS SHOWDOWN",
-   "cover_accent": "SHOWDOWN",
-   "beats": [
-    {
-     "title": "BIG TENNIS MATCH",
-     "accent": "TENNIS",
-     "query": "tennis stadium crowd",
-     "en": "The Davis Cup final has started with Italy taking on Spain. The first singles match is underway.",
-     "ml": "Davis Cup final aarambichu, Italy um Spain um ayakku samaram aavashyamundu, aadhyam singles match aarambichu."
-    },
-    {
-     "title": "WHO IS PLAYING",
-     "accent": "PLAYING",
-     "query": "Italy Spain tennis players",
-     "en": "Italy and Spain are competing for the top prize in the tournament.",
-     "ml": "Italy um Spain um tournament ile ullu top prize kayyil aavi, samaram nadannu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "young tennis players watching",
-     "en": "But what's more interesting is that this event is important for young Indian tennis fans.",
-     "ml": "Pakshe, Indian tennis pranayaali kalakkarude ullu, ariyunnathu, ithu importantly anu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching tennis match",
-     "en": "They can watch and learn from the best players in the world.",
-     "ml": "Avarkk uddeshichathu, lokathile best players ode polum, avarkk kayyil ninnu padikkam, kothikkam."
-    },
-    {
-     "title": "LEARN FROM BEST",
-     "accent": "BEST",
-     "query": "tennis coaching session",
-     "en": "This event showcases top-level tennis, a great opportunity for young fans to learn.",
-     "ml": "Ithu top-level tennis ode kanichu, young fans ode ullu, padikkan avasaanam anu."
-    },
-    {
-     "title": "FOLLOW THE ACTION",
-     "accent": "ACTION",
-     "query": "live tennis match score",
-     "en": "So, let's follow the action and cheer for our favorite team.",
-     "ml": "Albhutham, action inu, nammude ishtam aanu team inu, cheer chayyum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "35d3b14416ea",
-  "created": "2026-11-29T21:54:15+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
-  "headline": "Aakasamlo Oka Tara Hits Big",
-  "hook": "A new movie is taking the box office by storm",
-  "what": "Aakasamlo Oka Tara has done well at the box office, crossing a major milestone worldwide. The movie's collection has surpassed that of another film, Lucky Bhaskar, on its ninth day. The film's success is being talked about",
-  "why": "This news matters to young Indians who are interested in the film industry and its latest developments. They can stay updated on the movie's performance and its impact on the industry",
-  "tags": [
-   "box office",
-   "movies",
-   "entertainment news"
-  ],
-  "beats": {
-   "cover": "NEW MOVIE SENSATION",
-   "cover_accent": "MOVIE",
-   "beats": [
-    {
-     "title": "BOX OFFICE HIT",
-     "accent": "HIT",
-     "query": "box office counter",
-     "en": "A new movie is taking the box office by storm. Aakasamlo Oka Tara has done amazingly well.",
-     "ml": "Oru puthiya cinema box officeil storm ichathu. Aakasamlo Oka Tara valare nannayittundu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "comparing graphs",
-     "en": "But actually, its collection has surpassed that of another film, Lucky Bhaskar, on its ninth day.",
-     "ml": "Pakshe, Lucky Bhaskar cinemayude collectionine Aakasamlo Oka Tara 9am nadathil melo kazhinju."
-    },
-    {
-     "title": "HOW IT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "movie tickets selling",
-     "en": "The film's success is being talked about, with its worldwide collection crossing a major milestone.",
-     "ml": "Cinemayude prashasthalam porulum, lokavype collection oru valiya milestone kazhinju."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching movie",
-     "en": "This news matters to young Indians who are interested in the film industry and its latest developments.",
-     "ml": "Ee varththa young Indiansine cinemayum, athinte latest news um prasaktharayaanu."
-    },
-    {
-     "title": "STAY UPDATED",
-     "accent": "UPDATED",
-     "query": "iPhone with news app",
-     "en": "They can stay updated on the movie's performance and its impact on the industry.",
-     "ml": "Avar movieyude performance um, athynte industryil sthane um updated avukaam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "973bd42b62a3",
-  "created": "2026-11-29T20:58:43+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
-  "headline": "Modi meets BJP panel, ministers host dinner for lawmakers",
-  "hook": "Lawmakers gather early to shape the upcoming parliamentary session.",
-  "what": "Prime Minister Narendra Modi met with the BJP parliamentary panel ahead of a scheduled special session. After the meeting, several Union ministers organized a dinner with legislators from various states to discuss preparations for the session.",
-  "why": "The talks could influence policies that affect youth, so staying updated helps teens understand upcoming changes.",
-  "tags": [
-   "politics",
-   "parliament",
-   "session",
-   "youth",
-   "India"
-  ],
-  "beats": {
-   "cover": "WHAT'S NEXT FOR INDIA?",
-   "cover_accent": "NEXT",
-   "beats": [
-    {
-     "title": "WHY GATHER EARLY?",
-     "accent": "EARLY",
-     "query": "parliament building",
-     "en": "Lawmakers are meeting before the session even starts—why the rush?",
-     "ml": "Lawmakers session തുടങ്ങുന്നതിന് മുമ്പേ കൂടിയിരിക്കുന്നു, എന്തുകൊണ്ട്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "prime minister meeting",
-     "en": "Prime Minister Modi sat down with the BJP parliamentary panel to set the agenda.",
-     "ml": "Prime Minister Modi, BJP parliamentary panel-നൊപ്പം agenda ചർച്ച ചെയ്തു."
-    },
-    {
-     "title": "STRATEGY DINNER",
-     "accent": "DINNER",
-     "query": "dinner banquet",
-     "en": "After the meeting, union ministers hosted a dinner, inviting legislators from across states to hash out plans.",
-     "ml": "Meeting കഴിഞ്ഞ്, Union ministers-ന് dinner-ൽ വിവിധ സംസ്ഥാനങ്ങളിലെ legislators-നെ ക്ഷണിച്ചു, plans ചർച്ച ചെയ്തു."
-    },
-    {
-     "title": "SESSION PREP",
-     "accent": "SESSION",
-     "query": "parliament session",
-     "en": "The discussions focus on policies that will be debated in the upcoming special session of Parliament.",
-     "ml": "ഇവിടെ ചർച്ച ചെയ്യുന്ന policies, Parliament-ന്റെ special session-ൽ debate ചെയ്യും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers smartphone",
-     "en": "These policy choices could shape education, jobs, and digital services that affect every Indian teen.",
-     "ml": "ഈ policies education, jobs, digital services പോലുള്ള youth-യുടെ ജീവിതം മാറ്റും, അതിനാൽ അറിയണം."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]

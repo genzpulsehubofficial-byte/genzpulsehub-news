@@ -1,0 +1,95 @@
+{
+ "id": "834245360ce3",
+ "created": "2026-12-01T02:56:14+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+ "source_count": 1,
+ "provider": "openrouter",
+ "en": {
+  "headline": "Nvidia Weighs Board Overhaul, Report Says After CEO Row",
+  "hook": "A chip giant’s board might change hands after a CEO controversy.",
+  "what": "The semiconductor company is said to be reviewing major governance shifts. This follows a controversy tied to its top executive and Alice Huang. She faces accusations of being a Chinese spy.",
+  "why": "For young Indian tech enthusiasts, it highlights how leadership issues can draw attention in big companies. They can follow credible updates as events develop.",
+  "tags": [
+   "Nvidia",
+   "Tech",
+   "Board",
+   "Scandal",
+   "Chips"
+  ]
+ },
+ "ml": {
+  "headline": "നിസ്റ്റയ്ക്ക് CEO സ്കാന്ഡൽ ശേഷം വലിയ ബോർഡ് മാറ്റം വേണമെന്ന് പറയുന്നു",
+  "hook": "ഒരു ചെറിയ ചിപ്പ് കമ്പനിയുടെ ബോർഡ് മാറ്റണമെന്ന് സംസാരിക്കുന്നു.",
+  "what": "നിസ്റ്റ പരമ്പരാഗതമായി വലിയ മാറ്റങ്ങൾ വരുത്താൻ ആലോചിക്കുന്നു. ഇത് CEO-നും ആലീ ഹ്യുങ്ങിനുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. അവൾ ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്നു.",
+  "why": "ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട ഒരു ചിപ്പ് കമ്പനിയുടെ നേതൃത്വത്തെക്കുറിച്ചാണ്. ഔദ്യോഗിക പ്രസ്താവനകൾ കാത്തു സൂക്ഷിക്കണം.",
+  "tags": [
+   "നിസ്റ്റ",
+   "സാങ്കേതിക",
+   "ബോർഡ്",
+   "സ്കാന്ഡൽ",
+   "ചിപ്പ്"
+  ],
+  "say": "നിസ്റ്റ എന്ന ചിപ്പ് കമ്പനിയിൽ വലിയ മാറ്റങ്ങൾ വരുന്നു. CEO സ്കാന്ഡൽ കാരണം, ബോർഡ് മാറ്റണമെന്ന് പറയുന്നു. ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്ന ആലീ ഹ്യുങ്ങിനെ കുറിച്ചാണ് കാര്യം. ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട കാര്യമാണ്. എന്തുകൊണ്ടെന്ന് അറിയാൻ, നമ്മൾ കാത്തിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Nvidia",
+   "Tech",
+   "Board",
+   "Scandal",
+   "Chips"
+  ]
+ },
+ "beats": {
+  "cover": "CHIP GIANT IN TROUBLE",
+  "cover_accent": "TROUBLE",
+  "beats": [
+   {
+    "title": "CEO IN CONTROVERSY",
+    "accent": "CONTROVERSY",
+    "query": "business news screen",
+    "en": "A major chip company, Nvidia, is facing a big issue. Its CEO is in the middle of a controversy.",
+    "ml": "Nvidia enna chip company, CEO ye controversy ille, athu randu perukkum."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "split screen news",
+    "en": "But actually, it's not just about the CEO, it's about a bigger issue. A woman named Alice Huang is accused of being a Chinese spy.",
+    "ml": "Pakshe, athu CEO ye matram alla, Alice Huang enna penkuttiye Chinese spy akkiyathu."
+   },
+   {
+    "title": "GOVERNANCE SHIFT",
+    "accent": "SHIFT",
+    "query": "company boardroom table",
+    "en": "This controversy is leading to a major governance shift in the company. The board is being reviewed for a possible overhaul.",
+    "ml": "Ithu controversy Nvidia company ye governance shift ilikku, board overhaul cheyyanam ennundu."
+   },
+   {
+    "title": "WHAT IT MEANS",
+    "accent": "MEANS",
+    "query": "students looking at iPhone",
+    "en": "For young Indian tech enthusiasts, this story highlights how leadership issues can affect big companies.",
+    "ml": "Indian tech enthusiasts ye, leadership issues company ye ethra valya undu ennathu kathirikkunnu."
+   },
+   {
+    "title": "STAY UPDATED",
+    "accent": "UPDATED",
+    "query": "UPI app on phone",
+    "en": "So, follow credible sources to stay updated on this story as it develops.",
+    "ml": "Athukonde, credible sources follow cheythu, ithu story ye develop aayirunnu ennathu akamashikkuka."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in exam hall",
+    "en": "Why it matters to you is that it shows how important it is to have good leadership in big companies.",
+    "ml": "Ningalku ethra matter undu ennathu, big companies il leadership ethra valya undu ennathu kathirikkunnu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

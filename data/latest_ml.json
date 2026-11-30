@@ -1,5 +1,225 @@
 [
  {
+  "id": "4f12a0221c61",
+  "created": "2026-12-01T02:51:32+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
+  "headline": "കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി",
+  "hook": "വിദ്യാർത്ഥികളും സ്റ്റാഫും കോടതിയുടെ ഇടപെടലില്‍ ആശ്വാസം",
+  "what": "കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി. ഇതോടെ അവരുടെ ജോലി നിലനിര്‍ത്തി.",
+  "why": "ഇത് യുവ അധ്യാപകരും സ്റ്റാഫും ജോലിയില്‍ തുടരാന്‍ സഹായിക്കുന്നു. ബന്ധപ്പെട്ടവര്‍ സര്‍വകലാശാലയുടെ അടുത്ത പ്രഖ്യാപനങ്ങള്‍ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "കേരളം",
+   "കോടതി",
+   "CUSAT",
+   "ജോലി",
+   "വിദ്യാഭ്യാസം"
+  ],
+  "say": "വിദ്യാർത്ഥികളും സ്റ്റാഫും കോടതിയുടെ ഇടപെടലില്‍ ആശ്വാസം. കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി. ഇതോടെ യുവ അധ്യാപകരും സ്റ്റാഫും ജോലിയില്‍ തുടരാന്‍ കഴിയും. ഇനി സർവകലാശാലയുടെ അടുത്ത പ്രഖ്യാപനങ്ങള്‍ ശ്രദ്ധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "Court",
+   "CUSAT",
+   "Jobs",
+   "Education"
+  ],
+  "beats": {
+   "cover": "HIGH COURT REVERSES CUSAT SUSPENSION",
+   "cover_accent": "REVERSES",
+   "beats": [
+    {
+     "title": "COURT SAVED JOBS?",
+     "accent": "COURT",
+     "query": "court building exterior",
+     "en": "Did a court just rescue hundreds of university staff?",
+     "ml": "ഒരു കോടതിയാണോ നൂറുകണക്കിന് സർവകലാശാല സ്റ്റാഫിന്റെ ജോലി രക്ഷിച്ചത്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gavel hitting block",
+     "en": "Actually, the Kerala High Court lifted their suspension.",
+     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈക്കോടതി അവരുടെ സസ്പെൻഷൻ റദ്ദാക്കി."
+    },
+    {
+     "title": "HC REVERSES SUSPENSION",
+     "accent": "REVERSES",
+     "query": "court documents being stamped",
+     "en": "The order restores every suspended employee to their original position.",
+     "ml": "ഈ ഉത്തരവിലൂടെ എല്ലാ സസ്പെൻഡ് ചെയ്ത ജീവനക്കാരെയും അവരുടെ പഴയ സ്ഥാനങ്ങളിലേക്ക് തിരിച്ചു കൊണ്ടു വരുന്നു."
+    },
+    {
+     "title": "STAFF RETURNING",
+     "accent": "RETURNING",
+     "query": "faculty walking campus",
+     "en": "Now teachers and admin staff are back on campus, ready to teach.",
+     "ml": "ഇപ്പോൾ അധ്യാപകരും അഡ്മിൻ സ്റ്റാഫും ക്യാമ്പസിലേക്ക് മടങ്ങി, ക്ലാസുകൾ ആരംഭിക്കാൻ തയ്യാറാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young faculty smiling",
+     "en": "It secures jobs for young faculty and keeps the university running smoothly.",
+     "ml": "ഇത് യുവ ഫാക്കൽറ്റിയുടെ ജോലികൾ ഉറപ്പാക്കുകയും സർവകലാശാലയുടെ പ്രവർത്തനം സുതാര്യമാക്കുകയും ചെയ്യുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d1cb4936c3f9",
+  "created": "2026-12-01T02:51:39+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "Forbes",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaG9ld0EyVDRraGVBRnNsS251Q1JfM2RvUlpqVDFBb1ZJTWhiYV92VjZuOEhNakVvTGlaTElHSkdVdEJISzNZWXBGRk1tMnRWbzFwd29DMU9vVlJ5ZFJYMU5UVHFCTGRwVWU0ajFMRXlBTldFWUh2MVRHclpKLXJlbGlFQjk5RWVqZzNtZ182UzlLd3JPbUx4b0NjQ01Ga1Q2dTZmaS00d0xjRnZiRzd5UnQtQ0h2SXZ4VFd1bjFzNjZJWXE2cWNr?oc=5",
+  "headline": "WhatsApp iOS 15.1‑ലെ iPhone‑കളിൽ പിന്തുണ നിർത്തി",
+  "hook": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുവെങ്കിൽ, ആപ്പ് പ്രവർത്തിക്കാതെ പോകാം.",
+  "what": "ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ WhatsApp പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം.",
+  "why": "പഴയ ഫോൺ ഉപയോഗിക്കുന്നുവെങ്കിൽ, ചാറ്റുകൾ നഷ്ടമാകാം. നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ പരിഗണിക്കുക.",
+  "tags": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "അപ്ഡേറ്റ്",
+   "ടെക്"
+  ],
+  "say": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുണ്ടോ? ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ ആപ്പ് പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം. പഴയ ഫോൺ ഉപയോഗിച്ചാൽ ചാറ്റുകൾ നഷ്ടമാകാം. അതിനാൽ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ വാങ്ങാൻ പരിഗണിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "update",
+   "tech"
+  ],
+  "beats": {
+   "cover": "YOUR WHATSAPP MAY STOP!",
+   "cover_accent": "STOP",
+   "beats": [
+    {
+     "title": "WHATSAPP STOPPING?",
+     "accent": "STOPPING",
+     "query": "iPhone WhatsApp notification",
+     "en": "Ever wondered why your WhatsApp might suddenly stop working on your iPhone?",
+     "ml": "നിങ്ങൾക്ക് ഒരിക്കൽ ചിന്തിച്ചിട്ടുണ്ടോ, നിങ്ങളുടെ iPhone‑ൽ WhatsApp അപ്രതീക്ഷിതമായി നിർത്തി പോകാൻ സാധ്യതയുണ്ടെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "software update icon",
+     "en": "But actually, WhatsApp just announced it will drop support for iOS 15.1 and older.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ WhatsApp iOS 15.1 മറ്റും അതിന് മുൻപുള്ള പതിപ്പുകൾക്ക് പിന്തുണ അവസാനിപ്പിക്കുമെന്ന് പ്രഖ്യാപിച്ചു."
+    },
+    {
+     "title": "NEW MINIMUM",
+     "accent": "MINIMUM",
+     "query": "iOS 15.5 update screen",
+     "en": "From today, the app needs at least iOS 15.5 (or iPadOS 15.5) to run.",
+     "ml": "ഇന്ന് മുതൽ, ആപ്പ് പ്രവർത്തിക്കാൻ കുറഞ്ഞത് iOS 15.5 അഥവാ iPadOS 15.5 വേണം."
+    },
+    {
+     "title": "WHAT HAPPENS?",
+     "accent": "HAPPENS",
+     "query": "phone with error message",
+     "en": "If you stay on 15.1 or 15.4, WhatsApp will refuse to open and you’ll lose access to chats.",
+     "ml": "നിങ്ങൾ 15.1 അഥവാ 15.4‑ൽ തുടരുകയാണെങ്കിൽ, WhatsApp തുറക്കാൻ കഴിയില്ല, ചാറ്റുകൾക്കും ആക്‌സസ് നഷ്ടമാകും."
+    },
+    {
+     "title": "WHAT TO DO?",
+     "accent": "DO",
+     "query": "iPhone settings update",
+     "en": "Check your iOS version now and update, or consider a newer iPhone – otherwise you’ll be left out.",
+     "ml": "ഇപ്പോൾ തന്നെ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ iPhone വാങ്ങുക – ഇല്ലെങ്കിൽ നിങ്ങൾക്ക് WhatsApp‑ൽ നിന്ന് പുറത്താക്കപ്പെടും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "834245360ce3",
+  "created": "2026-12-01T02:56:14+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+  "headline": "നിസ്റ്റയ്ക്ക് CEO സ്കാന്ഡൽ ശേഷം വലിയ ബോർഡ് മാറ്റം വേണമെന്ന് പറയുന്നു",
+  "hook": "ഒരു ചെറിയ ചിപ്പ് കമ്പനിയുടെ ബോർഡ് മാറ്റണമെന്ന് സംസാരിക്കുന്നു.",
+  "what": "നിസ്റ്റ പരമ്പരാഗതമായി വലിയ മാറ്റങ്ങൾ വരുത്താൻ ആലോചിക്കുന്നു. ഇത് CEO-നും ആലീ ഹ്യുങ്ങിനുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. അവൾ ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്നു.",
+  "why": "ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട ഒരു ചിപ്പ് കമ്പനിയുടെ നേതൃത്വത്തെക്കുറിച്ചാണ്. ഔദ്യോഗിക പ്രസ്താവനകൾ കാത്തു സൂക്ഷിക്കണം.",
+  "tags": [
+   "നിസ്റ്റ",
+   "സാങ്കേതിക",
+   "ബോർഡ്",
+   "സ്കാന്ഡൽ",
+   "ചിപ്പ്"
+  ],
+  "say": "നിസ്റ്റ എന്ന ചിപ്പ് കമ്പനിയിൽ വലിയ മാറ്റങ്ങൾ വരുന്നു. CEO സ്കാന്ഡൽ കാരണം, ബോർഡ് മാറ്റണമെന്ന് പറയുന്നു. ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്ന ആലീ ഹ്യുങ്ങിനെ കുറിച്ചാണ് കാര്യം. ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട കാര്യമാണ്. എന്തുകൊണ്ടെന്ന് അറിയാൻ, നമ്മൾ കാത്തിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Nvidia",
+   "Tech",
+   "Board",
+   "Scandal",
+   "Chips"
+  ]
+ },
+ {
+  "id": "772e1fadcbed",
+  "created": "2026-12-01T02:57:27+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "UN News",
+  "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VYll1VE1YWXpmbzNFQjgtc3FtMDc5cmZTcHN6anZOMTRzV1hBaUZCOWlUakdrcC1EWWNXNkIxbXJPaFRxczFhai1jUkw2S3kxVE5TUEs2VQ?oc=5",
+  "headline": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനം അത്യന്താപേക്ഷിതമാണ്",
+  "hook": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനവും ഉൾപ്പെടുത്തലും അവകാശങ്ങളും ആവശ്യമാണെന്ന് ഐക്യരാഷ്ട്രസഭ മുന്നറിയിപ്പ് നൽകുന്നു.",
+  "what": "എയ്ഡ്സിനെ പരാജയപ്പെടുത്താൻ പ്രവേശനം അത്യന്താപേക്ഷിതമാണെന്ന് ഐക്യരാഷ്ട്രസഭ മുന്നറിയിപ്പ് നൽകിയിരിക്കുന്നു. എയ്ഡ്സ് പ്രതികരണത്തിന് പ്രവേശനം, ഉൾപ്പെടുത്തൽ, അവകാശങ്ങൾ എന്നിവ നയിക്കണമെന്ന് ആഹ്വാനം ചെയ്തിരിക്കുന്നു. ലോകാരോഗ്യ സമൂഹങ്ങൾക്കായി ഗ്ലോബൽ HIV അപ്ഡേറ്റുകൾ നൽകുന്ന വെബിനാർ ഉൾപ്പെടെ വിവിധ പരിപാടികൾ നടക്കുന്നു.",
+  "why": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനവും ഉൾപ്പെടുത്തലും പ്രോത്സാഹിപ്പിക്കുന്നതിൽ ഇന്ത്യൻ യുവാക്കൾക്ക് പങ്കുണ്ട്. എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനത്തിന്റെ പ്രാധാന്യം അവർ അറിഞ്ഞിരിക്കണം.",
+  "tags": [
+   "എയ്ഡ്സ് ബോധവൽക്കരണം",
+   "ലോകാരോഗ്യം",
+   "ഉൾപ്പെടുത്തൽ പ്രധാനമാണ്",
+   "എച്ച്ഐവി അപ്ഡേറ്റ്",
+   "ആരോഗ്യ പ്രവേശനം"
+  ],
+  "say": "എയ്ഡ്സ് എന്ന രോഗത്തെ അവസാനിപ്പിക്കാൻ പ്രവേശനം വളരെ പ്രധാനമാണ്. ഐക്യരാഷ്ട്രസഭ ഇതിനെക്കുറിച്ച് മുന്നറിയിപ്പ് നൽകുന്നു. എയ്ഡ്സിനെ പരാജയപ്പെടുത്താൻ, പ്രവേശനം, ഉൾപ്പെടുത്തൽ, അവകാശങ്ങൾ എന്നിവ നമ്മൾ ശ്രദ്ധിക്കണം. ഇന്ത്യൻ യുവാക്കൾക്ക് ഇതിൽ ഒരു പങ്കുണ്ട്, അതിനാൽ പ്രവേശനത്തിന്റെ പ്രാധാന്യം അവർ മനസ്സിലാക്കണം. ഗ്ലോബൽ HIV അപ്ഡേറ്റുകൾ നൽകുന്ന വെബിനാർ ഉൾപ്പെടെ വിവിധ പരിപാടികൾ നടക്കുന്നുണ്ട്.",
+  "ok": true,
+  "tags_en": [
+   "AIDS Awareness",
+   "Global Health",
+   "Inclusion Matters",
+   "HIV Update",
+   "Health Access"
+  ]
+ },
+ {
+  "id": "13c0d14606d9",
+  "created": "2026-12-01T02:58:28+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHVxck93ZDY4bHdhSkJtNXVoVzdHWVI0TGRvSWloczNVeno2WWItRUkyWFVOc2dNZE5Yc2xESkRQcVp3U3JCNTVyaUZqVXI4UFBFVE1XVmYtTWRfYzdQQ2x6QnliYl8wU2RhZjVTRjNWZkVoNXowb2lwa0FzWVFPZHdqRmRPTC1Zd1BmUkx3d2dtTjU0NFp6Y2VfczY2dlVZU3dhb0N3YjFfbVEzd0JZc3ZGN0lOWXd1WnhPZXNobWFGUnRpcVFIT0pjR29JMUJlU0lLV2o0OHExNU85Z1N5azJIYUhwM3ZTb3dR?oc=5",
+  "headline": "കേരള സ്പോര്‍ട്സ് പരിഷ്കാരം",
+  "hook": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു",
+  "what": "സ്പോര്‍ട്സ് ഭരണവും തർക്കപരിഹാരവും മാറ്റുന്നതിനായി ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. സ്പോര്‍ട്സ് ഭരിക്കുന്നതും നടത്തുന്നതും എങ്ങനെയെന്ന് ഈ ബിൽ സ്വാധീനിക്കും.",
+  "why": "കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, ഇത് മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത്, പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ പ്രധാനമാണ്.",
+  "tags": [
+   "കേരള സ്പോര്‍ട്സ്",
+   "പുതിയ ബില്ല്",
+   "സ്പോര്‍ട്സ് ഭരണം"
+  ],
+  "say": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു. ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ, ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala Sports",
+   "New Bill",
+   "Sports Governance"
+  ]
+ },
+ {
   "id": "2f27140a242e",
   "created": "2026-11-30T21:30:48+05:30",
   "category": "headlines",
@@ -1684,133 +1904,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "8a2a2423a4d2",
-  "created": "2026-11-29T21:51:51+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
-  "headline": "കടപ്പയിൽ രണ്ടാം ഗ്രാമപഞ്ചായത്ത് വോട്ടിൽ 78% പങ്കേറ്റു",
-  "hook": "എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു",
-  "what": "ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിന്റെ രണ്ടാം ഘട്ടത്തിൽ, കടപ്പയിൽ 77.66% വോട്ട് പങ്കേറ്റു. പല വോട്ടെടുപ്പ് കേന്ദ്രങ്ങളിലും തുറക്കുന്നതോടെ തന്നെ ആളുകൾ വരിയിൽ കാത്തിരുന്നു, വോട്ട് അവസാനിക്കുന്നത് വരെ കാത്തിരുന്നു.",
-  "why": "ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഭാവിയിൽ വോട്ട് ചെയ്യാൻ പ്രോത്സാഹനം നൽകുന്നു.",
-  "tags": [
-   "കടപ്പ",
-   "തിരഞ്ഞെടുപ്പ്",
-   "വോട്ടർടേൺഔട്ട്",
-   "ഗ്രാമപഞ്ചായത്ത്"
-  ],
-  "say": "കടപ്പയിലെ ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിൽ 78% പേർ വോട്ട് ചെയ്തു. എട്ട് പേർക്ക് ഏഴു പേർ വരെ വോട്ട് ചെയ്യാൻ വരിയിൽ കാത്തിരുന്നു. ഇത് പ്രദേശിക ഭരണത്തിൽ ജനങ്ങളുടെ താൽപ്പര്യം ഉയർന്നതിന്റെ സൂചനയാണ്. യുവാക്കൾക്കും ഇത് പ്രോത്സാഹനം നൽകുന്നു, ഭാവിയിൽ വോട്ട് ചെയ്യാൻ.",
-  "ok": true,
-  "tags_en": [
-   "Kadapa",
-   "elections",
-   "voterTurnout",
-   "GramPanchayat"
-  ]
- },
- {
-  "id": "8d9160fd139d",
-  "created": "2026-11-29T21:52:36+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/32-million-views-and-counting-not-ai-or-photoshop-meet-malayali-behind-viral-floating-ship-video-omqumhnn",
-  "headline": "ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ",
-  "hook": "ഈ അത്ഭുത വീഡിയോയുടെ പിന്നിലുള്ളത് നിങ്ങൾക്ക് വിശ്വസിക്കില്ല.",
-  "what": "അജ്മാനിന്റെ തീരത്തുള്ള ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പിന്റെ വീഡിയോ വൈറൽ ആയി. കേരളത്തുകാരനായ ഒരു ഫോട്ടോഗ്രാഫറാണ് ഈ വീഡിയോ എടുത്തത്.",
-  "why": "പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് പഠിക്കാൻ ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ വീഡിയോ ഒരു മികച്ച ഉദാഹരണമാണ്. ഒപ്റ്റിക്കൽ മായകൾ എങ്ങനെ സൃഷ്ടിക്കപ്പെടുന്നു എന്ന് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കുന്നു.",
-  "tags": [
-   "വൈറൽ വീഡിയോ",
-   "ഒപ്റ്റിക്കൽ മായ",
-   "കേരള പ്രതിഭ"
-  ],
-  "say": "അജ്മാനിന്റെ തീരത്ത് ഒരു ഫ്ലോട്ടിംഗ് ഷിപ്പ് കണ്ടു. ഇത് വളരെ അത്ഭുതകരമായി തോന്നുന്നു. കേരളത്തിൽ നിന്നുള്ള ഒരു ഫോട്ടോഗ്രാഫർ ഈ വീഡിയോ എടുത്തു. ഇത് വൈറൽ ആയി. പ്രകൃതി സൃഷ്ടിക്കുന്ന അത്ഭുത മായകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ ഇത് നമ്മൾക്ക് സഹായിക്കുന്നു. ഒപ്റ്റിക്കൽ മായകൾ, അതിനർത്ഥം പ്രകാശം സൃഷ്ടിക്കുന്ന മായകൾ, എങ്ങനെ ഉണ്ടാകുന്നു എന്ന് ഇത് പഠിപ്പിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "viral video",
-   "optical illusion",
-   "Kerala talent"
-  ]
- },
- {
-  "id": "0382f3a6e0cf",
-  "created": "2026-11-29T21:53:06+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "BBC",
-  "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oMGZucW51VE5JSkd4eUI0QnpldWV6TDBYOFNjYUdUdHQycm5FRzRzOGM0SFhlVW1SOUdTa2tyM0dRdVY1Yjg1cnlRa1R1a3VxOFBxR1BBV2piN0xNeWtXQw?oc=5",
-  "headline": "ഡേവിസ് കപ്പ് ഫൈനൽ: ഇറ്റലി vs സ്പെയിൻ",
-  "hook": "ടെന്നീസിലെ വലിയ മത്സരം ഇറ്റലിയും സ്പെയ്നും തമ്മിൽ തുടങ്ങി",
-  "what": "ഡേവിസ് കപ്പ് ഫൈനൽ തുടങ്ങി. ഇറ്റലി സ്പെയ്നുമായി മത്സരിക്കുന്നു. ഇപ്പോൾ ആദ്യ സിംഗിൾസ് മത്സരം നടക്കുന്നു.",
-  "why": "ഇന്ത്യൻ ടെന്നീസ് ആരാധകർക്ക് പ്രധാനപ്പെട്ട ഈ മത്സരം ലോകത്തിലെ മികച്ച കളിക്കാരെ കാണാൻ പഠിക്കാൻ അവസരം നൽകുന്നു.",
-  "tags": [
-   "ഡേവിസ് കപ്പ്",
-   "ടെന്നീസ്",
-   "ഇറ്റലി",
-   "സ്പെയിൻ"
-  ],
-  "say": "ഡേവിസ് കപ്പ് ഫൈനൽ തുടങ്ങി. ഇറ്റലി, സ്പെയിൻ ടീമുകൾ തമ്മിൽ മത്സരിക്കുന്നു. ഇപ്പോൾ സിംഗിൾസ് മത്സരം നടക്കുന്നു. ടെന്നീസ് പ്രേമികൾക്ക് ഇത് ഒരു മികച്ച അവസരമാണ്. ലോകത്തിലെ മികച്ച കളിക്കാർ കളിക്കുന്നത് കാണാൻ പഠിക്കാൻ.",
-  "ok": true,
-  "tags_en": [
-   "Davis Cup",
-   "Tennis",
-   "Italy",
-   "Spain"
-  ]
- },
- {
-  "id": "35d3b14416ea",
-  "created": "2026-11-29T21:54:15+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkJUZmZwVmlyY3VGWnFXeV9GcXMxZnFBZXBBZlBJaUNmQnhHaDBBMThGZDBnOG5EamRiYlh3RmdxMFRkQ1pOVl93TnQ1YUFKMzk4cWJySDA5YURjMnhTOUx2bi1vcl8wbVZJMUR6MW1pdGpxcG1uVlRSU0hhV2xMdmFFamtnTS02RE9YOE1Saw?oc=5",
-  "headline": "Aakasamlo Oka Tara വലിയ ഹിറ്റായി",
-  "hook": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു",
-  "what": "Aakasamlo Oka Tara ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. ചിത്രത്തിന്റെ ശേഖരം മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു",
-  "why": "ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം",
-  "tags": [
-   "box office",
-   "movies",
-   "entertainment news"
-  ],
-  "say": "ഒരു പുതിയ സിനിമ ബോക്സ് ഓഫീസിൽ വിരല്‍ പിടിച്ചു. Aakasamlo Oka Tara എന്ന സിനിമയാണ് ഇത്. ബോക്സ് ഓഫീസിൽ നന്നായി പ്രകടനം കാഴ്ചവച്ചു. ലോകമെമ്പാടും ഒരു പ്രധാന മൈല്‍കല്ല് കടന്നു. മറ്റൊരു ചിത്രമായ Lucky Bhaskar ന്റെ 9-ാം ദിവസത്തെ ശേഖരത്തെ മറികടന്നു. സിനിമയുടെ വിജയം ചര്‍ച്ച ചെയ്യപ്പെടുന്നു. ചലച്ചിത്ര വ്യവസായത്തിലും അതിന്റെ ഏറ്റവും പുതിയ വികസനങ്ങളിലും താല്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വാർത്ത പ്രസക്തമാണ്. അവർക്ക് സിനിമയുടെ പ്രകടനത്തെക്കുറിച്ചും വ്യവസായത്തിൽ അതിന്റെ സ്വാധീനത്തെക്കുറിച്ചും അപ്‌ഡേറ്റ് ചെയ്യാം.",
-  "ok": true,
-  "tags_en": [
-   "box office",
-   "movies",
-   "entertainment news"
-  ]
- },
- {
-  "id": "973bd42b62a3",
-  "created": "2026-11-29T20:58:43+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/pmmodi-meets-bjp-parliamentary-panel-ahead-of-special-session-101795961729526.html",
-  "headline": "മോഡി ബി.ജെ.പി. പാനലുമായി കൂടിക്കാഴ്ച, മന്ത്രികള്‍ നിയമസഭാ അംഗങ്ങള്‍ക്ക് ഡിന്നര്‍",
-  "hook": "നിയമസഭാ പ്രത്യേക സമ്മേളനത്തിന് മുമ്പ് അംഗങ്ങള്‍ ഒരുമിച്ച് ചർച്ച ചെയ്യുന്നു.",
-  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി പ്രത്യേക സെഷന് മുമ്പ് ബി.ജെ.പി. പാര്‍ലമെന്റ് പാനലുമായി കൂടിക്കാഴ്ച നടത്തി. കൂടിയാലോചനയ്ക്ക് ശേഷം, നിരവധി കേന്ദ്ര മന്ത്രിമാര്‍ വിവിധ സംസ്ഥാനങ്ങളിലെ നിയമസഭാ അംഗങ്ങളുമായി ഡിന്നര്‍ സംഘടിപ്പിച്ച് സെഷന്‍ തയ്യാറെടുപ്പിനെക്കുറിച്ച് ചർച്ച ചെയ്തു.",
-  "why": "യുവജനങ്ങളെ ബാധിക്കുന്ന നയങ്ങളിലേക്കുള്ള ഇതിന്റെ സ്വാധീനം കാണാം, അതിനാല്‍ വിവരങ്ങളോട് ജാഗ്രത പാലിക്കുക.",
-  "tags": [
-   "രാഷ്ട്രീയം",
-   "സംസദ",
-   "സെഷന്",
-   "യുവജനങ്ങള്",
-   "ഇന്ത്യ"
-  ],
-  "say": "നിയമസഭാ പ്രത്യേക സമ്മേളനത്തിന് മുമ്പ്, അംഗങ്ങള്‍ ഒത്തുകൂടി ചർച്ച ചെയ്യുന്നു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, പ്രത്യേക സെഷന്‍ മുമ്പ്, ബി.ജെ.പി. പാര്‍ലമെന്റ് പാനലുമായി കൂടിക്കാഴ്ച നടത്തി. കൂടിയാലോചനക്ക് ശേഷം, നിരവധി കേന്ദ്ര മന്ത്രിമാര്‍ സംസ്ഥാന നിയമസഭാ അംഗങ്ങളുമായി ഡിന്നര്‍ സംഘടിപ്പിച്ചു. അവര്‍ സെഷന്‍ തയ്യാറെടുപ്പിനെക്കുറിച്ച് ചർച്ച ചെയ്തു. ഇത് യുവജനങ്ങളെ ബാധിക്കുന്ന നയങ്ങളിലേക്കുള്ള സ്വാധീനം കാണിക്കുന്നു. അതിനാല്‍ വിവരങ്ങളോട് ജാഗ്രത പാലിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "parliament",
-   "session",
-   "youth",
-   "India"
-  ]
  }
 ]

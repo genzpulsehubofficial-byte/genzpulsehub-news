@@ -1,0 +1,88 @@
+{
+ "id": "d1cb4936c3f9",
+ "created": "2026-12-01T02:51:39+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": true,
+ "source": "Forbes",
+ "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaG9ld0EyVDRraGVBRnNsS251Q1JfM2RvUlpqVDFBb1ZJTWhiYV92VjZuOEhNakVvTGlaTElHSkdVdEJISzNZWXBGRk1tMnRWbzFwd29DMU9vVlJ5ZFJYMU5UVHFCTGRwVWU0ajFMRXlBTldFWUh2MVRHclpKLXJlbGlFQjk5RWVqZzNtZ182UzlLd3JPbUx4b0NjQ01Ga1Q2dTZmaS00d0xjRnZiRzd5UnQtQ0h2SXZ4VFd1bjFzNjZJWXE2cWNr?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "WhatsApp drops support for iOS 15.1 iPhones",
+  "hook": "Your WhatsApp might stop working if you’re on an old iPhone.",
+  "what": "From today, WhatsApp will no longer run on iPhones and iPads with iOS 15.1, iOS 15.4 or earlier. The app now requires at least iOS 15.5 (or iPadOS 15.5).",
+  "why": "If you keep an older device, you’ll lose access to chats until you update or switch phones. Check your iOS version and upgrade if possible.",
+  "tags": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "update",
+   "tech"
+  ]
+ },
+ "ml": {
+  "headline": "WhatsApp iOS 15.1‑ലെ iPhone‑കളിൽ പിന്തുണ നിർത്തി",
+  "hook": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുവെങ്കിൽ, ആപ്പ് പ്രവർത്തിക്കാതെ പോകാം.",
+  "what": "ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ WhatsApp പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം.",
+  "why": "പഴയ ഫോൺ ഉപയോഗിക്കുന്നുവെങ്കിൽ, ചാറ്റുകൾ നഷ്ടമാകാം. നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ പരിഗണിക്കുക.",
+  "tags": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "അപ്ഡേറ്റ്",
+   "ടെക്"
+  ],
+  "say": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുണ്ടോ? ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ ആപ്പ് പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം. പഴയ ഫോൺ ഉപയോഗിച്ചാൽ ചാറ്റുകൾ നഷ്ടമാകാം. അതിനാൽ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ വാങ്ങാൻ പരിഗണിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "WhatsApp",
+   "iOS",
+   "iPhone",
+   "update",
+   "tech"
+  ]
+ },
+ "beats": {
+  "cover": "YOUR WHATSAPP MAY STOP!",
+  "cover_accent": "STOP",
+  "beats": [
+   {
+    "title": "WHATSAPP STOPPING?",
+    "accent": "STOPPING",
+    "query": "iPhone WhatsApp notification",
+    "en": "Ever wondered why your WhatsApp might suddenly stop working on your iPhone?",
+    "ml": "നിങ്ങൾക്ക് ഒരിക്കൽ ചിന്തിച്ചിട്ടുണ്ടോ, നിങ്ങളുടെ iPhone‑ൽ WhatsApp അപ്രതീക്ഷിതമായി നിർത്തി പോകാൻ സാധ്യതയുണ്ടെന്ന്?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "software update icon",
+    "en": "But actually, WhatsApp just announced it will drop support for iOS 15.1 and older.",
+    "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ WhatsApp iOS 15.1 മറ്റും അതിന് മുൻപുള്ള പതിപ്പുകൾക്ക് പിന്തുണ അവസാനിപ്പിക്കുമെന്ന് പ്രഖ്യാപിച്ചു."
+   },
+   {
+    "title": "NEW MINIMUM",
+    "accent": "MINIMUM",
+    "query": "iOS 15.5 update screen",
+    "en": "From today, the app needs at least iOS 15.5 (or iPadOS 15.5) to run.",
+    "ml": "ഇന്ന് മുതൽ, ആപ്പ് പ്രവർത്തിക്കാൻ കുറഞ്ഞത് iOS 15.5 അഥവാ iPadOS 15.5 വേണം."
+   },
+   {
+    "title": "WHAT HAPPENS?",
+    "accent": "HAPPENS",
+    "query": "phone with error message",
+    "en": "If you stay on 15.1 or 15.4, WhatsApp will refuse to open and you’ll lose access to chats.",
+    "ml": "നിങ്ങൾ 15.1 അഥവാ 15.4‑ൽ തുടരുകയാണെങ്കിൽ, WhatsApp തുറക്കാൻ കഴിയില്ല, ചാറ്റുകൾക്കും ആക്‌സസ് നഷ്ടമാകും."
+   },
+   {
+    "title": "WHAT TO DO?",
+    "accent": "DO",
+    "query": "iPhone settings update",
+    "en": "Check your iOS version now and update, or consider a newer iPhone – otherwise you’ll be left out.",
+    "ml": "ഇപ്പോൾ തന്നെ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ iPhone വാങ്ങുക – ഇല്ലെങ്കിൽ നിങ്ങൾക്ക് WhatsApp‑ൽ നിന്ന് പുറത്താക്കപ്പെടും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

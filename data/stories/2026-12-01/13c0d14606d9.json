@@ -1,0 +1,89 @@
+{
+ "id": "13c0d14606d9",
+ "created": "2026-12-01T02:58:28+05:30",
+ "category": "sports",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHVxck93ZDY4bHdhSkJtNXVoVzdHWVI0TGRvSWloczNVeno2WWItRUkyWFVOc2dNZE5Yc2xESkRQcVp3U3JCNTVyaUZqVXI4UFBFVE1XVmYtTWRfYzdQQ2x6QnliYl8wU2RhZjVTRjNWZkVoNXowb2lwa0FzWVFPZHdqRmRPTC1Zd1BmUkx3d2dtTjU0NFp6Y2VfczY2dlVZU3dhb0N3YjFfbVEzd0JZc3ZGN0lOWXd1WnhPZXNobWFGUnRpcVFIT0pjR29JMUJlU0lLV2o0OHExNU85Z1N5azJIYUhwM3ZTb3dR?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Kerala Sports Overhaul",
+  "hook": "Big changes coming to Kerala's sports scene",
+  "what": "A comprehensive sports bill has been introduced to change how sports are governed and disputes are resolved in Kerala. This bill aims to improve the overall sports ecosystem. It will impact the way sports are managed and run in the state.",
+  "why": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports. It's essential to stay updated on these developments to understand how they might impact local sports.",
+  "tags": [
+   "Kerala Sports",
+   "New Bill",
+   "Sports Governance"
+  ]
+ },
+ "ml": {
+  "headline": "കേരള സ്പോര്‍ട്സ് പരിഷ്കാരം",
+  "hook": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു",
+  "what": "സ്പോര്‍ട്സ് ഭരണവും തർക്കപരിഹാരവും മാറ്റുന്നതിനായി ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. സ്പോര്‍ട്സ് ഭരിക്കുന്നതും നടത്തുന്നതും എങ്ങനെയെന്ന് ഈ ബിൽ സ്വാധീനിക്കും.",
+  "why": "കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, ഇത് മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത്, പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ പ്രധാനമാണ്.",
+  "tags": [
+   "കേരള സ്പോര്‍ട്സ്",
+   "പുതിയ ബില്ല്",
+   "സ്പോര്‍ട്സ് ഭരണം"
+  ],
+  "say": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു. ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ, ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala Sports",
+   "New Bill",
+   "Sports Governance"
+  ]
+ },
+ "beats": {
+  "cover": "KERALA SPORTS REVAMP",
+  "cover_accent": "REVAMP",
+  "beats": [
+   {
+    "title": "BIG CHANGES",
+    "accent": "CHANGES",
+    "query": "sports stadium",
+    "en": "Big changes are coming to Kerala's sports scene. A new era is about to begin.",
+    "ml": "Keralaile sports rashtriyile valiya maathramulla changal, puthiya yugam aarambikkunnundu."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "government meeting",
+    "en": "But actually, it's a comprehensive sports bill that's been introduced. This bill aims to change how sports are governed.",
+    "ml": "Pakshe, valiya maathramulla sports bill aayittundu, athu sports bhavananathu ezhuththiyathu."
+   },
+   {
+    "title": "WHAT IS IT",
+    "accent": "IT",
+    "query": "law books",
+    "en": "The bill will impact the way sports are managed and run in the state. It will improve the overall sports ecosystem.",
+    "ml": "Bill sports bhavananathu, nirvahikkunnathu, ellam aaswadikkum, mellam sports ecosystem valare nannayittundakum."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "sports management",
+    "en": "The new system will help resolve disputes and improve governance. It's a step towards a better sports future.",
+    "ml": "Puthiya system tikaachalukal thettittu, bhavananam valare nannayittundakum, urappulla sports bhavishyattinu oru padavum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young athletes",
+    "en": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports.",
+    "ml": "Keralaile yuvavargalke ithu valiya arthavum, adhikam avasarangalum, infrastructureum undakum."
+   },
+   {
+    "title": "STAY UPDATED",
+    "accent": "UPDATED",
+    "query": "news on iPhone",
+    "en": "It's essential to stay updated on these developments to understand how they might impact local sports.",
+    "ml": "Ee vikasanangalude padi, local sportsine ethra prabhavikkum ennathu manassilakkan, update aakkan avashyamundu."
+   }
+  ],
+  "ml_ok": false
+ }
+}
