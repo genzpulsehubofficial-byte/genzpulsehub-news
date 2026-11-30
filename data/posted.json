@@ -773,6 +773,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18097841015692491",
    "facebook": "skipped (daily cap/pause)"
+  },
+  "9b3c050cbb82": {
+   "at": "2026-11-30 14:53",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17993436900086677",
+   "facebook": "skipped (daily cap/pause)"
   }
  },
  "ml": {
@@ -1680,6 +1686,18 @@
    "at": "2026-11-30 14:13",
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18184604725448839",
+   "facebook": "skipped (daily cap/pause)"
+  },
+  "f33ca857c4e8": {
+   "at": "2026-11-30 14:54",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18356516899264376",
+   "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
+  },
+  "d5ac9c5eeaeb": {
+   "at": "2026-11-30 14:55",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18081175523727996",
    "facebook": "skipped (daily cap/pause)"
   }
  }

@@ -3,15 +3,15 @@
  "counts": {
   "en": {
    "youtube": 3,
-   "instagram": 5
+   "instagram": 6
   },
   "ml": {
    "youtube": 3,
-   "instagram": 13
+   "instagram": 15
   }
  },
  "pause": {
-  "ml:facebook": 1796050229.138169,
+  "ml:facebook": 1796072071.867214,
   "en:facebook": 1796060540.7777467
  },
  "blocked_today": true,
