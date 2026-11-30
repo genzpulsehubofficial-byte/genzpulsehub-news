@@ -1,0 +1,85 @@
+{
+ "id": "bf06b538e7c4",
+ "created": "2026-11-30T21:31:26+05:30",
+ "category": "kerala",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/kerala/keralamassembly-approves-withdrawal-of-private-universities-billpassed-during-ldf-tenure/article71761173.ece",
+ "source_count": 2,
+ "provider": "openrouter",
+ "en": {
+  "headline": "Kerala Assembly Withdraws Private Universities Bill",
+  "hook": "Big changes coming to the private university plans in Kerala.",
+  "what": "The Kerala Assembly has agreed to take back a bill regarding private universities. This follows a request from the state government and a message from the Governor.",
+  "why": "This affects how higher education laws are shaped in the state.",
+  "tags": [
+   "kerala",
+   "education",
+   "assembly",
+   "government"
+  ]
+ },
+ "ml": {
+  "headline": "പ്രൈവറ്റ് സർവകലാശാല ബിൽ കേരള നിയമസഭ പിൻവലിച്ചു",
+  "hook": "കേരളത്തിലെ പ്രൈവറ്റ് സർവകലാശാലകളിൽ വലിയ മാറ്റങ്ങൾ.",
+  "what": "പ്രൈവറ്റ് സർവകലാശാലകളുമായി ബന്ധപ്പെട്ട ബിൽ പിൻവലിക്കാൻ കേരള നിയമസഭ തീരുമാനിച്ചു. സംസ്ഥാന സർക്കാരിന്റെ അഭ്യർത്ഥനയെത്തുടർന്ന് ഗവർണർ നൽകിയ സന്ദേശത്തെ അടിസ്ഥാനമാക്കിയാണ് ഈ നടപടി.",
+  "why": "സംസ്ഥാനത്തെ ഉന്നത വിദ്യാഭ്യാസ നിയമങ്ങളിൽ ഇത് മാറ്റങ്ങൾ വരുത്തും.",
+  "tags": [
+   "കേരളം",
+   "വിദ്യാഭ്യാസം",
+   "നിയമസഭ",
+   "ഗവൺമെന്റ്"
+  ],
+  "say": "കേരളത്തിൽ പ്രൈവറ്റ് സർവകലാശാലകൾക്ക് അനുമതി നൽകാൻ ഉദ്ദേശിച്ചുള്ള ബിൽ പിൻവലിച്ചു. സർക്കാരിന്റെ അഭ്യർത്ഥന പ്രകാരം, ഗവർണർ നൽകിയ സന്ദേശത്തെ തുടർന്നാണ് ഇത്. സംസ്ഥാനത്തെ ഉന്നത വിദ്യാഭ്യാസ നിയമങ്ങളിൽ മാറ്റങ്ങൾ വരുത്തുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "kerala",
+   "education",
+   "assembly",
+   "government"
+  ]
+ },
+ "beats": {
+  "cover": "PRIVATE UNIVERSITIES BILL WITHDRAWN",
+  "cover_accent": "WITHDRAWN",
+  "beats": [
+   {
+    "title": "BIG CHANGES",
+    "accent": "CHANGES",
+    "query": "Kerala map",
+    "en": "Big changes are coming to private university plans in Kerala. But what does this mean?",
+    "ml": "Keralaile private university plans-il verum oru parivartanam varunnu, athu enthinu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Kerala Assembly building",
+    "en": "But actually, the Kerala Assembly has agreed to withdraw a bill regarding private universities.",
+    "ml": "Pakshe, Kerala Assembly private universities bill withdraw cheyyanayirunnu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "Governor's office",
+    "en": "This follows a request from the state government and a message from the Governor.",
+    "ml": "State government-ude request um Governor-ude message um ayi ithu varunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in library",
+    "en": "This affects how higher education laws are shaped in the state.",
+    "ml": "Ithu state-il higher education laws eppol shapikkum."
+   },
+   {
+    "title": "IMPACT ON YOU",
+    "accent": "YOU",
+    "query": "students discussing",
+    "en": "So, if you're a student in Kerala, this decision could impact your future education plans.",
+    "ml": "Ningal Keralaile student aayengil, ithu ningalude future education plans-e swayam varuttum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,5 +1,345 @@
 [
  {
+  "id": "2f27140a242e",
+  "created": "2026-11-30T21:30:48+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
+  "headline": "KTR grills Rahul Gandhi on delimitation, asks if he backs South",
+  "hook": "A senior Telangana leader challenges Rahul Gandhi on his stance for the South.",
+  "what": "KTR questioned Rahul Gandhi about the delimitation process and asked whether he is fighting for the South.",
+  "why": "Delimitation can reshape political representation, so understanding leaders' positions helps young voters stay informed.",
+  "tags": [
+   "politics",
+   "delimitation",
+   "RahulGandhi",
+   "KTR",
+   "South"
+  ],
+  "beats": {
+   "cover": "RAHUL, SOUTH, AND DELIM?",
+   "cover_accent": "SOUTH",
+   "beats": [
+    {
+     "title": "RAHUL'S SOUTH?",
+     "accent": "SOUTH",
+     "query": "politician debate",
+     "en": "KTR just asked Rahul Gandhi if he’s really fighting for the South.",
+     "ml": "KTR just Rahul Gandhi‑നെ ചോദിച്ചു, അവൻ സത്യം തന്നെ ദക്ഷിണം വേണ്ടി പോരാടുന്നോ എന്ന്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "close up questioning",
+     "en": "The question wasn’t about policy, it was about the upcoming delimitation.",
+     "ml": "ഇത് നയത്തെക്കുറിച്ചല്ല, വരാനിരിക്കുന്ന delimitation‑നെക്കുറിച്ചാണ്."
+    },
+    {
+     "title": "WHAT IS DELIM?",
+     "accent": "DELIM",
+     "query": "maps redistricting",
+     "en": "Delimitation redraws constituency borders based on population, changing who gets elected.",
+     "ml": "Delimitation ജനസംഖ്യയുടെ അടിസ്ഥാനത്തില്‍ തെരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിര്‍ തിരുത്തി, ആരാണ് തിരഞ്ഞെടുക്കപ്പെടുക എന്നത് മാറ്റുന്നു."
+    },
+    {
+     "title": "KTR'S CHALLENGE",
+     "accent": "CHALLENGE",
+     "query": "senior leader",
+     "en": "KTR wants to know if Rahul’s stance will help the South get more seats.",
+     "ml": "KTR അറിയാന്‍ ആഗ്രഹിക്കുന്നു, Rahul‑ന്റെ നിലപാട് ദക്ഷിണത്തിന് കൂടുതല്‍ സീറ്റുകള്‍ ലഭിക്കുമോ എന്ന്."
+    },
+    {
+     "title": "WHY CARE?",
+     "accent": "CARE",
+     "query": "young voters",
+     "en": "If delimitation shifts seats, it could affect the policies that impact your exams, jobs, and UPI payments.",
+     "ml": "Delimitation സീറ്റുകള്‍ മാറുകയാണെങ്കില്‍ നിങ്ങളുടെ പരീക്ഷ, ജോലികള്‍, UPI പേയ്മെന്‍റ് എന്നിവയെ ബാധിക്കും."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "students news",
+     "en": "Keep an eye on these debates – your vote decides the future map.",
+     "ml": "ഈ ചര്‍ച്ചകള്‍ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ വോട്ട് ഭാവി മാപ്പ് നിര്‍ണയിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "b788d190c21a",
+  "created": "2026-11-30T21:30:56+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Weekly",
+  "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUEE3bFZFZW9FaVBGYVB3SmNMMUFlUmt0YXZXaW9wOWdQYzAwNlJSbkFIX3pYalRwN0NsQjQtSGhTRFFvRzkwS0pjQmMzZGwzVnY0RFFQZ19lLURxWjBqSG0wbHVtb3hFelZfeXk4YVdlb3VOaVUxUmp3Z3BIZkU?oc=5",
+  "headline": "New OTT titles drop this week: Panchayat 5, O Saathi Re",
+  "hook": "Stream fresh shows and movies hitting platforms right now.",
+  "what": "This week sees the arrival of several OTT releases, including the series Panchayat 5, the film O Saathi Re, and the movie The Man with the Bag.",
+  "why": "Young viewers can add these fresh titles to their watchlist for weekend binge sessions.",
+  "tags": [
+   "OTT",
+   "new releases",
+   "streaming",
+   "Panchayat",
+   "movies"
+  ],
+  "beats": {
+   "cover": "THIS WEEK'S OTT DROP",
+   "cover_accent": "OTT",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "streaming app icons",
+     "en": "New OTT titles are dropping this week.",
+     "ml": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ വരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised face",
+     "en": "But actually, there’s more than just one hit.",
+     "ml": "പക്ഷേ, ഒരു ഷോ മാത്രം അല്ല, കൂടുതൽ ഉണ്ട്."
+    },
+    {
+     "title": "PANCHAYAT 5 ARRIVES",
+     "accent": "PANCHAYAT",
+     "query": "village council scene",
+     "en": "The beloved series Panchayat returns with season five.",
+     "ml": "പ്രിയപ്പെട്ട സീരീസ് Panchayat‑ന് സീസൺ 5 വരുന്നു."
+    },
+    {
+     "title": "O SAATHI RE",
+     "accent": "SAATHI",
+     "query": "couple dancing Bollywood",
+     "en": "Bollywood romance O Saathi Re streams now.",
+     "ml": "ബോളിവുഡ് പ്രണയ ചിത്രം O Saathi Re ഇപ്പോൾ സ്ട്രീം ചെയ്യാം."
+    },
+    {
+     "title": "MAN WITH BAG",
+     "accent": "BAG",
+     "query": "mystery thriller poster",
+     "en": "And the thriller The Man with the Bag is also out.",
+     "ml": "മിസ്റ്ററി ത്രില്ലർ The Man with the Bag കൂടി ലഭ്യമാണ്."
+    },
+    {
+     "title": "WHY WATCH?",
+     "accent": "WHY",
+     "query": "teenagers binge watching",
+     "en": "Add them to your weekend binge list and stay ahead of the hype.",
+     "ml": "വീക്കെന്‍ഡ് ബിംജി സെഷനിൽ ഇവ ചേർത്ത് ട്രെൻഡിൽ മുൻപന്തിയിൽ നിൽക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "bf06b538e7c4",
+  "created": "2026-11-30T21:31:26+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/keralamassembly-approves-withdrawal-of-private-universities-billpassed-during-ldf-tenure/article71761173.ece",
+  "headline": "Kerala Assembly Withdraws Private Universities Bill",
+  "hook": "Big changes coming to the private university plans in Kerala.",
+  "what": "The Kerala Assembly has agreed to take back a bill regarding private universities. This follows a request from the state government and a message from the Governor.",
+  "why": "This affects how higher education laws are shaped in the state.",
+  "tags": [
+   "kerala",
+   "education",
+   "assembly",
+   "government"
+  ],
+  "beats": {
+   "cover": "PRIVATE UNIVERSITIES BILL WITHDRAWN",
+   "cover_accent": "WITHDRAWN",
+   "beats": [
+    {
+     "title": "BIG CHANGES",
+     "accent": "CHANGES",
+     "query": "Kerala map",
+     "en": "Big changes are coming to private university plans in Kerala. But what does this mean?",
+     "ml": "Keralaile private university plans-il verum oru parivartanam varunnu, athu enthinu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Kerala Assembly building",
+     "en": "But actually, the Kerala Assembly has agreed to withdraw a bill regarding private universities.",
+     "ml": "Pakshe, Kerala Assembly private universities bill withdraw cheyyanayirunnu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "Governor's office",
+     "en": "This follows a request from the state government and a message from the Governor.",
+     "ml": "State government-ude request um Governor-ude message um ayi ithu varunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in library",
+     "en": "This affects how higher education laws are shaped in the state.",
+     "ml": "Ithu state-il higher education laws eppol shapikkum."
+    },
+    {
+     "title": "IMPACT ON YOU",
+     "accent": "YOU",
+     "query": "students discussing",
+     "en": "So, if you're a student in Kerala, this decision could impact your future education plans.",
+     "ml": "Ningal Keralaile student aayengil, ithu ningalude future education plans-e swayam varuttum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "bb7304a54229",
+  "created": "2026-11-30T21:32:18+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "WIRED",
+  "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
+  "headline": "Cyber Monday Headphone Deals",
+  "hook": "Get huge discounts on top headphones now",
+  "what": "Several top headphone brands are offering big discounts on their products. Brands like Sony and Bose are slashing prices on some of their best models. These deals are available for Cyber Monday",
+  "why": "Young Indians can take advantage of these deals to get high-quality headphones at lower prices. They can check out the available options and choose the best one for their needs",
+  "tags": [
+   "CyberMonday",
+   "Headphones",
+   "Deals",
+   "Tech"
+  ],
+  "beats": {
+   "cover": "BIG HEADPHONE SALE",
+   "cover_accent": "BIG",
+   "beats": [
+    {
+     "title": "HEADPHONE SALE",
+     "accent": "HEADPHONE",
+     "query": "headphones on sale",
+     "en": "Get huge discounts on top headphones now. Several top brands are offering big discounts.",
+     "ml": "Headphone-ude valare discount undu, ethu top brands thanne undu."
+    },
+    {
+     "title": "TOP BRANDS",
+     "accent": "TOP",
+     "query": "Sony Bose logos",
+     "en": "Brands like Sony and Bose are slashing prices on some of their best models.",
+     "ml": "Sony, Bose poole adyam best models-il price slash cheyyunnu."
+    },
+    {
+     "title": "CYBER MONDAY",
+     "accent": "CYBER",
+     "query": "Cyber Monday sale",
+     "en": "These deals are available for Cyber Monday.",
+     "ml": "Ithe deals Cyber Monday-kk aavashyam undu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "students with headphones",
+     "en": "But actually, these deals can benefit young Indians who want high-quality headphones.",
+     "ml": "Pakshe, young Indians-kk ethu high-quality headphones undakkanam ennathu benefit undu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indian with iPhone",
+     "en": "They can check out the available options and choose the best one for their needs.",
+     "ml": "Avarkk available options check cheyyanam, avare adyam best one edukkanam."
+    },
+    {
+     "title": "GRAB THE DEAL",
+     "accent": "DEAL",
+     "query": "UPI payment online",
+     "en": "So, take advantage of these deals to get high-quality headphones at lower prices.",
+     "ml": "So, ivalkku advantage edukkan, high-quality headphones lower prices-il edukkan."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "b881f01fe204",
+  "created": "2026-11-30T21:33:03+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "IMDb",
+  "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZMGpNcW1zNVFlSU5PZEluZGlWU1lrYTRZdDNGd2wzMk9jNVByN2UzMExfQk9FLVBKQTlzbFEwc1Q2Q3lSYlIzMWxSa19EWmN1TU9NTzZPMG90TC1ndkVOeDhn?oc=5",
+  "headline": "Gunmaaster G9 Sees Box Office Growth",
+  "hook": "Emraan Hashmi's new movie is gaining momentum",
+  "what": "Gunmaaster G9 has shown a growth in box office collection on its second day. The movie has crossed Rs 10 crore at the global box office. It has become the highest-grossing collaboration between Emraan Hashmi and the director.",
+  "why": "This growth matters to young Indians who are fans of Emraan Hashmi and want to know how his latest movie is performing. It's a significant milestone for the collaboration between the actor and the director.",
+  "tags": [
+   "Gunmaaster G9",
+   "Emraan Hashmi",
+   "Box Office",
+   "Bollywood"
+  ]
+ },
+ {
+  "id": "b5c189524fd6",
+  "created": "2026-11-30T21:33:57+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/keralam-student-with-hearing-speech-impairment-wins-election-through-sign-language-campaign-qz8tbwzo",
+  "headline": "Student Wins Election",
+  "hook": "Hearing and speech impaired student achieves surprise win",
+  "what": "A student with hearing and speech impairment has won an election at an ITI in Thiruvananthapuram. The student campaigned using sign language. The election was for the cultural affairs secretary post.",
+  "why": "This win is an inspiration to young Indians with disabilities. It shows that with determination, anyone can achieve their goals.",
+  "tags": [
+   "election win",
+   "sign language",
+   "student achievement"
+  ],
+  "beats": {
+   "cover": "STUDENT WINS BIG",
+   "cover_accent": "WINS",
+   "beats": [
+    {
+     "title": "CAN'T SPEAK WIN?",
+     "accent": "SPEAK",
+     "query": "aerial Thiruvananthapuram",
+     "en": "A student with hearing and speech impairment has won an election at an ITI in Thiruvananthapuram. This is a surprise win for many.",
+     "ml": "Thiruvananthapuram ile ITI ile, chetta hearing, speech impairment unda student, election ile win cheythu. Ithu araccha surprise win aanu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "students campaigning",
+     "en": "But actually, the student's campaign was unique, using sign language to connect with voters.",
+     "ml": "Pakshe, actually, student ine campaign unique aanu, sign language use cheythu voters ne connect cheyyan."
+    },
+    {
+     "title": "HOW DID HE...",
+     "accent": "HE",
+     "en": "The student ran for the cultural affairs secretary post and won.",
+     "ml": "Student cultural affairs secretary post ile election ile run cheythu, win cheythu.",
+     "query": "students election hall"
+    },
+    {
+     "title": "WHAT HE DID",
+     "accent": "DID",
+     "query": "sign language",
+     "en": "The student used sign language to campaign and inspire others.",
+     "ml": "Student sign language use cheythu campaign cheyyan, others ne inspire cheyyan."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students with disabilities",
+     "en": "This win is an inspiration to young Indians with disabilities, showing that with determination, anyone can achieve their goals.",
+     "ml": "Ithu win young Indians with disabilities ne inspiration aanu, determination unda, arthamulla goal achieve cheyyam ennathinodu proof aanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "0cfbc24fd963",
   "created": "2026-11-30T15:28:52+05:30",
   "category": "entertainment",
@@ -1957,349 +2297,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "20f7c09086fd",
-  "created": "2026-11-29T20:59:05+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVM4RHAtOF80RlRDbmRhNmpqZnlxSzc5WEhPQVpab254SVNmRVM4U3VHREdqZ1l6cXpjSFBzVGtYMzVmcnNkMDNwd1RmSjE1dTFWUGFLbDFjUzFMOWlQYm1USm5MM3NHRG1ZVE04bmJJaDZ2MWFXNHh0LUdUUlBuUUQyNEJmSlBOWVFZZEpNY3k0VTM5ZllnaA?oc=5",
-  "headline": "K Sudhakaran leaves Dubai hospital, returns to Parliament Monday",
-  "hook": "He’s back in India after treatment abroad.",
-  "what": "The Kerala minister was released from a Dubai medical centre and is expected to be in New Delhi by Monday.",
-  "why": "His presence in Parliament could shape upcoming debates, so watch for his statements.",
-  "tags": [
-   "Kerala",
-   "Parliament",
-   "Dubai",
-   "health",
-   "politics"
-  ],
-  "beats": {
-   "cover": "MINISTER RETURNS TO INDIA",
-   "cover_accent": "RETURNS",
-   "beats": [
-    {
-     "title": "WHO IS BACK",
-     "accent": "BACK",
-     "query": "politician portrait",
-     "en": "K Sudhakaran, the Kerala minister, is back in India after treatment abroad.",
-     "ml": "K Sudhakaran, Kerala minister, abroad ile treatment innu India ile return cheythu."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "Dubai cityscape",
-     "en": "But actually, he was in a Dubai hospital for medical treatment.",
-     "ml": "Pakshe, Dubai ile hospital ile medical treatment undayirunnu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "hospital exterior",
-     "en": "He was released from a Dubai medical centre and is expected to be in New Delhi by Monday.",
-     "ml": "Dubai medical centre ile release cheythittu, Monday aayiram New Delhi il reach cheyyanam ennundu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "Parliament building",
-     "en": "His presence in Parliament could shape upcoming debates, so watch for his statements.",
-     "ml": "Parliament ile adyam undaykum, upcoming debates ine swayam cheythu, so avarude statements watch cheyyamo."
-    },
-    {
-     "title": "NEXT STEPS",
-     "accent": "STEPS",
-     "query": "New Delhi street",
-     "en": "Now, he will be back in action in New Delhi, and his statements will be closely watched.",
-     "ml": "Ippol, New Delhi ile adyam undaykum, avarude statements closely watch cheyyapetto."
-    },
-    {
-     "title": "STAY TUNED",
-     "accent": "TUNED",
-     "query": "news ticker",
-     "en": "Stay tuned for more updates on this story and its impact on Indian politics.",
-     "ml": "Story um, Indian politics ine impact um more updates know cheyyan, stay tuned."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "480d915b9515",
-  "created": "2026-11-29T21:00:10+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-pilgrims-hearse-ambulance-charges-pathanamthitta-2026-27-ptinnambpi0",
-  "headline": "Fare Caps For Deceased Pilgrims",
-  "hook": "New rules for ferrying deceased Sabarimala pilgrims",
-  "what": "The Pathanamthitta district administration has capped hearse ambulance fares for deceased Sabarimala pilgrims. The fares apply to both AC and non-AC vehicles. The administration has also specified where to file complaints.",
-  "why": "This move aims to regulate hearse ambulance services and provide relief to families of deceased pilgrims. Pilgrims and their families should be aware of the capped fares to avoid overcharging.",
-  "tags": [
-   "Sabarimala",
-   "Pilgrims",
-   "FareCaps",
-   "Kerala"
-  ]
- },
- {
-  "id": "1356f5ea9fdc",
-  "created": "2026-11-29T21:01:51+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Sportstar",
-  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOME45MklfT013NlptQTJacDdzOGM5TnRPeGV4dnB5MWV6d1BibzB3bnU4N1V2cjFNQ3NhcHR6c1JDcW5sUWlnV3VIbUZFOFFyMjlqTFA4YVd5VkJTYjdCbTQ4cmhjdGRzNjJLdmxuR2xnWmRGeHNnX0tKVkZ6QmxaekpUbEx6eWQyc2NHSHhaalhzZlZmM0NEREF3OGxmQlBJOXRZNWhZOFJHZHMzU1VaZmUxSV9SLVo2WWN2N09FNEhHQVRJVmtqa0pEWksxdHVRT3NYdVRWV3IwOU5ZU0laSS130gHoAUFVX3lxTE9UQm5FY3EwcWgtTE9BWndDc2dSZjRuZGJfbW5scGdhLVVDT2hPc2pXLXBMWnpCNmU2czlKMjkyMHFPR2RkTUN0RUwyTFA3eXhwcVl5R1gxeXplY1JhWTBFSjZGckVtcUpwMkx2bV9TLWxMR2ljRVhzN1FJMWNqU1I1UDEyZ3JIWWtGbDRSYUJmM2tfd0lRQ0JSSEY4anFqREYxbU5CYThkODJQX3lnNUFzTU5WaWljeU9wcVlZcnNKbVdKNGlXV1F0b21EY2xnVnRwVGpjWm81S05hbENHLTZBMjRpSk8zelY?oc=5",
-  "headline": "Kolkata Derby Kicks Off",
-  "hook": "The biggest match in Indian football is underway",
-  "what": "East Bengal and Mohun Bagan are facing off in the Indian Super League. The first half ended with no goals scored. Both teams had chances to score but couldn't convert them.",
-  "why": "This match is important for young Indian football fans as it's a highly anticipated derby. They can watch the live streaming and telecast in India to catch the action.",
-  "tags": [
-   "ISL",
-   "Kolkata Derby",
-   "Indian Football",
-   "East Bengal",
-   "Mohun Bagan"
-  ],
-  "beats": {
-   "cover": "BIGGEST MATCH STARTS",
-   "cover_accent": "BIGGEST",
-   "beats": [
-    {
-     "title": "BIGGEST MATCH",
-     "accent": "BIGGEST",
-     "query": "football stadium",
-     "en": "The biggest match in Indian football is underway, with East Bengal and Mohun Bagan facing off. The excitement is palpable!",
-     "ml": "Indian football ile biggest match tarttichu, East Bengal um Mohun Bagan um face off cheyyunnu. Excitement palppaliyaa!"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "football players running",
-     "en": "But actually, the first half ended with no goals scored, despite both teams having chances. The tension is building!",
-     "ml": "Pakshe, actually, first half il goal illa, randum teamskum chances undayirunnu. Tension build cheyyunnu!"
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "football players missing goal",
-     "en": "Both teams had chances to score, but couldn't convert them into goals. The crowd is on the edge!",
-     "ml": "Randum teamskum score cheyyan chances undayirunnu, pakshe goal aakkan illa. Crowd edge ilekku!"
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young football fans",
-     "en": "This match is important for young Indian football fans, who can watch the live streaming and telecast in India. Don't miss it!",
-     "ml": "Young Indian football fans nu ettam match important aanu, live streaming um telecast um India ile kandu kaanikkam. Miss cheyyaruthu!"
-    },
-    {
-     "title": "CATCH THE ACTION",
-     "accent": "ACTION",
-     "query": "TV live streaming",
-     "en": "Catch the action live, and be a part of this thrilling experience! The Kolkata Derby is a must-watch!",
-     "ml": "Live action kandu kaanikkam, thrilling experience ine uzhhaykkam! Kolkata Derby must-watch aanu!"
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "bae134ae3e50",
-  "created": "2026-11-29T21:02:45+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnM5aktjWmdYU0Qzd2VsYnAxcU5qMHNFTkVScjdnTkFtY3kzdWcxeG9ERTV2TzN6WFVCbmNTOHNaRlItMVBVZEZJY05aMDlmS2t6VkNEd2I3YUlLakU0ZVlSanpvS2RLVkxFb0J1QTZ6ZFdKOHdGeTc0OS0xLUllcjJublRIVEtxejAtYUR3dkhUZkE5Y2RsUU1Fa0FKRlpwRVFDVWhmaXFUckhNM3M3Qmw4OFU4MTI2eTRtdThJQmw3eUxrN1Bv?oc=5",
-  "headline": "Syed Mushtaq Ali Trophy Begins",
-  "hook": "India's top cricketers face off in the Super League",
-  "what": "The Syed Mushtaq Ali Trophy Elite 2026 has started with matches in Group A and Group B. Baroda is playing against Delhi, while Rajasthan is playing against Punjab. Other teams like Kerala and Vidarbha are also participating.",
-  "why": "This tournament is a great opportunity for young Indian cricketers to showcase their skills and potentially get selected for higher levels of competition. Fans can follow the matches to support their favorite teams and players.",
-  "tags": [
-   "Syed Mushtaq Ali Trophy",
-   "cricket",
-   "Super League",
-   "Indian cricket"
-  ],
-  "beats": {
-   "cover": "CRICKET FEVER HITS INDIA",
-   "cover_accent": "CRICKET",
-   "beats": [
-    {
-     "title": "BIG LEAGUE CRICKET",
-     "accent": "LEAGUE",
-     "query": "cricket stadium",
-     "en": "India's top cricketers are facing off in the Super League. The Syed Mushtaq Ali Trophy Elite 2026 has begun.",
-     "ml": "Indiaile top cricketers Super Leagueil aavashyamundu. Syed Mushtaq Ali Trophy Elite 2026 aarambichu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket teams logo",
-     "en": "But actually, it's not just the big names, many young players are also participating. Teams like Kerala and Vidarbha are in the mix.",
-     "ml": "Pakshe, actually, veendum big names alla, young playersumundu. Kerala, Vidarbha pole teamsumundu."
-    },
-    {
-     "title": "GROUP MATCHES",
-     "accent": "MATCHES",
-     "query": "live cricket match",
-     "en": "The tournament has started with matches in Group A and Group B. Baroda is playing against Delhi, and Rajasthan is playing against Punjab.",
-     "ml": "Tournament Group A, B pole matchesodoppam aarambichu. Baroda Delhiine, Rajasthan Punjabine aavashyamundu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "cricket fans cheering",
-     "en": "This tournament is a great opportunity for young Indian cricketers to showcase their skills. Fans can follow the matches to support their favorite teams and players.",
-     "ml": "Young Indian cricketersine skills showcase cheyyan avasaanamundu. Fans favorite teams, playersine support cheyyan matches follow cheyyam."
-    },
-    {
-     "title": "FUTURE STARS",
-     "accent": "STARS",
-     "query": "young cricketers training",
-     "en": "Who knows, we might discover the next big star in Indian cricket. The Syed Mushtaq Ali Trophy is a platform for them to shine.",
-     "ml": "Arae, next big star Indian cricketile ethu tournamentilundu. Syed Mushtaq Ali Trophy avasanamundu."
-    },
-    {
-     "title": "GET READY",
-     "accent": "READY",
-     "query": "cricket scoreboard",
-     "en": "So, get ready to cheer for your favorite team. The tournament has just begun, and it's going to be an exciting ride.",
-     "ml": "Arae, favorite teamine cheer cheyyan ready aavoo. Tournament aarambichu, exciting aavum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "86398462d4e2",
-  "created": "2026-11-29T11:10:10+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
-  "headline": "Congress eyes talks with Stalin, Pawar over Delimitation Bill",
-  "hook": "Both sides are courting each other as the delimitation bill moves forward.",
-  "what": "The Delimitation Bill is progressing, and Congress leaders are planning meetings with Tamil Nadu chief minister M.K. Stalin and senior leader Sharad Pawar to gain backing. Meanwhile, the DMK has already pledged its support to the BJP government, with party MPs meeting Home Minister Amit Shah to endorse the legislation.",
-  "why": "The bill could redraw electoral boundaries, affecting future elections and representation, so staying informed about political shifts is important for young Indians.",
-  "tags": [
-   "delimitation",
-   "politics",
-   "youth",
-   "India",
-   "elections"
-  ],
-  "beats": {
-   "cover": "WHO WILL REDRAW INDIA'S MAP?",
-   "cover_accent": "REDRAW",
-   "beats": [
-    {
-     "title": "WHO WILL REDRAW?",
-     "accent": "REDRAW",
-     "query": "parliament building",
-     "en": "A new Delimitation Bill is set to reshape India's electoral map. But who’s really pulling the strings?",
-     "ml": "ഒരു പുതിയ ഡിലിമിറ്റേഷൻ ബിൽ ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് മാപ്പ് മാറ്റാൻ പോകുന്നു. പക്ഷേ, ഇതിന് പിന്നിൽ ആരാണ്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "It’s not just the BJP; Congress is reaching out to Tamil Nadu’s M.K. Stalin and veteran Sharad Pawar for support.",
-     "ml": "ഇത് വെറും ബി.ജെ.ഡി മാത്രമല്ല; കോൺഗ്രസ് ടി.എൻ.യുടെ എം.കെ. സ്റ്റാലിനും സീനിയർ ശർദ് പവറിനും പിന്തുണ തേടുകയാണ്."
-    },
-    {
-     "title": "CONGRESS SEEKING ALLIES",
-     "accent": "ALLIES",
-     "query": "Stalin meeting",
-     "en": "Congress leaders are planning meetings with Stalin and Pawar to win their backing for the bill.",
-     "ml": "കോൺഗ്രസ് നേതാക്കൾ സ്റ്റാലിനും പവറിനും കൂടിക്കാഴ്ചകൾ ക്രമീകരിച്ച് ബില്ലിന് പിന്തുണ നേടാൻ ശ്രമിക്കുന്നു."
-    },
-    {
-     "title": "DMK BACKS BJP",
-     "accent": "DMK",
-     "query": "DMK MPs",
-     "en": "Meanwhile, the DMK has already pledged support, with its MPs meeting Home Minister Amit Shah.",
-     "ml": "അതേസമയം, ഡി.എം.കെ. ഇതിനകം പിന്തുണ പ്രഖ്യാപിച്ചു, അവരുടെ എം.പിമാർ ഹോം മിനിസ്ട്രർ അമിത് ഷാഹുമായി കൂടിക്കാഴ്ച നടത്തി."
-    },
-    {
-     "title": "BILL IMPACT",
-     "accent": "IMPACT",
-     "query": "voting booth map",
-     "en": "If passed, the bill will redraw constituency boundaries, changing how votes are counted in future elections.",
-     "ml": "ബിൽ അംഗീകരിക്കപ്പെടുകയാണെങ്കിൽ, തിരഞ്ഞെടുപ്പ് മേഖലയുടെ അതിർത്തികൾ വീണ്ടും വരയ്ക്കപ്പെടും, ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ വോട്ടുകൾ എങ്ങനെ എണ്ണപ്പെടും എന്ന് മാറ്റം വരും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, these shifts could decide who represents you and which issues reach Parliament.",
-     "ml": "ഇന്ത്യൻ ടെൻ‌എജ്‌കൾക്ക്, ഈ മാറ്റങ്ങൾ നിങ്ങൾക്ക് ആരാണ് പ്രതിനിധി ആകുന്നത്, ഏത് വിഷയങ്ങൾ പാർലമെന്റിൽ എത്തുന്നു എന്നതിനെ ബാധിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d64572bbf68a",
-  "created": "2026-11-29T11:10:20+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/power-axes-are-shifting-rajnath-singh-tells-nda-cadets-to-shift-from-manpower-to-technology-101795929029064.html",
-  "headline": "Rajnath urges NDA to prioritize tech over manpower",
-  "hook": "Future battles will rely more on gadgets than sheer numbers.",
-  "what": "Rajnath Singh addressed National Defence Academy cadets, urging a shift from relying on manpower to embracing advanced technology. He warned that India's changing demographic profile should not become a barrier to progress.",
-  "why": "For youngsters eyeing defence or tech careers, this highlights growing demand for skills in emerging technologies. Building expertise in these areas can align with the sector’s new direction.",
-  "tags": [
-   "defence",
-   "technology",
-   "NDA",
-   "career",
-   "India"
-  ],
-  "beats": {
-   "cover": "BATTLES NEED TECH?",
-   "cover_accent": "TECH",
-   "beats": [
-    {
-     "title": "FUTURE BATTLES?",
-     "accent": "BATTLES",
-     "query": "drone coastline sunrise",
-     "en": "Future battles will rely more on gadgets than sheer numbers.",
-     "ml": "ഭാവിയിലെ യുദ്ധങ്ങൾ ഗതാഗതങ്ങളെ ആശ്രയിക്കും. എണ്ണം കൂടിയതല്ല."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "army base parade",
-     "en": "But actually, future battles are going high-tech.",
-     "ml": "പക്ഷേ, ഭാവിയിലെ യുദ്ധങ്ങൾ ഉയർന്ന സാങ്കേതികവിദ്യയിലാണ്."
-    },
-    {
-     "title": "RAJNATH SPEAKS",
-     "accent": "RAJNATH",
-     "query": "defence academy cadets",
-     "en": "Rajnath Singh urged NDA cadets to prioritize tech over manpower.",
-     "ml": "റാജ്നാഥ് സിംഗ് NDA ആയിരക്കാർക്ക് സമവാക്യം പറഞ്ഞു. ടെക്കോളജിയെ മുൻഗണമാക്കണം."
-    },
-    {
-     "title": "TECH OVER MANPOWER",
-     "accent": "TECH",
-     "query": "soldier tablet training",
-     "en": "Rajnath urged a shift from manpower to advanced technology. He warned India’s changing demographic profile should not become a barrier.",
-     "ml": "അദ്ദേഹം മനുഷ്യശേഖരത്തിൽ നിന്ന് ടെക്കോളജിയിലേക്ക് മാറണം. ഇന്ത്യയുടെ മാറിക്കൊണ്ടിരിക്കുന്ന ജനസംഖ്യാ വിഭജനം പ്രഗതിയെ തടയരുത്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "student coding defence",
-     "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
-     "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]

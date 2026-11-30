@@ -1,5 +1,261 @@
 [
  {
+  "id": "2f27140a242e",
+  "created": "2026-11-30T21:30:48+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
+  "headline": "KTR, Rahul Gandhi‑നെ delimitation‑ൽ ചോദ്യം, ദക്ഷിണം വേണ്ടി പോരാടുന്നോ?",
+  "hook": "തെലങ്കാന്റെ മുതിർന്ന നേതാവ് Rahul Gandhi‑യുടെ ദക്ഷിണം സംബന്ധിച്ച നിലപാട് ഇന്ന് ചോദ്യം ചെയ്യപ്പെടുന്നു.",
+  "what": "KTR, delimitation‑നെക്കുറിച്ച് Rahul Gandhi‑നെ നേരിട്ട് ചോദിച്ചു. ദക്ഷിണം വേണ്ടി അദ്ദേഹം പോരാടുന്നുണ്ടോ എന്ന്.",
+  "why": "delimitation തിരഞ്ഞെടുപ്പിലെ പ്രതിനിധാനം മാറ്റാൻ കഴിയും; അതിനാൽ നേതാക്കളുടെ നിലപാട് അറിയുന്നത് യുവവോട്ടർമാർക്ക് അത്യാവശ്യമാണ്.",
+  "tags": [
+   "politics",
+   "delimitation",
+   "RahulGandhi",
+   "KTR",
+   "South"
+  ],
+  "say": "തെലങ്കാന്റെ മുതിർന്ന നേതാവ് Rahul Gandhi‑യുടെ ദക്ഷിണം സംബന്ധിച്ച നിലപാട് ഇന്ന് ചോദ്യം ചെയ്യപ്പെടുന്നു. KTR, delimitation‑നെക്കുറിച്ച് Rahul Gandhi‑നെ നേരിട്ട് ചോദിച്ചു. ദക്ഷിണം വേണ്ടി അദ്ദേഹം പോരാടുന്നുണ്ടോ എന്ന്. delimitation തിരഞ്ഞെടുപ്പിലെ പ്രതിനിധാനം മാറ്റാൻ കഴിയും; അതിനാൽ നേതാക്കളുടെ നിലപാട് അറിയുന്നത് യുവവോട്ടർമാർക്ക് അത്യാവശ്യമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "delimitation",
+   "RahulGandhi",
+   "KTR",
+   "South"
+  ],
+  "beats": {
+   "cover": "RAHUL, SOUTH, AND DELIM?",
+   "cover_accent": "SOUTH",
+   "beats": [
+    {
+     "title": "RAHUL'S SOUTH?",
+     "accent": "SOUTH",
+     "query": "politician debate",
+     "en": "KTR just asked Rahul Gandhi if he’s really fighting for the South.",
+     "ml": "KTR just Rahul Gandhi‑നെ ചോദിച്ചു, അവൻ സത്യം തന്നെ ദക്ഷിണം വേണ്ടി പോരാടുന്നോ എന്ന്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "close up questioning",
+     "en": "The question wasn’t about policy, it was about the upcoming delimitation.",
+     "ml": "ഇത് നയത്തെക്കുറിച്ചല്ല, വരാനിരിക്കുന്ന delimitation‑നെക്കുറിച്ചാണ്."
+    },
+    {
+     "title": "WHAT IS DELIM?",
+     "accent": "DELIM",
+     "query": "maps redistricting",
+     "en": "Delimitation redraws constituency borders based on population, changing who gets elected.",
+     "ml": "Delimitation ജനസംഖ്യയുടെ അടിസ്ഥാനത്തില്‍ തെരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിര്‍ തിരുത്തി, ആരാണ് തിരഞ്ഞെടുക്കപ്പെടുക എന്നത് മാറ്റുന്നു."
+    },
+    {
+     "title": "KTR'S CHALLENGE",
+     "accent": "CHALLENGE",
+     "query": "senior leader",
+     "en": "KTR wants to know if Rahul’s stance will help the South get more seats.",
+     "ml": "KTR അറിയാന്‍ ആഗ്രഹിക്കുന്നു, Rahul‑ന്റെ നിലപാട് ദക്ഷിണത്തിന് കൂടുതല്‍ സീറ്റുകള്‍ ലഭിക്കുമോ എന്ന്."
+    },
+    {
+     "title": "WHY CARE?",
+     "accent": "CARE",
+     "query": "young voters",
+     "en": "If delimitation shifts seats, it could affect the policies that impact your exams, jobs, and UPI payments.",
+     "ml": "Delimitation സീറ്റുകള്‍ മാറുകയാണെങ്കില്‍ നിങ്ങളുടെ പരീക്ഷ, ജോലികള്‍, UPI പേയ്മെന്‍റ് എന്നിവയെ ബാധിക്കും."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "students news",
+     "en": "Keep an eye on these debates – your vote decides the future map.",
+     "ml": "ഈ ചര്‍ച്ചകള്‍ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ വോട്ട് ഭാവി മാപ്പ് നിര്‍ണയിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "b788d190c21a",
+  "created": "2026-11-30T21:30:56+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Weekly",
+  "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUEE3bFZFZW9FaVBGYVB3SmNMMUFlUmt0YXZXaW9wOWdQYzAwNlJSbkFIX3pYalRwN0NsQjQtSGhTRFFvRzkwS0pjQmMzZGwzVnY0RFFQZ19lLURxWjBqSG0wbHVtb3hFelZfeXk4YVdlb3VOaVUxUmp3Z3BIZkU?oc=5",
+  "headline": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ: Panchayat 5, O Saathi Re",
+  "hook": "ഇപ്പോൾ തന്നെ പ്ലാറ്റ്ഫോംമുകളിൽ ലഭ്യമായ പുതിയ കണ്ടന്റുകൾ നോക്കൂ.",
+  "what": "ഈ ആഴ്ച Panchayat 5 സീരീസ്, O Saathi Re ഫിലിം, The Man with the Bag മൂവി എന്നിവയും നിരവധി OTT റിലീസുകളും വരുന്നു.",
+  "why": "ജൂനിയർ ദർശകർക്ക് വാരാന്ത്യത്തിൽ ബിംജി ചെയ്യാൻ പുതിയ ഷോകൾ ചേർക്കാം.",
+  "tags": [
+   "OTT",
+   "പുതിയ റിലീസ്",
+   "സ്റ്റ്രീമിംഗ്",
+   "Panchayat",
+   "മൂവീസ്"
+  ],
+  "say": "ഇപ്പോൾ തന്നെ പ്ലാറ്റ്ഫോംമുകളിൽ, പുതിയ കണ്ടന്റുകൾ നോക്കൂ. ഈ ആഴ്ച, Panchayat 5 സീരീസ്, O Saathi Re ഫിലിം, The Man with the Bag മൂവി എന്നിവയും, നിരവധി OTT റിലീസുകളും വരുന്നു. ജൂനിയർ ദർശകർക്ക്, വാരാന്ത്യത്തിൽ ബിംജി ചെയ്യാൻ, പുതിയ ഷോകൾ ചേർക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "OTT",
+   "new releases",
+   "streaming",
+   "Panchayat",
+   "movies"
+  ],
+  "beats": {
+   "cover": "THIS WEEK'S OTT DROP",
+   "cover_accent": "OTT",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "streaming app icons",
+     "en": "New OTT titles are dropping this week.",
+     "ml": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ വരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised face",
+     "en": "But actually, there’s more than just one hit.",
+     "ml": "പക്ഷേ, ഒരു ഷോ മാത്രം അല്ല, കൂടുതൽ ഉണ്ട്."
+    },
+    {
+     "title": "PANCHAYAT 5 ARRIVES",
+     "accent": "PANCHAYAT",
+     "query": "village council scene",
+     "en": "The beloved series Panchayat returns with season five.",
+     "ml": "പ്രിയപ്പെട്ട സീരീസ് Panchayat‑ന് സീസൺ 5 വരുന്നു."
+    },
+    {
+     "title": "O SAATHI RE",
+     "accent": "SAATHI",
+     "query": "couple dancing Bollywood",
+     "en": "Bollywood romance O Saathi Re streams now.",
+     "ml": "ബോളിവുഡ് പ്രണയ ചിത്രം O Saathi Re ഇപ്പോൾ സ്ട്രീം ചെയ്യാം."
+    },
+    {
+     "title": "MAN WITH BAG",
+     "accent": "BAG",
+     "query": "mystery thriller poster",
+     "en": "And the thriller The Man with the Bag is also out.",
+     "ml": "മിസ്റ്ററി ത്രില്ലർ The Man with the Bag കൂടി ലഭ്യമാണ്."
+    },
+    {
+     "title": "WHY WATCH?",
+     "accent": "WHY",
+     "query": "teenagers binge watching",
+     "en": "Add them to your weekend binge list and stay ahead of the hype.",
+     "ml": "വീക്കെന്‍ഡ് ബിംജി സെഷനിൽ ഇവ ചേർത്ത് ട്രെൻഡിൽ മുൻപന്തിയിൽ നിൽക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "bf06b538e7c4",
+  "created": "2026-11-30T21:31:26+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/keralamassembly-approves-withdrawal-of-private-universities-billpassed-during-ldf-tenure/article71761173.ece",
+  "headline": "പ്രൈവറ്റ് സർവകലാശാല ബിൽ കേരള നിയമസഭ പിൻവലിച്ചു",
+  "hook": "കേരളത്തിലെ പ്രൈവറ്റ് സർവകലാശാലകളിൽ വലിയ മാറ്റങ്ങൾ.",
+  "what": "പ്രൈവറ്റ് സർവകലാശാലകളുമായി ബന്ധപ്പെട്ട ബിൽ പിൻവലിക്കാൻ കേരള നിയമസഭ തീരുമാനിച്ചു. സംസ്ഥാന സർക്കാരിന്റെ അഭ്യർത്ഥനയെത്തുടർന്ന് ഗവർണർ നൽകിയ സന്ദേശത്തെ അടിസ്ഥാനമാക്കിയാണ് ഈ നടപടി.",
+  "why": "സംസ്ഥാനത്തെ ഉന്നത വിദ്യാഭ്യാസ നിയമങ്ങളിൽ ഇത് മാറ്റങ്ങൾ വരുത്തും.",
+  "tags": [
+   "കേരളം",
+   "വിദ്യാഭ്യാസം",
+   "നിയമസഭ",
+   "ഗവൺമെന്റ്"
+  ],
+  "say": "കേരളത്തിൽ പ്രൈവറ്റ് സർവകലാശാലകൾക്ക് അനുമതി നൽകാൻ ഉദ്ദേശിച്ചുള്ള ബിൽ പിൻവലിച്ചു. സർക്കാരിന്റെ അഭ്യർത്ഥന പ്രകാരം, ഗവർണർ നൽകിയ സന്ദേശത്തെ തുടർന്നാണ് ഇത്. സംസ്ഥാനത്തെ ഉന്നത വിദ്യാഭ്യാസ നിയമങ്ങളിൽ മാറ്റങ്ങൾ വരുത്തുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "kerala",
+   "education",
+   "assembly",
+   "government"
+  ]
+ },
+ {
+  "id": "bb7304a54229",
+  "created": "2026-11-30T21:32:18+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "WIRED",
+  "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
+  "headline": "സൈബർ മണ്ടയിലെ ഹെഡ്ഫോൺ വിളവുകൾ",
+  "hook": "ഹെഡ്ഫോണുകൾക്ക് വലിയ കുറെച്ച",
+  "what": "നിരവധി പ്രമുഖ ഹെഡ്ഫോൺ ബ്രാൻഡുകൾ അവരുടെ ഉത്പന്നങ്ങളിൽ വലിയ കുറെച്ച വാഗ്ദാനം ചെയ്യുന്നു. സോണി, ബോസ് തുടങ്ങിയ ബ്രാൻഡുകൾ അവരുടെ മികച്ച മോഡലുകളിൽ വില കുറയ്ക്കുന്നു. സൈബർ മണ്ടയിലാണ് ഈ വിളവുകൾ ലഭ്യമാകുന്നത്.",
+  "why": "യുവ ഇന്ത്യക്കാർക്ക് ഈ വിളവുകളെ ഉപയോഗിച്ച് ഉയർന്ന നിലവാരമുള്ള ഹെഡ്ഫോണുകൾ കുറഞ്ഞ വിലയ്ക്ക് ലഭിക്കാം. അവർക്ക് ലഭ്യമായ ഓപ്ഷനുകൾ പരിശോധിക്കാവുന്നതും അവരുടെ ആവശ്യങ്ങൾക്ക് ഏറ്റവും മികച്ചത് തിരഞ്ഞെടുക്കാവുന്നതുമാണ്.",
+  "tags": [
+   "സൈബർമണ്ടയിൽ",
+   "ഹെഡ്ഫോൺ",
+   "വിളവുകൾ",
+   "ടെക്ക്"
+  ],
+  "say": "ഹെഡ്ഫോൺ വാങ്ങാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുണ്ടോ. സൈബർ മണ്ടയിൽ നിരവധി ഹെഡ്ഫോൺ ബ്രാൻഡുകൾ വലിയ കുറെച്ച വാഗ്ദാനം ചെയ്യുന്നു. സോണി, ബോസ് എന്നിവയുൾപ്പെടെയുള്ള ബ്രാൻഡുകൾ അവരുടെ മികച്ച മോഡലുകളിൽ വില കുറയ്ക്കുന്നു. നിങ്ങൾക്ക് ഉയർന്ന നിലവാരമുള്ള ഹെഡ്ഫോണുകൾ കുറഞ്ഞ വിലയ്ക്ക് ലഭിക്കാം. നിങ്ങൾക്ക് ലഭ്യമായ ഓപ്ഷനുകൾ പരിശോധിക്കാം, നിങ്ങളുടെ ആവശ്യങ്ങൾക്ക് ഏറ്റവും മികച്ചത് തിരഞ്ഞെടുക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "CyberMonday",
+   "Headphones",
+   "Deals",
+   "Tech"
+  ]
+ },
+ {
+  "id": "b881f01fe204",
+  "created": "2026-11-30T21:33:03+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "IMDb",
+  "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZMGpNcW1zNVFlSU5PZEluZGlWU1lrYTRZdDNGd2wzMk9jNVByN2UzMExfQk9FLVBKQTlzbFEwc1Q2Q3lSYlIzMWxSa19EWmN1TU9NTzZPMG90TC1ndkVOeDhn?oc=5",
+  "headline": "Gunmaaster G9 ബോക്സ് ഓഫീസിൽ വളർച്ച കാഴ്ചവയ്ക്കുന്നു",
+  "hook": "എമ്രാൻ ഹാഷ്മിയുടെ പുതിയ സിനിമ മുന്നേറ്റം കാഴ്ചവയ്ക്കുന്നു",
+  "what": "Gunmaaster G9 രണ്ടാം ദിവസം ബോക്സ് ഓഫീസ് കളക്ഷനിൽ വളർച്ച കാഴ്ചവച്ചു. സിനിമ ലോകമെമ്പാടുമുള്ള ബോക്സ് ഓഫീസിൽ ₹10 കോടി കവിയുന്നു. ഇത് എമ്രാൻ ഹാഷ്മിയും സംവിധായകനും തമ്മിലുള്ള ഏറ്റവും ഉയർന്ന വരുമാനമുള്ള സഹകരണമായി മാറി.",
+  "why": "എമ്രാൻ ഹാഷ്മിയുടെ ആരാധകരായ യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രധാനമാണ്. അവർ അദ്ദേഹത്തിന്റെ പുതിയ സിനിമ എങ്ങനെ പ്രകടനം കാഴ്ചവയ്ക്കുന്നു എന്ന് അറിയാൻ ആഗ്രഹിക്കുന്നു. നടൻ, സംവിധായകൻ എന്നിവരുടെ സഹകരണത്തിന് ഇത് ഒരു പ്രധാന മൈലുകല്ലാണ്.",
+  "tags": [
+   "Gunmaaster G9",
+   "Emraan Hashmi",
+   "Box Office",
+   "Bollywood"
+  ],
+  "say": "എമ്രാൻ ഹാഷ്മിയുടെ പുതിയ സിനിമ, Gunmaaster G9. ബോക്സ് ഓഫീസിൽ വളർച്ച കാഴ്ചവയ്ക്കുന്നു. രണ്ടാം ദിവസം കളക്ഷൻ വളർന്നു. ലോകമെമ്പാടുമുള്ള ബോക്സ് ഓഫീസിൽ ₹10 കോടി കവിയുന്നു. എമ്രാൻ ഹാഷ്മിയുടെ ആരാധകർക്ക് ഇത് പ്രധാനമാണ്. അവർ അദ്ദേഹത്തിന്റെ സിനിമ എങ്ങനെ പ്രകടനം കാഴ്ചവയ്ക്കുന്നു എന്ന് അറിയാൻ ആഗ്രഹിക്കുന്നു. നടൻ, സംവിധായകൻ എന്നിവരുടെ സഹകരണത്തിന് ഇത് ഒരു പ്രധാന മൈലുകല്ലാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Gunmaaster G9",
+   "Emraan Hashmi",
+   "Box Office",
+   "Bollywood"
+  ]
+ },
+ {
+  "id": "b5c189524fd6",
+  "created": "2026-11-30T21:33:57+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/keralam-student-with-hearing-speech-impairment-wins-election-through-sign-language-campaign-qz8tbwzo",
+  "headline": "കേൾവി വാക്ക് തകരാറുള്ള വിദ്യാർത്ഥി തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു",
+  "hook": "കേൾവി വാക്ക് തകരാറുള്ള വിദ്യാർത്ഥി അസാധാരണ വിജയം നേടി",
+  "what": "തിരുവനന്തപുരത്തെ ഒരു ഐടിഐയിൽ കേൾവി വാക്ക് തകരാറുള്ള ഒരു വിദ്യാർത്ഥി തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു. സൈൻ ലാംഗ്വേജ് ഉപയോഗിച്ചാണ് വിദ്യാർത്ഥി പ്രചാരണം നടത്തിയത്. സാംസ്കാരിക കാര്യങ്ങളുടെ സെക്രട്ടറി പദവിയ്ക്കായിരുന്നു തെരഞ്ഞെടുപ്പ്.",
+  "why": "ഇത് ശാരീരിക വൈകല്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് പ്രചോദനമായി മാറുന്നു. നിര്ണായകത്വത്തോടെ ആരും തന്റെ ലക്ഷ്യങ്ങൾ കൈവരിക്കാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "തെരഞ്ഞെടുപ്പ് വിജയം",
+   "സൈൻ ഭാഷ",
+   "വിദ്യാർത്ഥി നേട്ടം"
+  ],
+  "say": "തിരുവനന്തപുരത്തെ ഒരു ഐടിഐയിൽ, കേൾവി വാക്ക് തകരാറുള്ള ഒരു വിദ്യാർത്ഥി. തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു. സൈൻ ലാംഗ്വേജ് ഉപയോഗിച്ചാണ് പ്രചാരണം നടത്തിയത്. സാംസ്കാരിക കാര്യങ്ങളുടെ സെക്രട്ടറി പദവിയായിരുന്നു ലക്ഷ്യം. ഇത് ശാരീരിക വൈകല്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് പ്രചോദനമായി മാറുന്നു. നിര്ണായകത്വത്തോടെ, ആരും തന്റെ ലക്ഷ്യങ്ങൾ കൈവരിക്കാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "election win",
+   "sign language",
+   "student achievement"
+  ]
+ },
+ {
   "id": "0cfbc24fd963",
   "created": "2026-11-30T15:28:52+05:30",
   "category": "entertainment",
@@ -1556,260 +1812,5 @@
    "youth",
    "India"
   ]
- },
- {
-  "id": "20f7c09086fd",
-  "created": "2026-11-29T20:59:05+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVM4RHAtOF80RlRDbmRhNmpqZnlxSzc5WEhPQVpab254SVNmRVM4U3VHREdqZ1l6cXpjSFBzVGtYMzVmcnNkMDNwd1RmSjE1dTFWUGFLbDFjUzFMOWlQYm1USm5MM3NHRG1ZVE04bmJJaDZ2MWFXNHh0LUdUUlBuUUQyNEJmSlBOWVFZZEpNY3k0VTM5ZllnaA?oc=5",
-  "headline": "കെ. സുധാകരന്‍ ദുബായ് ആശുപത്രിയില്‍ നിന്ന് പുറപ്പെട്ടു, തിങ്കളാഴ്ച പാര്‍ലമെന്റില്‍ എത്തും",
-  "hook": "വെളിച്ചം തിരിച്ചു, ഇന്ത്യയിലേക്ക് മടങ്ങി.",
-  "what": "കേരളത്തില്‍ നിന്നുള്ള മന്ത്രിയെ ദുബായിലെ ആശുപത്രിയില്‍ നിന്ന് വിട്ടുവിടുകയും, തിങ്കളാഴ്ച ന്യൂഡല്‍ഹിയില്‍ എത്തിക്കുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
-  "why": "പാര്‍ലമെന്റ് ചര്‍ച്ചകളില്‍ അദ്ദേഹത്തിന്‍റെ പങ്ക് പ്രധാനമായതിനാല്‍, അദ്ദേഹത്തിന്‍റെ വരവിനായി ശ്രദ്ധിക്കുന്നു.",
-  "tags": [
-   "Kerala",
-   "Parliament",
-   "Dubai",
-   "health",
-   "politics"
-  ],
-  "say": "കെ. സുധാകരന്‍ ദുബായ് ആശുപത്രിയില്‍ നിന്ന് പുറപ്പെട്ടു. ഇന്ത്യയിലേക്ക് മടങ്ങി. തിങ്കളാഴ്ച ന്യൂഡല്‍ഹിയില്‍ എത്തിക്കുമെന്ന് പ്രതീക്ഷിക്കുന്നു. പാര്‍ലമെന്റ് ചര്‍ച്ചകളില്‍ അദ്ദേഹത്തിന്‍റെ പങ്ക് പ്രധാനമായതുകൊണ്ട്, അദ്ദേഹത്തിന്‍റെ വരവിനായി ശ്രദ്ധിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "Parliament",
-   "Dubai",
-   "health",
-   "politics"
-  ]
- },
- {
-  "id": "480d915b9515",
-  "created": "2026-11-29T21:00:10+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-pilgrims-hearse-ambulance-charges-pathanamthitta-2026-27-ptinnambpi0",
-  "headline": "മരണപ്പെട്ട തീർത്ഥാടകരെ കൊണ്ടുപോകുന്നതിനുള്ള ചാർജുകൾക്ക് പത്തനംതിട്ട നിശ്ചയിച്ച പരിധി",
-  "hook": "ശബരിമല തീർത്ഥാടകരെ കൊണ്ടുപോകുന്നതിന് പുതിയ നിയമം",
-  "what": "2026-27 കാലയളവിൽ മരണപ്പെട്ട ശബരിമല തീർത്ഥാടകരെ കൊണ്ടുപോകുന്നതിനുള്ള ഹീർസ് അമ്പുലൻസ് ചാർജുകൾ പത്തനംതിട്ട ജില്ലാ ഭരണകൂടം പരിധിയിൽ വയ്ക്കുന്നു. എയർ കണ്ടീഷണർ, നോൺ എയർ കണ്ടീഷണർ വാഹനങ്ങളുടെ നിരക്കുകൾ പരിശോധിക്കാം. പരാതികൾ സമർപ്പിക്കാൻ തിരഞ്ഞെടുത്ത സ്ഥലങ്ങളും ഭരണകൂടം നിർദ്ദേശിച്ചിരിക്കുന്നു.",
-  "why": "ഹീർസ് അമ്പുലൻസ് സേവനങ്ങളെ നിയന്ത്രിക്കുകയും മരണപ്പെട്ട തീർത്ഥാടകരുടെ കുടുംബങ്ങൾക്ക് ആശ്വാസം നൽകുകയും ചെയ്യുന്നതിനായിരുന്നു ഈ നടപടി. തീർത്ഥാടകരും അവരുടെ കുടുംബങ്ങളും പരിധിയിൽ വയ്ക്കപ്പെട്ടിരിക്കുന്ന ചാർജുകൾ അറിഞ്ഞിരിക്കണം, അതികമായ ചാർജുകൾ ഒഴിവാക്കാൻ.",
-  "tags": [
-   "ശബരിമല",
-   "തീർത്ഥാടകർ",
-   "ചാർജ്",
-   "കേരളം"
-  ],
-  "say": "ശബരിമല തീർത്ഥാടകരെ കൊണ്ടുപോകുന്നതിന് പുതിയ നിയമം. 2026-27 കാലയളവിൽ മരണപ്പെട്ട തീർത്ഥാടകരെ കൊണ്ടുപോകുന്നതിനുള്ള ചാർജുകൾ പത്തനംതിട്ട ജില്ലാ ഭരണകൂടം പരിധിയിൽ വയ്ക്കുന്നു. എയർ കണ്ടീഷണർ, നോൺ എയർ കണ്ടീഷണർ വാഹനങ്ങളുടെ നിരക്കുകൾ പരിശോധിക്കാം. ഇത് ഹീർസ് അമ്പുലൻസ് സേവനങ്ങളെ നിയന്ത്രിക്കുകയും മരണപ്പെട്ട തീർത്ഥാടകരുടെ കുടുംബങ്ങൾക്ക് ആശ്വാസം നൽകുകയും ചെയ്യുന്നതിനായിരുന്നു. തീർത്ഥാടകരും അവരുടെ കുടുംബങ്ങളും പരിധിയിൽ വയ്ക്കപ്പെട്ടിരിക്കുന്ന ചാർജുകൾ അറിഞ്ഞിരിക്കണം, അതികമായ ചാർജുകൾ ഒഴിവാക്കാൻ.",
-  "ok": true,
-  "tags_en": [
-   "Sabarimala",
-   "Pilgrims",
-   "FareCaps",
-   "Kerala"
-  ]
- },
- {
-  "id": "1356f5ea9fdc",
-  "created": "2026-11-29T21:01:51+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Sportstar",
-  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOME45MklfT013NlptQTJacDdzOGM5TnRPeGV4dnB5MWV6d1BibzB3bnU4N1V2cjFNQ3NhcHR6c1JDcW5sUWlnV3VIbUZFOFFyMjlqTFA4YVd5VkJTYjdCbTQ4cmhjdGRzNjJLdmxuR2xnWmRGeHNnX0tKVkZ6QmxaekpUbEx6eWQyc2NHSHhaalhzZlZmM0NEREF3OGxmQlBJOXRZNWhZOFJHZHMzU1VaZmUxSV9SLVo2WWN2N09FNEhHQVRJVmtqa0pEWksxdHVRT3NYdVRWV3IwOU5ZU0laSS130gHoAUFVX3lxTE9UQm5FY3EwcWgtTE9BWndDc2dSZjRuZGJfbW5scGdhLVVDT2hPc2pXLXBMWnpCNmU2czlKMjkyMHFPR2RkTUN0RUwyTFA3eXhwcVl5R1gxeXplY1JhWTBFSjZGckVtcUpwMkx2bV9TLWxMR2ljRVhzN1FJMWNqU1I1UDEyZ3JIWWtGbDRSYUJmM2tfd0lRQ0JSSEY4anFqREYxbU5CYThkODJQX3lnNUFzTU5WaWljeU9wcVlZcnNKbVdKNGlXV1F0b21EY2xnVnRwVGpjWm81S05hbENHLTZBMjRpSk8zelY?oc=5",
-  "headline": "കൊൽക്കത്ത ഡെർബി തുടങ്ങി",
-  "hook": "ഇന്ത്യൻ ഫുട്ബോളിലെ ഏറ്റവും വലിയ മത്സരം ആരംഭിച്ചു",
-  "what": "ഇന്ത്യൻ സൂപ്പർ ലീഗിൽ ഇസ്റ്റ് ബംഗാൾ, മോഹൻ ബഗാൻ എതിരെ മത്സരിക്കുന്നു. ആദ്യ പകുതി ഗോൾ ഇല്ലാതെ അവസാനിച്ചു. രണ്ട് ടീമുകളും ഗോൾ ഉണ്ടാക്കാൻ അവസരങ്ങളുണ്ടായിരുന്നു, പക്ഷേ ഫലപ്രദമായില്ല.",
-  "why": "ഇന്ത്യൻ ഫുട്ബോൾ ആരാധകർക്ക് ഈ മത്സരം പ്രധാനപ്പെട്ടതാണ്. ഇത് ഒരു ഹൈലൈറ്റ് ചെയ്ത ഡെർബി മത്സരമാണ്. ഇന്ത്യയിൽ നിന്നുള്ള ലൈവ് സ്ട്രീമിംഗും ടെലികാസ്റ്റും കാണാൻ അവർക്ക് കഴിയും.",
-  "tags": [
-   "ISL",
-   "കൊൽക്കത്ത ഡെർബി",
-   "ഇന്ത്യൻ ഫുട്ബോൾ",
-   "ഇസ്റ്റ് ബംഗാൾ",
-   "മോഹൻ ബഗാൻ"
-  ],
-  "say": "ഇന്ത്യൻ ഫുട്ബോളിലെ ഏറ്റവും വലിയ മത്സരം ആരംഭിച്ചു. ഇന്ത്യൻ സൂപ്പർ ലീഗിൽ ഇസ്റ്റ് ബംഗാൾ, മോഹൻ ബഗാൻ എതിരെ മത്സരിക്കുന്നു. ആദ്യ പകുതി ഗോൾ ഇല്ലാതെ അവസാനിച്ചു. ഇന്ത്യൻ ഫുട്ബോൾ ആരാധകർക്ക് ഈ മത്സരം പ്രധാനപ്പെട്ടതാണ്. ഇത് ഒരു ഹൈലൈറ്റ് ചെയ്ത ഡെർബി മത്സരമാണ്. ഇന്ത്യയിൽ നിന്നുള്ള ലൈവ് സ്ട്രീമിംഗും ടെലികാസ്റ്റും കാണാൻ അവർക്ക് കഴിയും.",
-  "ok": true,
-  "tags_en": [
-   "ISL",
-   "Kolkata Derby",
-   "Indian Football",
-   "East Bengal",
-   "Mohun Bagan"
-  ]
- },
- {
-  "id": "bae134ae3e50",
-  "created": "2026-11-29T21:02:45+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnM5aktjWmdYU0Qzd2VsYnAxcU5qMHNFTkVScjdnTkFtY3kzdWcxeG9ERTV2TzN6WFVCbmNTOHNaRlItMVBVZEZJY05aMDlmS2t6VkNEd2I3YUlLakU0ZVlSanpvS2RLVkxFb0J1QTZ6ZFdKOHdGeTc0OS0xLUllcjJublRIVEtxejAtYUR3dkhUZkE5Y2RsUU1Fa0FKRlpwRVFDVWhmaXFUckhNM3M3Qmw4OFU4MTI2eTRtdThJQmw3eUxrN1Bv?oc=5",
-  "headline": "സയ്യദ് മുഷ്താഖ് അലി ട്രോഫി ആരംഭിച്ചു",
-  "hook": "ഇന്ത്യയിലെ മികച്ച ക്രിക്കറ്റ് താരങ്ങൾ സൂപ്പർ ലീഗിൽ മത്സരിക്കുന്നു",
-  "what": "സയ്യദ് മുഷ്താഖ് അലി ട്രോഫി എലൈറ്റ് 2026 ആരംഭിച്ചു. ഗ്രൂപ്പ് A, ഗ്രൂപ്പ് B എന്നിവയിൽ മത്സരങ്ങൾ നടക്കുന്നു. ബറോഡ, ഡൽഹി എന്നിവർ കളിക്കുന്നു. രാജസ്ഥാൻ, പഞ്ചാബ് മത്സരിക്കുന്നു. കേരളം, വിദർഭ തുടങ്ങിയ മറ്റ് ടീമുകളും പങ്കെടുക്കുന്നു.",
-  "why": "ഇന്ത്യൻ ക്രിക്കറ്റിന്റെ ഉയർന്ന തലത്തിൽ തിരഞ്ഞെടുക്കപ്പെടാൻ സാധ്യതയുള്ള പുതിയ ക്രിക്കറ്റ് താരങ്ങളെ കാണാൻ ഈ ടൂർണമെന്റ് ഒരു മികച്ച അവസരമാണ്. ഇഷ്ടപ്പെട്ട ടീമുകളെയും കളിക്കാരെയും പിന്തുണയ്ക്കാൻ ആരാധകർക്ക് മത്സരങ്ങൾ പിന്തുടരാം.",
-  "tags": [
-   "സയ്യദ് മുഷ്താഖ് അലി ട്രോഫി",
-   "ക്രിക്കറ്റ്",
-   "സൂപ്പർ ലീഗ്",
-   "ഇന്ത്യൻ ക്രിക്കറ്റ്"
-  ],
-  "say": "ഇന്ത്യയിലെ മികച്ച ക്രിക്കറ്റ് താരങ്ങൾ, സൂപ്പർ ലീഗിൽ മത്സരിക്കുന്നു. സയ്യദ് മുഷ്താഖ് അലി ട്രോഫി എലൈറ്റ് 2026 ആരംഭിച്ചു. ഗ്രൂപ്പ് A, ഗ്രൂപ്പ് B എന്നിവയിൽ മത്സരങ്ങൾ നടക്കുന്നു. ബറോഡ, ഡൽഹി കളിക്കുന്നു. രാജസ്ഥാൻ, പഞ്ചാബ് മത്സരിക്കുന്നു. കേരളം, വിദർഭ തുടങ്ങിയ മറ്റ് ടീമുകളും പങ്കെടുക്കുന്നു. ഇന്ത്യൻ ക്രിക്കറ്റിന്റെ ഉയർന്ന തലത്തിൽ എത്താൻ സാധ്യതയുള്ള പുതിയ ക്രിക്കറ്റ് താരങ്ങളെ കാണാൻ, ഈ ടൂർണമെന്റ് മികച്ച അവസരമാണ്. നിങ്ങളുടെ ഇഷ്ടപ്പെട്ട ടീമുകളെയും കളിക്കാരെയും പിന്തുണയ്ക്കാൻ മത്സരങ്ങൾ പിന്തുടരാം.",
-  "ok": true,
-  "tags_en": [
-   "Syed Mushtaq Ali Trophy",
-   "cricket",
-   "Super League",
-   "Indian cricket"
-  ]
- },
- {
-  "id": "86398462d4e2",
-  "created": "2026-11-29T11:10:10+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
-  "headline": "ഡെലിമിറ്റേഷൻ ബില്ലിന് കോൺഗ്രസ്സ് സ്റ്റാലിനും പവറുമായുള്ള കൂടിക്കാഴ്ചകൾ",
-  "hook": "ബിൽ മുന്നേറുമ്പോൾ, എല്ലാ പാർട്ടികളും പിന്തുണ നേടാൻ ശ്രമിക്കുന്നു.",
-  "what": "ഡെലിമിറ്റേഷൻ ബിൽ ചർച്ചയിൽ, കോൺഗ്രസ്സ് നേതാക്കൾ തമിഴ്നാട് പ്രധാനമന്ത്രിയായ എം കെ സ്റ്റാലിനും ഷരദ് പവറുമായി കൂടിക്കാഴ്ച നടത്താൻ പദ്ധതിയിടുന്നു. അതേ സമയം DMK ഇതിനകം BJP സർക്കാരിന് പിന്തുണ പ്രഖ്യാപിച്ചു, അവരുടെ എംപികൾ ഹോം മിനിസ്ട്രി അമിത് ഷാഹുമായി കൂടി ബില്ലിന് പിന്തുണ നൽകി.",
-  "why": "ഈ ബിൽ തിരഞ്ഞെടുപ്പുകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതിനാൽ, ഭാവി തെരഞ്ഞെടുപ്പുകളും പ്രതിനിധിത്വവും ബാധിക്കാം; അതിനാൽ യുവജനങ്ങൾ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
-  "tags": [
-   "ഡെലിമിറ്റേഷൻ",
-   "രാഷ്ട്രീയം",
-   "യുവാക്കൾ",
-   "ഇന്ത്യ",
-   "തിരഞ്ഞെടുപ്പ്"
-  ],
-  "say": "ഡെലിമിറ്റേഷൻ ബിൽ മുന്നേറുമ്പോൾ, എല്ലാ പാർട്ടികളും പിന്തുണ തേടുന്നു. കോൺഗ്രസ്സ് നേതാക്കൾ തമിഴ്നാട് പ്രധാനമന്ത്രിയായ എം കെ സ്റ്റാലിനും ഷരദ് പവറുമായി കൂടിക്കാഴ്ച നടത്താൻ പദ്ധതിയിടുന്നു. അതേ സമയം DMK ഇതിനകം BJP സർക്കാരിന് പിന്തുണ പ്രഖ്യാപിച്ചു. അവരുടെ എംപികൾ ഹോം മിനിസ്ട്രി അമിത് ഷാഹുമായി കൂടി ബില്ലിന് പിന്തുണ നൽകി. ഈ ബിൽ തിരഞ്ഞെടുപ്പുകളുടെ പരിധി മാറ്റാൻ സാധ്യതയുള്ളതിനാൽ, ഭാവി തെരഞ്ഞെടുപ്പുകളും പ്രതിനിധിത്വവും ബാധിക്കാം. അതിനാൽ യുവജനങ്ങൾ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയണം.",
-  "ok": true,
-  "tags_en": [
-   "delimitation",
-   "politics",
-   "youth",
-   "India",
-   "elections"
-  ],
-  "beats": {
-   "cover": "WHO WILL REDRAW INDIA'S MAP?",
-   "cover_accent": "REDRAW",
-   "beats": [
-    {
-     "title": "WHO WILL REDRAW?",
-     "accent": "REDRAW",
-     "query": "parliament building",
-     "en": "A new Delimitation Bill is set to reshape India's electoral map. But who’s really pulling the strings?",
-     "ml": "ഒരു പുതിയ ഡിലിമിറ്റേഷൻ ബിൽ ഇന്ത്യയുടെ തിരഞ്ഞെടുപ്പ് മാപ്പ് മാറ്റാൻ പോകുന്നു. പക്ഷേ, ഇതിന് പിന്നിൽ ആരാണ്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians handshake",
-     "en": "It’s not just the BJP; Congress is reaching out to Tamil Nadu’s M.K. Stalin and veteran Sharad Pawar for support.",
-     "ml": "ഇത് വെറും ബി.ജെ.ഡി മാത്രമല്ല; കോൺഗ്രസ് ടി.എൻ.യുടെ എം.കെ. സ്റ്റാലിനും സീനിയർ ശർദ് പവറിനും പിന്തുണ തേടുകയാണ്."
-    },
-    {
-     "title": "CONGRESS SEEKING ALLIES",
-     "accent": "ALLIES",
-     "query": "Stalin meeting",
-     "en": "Congress leaders are planning meetings with Stalin and Pawar to win their backing for the bill.",
-     "ml": "കോൺഗ്രസ് നേതാക്കൾ സ്റ്റാലിനും പവറിനും കൂടിക്കാഴ്ചകൾ ക്രമീകരിച്ച് ബില്ലിന് പിന്തുണ നേടാൻ ശ്രമിക്കുന്നു."
-    },
-    {
-     "title": "DMK BACKS BJP",
-     "accent": "DMK",
-     "query": "DMK MPs",
-     "en": "Meanwhile, the DMK has already pledged support, with its MPs meeting Home Minister Amit Shah.",
-     "ml": "അതേസമയം, ഡി.എം.കെ. ഇതിനകം പിന്തുണ പ്രഖ്യാപിച്ചു, അവരുടെ എം.പിമാർ ഹോം മിനിസ്ട്രർ അമിത് ഷാഹുമായി കൂടിക്കാഴ്ച നടത്തി."
-    },
-    {
-     "title": "BILL IMPACT",
-     "accent": "IMPACT",
-     "query": "voting booth map",
-     "en": "If passed, the bill will redraw constituency boundaries, changing how votes are counted in future elections.",
-     "ml": "ബിൽ അംഗീകരിക്കപ്പെടുകയാണെങ്കിൽ, തിരഞ്ഞെടുപ്പ് മേഖലയുടെ അതിർത്തികൾ വീണ്ടും വരയ്ക്കപ്പെടും, ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ വോട്ടുകൾ എങ്ങനെ എണ്ണപ്പെടും എന്ന് മാറ്റം വരും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, these shifts could decide who represents you and which issues reach Parliament.",
-     "ml": "ഇന്ത്യൻ ടെൻ‌എജ്‌കൾക്ക്, ഈ മാറ്റങ്ങൾ നിങ്ങൾക്ക് ആരാണ് പ്രതിനിധി ആകുന്നത്, ഏത് വിഷയങ്ങൾ പാർലമെന്റിൽ എത്തുന്നു എന്നതിനെ ബാധിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d64572bbf68a",
-  "created": "2026-11-29T11:10:20+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/power-axes-are-shifting-rajnath-singh-tells-nda-cadets-to-shift-from-manpower-to-technology-101795929029064.html",
-  "headline": "രാജ്നാഥ് സിംഗ് NDA ക്യാഡറ്റുകൾക്ക് സാങ്കേതികതയ്ക്ക് മുൻഗണന നൽകാൻ ആവശ്യപ്പെട്ടു",
-  "hook": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും.",
-  "what": "രാജ്നാഥ് സിംഗ് ദേശീയ പ്രതിരോധ അക്കാദമി (NDA) ക്യാഡറ്റുകൾക്ക് സംസാരിച്ച്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റണമെന്ന് പറഞ്ഞു. ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കേണ്ടതുണ്ട് എന്ന് അദ്ദേഹം ഊന്നി.",
-  "why": "പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഈ മാറ്റം പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. ബന്ധപ്പെട്ട സാങ്കേതിക കഴിവുകൾ വികസിപ്പിക്കുന്നത് ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ സഹായിക്കും.",
-  "tags": [
-   "പ്രതിരോധം",
-   "സാങ്കേതികം",
-   "ക്യാഡറ്റുകൾ",
-   "കരിയർ",
-   "ഭാവി"
-  ],
-  "say": "ഭാവിയിലെ യുദ്ധങ്ങൾ സൈനികരുടെ എണ്ണംക്കല്ല, സാങ്കേതിക വിദ്യയിലാകും. രാജ്നാഥ് സിംഗ്, NDA ക്യാഡറ്റുകൾക്ക്, സൈന്യത്തിന്റെ ശക്തി manpower-ൽ നിന്ന് സാങ്കേതികതയിലേക്ക് മാറ്റാൻ ആവശ്യപ്പെട്ടു. കൂടാതെ, ജനസംഖ്യാ വളർച്ച ഇന്ത്യയുടെ പുരോഗതിക്ക് തടസ്സമാകാതെ ഉറപ്പാക്കണം എന്ന് അദ്ദേഹം ഊന്നി. പ്രതിരോധം അല്ലെങ്കിൽ സാങ്കേതിക മേഖലയിൽ കരിയർ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. സാങ്കേതിക കഴിവുകൾ വികസിപ്പിച്ചാൽ ഭാവിയിലെ ആവശ്യങ്ങളോട് പൊരുത്തപ്പെടാൻ കഴിയും.",
-  "ok": true,
-  "tags_en": [
-   "defence",
-   "technology",
-   "NDA",
-   "career",
-   "India"
-  ],
-  "beats": {
-   "cover": "BATTLES NEED TECH?",
-   "cover_accent": "TECH",
-   "beats": [
-    {
-     "title": "FUTURE BATTLES?",
-     "accent": "BATTLES",
-     "query": "drone coastline sunrise",
-     "en": "Future battles will rely more on gadgets than sheer numbers.",
-     "ml": "ഭാവിയിലെ യുദ്ധങ്ങൾ ഗതാഗതങ്ങളെ ആശ്രയിക്കും. എണ്ണം കൂടിയതല്ല."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "army base parade",
-     "en": "But actually, future battles are going high-tech.",
-     "ml": "പക്ഷേ, ഭാവിയിലെ യുദ്ധങ്ങൾ ഉയർന്ന സാങ്കേതികവിദ്യയിലാണ്."
-    },
-    {
-     "title": "RAJNATH SPEAKS",
-     "accent": "RAJNATH",
-     "query": "defence academy cadets",
-     "en": "Rajnath Singh urged NDA cadets to prioritize tech over manpower.",
-     "ml": "റാജ്നാഥ് സിംഗ് NDA ആയിരക്കാർക്ക് സമവാക്യം പറഞ്ഞു. ടെക്കോളജിയെ മുൻഗണമാക്കണം."
-    },
-    {
-     "title": "TECH OVER MANPOWER",
-     "accent": "TECH",
-     "query": "soldier tablet training",
-     "en": "Rajnath urged a shift from manpower to advanced technology. He warned India’s changing demographic profile should not become a barrier.",
-     "ml": "അദ്ദേഹം മനുഷ്യശേഖരത്തിൽ നിന്ന് ടെക്കോളജിയിലേക്ക് മാറണം. ഇന്ത്യയുടെ മാറിക്കൊണ്ടിരിക്കുന്ന ജനസംഖ്യാ വിഭജനം പ്രഗതിയെ തടയരുത്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "student coding defence",
-     "en": "For defence or tech careers, demand for emerging tech skills is growing. Building expertise can align with the sector’s new direction.",
-     "ml": "പുതിയ ടെക്കോളജി വൈദഗ്ധ്യങ്ങൾക്ക് ഇത് പ്രധാനം. ടെക്കോളജി വൈദഗ്ധ്യം വളർത്തണം."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

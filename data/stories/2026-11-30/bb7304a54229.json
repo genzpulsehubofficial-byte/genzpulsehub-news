@@ -1,0 +1,92 @@
+{
+ "id": "bb7304a54229",
+ "created": "2026-11-30T21:32:18+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "WIRED",
+ "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56QXF0dUM3ZXE0X2pBMzhnSXNnV1A2cGJ0OFpXSURQZm1Ua0lsSG9neWxqaVgxdko0SzA0RlZVS3luLVM2TjV0aG9DaHRBdktiQUZMSENWZ0JucENYTkZnS05jMGJuQzlhbFh4WUdmeGpMZ2RB?oc=5",
+ "source_count": 3,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Cyber Monday Headphone Deals",
+  "hook": "Get huge discounts on top headphones now",
+  "what": "Several top headphone brands are offering big discounts on their products. Brands like Sony and Bose are slashing prices on some of their best models. These deals are available for Cyber Monday",
+  "why": "Young Indians can take advantage of these deals to get high-quality headphones at lower prices. They can check out the available options and choose the best one for their needs",
+  "tags": [
+   "CyberMonday",
+   "Headphones",
+   "Deals",
+   "Tech"
+  ]
+ },
+ "ml": {
+  "headline": "സൈബർ മണ്ടയിലെ ഹെഡ്ഫോൺ വിളവുകൾ",
+  "hook": "ഹെഡ്ഫോണുകൾക്ക് വലിയ കുറെച്ച",
+  "what": "നിരവധി പ്രമുഖ ഹെഡ്ഫോൺ ബ്രാൻഡുകൾ അവരുടെ ഉത്പന്നങ്ങളിൽ വലിയ കുറെച്ച വാഗ്ദാനം ചെയ്യുന്നു. സോണി, ബോസ് തുടങ്ങിയ ബ്രാൻഡുകൾ അവരുടെ മികച്ച മോഡലുകളിൽ വില കുറയ്ക്കുന്നു. സൈബർ മണ്ടയിലാണ് ഈ വിളവുകൾ ലഭ്യമാകുന്നത്.",
+  "why": "യുവ ഇന്ത്യക്കാർക്ക് ഈ വിളവുകളെ ഉപയോഗിച്ച് ഉയർന്ന നിലവാരമുള്ള ഹെഡ്ഫോണുകൾ കുറഞ്ഞ വിലയ്ക്ക് ലഭിക്കാം. അവർക്ക് ലഭ്യമായ ഓപ്ഷനുകൾ പരിശോധിക്കാവുന്നതും അവരുടെ ആവശ്യങ്ങൾക്ക് ഏറ്റവും മികച്ചത് തിരഞ്ഞെടുക്കാവുന്നതുമാണ്.",
+  "tags": [
+   "സൈബർമണ്ടയിൽ",
+   "ഹെഡ്ഫോൺ",
+   "വിളവുകൾ",
+   "ടെക്ക്"
+  ],
+  "say": "ഹെഡ്ഫോൺ വാങ്ങാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുണ്ടോ. സൈബർ മണ്ടയിൽ നിരവധി ഹെഡ്ഫോൺ ബ്രാൻഡുകൾ വലിയ കുറെച്ച വാഗ്ദാനം ചെയ്യുന്നു. സോണി, ബോസ് എന്നിവയുൾപ്പെടെയുള്ള ബ്രാൻഡുകൾ അവരുടെ മികച്ച മോഡലുകളിൽ വില കുറയ്ക്കുന്നു. നിങ്ങൾക്ക് ഉയർന്ന നിലവാരമുള്ള ഹെഡ്ഫോണുകൾ കുറഞ്ഞ വിലയ്ക്ക് ലഭിക്കാം. നിങ്ങൾക്ക് ലഭ്യമായ ഓപ്ഷനുകൾ പരിശോധിക്കാം, നിങ്ങളുടെ ആവശ്യങ്ങൾക്ക് ഏറ്റവും മികച്ചത് തിരഞ്ഞെടുക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "CyberMonday",
+   "Headphones",
+   "Deals",
+   "Tech"
+  ]
+ },
+ "beats": {
+  "cover": "BIG HEADPHONE SALE",
+  "cover_accent": "BIG",
+  "beats": [
+   {
+    "title": "HEADPHONE SALE",
+    "accent": "HEADPHONE",
+    "query": "headphones on sale",
+    "en": "Get huge discounts on top headphones now. Several top brands are offering big discounts.",
+    "ml": "Headphone-ude valare discount undu, ethu top brands thanne undu."
+   },
+   {
+    "title": "TOP BRANDS",
+    "accent": "TOP",
+    "query": "Sony Bose logos",
+    "en": "Brands like Sony and Bose are slashing prices on some of their best models.",
+    "ml": "Sony, Bose poole adyam best models-il price slash cheyyunnu."
+   },
+   {
+    "title": "CYBER MONDAY",
+    "accent": "CYBER",
+    "query": "Cyber Monday sale",
+    "en": "These deals are available for Cyber Monday.",
+    "ml": "Ithe deals Cyber Monday-kk aavashyam undu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "students with headphones",
+    "en": "But actually, these deals can benefit young Indians who want high-quality headphones.",
+    "ml": "Pakshe, young Indians-kk ethu high-quality headphones undakkanam ennathu benefit undu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indian with iPhone",
+    "en": "They can check out the available options and choose the best one for their needs.",
+    "ml": "Avarkk available options check cheyyanam, avare adyam best one edukkanam."
+   },
+   {
+    "title": "GRAB THE DEAL",
+    "accent": "DEAL",
+    "query": "UPI payment online",
+    "en": "So, take advantage of these deals to get high-quality headphones at lower prices.",
+    "ml": "So, ivalkku advantage edukkan, high-quality headphones lower prices-il edukkan."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "b5c189524fd6",
+ "created": "2026-11-30T21:33:57+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/keralam-student-with-hearing-speech-impairment-wins-election-through-sign-language-campaign-qz8tbwzo",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Student Wins Election",
+  "hook": "Hearing and speech impaired student achieves surprise win",
+  "what": "A student with hearing and speech impairment has won an election at an ITI in Thiruvananthapuram. The student campaigned using sign language. The election was for the cultural affairs secretary post.",
+  "why": "This win is an inspiration to young Indians with disabilities. It shows that with determination, anyone can achieve their goals.",
+  "tags": [
+   "election win",
+   "sign language",
+   "student achievement"
+  ]
+ },
+ "ml": {
+  "headline": "കേൾവി വാക്ക് തകരാറുള്ള വിദ്യാർത്ഥി തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു",
+  "hook": "കേൾവി വാക്ക് തകരാറുള്ള വിദ്യാർത്ഥി അസാധാരണ വിജയം നേടി",
+  "what": "തിരുവനന്തപുരത്തെ ഒരു ഐടിഐയിൽ കേൾവി വാക്ക് തകരാറുള്ള ഒരു വിദ്യാർത്ഥി തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു. സൈൻ ലാംഗ്വേജ് ഉപയോഗിച്ചാണ് വിദ്യാർത്ഥി പ്രചാരണം നടത്തിയത്. സാംസ്കാരിക കാര്യങ്ങളുടെ സെക്രട്ടറി പദവിയ്ക്കായിരുന്നു തെരഞ്ഞെടുപ്പ്.",
+  "why": "ഇത് ശാരീരിക വൈകല്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് പ്രചോദനമായി മാറുന്നു. നിര്ണായകത്വത്തോടെ ആരും തന്റെ ലക്ഷ്യങ്ങൾ കൈവരിക്കാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "തെരഞ്ഞെടുപ്പ് വിജയം",
+   "സൈൻ ഭാഷ",
+   "വിദ്യാർത്ഥി നേട്ടം"
+  ],
+  "say": "തിരുവനന്തപുരത്തെ ഒരു ഐടിഐയിൽ, കേൾവി വാക്ക് തകരാറുള്ള ഒരു വിദ്യാർത്ഥി. തെരഞ്ഞെടുപ്പിൽ വിജയിച്ചു. സൈൻ ലാംഗ്വേജ് ഉപയോഗിച്ചാണ് പ്രചാരണം നടത്തിയത്. സാംസ്കാരിക കാര്യങ്ങളുടെ സെക്രട്ടറി പദവിയായിരുന്നു ലക്ഷ്യം. ഇത് ശാരീരിക വൈകല്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് പ്രചോദനമായി മാറുന്നു. നിര്ണായകത്വത്തോടെ, ആരും തന്റെ ലക്ഷ്യങ്ങൾ കൈവരിക്കാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "election win",
+   "sign language",
+   "student achievement"
+  ]
+ },
+ "beats": {
+  "cover": "STUDENT WINS BIG",
+  "cover_accent": "WINS",
+  "beats": [
+   {
+    "title": "CAN'T SPEAK WIN?",
+    "accent": "SPEAK",
+    "query": "aerial Thiruvananthapuram",
+    "en": "A student with hearing and speech impairment has won an election at an ITI in Thiruvananthapuram. This is a surprise win for many.",
+    "ml": "Thiruvananthapuram ile ITI ile, chetta hearing, speech impairment unda student, election ile win cheythu. Ithu araccha surprise win aanu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "students campaigning",
+    "en": "But actually, the student's campaign was unique, using sign language to connect with voters.",
+    "ml": "Pakshe, actually, student ine campaign unique aanu, sign language use cheythu voters ne connect cheyyan."
+   },
+   {
+    "title": "HOW DID HE...",
+    "accent": "HE",
+    "en": "The student ran for the cultural affairs secretary post and won.",
+    "ml": "Student cultural affairs secretary post ile election ile run cheythu, win cheythu.",
+    "query": "students election hall"
+   },
+   {
+    "title": "WHAT HE DID",
+    "accent": "DID",
+    "query": "sign language",
+    "en": "The student used sign language to campaign and inspire others.",
+    "ml": "Student sign language use cheythu campaign cheyyan, others ne inspire cheyyan."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students with disabilities",
+    "en": "This win is an inspiration to young Indians with disabilities, showing that with determination, anyone can achieve their goals.",
+    "ml": "Ithu win young Indians with disabilities ne inspiration aanu, determination unda, arthamulla goal achieve cheyyam ennathinodu proof aanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}
