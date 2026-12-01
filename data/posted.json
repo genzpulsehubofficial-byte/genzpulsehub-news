@@ -1897,6 +1897,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17917504509284914",
    "facebook": "skipped (daily cap/pause)"
+  },
+  "772e1fadcbed": {
+   "at": "2026-12-01 23:17",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18105386978342314",
+   "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
   }
  }
 }
