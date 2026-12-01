@@ -1855,6 +1855,12 @@
    "youtube": "https://youtube.com/shorts/oln9pcBJqpM",
    "instagram": "ig:18645312244022977",
    "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
+  },
+  "93f36b3a9bfc": {
+   "at": "2026-12-01 16:49",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17978939213943124",
+   "facebook": "skipped (daily cap/pause)"
   }
  }
 }
