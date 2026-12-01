@@ -1,0 +1,95 @@
+{
+ "id": "6b3e7c857602",
+ "created": "2026-12-01T15:25:01+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "Inc42",
+ "source_url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Bengaluru AI Startup Secures $27 Million Seed Funding",
+  "hook": "A new AI venture just landed big backing.",
+  "what": "Soket AI, based in Bengaluru, completed a seed round worth $27 million, roughly ₹249 crore. The financing includes government support. The company plans to develop a 120‑billion‑parameter AI model.",
+  "why": "Such investment could boost homegrown AI tech, opening future jobs and services for Indian youth. Keep an eye on emerging AI tools and skill up in data science.",
+  "tags": [
+   "AI",
+   "startup",
+   "funding",
+   "Bengaluru",
+   "tech"
+  ]
+ },
+ "ml": {
+  "headline": "ബെംഗളൂരു AI സ്റ്റാർട്ടപ്പ് 27 മില്യൺ ഡോളർ സീഡ് ഫണ്ടിംഗ് നേടി",
+  "hook": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി.",
+  "what": "ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു.",
+  "why": "ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
+  "tags": [
+   "AI",
+   "സ്റ്റാർട്ടപ്പ്",
+   "ഫണ്ടിംഗ്",
+   "ബെംഗളൂർ",
+   "ടെക്"
+  ],
+  "say": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി. ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു. ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AI",
+   "startup",
+   "funding",
+   "Bengaluru",
+   "tech"
+  ]
+ },
+ "beats": {
+  "cover": "BENGALURU'S AI REVOLUTION",
+  "cover_accent": "REVOLUTION",
+  "beats": [
+   {
+    "title": "BIG MONEY ALERT",
+    "accent": "MONEY",
+    "query": "stack of cash",
+    "en": "A massive amount of money just landed in Bengaluru. A new AI startup secured a huge investment.",
+    "ml": "Bengaluru-ൽ ഒരു വലിയ തുക എത്തിയിരിക്കുന്നു. ഒരു പുതിയ AI startup വമ്പൻ ഇൻവെസ്റ്റ്‌മെന്റ് സ്വന്തമാക്കിയിരിക്കുകയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "confused teenager",
+    "en": "But actually, this isn't just any small funding. We are talking about a massive $27 million.",
+    "ml": "പക്ഷേ ഇത് വെറുമൊരു ചെറിയ തുകയല്ല. ഏകദേശം $27 million, അതായത് ₹249 crore ആണ് ഇതിന്റെ വലിപ്പം."
+   },
+   {
+    "title": "THE SOKET PLAN",
+    "accent": "SOKET",
+    "query": "server room blinking lights",
+    "en": "Soket AI is the name behind this. They are building a massive 120-billion-parameter AI model.",
+    "ml": "Soket AI ആണ് ഈ പ്ലാനിന് പിന്നിൽ. അവർ ഒരു 120-billion-parameter AI model ആണ് വികസിപ്പിക്കുന്നത്."
+   },
+   {
+    "title": "GOVERNMENT BACKING",
+    "accent": "BACKING",
+    "query": "government building",
+    "en": "This seed round even includes government support. It's a huge boost for local tech.",
+    "ml": "ഈ funding-ൽ ഗവൺമെന്റ് സപ്പോർട്ടും ഉണ്ട്. നമ്മുടെ ലോക്കൽ ടെക് ലോകത്തിന് ഇതൊരു വലിയ ബൂസ്റ്റാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "indian youth coding",
+    "en": "Why should you care? This could mean massive new jobs and services for Indian youth.",
+    "ml": "ഇത് നിങ്ങളെ എങ്ങനെ ബാധിക്കും? വരാനിരിക്കുന്ന കാലത്ത് ഇന്ത്യൻ യുവാക്കൾക്ക് പുതിയ ജോലികളും സർവീസുകളും ഇതിലൂടെ ലഭിക്കും."
+   },
+   {
+    "title": "STAY READY",
+    "accent": "READY",
+    "query": "person studying laptop",
+    "en": "Keep an eye on new AI tools. Start skilling up in data science now!",
+    "ml": "പുതിയ AI tools ശ്രദ്ധിക്കുക. ഇപ്പോൾ തന്നെ data science പഠിച്ചു തുടങ്ങിക്കോളൂ!"
+   }
+  ],
+  "ml_ok": true
+ }
+}

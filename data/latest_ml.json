@@ -1,5 +1,185 @@
 [
  {
+  "id": "93f36b3a9bfc",
+  "created": "2026-12-01T15:24:51+05:30",
+  "category": "health",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
+  "headline": "തമിഴ്നാട് 70 വയസ്സിനു മുകളിലുള്ളവർക്കു സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ്",
+  "hook": "70 വയസ്സും അതിലധികവുമുള്ള മുതിർന്നവർക്ക് സംസ്ഥാനത്ത് സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ് ലഭിക്കും.",
+  "what": "സംസ്ഥാന സർക്കാർ 70 വയസ്സോ അതിലധികമോ ഉള്ള എല്ലാ നിവാസികൾക്കും സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ് നൽകുന്ന പദ്ധതി പ്രഖ്യാപിച്ചു. വരുമാനപരിധി ഇല്ല.",
+  "why": "ഇത് കുടുംബങ്ങൾക്ക് മുതിർന്നവരുടെ ചികിത്സാ ചെലവുകൾ കുറയ്ക്കാൻ സഹായിക്കും. ഭാവിയിൽ പദ്ധതിയുടെ വിശദാംശങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "തമിഴ്നാട്",
+   "മുതിർന്നവർ",
+   "ആരോഗ്യഇൻഷുറൻസ്",
+   "സൗജന്യം"
+  ],
+  "say": "70 വയസ്സോ അതിലധികമോ ഉള്ളവർക്കു സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ്! തമിഴ്നാട് സർക്കാർ എല്ലാ 70 വയസ്സും അതിലധികവുമുള്ള നിവാസികൾക്ക് വരുമാനപരിധി ഇല്ലാതെ ഈ ഇന്‍ഷുറൻസ് നൽകും. ഇതിലൂടെ കുടുംബങ്ങളുടെ ചികിത്സാ ചെലവ് കുറയും. പദ്ധതിയുടെ കൂടുതൽ വിവരങ്ങൾ ഉടൻ അറിയാം.",
+  "ok": true,
+  "tags_en": [
+   "TamilNadu",
+   "seniorcare",
+   "healthinsurance",
+   "freecover"
+  ],
+  "beats": {
+   "cover": "FREE HEALTH COVER FOR SENIORS!",
+   "cover_accent": "FREE",
+   "beats": [
+    {
+     "title": "FREE INSURANCE?",
+     "accent": "FREE",
+     "query": "elderly couple smiling",
+     "en": "Did you know seniors 70 and above in Tamil Nadu can get health insurance absolutely free?",
+     "ml": "നിങ്ങൾക്കറിയാമോ, തമിഴ്നാട്ടിലെ 70 വയസ്സിന് മുകളിലുള്ളവർക്കു ആരോഗ്യ ഇൻഷുറൻസ് പൂർണ്ണമായി സൗജന്യമായി ലഭിക്കുന്നു?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government building Tamil Nadu",
+     "en": "But actually, the state government just launched a scheme covering every resident aged 70 or more—no income test needed.",
+     "ml": "പക്ഷേ, സർക്കാർ ഇപ്പോൾ 70 വയസ്സോ അതിലധികമോ ഉള്ള ഓരോ നിവാസിക്കും, വരുമാന പരിശോധന ഇല്ലാതെ, ഒരു പദ്ധതി ആരംഭിച്ചു."
+    },
+    {
+     "title": "WHO QUALIFIES?",
+     "accent": "QUALIFIES",
+     "query": "senior citizen ID card",
+     "en": "If you’re 70 or older and live in Tamil Nadu, you’re automatically eligible.",
+     "ml": "നിങ്ങൾ 70 വയസ്സോ അതിലധികമോ, തമിഴ്നാട്ടിൽ താമസിക്കുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് സ്വയമേവ യോഗ്യത ലഭിക്കും."
+    },
+    {
+     "title": "WHAT’S COVERED?",
+     "accent": "COVERED",
+     "query": "hospital ward doctor",
+     "en": "The plan pays for hospitalisation, surgeries and medicines at government and empanelled private hospitals.",
+     "ml": "ഈ പദ്ധതിയിലൂടെ ആശുപത്രി പ്രവേശനം, ശസ്ത്രക്രിയ, മരുന്നുകൾ എന്നിവയ്ക്ക് പണം അടയ്ക്കേണ്ടതില്ല."
+    },
+    {
+     "title": "HOW TO ENROLL?",
+     "accent": "ENROLL",
+     "query": "senior citizen applying at office",
+     "en": "You just need to register at your local health office or online—no paperwork proving income.",
+     "ml": "നിങ്ങൾക്ക് നിങ്ങളുടെ സമീപത്തെ ആരോഗ്യ ഓഫിസിൽ അല്ലെങ്കിൽ ഓൺലൈനിൽ രജിസ്റ്റർ ചെയ്യാം—വരുമാന തെളിവ് ആവശ്യമില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young family with grandparents",
+     "en": "This safety net eases the financial burden on young families, letting them focus on caring for their elders.",
+     "ml": "ഇത് യുവ കുടുംബങ്ങൾക്ക് ചെലവു ഭാരം കുറയ്ക്കും, മുതിർന്നവരെ സ്നേഹത്തോടെ സംരക്ഷിക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "6b3e7c857602",
+  "created": "2026-12-01T15:25:01+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Inc42",
+  "source_url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+  "headline": "ബെംഗളൂരു AI സ്റ്റാർട്ടപ്പ് 27 മില്യൺ ഡോളർ സീഡ് ഫണ്ടിംഗ് നേടി",
+  "hook": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി.",
+  "what": "ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു.",
+  "why": "ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
+  "tags": [
+   "AI",
+   "സ്റ്റാർട്ടപ്പ്",
+   "ഫണ്ടിംഗ്",
+   "ബെംഗളൂർ",
+   "ടെക്"
+  ],
+  "say": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി. ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു. ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AI",
+   "startup",
+   "funding",
+   "Bengaluru",
+   "tech"
+  ],
+  "beats": {
+   "cover": "BENGALURU'S AI REVOLUTION",
+   "cover_accent": "REVOLUTION",
+   "beats": [
+    {
+     "title": "BIG MONEY ALERT",
+     "accent": "MONEY",
+     "query": "stack of cash",
+     "en": "A massive amount of money just landed in Bengaluru. A new AI startup secured a huge investment.",
+     "ml": "Bengaluru-ൽ ഒരു വലിയ തുക എത്തിയിരിക്കുന്നു. ഒരു പുതിയ AI startup വമ്പൻ ഇൻവെസ്റ്റ്‌മെന്റ് സ്വന്തമാക്കിയിരിക്കുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "confused teenager",
+     "en": "But actually, this isn't just any small funding. We are talking about a massive $27 million.",
+     "ml": "പക്ഷേ ഇത് വെറുമൊരു ചെറിയ തുകയല്ല. ഏകദേശം $27 million, അതായത് ₹249 crore ആണ് ഇതിന്റെ വലിപ്പം."
+    },
+    {
+     "title": "THE SOKET PLAN",
+     "accent": "SOKET",
+     "query": "server room blinking lights",
+     "en": "Soket AI is the name behind this. They are building a massive 120-billion-parameter AI model.",
+     "ml": "Soket AI ആണ് ഈ പ്ലാനിന് പിന്നിൽ. അവർ ഒരു 120-billion-parameter AI model ആണ് വികസിപ്പിക്കുന്നത്."
+    },
+    {
+     "title": "GOVERNMENT BACKING",
+     "accent": "BACKING",
+     "query": "government building",
+     "en": "This seed round even includes government support. It's a huge boost for local tech.",
+     "ml": "ഈ funding-ൽ ഗവൺമെന്റ് സപ്പോർട്ടും ഉണ്ട്. നമ്മുടെ ലോക്കൽ ടെക് ലോകത്തിന് ഇതൊരു വലിയ ബൂസ്റ്റാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "indian youth coding",
+     "en": "Why should you care? This could mean massive new jobs and services for Indian youth.",
+     "ml": "ഇത് നിങ്ങളെ എങ്ങനെ ബാധിക്കും? വരാനിരിക്കുന്ന കാലത്ത് ഇന്ത്യൻ യുവാക്കൾക്ക് പുതിയ ജോലികളും സർവീസുകളും ഇതിലൂടെ ലഭിക്കും."
+    },
+    {
+     "title": "STAY READY",
+     "accent": "READY",
+     "query": "person studying laptop",
+     "en": "Keep an eye on new AI tools. Start skilling up in data science now!",
+     "ml": "പുതിയ AI tools ശ്രദ്ധിക്കുക. ഇപ്പോൾ തന്നെ data science പഠിച്ചു തുടങ്ങിക്കോളൂ!"
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "eb3d48758c4e",
+  "created": "2026-12-01T15:25:20+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1pfTF9KcUFISTQ5eTBCeHdmUTFEUUJoNHg5b05iM0VOaWl2WWFGVVdNMXVnR0F2Y21LNWszQzZkaWQyV0g1c05hT09JdWZDdzl3d3RaaE96bVRPcGpORlF1MS1iQ0Q3eVF4UmdUZExkN2VXUDVKb1hHYW5oc1dmalBaSFhhTW5EbF83cHpQbkVmT195eXZYVFlSdzdYdlZHYTVfbGVUZks3dzFRQXpSM180bW81eG5Zak01ckdZNlJlVkxXLUllZFZBbFk2TlNfb2o5WNIB3AFBVV95cUxPMkV3RGlJaWQ1dzJ4b0Z5WUl4dzBzR0Jna2xzdVcyQ2FTZHRaYV9SVVA0X2Z1UDdrVEVWVFhqZXRScVp2bC1JNzNWeFVsNS1MOHVMMW92djM3Ti1IbV8xejF5SnBtQmVRSXFNdk5NN2dsb3lqdl9WVFBHM3RVSkYyMEVXbm5LNnRleWFGTmFKdUdMeXVFeC0xYWNvRWlwX21ZZTVRY0FqTFZCd1VDSE9YNjZnUmx0eDlOSzJWQWwwZzVXaWFTeDZrLV85TUtQUHB6SU1vd3lxb0o5Ymg5?oc=5",
+  "headline": "VD Satheesan പറയുന്നു ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് AI നിരീക്ഷണത്തെക്കുറിച്ചാണ്",
+  "hook": "അവൻ വ്യക്തമാക്കിയതു: ഇത് കോളുകൾ കേടാക്കുന്നതല്ല, AI നിരീക്ഷണമാണ്.",
+  "what": "കേരളത്തിന്റെ നിയമമന്ത്രിയായ VD Satheesan, ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് സംബന്ധിച്ച് വിമർശനം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞത്, ആ അഭിപ്രായം പരമ്പരാഗത കോളുകൾ കേടാക്കുന്നതല്ല, AI‑അധിഷ്ഠിത നിരീക്ഷണത്തെക്കുറിച്ചാണെന്ന്.",
+  "why": "ഇത് യുവാക്കൾക്ക് സ്വകാര്യതയും പുതിയ സാങ്കേതികവിദ്യയുടെ സ്വാധീനവും മനസ്സിലാക്കാൻ സഹായിക്കും. AI നിരീക്ഷണ ഉപകരണങ്ങളും ഡാറ്റാ സുരക്ഷയും കുറിച്ച് ജാഗ്രത പാലിക്കുക.",
+  "tags": [
+   "VD Satheesan",
+   "AI നിരീക്ഷണം",
+   "സ്വകാര്യത",
+   "കേരളം",
+   "ടെക്"
+  ],
+  "say": "VD Satheesan പറഞ്ഞു: ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് AI നിരീക്ഷണത്തെക്കുറിച്ചാണ്. അദ്ദേഹം ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പിനെക്കുറിച്ച് വിമർശനം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞത്, ഇത് കോളുകൾ കേടാക്കുന്നില്ല, AI‑അധിഷ്ഠിത നിരീക്ഷണമാണ്. ഇത് യുവാക്കൾക്ക് സ്വകാര്യതയും പുതിയ സാങ്കേതികവിദ്യയുടെ സ്വാധീനവും മനസ്സിലാക്കാൻ സഹായിക്കും. AI നിരീക്ഷണ ഉപകരണങ്ങളും ഡാറ്റാ സുരക്ഷയും കുറിച്ച് ജാഗ്രത പാലിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "VD Satheesan",
+   "AI surveillance",
+   "privacy",
+   "Kerala",
+   "tech"
+  ]
+ },
+ {
   "id": "c0ddecf7b418",
   "created": "2026-12-01T05:09:14+05:30",
   "category": "headlines",
@@ -1568,180 +1748,6 @@
      "query": "students exploring art",
      "en": "So grab your iPhone, head out, and experience the art wave reshaping Kolkata.",
      "ml": "അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത്, പുറത്ത് പോയി, കൊല്കത്തിനെ മാറ്റുന്ന ഈ കലാ തരംഗം അനുഭവിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "cc89761acfdc",
-  "created": "2026-11-30T04:10:19+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-  "headline": "സ്റ്റാർട്ടപ്പുകൾ കണ്ണിലും ത്വക്കിലും ഇലക്ട്രോണിക്സ് ചേർക്കാൻ ശ്രമിക്കുന്നു",
-  "hook": "നിങ്ങളുടെ അടുത്ത ഗാഡ്ജറ്റ് കണ്ണിന്റെ മുകളിൽ അല്ലെങ്കിൽ മുറിവിൽ തന്നെ ഇരിക്കും.",
-  "what": "രണ്ട് പുതിയ കമ്പനികൾ കണ്ണിലോ ത്വക്കിലോ നേരിട്ട് ഇലക്ട്രോണിക് ഘടകങ്ങൾ ചേർക്കുന്ന ഉപകരണങ്ങൾ വികസിപ്പിക്കുന്നു. കണ്ണിനായി സ്മാർട്ട് കോൺടാക്ട് ലെൻസും, ത്വക്കിനായി സ്മാർട്ട് ബാൻഡേജും ആരോഗ്യ ഡാറ്റ നിരീക്ഷിക്കാൻ കഴിയും.",
-  "why": "ഇത് യുവാക്കൾക്ക് ആരോഗ്യമോ ഡിജിറ്റൽ അനുഭവമോ മെച്ചപ്പെടുത്താൻ സഹായിക്കും, അതിനാൽ പുതിയ ലോഞ്ചുകളും ആപ്പ് അപ്ഡേറ്റുകളും ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "വെയറബിൾ",
-   "ടെക്",
-   "ഭാവി",
-   "ആരോഗ്യ",
-   "സ്റ്റാർട്ടപ്പ്"
-  ],
-  "ok": true,
-  "tags_en": [
-   "wearables",
-   "techinnovation",
-   "futuregadgets",
-   "healthtech",
-   "startup"
-  ]
- },
- {
-  "id": "5b5e0c90c568",
-  "created": "2026-11-30T03:18:35+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/pm-modi-meets-top-bjp-ministers-ahead-of-parliament-session-on-delimitation-12393424#publisher=newsstand",
-  "headline": "PM മോഡി 30‑ത്തിലധികം BJP നേതാക്കളുമായി ഡെലിമിറ്റേഷൻ സെഷന്‍ മുമ്പ് കൂടിക്കാഴ്ച",
-  "hook": "വലിയ BJP മീറ്റിംഗ്, ഭാവി തിരഞ്ഞെടുപ്പുകളുടെ മാപ്പുകൾ രൂപപ്പെടുത്താം",
-  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി 30‑ത്തിലധികം MP-കളും മുതിർന്ന BJP നേതാക്കളും കൂടി കൂടിയിരുന്നു. ഈ കൂടിക്കാഴ്ച delimitation സംബന്ധിച്ച Parliament സെഷന്‍ മുമ്പാണ് നടന്നത്.",
-  "why": "delimitation തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ മാറ്റി, ഭാവി തിരഞ്ഞെടുപ്പുകൾക്ക് സ്വാധീനം ചെലുത്തും. യുവ വോട്ടർമാർക്ക് ഈ മാറ്റങ്ങൾ അവരുടെ പ്രദേശത്തെ രാഷ്ട്രീയത്തെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയേണ്ടത് പ്രധാനമാണ്.",
-  "tags": [
-   "PMModi",
-   "BJP",
-   "Delimitation",
-   "Politics",
-   "India"
-  ],
-  "say": "വലിയ BJP മീറ്റിംഗ്, ഭാവി തിരഞ്ഞെടുപ്പുകളുടെ മാപ്പുകൾ രൂപപ്പെടുത്താം. PM മോഡി 30‑ത്തിലധികം MP-കളും മുതിർന്ന BJP നേതാക്കളും കൂടി കൂടിയിരുന്നു. ഈ കൂടിക്കാഴ്ച delimitation സംബന്ധിച്ച Parliament സെഷന്‍ മുമ്പാണ് നടന്നത്. delimitation തിരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിരുകൾ മാറ്റി, ഭാവി തിരഞ്ഞെടുപ്പുകൾക്ക് സ്വാധീനം ചെലുത്തും. യുവ വോട്ടർമാർക്ക് ഈ മാറ്റങ്ങൾ അവരുടെ പ്രദേശത്തെ രാഷ്ട്രീയത്തെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയണം.",
-  "ok": true,
-  "tags_en": [
-   "PMModi",
-   "BJP",
-   "Delimitation",
-   "Politics",
-   "India"
-  ],
-  "beats": {
-   "cover": "BJP MEETING THAT COULD REDRAW MAPS",
-   "cover_accent": "MAPS",
-   "beats": [
-    {
-     "title": "BIG BJP GATHERING?",
-     "accent": "BIG",
-     "query": "politicians meeting",
-     "en": "Did you know a massive BJP meeting could redraw India's election map?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, ഒരു വലിയ BJP കൂടിക്കാഴ്ച ഇന്ത്യയുടെ തെരഞ്ഞെടുപ്പ് മാപ്പ് വീണ്ടും വരയ്ക്കാൻ കാരണമാകാം?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "prime minister handshake",
-     "en": "But actually, it was Prime Minister Narendra Modi himself meeting over 30 MPs and senior ministers.",
-     "ml": "എന്നാൽ, യഥാർത്ഥത്തിൽ, പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡി തന്നെ 30-ലധികം എംപികളെയും മുതിർന്ന മന്ത്രികളെയും കണ്ടുമുട്ടി."
-    },
-    {
-     "title": "WHAT IS DELIM?",
-     "accent": "DELIM",
-     "query": "parliament interior",
-     "en": "They gathered ahead of a parliamentary session on delimitation – the process that redraws constituency boundaries.",
-     "ml": "അവർ ഡെലിമിറ്റേഷൻ സെഷന്‍ മുൻപ് കൂടിക്കാഴ്ച നടത്തി – ഇത് തെരഞ്ഞെടുപ്പ് പ്രദേശങ്ങളുടെ അതിരുകൾ വീണ്ടും വരയ്ക്കുന്ന പ്രക്രിയയാണ്."
-    },
-    {
-     "title": "WHY CHANGE?",
-     "accent": "WHY",
-     "query": "voters polling booth",
-     "en": "Changing boundaries can shift which party wins a seat, affecting representation for millions of voters.",
-     "ml": "അറ്റിരുകൾ മാറുന്നത് ഏത് പാർട്ടി സീറ്റ് നേടും എന്നതിനെ മാറ്റി, ലക്ഷക്കണക്കിന് വോട്ടർമാരുടെ പ്രതിനിധിത്വത്തെ ബാധിക്കും."
-    },
-    {
-     "title": "WHY YOU CARE?",
-     "accent": "YOU",
-     "query": "teenagers using phone",
-     "en": "So, stay tuned – the new map could decide which issues matter most in your hometown.",
-     "ml": "അതിനാൽ, ശ്രദ്ധിക്കുക – പുതിയ മാപ്പ് നിങ്ങളുടെ നാട്ടിലെ പ്രധാന വിഷയങ്ങൾ എന്താണെന്ന് തീരുമാനിക്കും."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "social media scrolling",
-     "en": "Follow reliable news and use apps like UPI to see how delimitation will affect your next vote.",
-     "ml": "വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരുക, UPI പോലുള്ള ആപ്പുകൾ ഉപയോഗിച്ച് ഡെലിമിറ്റേഷൻ നിങ്ങളുടെ അടുത്ത വോട്ടിനെ എങ്ങനെ ബാധിക്കും എന്ന് അറിയുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "53fd5c5dabd6",
-  "created": "2026-11-30T02:29:47+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/patently-false-spacex-denies-report-of-iran-using-starlink-against-us-12393810#publisher=newsstand",
-  "headline": "SpaceX നിരാകരിക്കുന്നു, ഇറാൻ Starlink US‑വിരുദ്ധമായി ഉപയോഗിച്ചു എന്ന ആരോപണം",
-  "hook": "സാറ്റലൈറ്റ് ഇന്റർനെറ്റ് ദൈത്യം കഥ തെറ്റാണെന്ന് പറയുന്നു.",
-  "what": "SpaceX പറഞ്ഞു, ഇറാൻ അവരുടെ Starlink സേവനം യു.എസ്.‑നെ ലക്ഷ്യമാക്കി ഉപയോഗിച്ചു എന്ന റിപ്പോർട്ടുകൾ തെറ്റാണ്. Starlink കുറഞ്ഞ ഉയരത്തിലുള്ള ഉപഗ്രഹങ്ങളുടെ ഒരു നെറ്റ്‌വർക്കാണ്, മൊബൈൽ ഇന്റർനെറ്റ് നൽകുന്നത്.",
-  "why": "സാറ്റലൈറ്റ് ഇന്റർനെറ്റിന്റെ യഥാർത്ഥ ശേഷി മനസ്സിലാക്കുന്നത് തെറ്റിദ്ധാരണകൾ ഒഴിവാക്കാനും യുവാക്കൾക്ക് ആഗോള സാങ്കേതിക സാഹചര്യത്തെക്കുറിച്ച് അറിയാനും സഹായിക്കും.",
-  "tags": [
-   "SpaceX",
-   "Starlink",
-   "Iran",
-   "US",
-   "tech"
-  ],
-  "say": "SpaceX പറയുന്നു, ഇറാൻ Starlink US‑വിരുദ്ധമായി ഉപയോഗിച്ചു എന്ന ആരോപണം തെറ്റാണെന്ന്. SpaceX പറഞ്ഞു, ഇറാൻ അവരുടെ Starlink സേവനം US‑നെ ലക്ഷ്യമാക്കി ഉപയോഗിച്ചു എന്ന് പറഞ്ഞ റിപ്പോർട്ടുകൾ തെറ്റാണ്. Starlink ഒരു കുറഞ്ഞ ഉയരത്തിലുള്ള ഉപഗ്രഹങ്ങളുടെ നെറ്റ്‌വർക്കാണ്, മൊബൈൽ ഇന്റർനെറ്റ് നൽകുന്നത്. സാറ്റലൈറ്റ് ഇന്റർനെറ്റിന്റെ യഥാർത്ഥ ശേഷി മനസ്സിലാക്കുന്നത് തെറ്റിദ്ധാരണകൾ ഒഴിവാക്കും, കൂടാതെ യുവാക്കൾക്ക് ആഗോള സാങ്കേതിക സാഹചര്യത്തെക്കുറിച്ച് അറിയാൻ സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "SpaceX",
-   "Starlink",
-   "Iran",
-   "US",
-   "tech"
-  ],
-  "beats": {
-   "cover": "IRAN VS US: FACTS?",
-   "cover_accent": "FACTS",
-   "beats": [
-    {
-     "title": "IRAN HACKED US?",
-     "accent": "HACKED",
-     "query": "satellite dish",
-     "en": "Did Iran really use SpaceX’s Starlink to launch cyber attacks on the US?",
-     "ml": "Iran Starlink ഉപയോഗിച്ച് US നെ ലക്ഷ്യം വെച്ചോ? അതോ ഒരു കപടം?"
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "spacex logo",
-     "en": "SpaceX says that claim is completely false.",
-     "ml": "SpaceX പറയുന്നു, ആ കഥ പൂർണ്ണമായും തെറ്റാണ്."
-    },
-    {
-     "title": "WHAT IS STARLINK",
-     "accent": "STARLINK",
-     "query": "low orbit satellites",
-     "en": "Starlink is a constellation of low‑orbit satellites that provides mobile internet anywhere on Earth.",
-     "ml": "Starlink ഒരു ലോ‑ഓർബിറ്റ് സാറ്റലൈറ്റ് നെറ്റ്‌വർക്കാണ്, ലോകമെമ്പാടും മൊബൈൽ ഇന്റർനെറ്റ് നൽകുന്നു."
-    },
-    {
-     "title": "IRAN'S CLAIM",
-     "accent": "IRAN",
-     "query": "iran map",
-     "en": "Some reports said Iran used the service to target US networks, but there’s no evidence.",
-     "ml": "ചില റിപ്പോർട്ടുകൾ Iran അത് US നെ ലക്ഷ്യം വെച്ചെന്ന് പറഞ്ഞെങ്കിലും, യാതൊരു തെളിവും ഇല്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers phone",
-     "en": "Knowing the real limits of satellite internet stops misinformation and helps you spot fake news.",
-     "ml": "സാറ്റലൈറ്റ് ഇന്റർനെറ്റിന്റെ യഥാർത്ഥ ശേഷി മനസ്സിലാക്കുന്നത് ഫേക്ക് ന്യൂസ്‌നെ തിരിച്ചറിയാൻ സഹായിക്കും, especially for you."
     }
    ],
    "ml_ok": true
