@@ -3,7 +3,7 @@
  "counts": {
   "en": {
    "youtube": 1,
-   "instagram": 1
+   "instagram": 2
   },
   "ml": {
    "youtube": 1,
@@ -12,9 +12,9 @@
  },
  "pause": {
   "ml:facebook": 1796188673.400772,
-  "en:facebook": 1796180063.6225119
+  "en:facebook": 1796205413.4296865
  },
- "blocked_today": false,
+ "blocked_today": true,
  "last_yt": {
   "en": 1796170876.3954709,
   "ml": 1796170913.424658
