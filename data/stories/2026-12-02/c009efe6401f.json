@@ -1,0 +1,95 @@
+{
+ "id": "c009efe6401f",
+ "created": "2026-12-02T17:19:02+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/delimitation-bill-dmk-mp-kanimozhis-delhi-residence-defaced-traitor-written-on-gate-12406867#publisher=newsstand",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Kanimozhi’s Delhi home vandalised with “Traitor” tag",
+  "hook": "A political figure’s house was graffitied, sparking tension.",
+  "what": "DMK MP Kanimozhi’s residence in Delhi was defaced, with the word “Traitor” painted on the gate. The incident follows the DMK’s exit from the INDIA bloc after Congress ended their long‑standing alliance.",
+  "why": "It shows rising political friction that may influence youth activism and campus debates. Stay informed and discuss peacefully.",
+  "tags": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിൽ ‘TRACTOR’ എന്ന ലേബൽ വച്ച് വഞ്ചിതമായി",
+  "hook": "ഒരു രാഷ്ട്രീയ നേതാവിന്റെ വീട് ഗ്രാഫിറ്റി കൊണ്ട് ചിതറിക്കൊണ്ടിരിക്കുകയാണ്.",
+  "what": "ഡിഎംകെ എംപി കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിന്റെ വാതിലിൽ ‘TRACTOR’ എന്ന് എഴുതിയിട്ടുണ്ട്. കോൺഗ്രസ് പഴയ കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനു ശേഷം, ഡിഎംകെ ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടു.",
+  "why": "ഇത് യുവജനങ്ങളുടെ രാഷ്ട്രീയ ചർച്ചകളിലും സ്വാധീനം ചെലുത്താം. വിവരങ്ങൾ അറിയുകയും ശാന്തമായി ചർച്ച ചെയ്യുകയും ചെയ്യുക.",
+  "tags": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ],
+  "say": "ഒരു രാഷ്ട്രീയ നേതാവിന്റെ വീട് ഗ്രാഫിറ്റി കൊണ്ട് ചിതറിക്കൊണ്ടിരിക്കുകയാണ്. ഡിഎംകെ എംപി കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിന്റെ വാതിലിൽ ‘TRACTOR’ എന്ന് എഴുതിയിട്ടുണ്ട്. കോൺഗ്രസ് പഴയ കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനു ശേഷം, ഡിഎംകെ ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടു. ഇത് യുവജനങ്ങളുടെ രാഷ്ട്രീയ ചർച്ചകളിലും സ്വാധീനം ചെലുത്താം. വിവരങ്ങൾ അറിയുക, ശാന്തമായി ചർച്ച ചെയ്യുക.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "TRAITOR TAG ON POLITICIAN'S GATE",
+  "cover_accent": "TRAITOR",
+  "beats": [
+   {
+    "title": "TRAITOR TAG?",
+    "accent": "TRAITOR",
+    "query": "graffiti gate",
+    "en": "What if a politician’s home suddenly gets painted with the word ‘Traitor’?",
+    "ml": "ഒരു രാഷ്ട്രീയക്കാരന്റെ വീട്ടില്‍ ‘Traitor’ എന്ന വാക്ക് വരച്ചാൽ എന്താകും?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Delhi house",
+    "en": "It happened in Delhi, where DMK MP Kanimozhi’s residence was defaced with that exact tag.",
+    "ml": "ഇത് ഡെലിയിൽ, DMK MP Kanimozhi‑യുടെ വീട്ടിൽ തന്നെ, ആ വാക്ക് എഴുതിയതായിരുന്നു."
+   },
+   {
+    "title": "ALLIANCE BREAK",
+    "accent": "BREAK",
+    "query": "political handshake",
+    "en": "The vandalism came right after the DMK left the INDIA bloc, following Congress ending their decades‑long alliance.",
+    "ml": "കോൺഗ്രസ് അവരുടെ ദീർഘകാല കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനുശേഷം, DMK ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടതിനു ഉടൻ തന്നെ."
+   },
+   {
+    "title": "RISING TENSION",
+    "accent": "TENSION",
+    "query": "students protest",
+    "en": "Such incidents fuel growing political tension across the capital and the states.",
+    "ml": "ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ തലസ്ഥാനത്തും സംസ്ഥാനങ്ങളിലുമുള്ള രാഷ്ട്രീയ തീവ്രത വർധിപ്പിക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "youth debate",
+    "en": "For Indian teens, this is a cue to stay informed, discuss responsibly, and shape the future of our democracy.",
+    "ml": "ഇന്ത്യൻ യുവാക്കൾക്ക്, ഇത് വിവരങ്ങൾ അറിയാനും, ശാന്തമായി ചർച്ച ചെയ്യാനും, നമ്മുടെ ജനാധിപത്യം രൂപപ്പെടുത്താനും ഒരു അവസരമാണ്."
+   },
+   {
+    "title": "GET INVOLVED",
+    "accent": "INVOLVED",
+    "query": "social media chat",
+    "en": "Join school debates, follow reliable news, and use your voice on platforms like Instagram or UPI‑based polls.",
+    "ml": "സ്കൂൾ ചർച്ചകളിൽ ചേരൂ, വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരൂ, Instagram, UPI‑പോൾസ് പോലുള്ള പ്ലാറ്റ്ഫോംമുകളിൽ നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

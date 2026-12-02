@@ -1,5 +1,270 @@
 [
  {
+  "id": "c009efe6401f",
+  "created": "2026-12-02T17:19:02+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delimitation-bill-dmk-mp-kanimozhis-delhi-residence-defaced-traitor-written-on-gate-12406867#publisher=newsstand",
+  "headline": "Kanimozhi’s Delhi home vandalised with “Traitor” tag",
+  "hook": "A political figure’s house was graffitied, sparking tension.",
+  "what": "DMK MP Kanimozhi’s residence in Delhi was defaced, with the word “Traitor” painted on the gate. The incident follows the DMK’s exit from the INDIA bloc after Congress ended their long‑standing alliance.",
+  "why": "It shows rising political friction that may influence youth activism and campus debates. Stay informed and discuss peacefully.",
+  "tags": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ],
+  "beats": {
+   "cover": "TRAITOR TAG ON POLITICIAN'S GATE",
+   "cover_accent": "TRAITOR",
+   "beats": [
+    {
+     "title": "TRAITOR TAG?",
+     "accent": "TRAITOR",
+     "query": "graffiti gate",
+     "en": "What if a politician’s home suddenly gets painted with the word ‘Traitor’?",
+     "ml": "ഒരു രാഷ്ട്രീയക്കാരന്റെ വീട്ടില്‍ ‘Traitor’ എന്ന വാക്ക് വരച്ചാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Delhi house",
+     "en": "It happened in Delhi, where DMK MP Kanimozhi’s residence was defaced with that exact tag.",
+     "ml": "ഇത് ഡെലിയിൽ, DMK MP Kanimozhi‑യുടെ വീട്ടിൽ തന്നെ, ആ വാക്ക് എഴുതിയതായിരുന്നു."
+    },
+    {
+     "title": "ALLIANCE BREAK",
+     "accent": "BREAK",
+     "query": "political handshake",
+     "en": "The vandalism came right after the DMK left the INDIA bloc, following Congress ending their decades‑long alliance.",
+     "ml": "കോൺഗ്രസ് അവരുടെ ദീർഘകാല കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനുശേഷം, DMK ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടതിനു ഉടൻ തന്നെ."
+    },
+    {
+     "title": "RISING TENSION",
+     "accent": "TENSION",
+     "query": "students protest",
+     "en": "Such incidents fuel growing political tension across the capital and the states.",
+     "ml": "ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ തലസ്ഥാനത്തും സംസ്ഥാനങ്ങളിലുമുള്ള രാഷ്ട്രീയ തീവ്രത വർധിപ്പിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "youth debate",
+     "en": "For Indian teens, this is a cue to stay informed, discuss responsibly, and shape the future of our democracy.",
+     "ml": "ഇന്ത്യൻ യുവാക്കൾക്ക്, ഇത് വിവരങ്ങൾ അറിയാനും, ശാന്തമായി ചർച്ച ചെയ്യാനും, നമ്മുടെ ജനാധിപത്യം രൂപപ്പെടുത്താനും ഒരു അവസരമാണ്."
+    },
+    {
+     "title": "GET INVOLVED",
+     "accent": "INVOLVED",
+     "query": "social media chat",
+     "en": "Join school debates, follow reliable news, and use your voice on platforms like Instagram or UPI‑based polls.",
+     "ml": "സ്കൂൾ ചർച്ചകളിൽ ചേരൂ, വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരൂ, Instagram, UPI‑പോൾസ് പോലുള്ള പ്ലാറ്റ്ഫോംമുകളിൽ നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ad0e5f9935b7",
+  "created": "2026-12-02T17:19:12+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+  "headline": "Law Minister pushes three bills on women’s seats, delimitation",
+  "hook": "Parliament urged to unite on historic gender‑quota move",
+  "what": "Union Law Minister asked Rajya Sabha members to approve three bills tabled by Minister Meghwal, covering reservation for women and constituency delimitation. He called the women's reservation proposal a historic step for political justice.",
+  "why": "If passed, it could boost female representation in Parliament, shaping policies that affect young Indians. Stay informed about its impact on gender equality.",
+  "tags": [
+   "womenreservation",
+   "parliament",
+   "legislation",
+   "politicaljustice",
+   "youth"
+  ],
+  "beats": {
+   "cover": "WILL WOMEN RULE PARLIAMENT?",
+   "cover_accent": "WOMEN",
+   "beats": [
+    {
+     "title": "WOMEN'S QUOTA?",
+     "accent": "QUOTA",
+     "query": "parliament debate",
+     "en": "What if half of India's Parliament seats were reserved for women?",
+     "ml": "എങ്കിൽ ഇന്ത്യയുടെ Parliament‑ന്റെ പകുതിയോളം സീറ്റുകൾ സ്ത്രീകൾക്ക് സംവരണം ചെയ്താൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "law minister speech",
+     "en": "The Union Law Minister just urged the Rajya Sabha to pass three crucial bills.",
+     "ml": "കേന്ദ്ര Law Minister ഇപ്പോൾ Rajya Sabha‑യുടെ അംഗങ്ങളെ മൂന്ന് പ്രധാന ബില്ലുകൾ അംഗീകരിക്കാൻ അഭ്യർത്ഥിച്ചു."
+    },
+    {
+     "title": "WOMEN'S RESERVATION",
+     "accent": "RESERVATION",
+     "query": "women parliament seats",
+     "en": "One bill proposes a 33% reservation for women in the Lok Sabha and state assemblies.",
+     "ml": "ഒരു ബിൽ 33% സ്ത്രീ RESERVATION ലൊക്‌സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും നിർദ്ദേശിക്കുന്നു."
+    },
+    {
+     "title": "CONSTITUENCY REDRAW",
+     "accent": "REDRAW",
+     "query": "map delimitation",
+     "en": "Another bill seeks to redraw constituency boundaries to reflect population changes.",
+     "ml": "മറ്റൊരു ബിൽ ജനസംഖ്യാ മാറ്റങ്ങൾ പ്രതിഫലിപ്പിക്കാൻ constituency അതിർത്തി REDRAW ചെയ്യുന്നു."
+    },
+    {
+     "title": "COMBINED REFORM",
+     "accent": "REFORM",
+     "query": "bills stack",
+     "en": "The third bill bundles these reforms, aiming for a historic overhaul of representation.",
+     "ml": "മൂന്നാം ബിൽ ഈ രണ്ട് REFORM‑കളും ഒറ്റക്കെട്ടായി കൊണ്ടുവരുന്നു, പ്രതിനിധിത്വത്തിൽ ചരിത്രപരമായ മാറ്റം ലക്ഷ്യമിടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers discussion",
+     "en": "If passed, more women in Parliament means policies that better reflect youth and gender issues.",
+     "ml": "പാസായാൽ, കൂടുതൽ സ്ത്രീകൾ നിയമനിർമ്മാണത്തിൽ പങ്കാളികളാകും, യുവജനങ്ങളും ലിംഗ സമത്വവും ബാധിക്കുന്ന നയങ്ങൾ മെച്ചപ്പെടും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "42e577ab683f",
+  "created": "2026-12-02T17:23:47+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "India Education Diary",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUkwNEQ1SWp2VjdXVWZteXpGYnFVSE1hY2FsZGd1S1ZPN3pQdXNIQXExQzA0YjY5UXRZbUJwMGlSM3YyVXpGcmNRY0Z3bFFCVDcwU1FTaDMtalREYUI3Q0hDTXdGekdpdy1QLXVvMVBhWW9ZNWo4WkZYSDFFWHdXQndDbzlpSnpXV0xua0M4NXZjdGpWcjNCTElIVWZYS0RRalpEUHBpc0FJUlFOZ291QmVJN1dmOFpCckE?oc=5",
+  "headline": "S8UL wins first PIC 2026, iQoo Soul qualifies",
+  "hook": "S8UL took the first PIC 2026 title, and iQoo Soul is heading to PMGC Grand Finals.",
+  "what": "S8UL became the champion at the first PIC in 2026. iQoo Soul also qualified for the PMGC Grand Finals.",
+  "why": "It matters to young Indian gamers who follow esports. They can keep watching the next tournament updates.",
+  "tags": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ],
+  "beats": {
+   "cover": "INDIA'S FIRST PIC CHAMPION!",
+   "cover_accent": "CHAMPION",
+   "beats": [
+    {
+     "title": "FIRST PIC WINNER?",
+     "accent": "FIRST",
+     "query": "esports arena crowd",
+     "en": "Who clinched the very first PIC title in 2026?",
+     "ml": "2026‑ൽ ആദ്യത്തെ PIC ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾക്ക് അറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gaming team celebration",
+     "en": "It was S8UL, the Indian squad that lifted the trophy.",
+     "ml": "അതെ, ഇന്ത്യയിലെ S8UL ടീം തന്നെ ട്രോഫി ഉയർത്തി."
+    },
+    {
+     "title": "S8UL'S ROAD",
+     "accent": "ROAD",
+     "query": "team practice gaming",
+     "en": "They battled through group stages, survived tough knock‑outs, and sealed the win in the finals.",
+     "ml": "ഗ്രൂപ്പ് സ്റ്റേജുകൾ, കഠിനമായ നോക്ക്ഔട്ടുകൾ, ഒടുവിൽ ഫൈനലിൽ വിജയം നേടി."
+    },
+    {
+     "title": "iQOO SOUL QUALIFIES",
+     "accent": "SOUL",
+     "query": "player cheering",
+     "en": "Meanwhile, iQoo Soul secured a spot in the PMGC Grand Finals, keeping India's hopes alive.",
+     "ml": "അതേസമയം, iQoo Soul PMGC ഗ്രാൻഡ് ഫൈനലിലേക്ക് പ്രവേശിച്ച് ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്തി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching screens",
+     "en": "For Indian teen gamers, these wins mean more local heroes to cheer and bigger prize pools to dream about.",
+     "ml": "ഇന്ത്യൻ ടെൻ‑ടെൻ ഗെയിമേഴ്സിന്, ഇതു കൂടുതൽ ഹീറോകൾക്കും, വലുതായ സമ്മാനങ്ങളിലേക്കുള്ള സ്വപ്നങ്ങൾക്കും കാരണമാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "1fc080b2e6bc",
+  "created": "2026-12-02T17:23:55+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVGRPVkVyTHpzc093dWNtUV9WWnRZRkRiM1V6UHNEUDNnT1hmWllrSFVPTUt4dkh1RlNyTmRpMklIQmdNc2VmdC1VSnc4Z1RiMFkyMm52N29zQWJEdDlpdDNNMzJ0cnBYLVlvMXg3ek9hamJiSjBzRXNBcEluQm5Xdlc0RUJuNnBDaEo2eWl6anRQLWp0WFZyVjZMaDNvMHdSUGRkQl9MZFZoQnNmenV1X2pUSHpvc183X0JSdERsdVZza2o3NUZGODZ1X3R3TDNWUE04c2JRVXdGOEVXOGpDS01scm9nWnd2aVIzZzdsZklYVFdseDlaRmtpTFl1RVRtYmxRMkE3RDByTE1Fenp0SzBHMUthVzJNR2RJMFV3SmtxSGNsNWdn0gGkAkFVX3lxTE85VElNQ3dqaTRwcXUtdWlGclREV0xJUHQ1QlhxcFdoVjRUMFgtT3MzTDViU0FSYjFPeUI2bDQ3bVFYVnpMaEhkRTk3Q3Rib08zY3JaRjVlQ3JzakVUQWtlMDY4aGF2eUNxZU1QS25XOTg3TnNObWpZZU10eHNkTUNoZ2NsdG9Id1RqRHNfTERxSHRRNGRRd2pVM0FROGw1Y2tPckdSNW9JaW44WjlWa3YxcFFnM3lwQ0MyTm5oWjNjQU8xRzkyMjZURmRUZ2RNQ0FCS1ppZWNpLXhRWnpKMk5ud1NiUjV3Z3BoX0tENnpDbDZ3eTNObGxPd25vYnc4cVU0bWpKWEJPZEtBQzhOZnd5N3dyUWttanpBUkc3ZlFiQTNjTlo?oc=5",
+  "headline": "Kerala Plus One 2026 Improvement Results Now Online",
+  "hook": "Check your scores instantly on the official portal.",
+  "what": "The Kerala Higher Secondary Examination board has published the 2026 Plus One improvement results. Students can download their marks from results.hse.kerala.gov.in.",
+  "why": "Knowing your updated scores helps plan college admissions or re‑appears. Visit the site to view or save your result.",
+  "tags": [
+   "Kerala",
+   "PlusOne",
+   "Results2026",
+   "Education",
+   "Students"
+  ],
+  "beats": {
+   "cover": "YOUR PLUS ONE SCORE, INSTANTLY",
+   "cover_accent": "SCORE",
+   "beats": [
+    {
+     "title": "CHECK YOUR SCORE",
+     "accent": "SCORE",
+     "query": "student checking phone",
+     "en": "Wondering if you can see your Plus One improvement marks instantly?",
+     "ml": "നിങ്ങൾക്ക് നിങ്ങളുടെ പ്ലസ് വൺ ഇംപ്രൂവ്മെന്റ് മാർക്ക് ഉടൻ കാണാൻ സാധിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "computer screen portal",
+     "en": "Actually, the Kerala Higher Secondary board has just posted them online.",
+     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈസ്കൂൾ ബോർഡ് അവയെ ഓൺലൈനിൽ അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്."
+    },
+    {
+     "title": "VISIT THE PORTAL",
+     "accent": "PORTAL",
+     "query": "website homepage",
+     "en": "Go to results.hse.kerala.gov.in on any browser.",
+     "ml": "ഏതെങ്കിലും ബ്രൗസറിൽ results.hse.kerala.gov.in തുറക്കൂ."
+    },
+    {
+     "title": "ENTER YOUR DETAILS",
+     "accent": "DETAILS",
+     "query": "student typing roll number",
+     "en": "Type your enrollment number and date of birth, then tap submit.",
+     "ml": "നിങ്ങളുടെ എൻറോൾമെന്റ് നമ്പറും ജനനതീയതിയും ടൈപ്പ് ചെയ്ത് സബ്മിറ്റ് അമർത്തൂ."
+    },
+    {
+     "title": "DOWNLOAD YOUR MARKS",
+     "accent": "DOWNLOAD",
+     "query": "download PDF on laptop",
+     "en": "Your result shows up instantly – you can view, download or screenshot it.",
+     "ml": "ഫലങ്ങൾ ഉടൻ കാണാം – കാണാം, ഡൗൺലോഡ് ചെയ്യാം, സ്ക്രീൻഷോട്ട് എടുക്കാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "college admission",
+     "en": "With the updated score you can apply to colleges or plan a re‑appear, so act fast.",
+     "ml": "പുതിയ സ്കോർ കൊണ്ട് കോളേജുകൾക്ക് അപേക്ഷിക്കാം, റീ-അപ്പീർ പ്ലാൻ ചെയ്യാം, അതിനാൽ വേഗം ചെയ്യൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "93f36b3a9bfc",
   "created": "2026-12-01T15:24:51+05:30",
   "category": "health",
@@ -2024,274 +2289,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "bffeba8e8f5b",
-  "created": "2026-11-30T05:00:55+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-  "headline": "AI Misuse Alert",
-  "hook": "Using AI to secretly record dates is a big no",
-  "what": "A hedge fund manager used secret recordings to analyze his dates. This was done to optimize his romantic pursuits. The use of AI in this context raises concerns",
-  "why": "This incident highlights the importance of responsible AI use, especially in personal relationships. Young Indians should be aware of the potential misuse of AI",
-  "tags": [
-   "AI ethics",
-   "responsible tech",
-   "dating"
-  ],
-  "beats": {
-   "cover": "AI DATING SECRETS EXPOSED",
-   "cover_accent": "SECRETS",
-   "beats": [
-    {
-     "title": "DATE NIGHT SECRETS",
-     "accent": "SECRETS",
-     "query": "couple on date",
-     "en": "Imagine going on a date, but little do you know, you're being secretly recorded. A hedge fund manager used AI to analyze his dates.",
-     "ml": "Date ilekku poyi, pakshe nee arinjathu, ninnu rahti record cheyyunnu. Oru hedge fund manager date analize cheyyan AI use cheythu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "man looking at phone",
-     "en": "But actually, this is a big no. Using AI to secretly record someone without their consent is a serious issue.",
-     "ml": "Pakshe actually, ithu valya problem aanu. Oru aluude rahti record cheyyunna, avaruude consent ithilla, ithu seriouso aanu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "AI algorithm animation",
-     "en": "The manager used AI to optimize his romantic pursuits, but this raises concerns about responsible AI use.",
-     "ml": "Manager AI use cheythu, romantic pursuits optimize cheyyan, pakshe ithu responsible AI use ezhupezhum concern undu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students looking at iPhone",
-     "en": "This incident highlights the importance of responsible AI use, especially in personal relationships.",
-     "ml": "Ithu incident ile, responsible AI use ezhupezhum importance parasparam relationshil aanu."
-    },
-    {
-     "title": "BE AWARE",
-     "accent": "AWARE",
-     "query": "young Indians using UPI app",
-     "en": "Young Indians should be aware of the potential misuse of AI in their personal lives.",
-     "ml": "Young Indians, AI yude potential misuse, personal life ile, aware aakkede."
-    },
-    {
-     "title": "STAY SAFE",
-     "accent": "SAFE",
-     "query": "person holding phone with AI logo",
-     "en": "So, let's stay safe and responsible while using AI in our daily lives.",
-     "ml": "Allepine, daily life ile AI use cheyyumbol, safe aaanu, responsible aaanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "73f03e307c25",
-  "created": "2026-11-30T05:01:29+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricinfo",
-  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhsVDFyQXV3bXVablZHOC10a1N1ZTZyTTlVYUlXeWxHMzF6UHZxZFVlaDFrTTFReVVHQWxMOG1YOUMxdUJCYjVUWHFNaTJ6VDdvdnRBV0xWOFhHQVdiWUdPTXBPZmRwTXlINFFnSzZhb2dBQVVoUXRiS2Y3V193T0NCZEdFb1N0QWlNVHpoRDNXb19jTGk4ckhISDI0cFNqTjlGSlEtY3NhY2NBTzVsVmpLbktETm1TbWVsdjJUNHYzdlJXc1NkZy1n?oc=5",
-  "headline": "Pakistan A vs Sri Lanka A Final",
-  "hook": "Action packed final match photos revealed",
-  "what": "The final match between Pakistan A and Sri Lanka A has taken place. Photos from the match are now available. The match was a thrilling conclusion to the series.",
-  "why": "Young cricket fans can check out the exciting moments from the match. They can view the photos to see their favorite players in action.",
-  "tags": [
-   "cricket",
-   "Pakistan",
-   "Sri Lanka",
-   "sports"
-  ],
-  "beats": {
-   "cover": "CRICKET ACTION UNFOLDS",
-   "cover_accent": "ACTION",
-   "beats": [
-    {
-     "title": "BIG MATCH",
-     "accent": "MATCH",
-     "query": "cricket stadium",
-     "en": "The final match between Pakistan A and Sri Lanka A has taken place. It was a thrilling conclusion to the series.",
-     "ml": "Pakistan A, Sri Lanka A teyum final match nadannu. Series ine thrillng conclusion aayirunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket players in action",
-     "en": "But actually, the match was full of exciting moments. Photos from the match are now available.",
-     "ml": "Pakshe, actualy, match exciting moments onnum nirannu. Match ile photos ippol available aayirunnu."
-    },
-    {
-     "title": "PHOTO REVEAL",
-     "accent": "REVEAL",
-     "query": "camera clicking photos",
-     "en": "The photos from the match reveal the action-packed moments. Young cricket fans can check them out.",
-     "ml": "Match ile photos action packed moments reveal cheyyunnu. Young cricket fans aa photos check cheyyanam."
-    },
-    {
-     "title": "FAVORITE PLAYERS",
-     "accent": "PLAYERS",
-     "query": "cricket players in action",
-     "en": "They can view the photos to see their favorite players in action.",
-     "ml": "Aa photos ile, favorite players inu action ile kandu kazhikkanam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching cricket",
-     "en": "This is a great opportunity for young cricket fans to experience the thrill of the game.",
-     "ml": "Young cricket fans ine, game ile thrill experience cheyyan avasanam aayirunnu."
-    },
-    {
-     "title": "CHECK IT OUT",
-     "accent": "OUT",
-     "query": "iPhone with cricket app",
-     "en": "So, check out the photos and experience the excitement of the match.",
-     "ml": "Ente, photos check cheyyi, match ile excitement experience cheyyi."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "9695486ebba6",
-  "created": "2026-11-30T05:02:00+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "ESPN India",
-  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
-  "headline": "Gukesh Trails In Chess Championship",
-  "hook": "Indian chess player faces setback in crucial match",
-  "what": "Gukesh lost game 5 to Sindarov, who now leads in the championship. The game ended with Gukesh resigning after 47 moves. Sindarov takes a 3-2 lead in the match.",
-  "why": "This development is significant for young Indian chess enthusiasts, who are following the championship. The outcome of the match will determine the champion.",
-  "tags": [
-   "Chess",
-   "World Championship",
-   "Gukesh",
-   "Sindarov"
-  ],
-  "beats": {
-   "cover": "CHESS CHAMPIONSHIP UPDATE",
-   "cover_accent": "CHESS",
-   "beats": [
-    {
-     "title": "CHESS SETBACK",
-     "accent": "SETBACK",
-     "query": "chess player thinking",
-     "en": "Indian chess player Gukesh faces a crucial setback in a championship match. He lost game 5 to Sindarov.",
-     "ml": "Gukesh, Indian chess player, oru pradhaanamaya match-il setback undu. Aval 5-am game Sindarov-ine loss aayi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "chess board pieces moving",
-     "en": "But actually, this loss is not the end for Gukesh. The match is still ongoing with Sindarov taking the lead.",
-     "ml": "Pakshe, ithu Gukesh-ine oru anthyam alla. Match innale Sindarov lead edukkunnu."
-    },
-    {
-     "title": "THE TURNING POINT",
-     "accent": "TURNING",
-     "query": "chess clock ticking",
-     "en": "The game ended with Gukesh resigning after 47 moves, giving Sindarov a 3-2 lead.",
-     "ml": "47 moves-shesham Gukesh resign cheythu, Sindarov 3-2 lead edukkunnu."
-    },
-    {
-     "title": "WHAT IT MEANS",
-     "accent": "MEANS",
-     "query": "students playing chess",
-     "en": "This development is significant for young Indian chess enthusiasts who are following the championship.",
-     "ml": "Ithu young Indian chess enthusiasts-ine pradhaanamaya oru development aanu, championship follow cheyyunnavar."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "iPhone with chess app",
-     "en": "The outcome of the match will determine the champion, and that's why it matters to all the fans.",
-     "ml": "Match-ine outcome champion-ine decide cheyyum, athukondu fans-ine ithu pradhaanamaya."
-    },
-    {
-     "title": "THE FINAL MOVE",
-     "accent": "FINAL",
-     "query": "chess championship trophy",
-     "en": "Now, all eyes are on the next move, and who will be the ultimate champion.",
-     "ml": "Ippol, all eyes next move-il, ultimate champion aaraanu ennu paathyille."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "c78803d6f01e",
-  "created": "2026-11-30T04:10:07+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
-  "headline": "Kolkata Hosts Second Bengal Biennale Art Showcase",
-  "hook": "Fresh global art now on display in the city.",
-  "what": "The Bengal Biennale’s second edition is running across Kolkata and Shantiniketan. It features works from Indian and overseas artists spanning different age groups. Exhibitions are set up in galleries, heritage sites and unconventional venues.",
-  "why": "Young creatives can draw inspiration and network with artists from around the world. Visiting the events can broaden cultural outlook and spark ideas for projects.",
-  "tags": [
-   "BengalBiennale",
-   "KolkataArt",
-   "YoungArtists",
-   "CulturalScene",
-   "Explore"
-  ],
-  "beats": {
-   "cover": "KOLKATA'S ART REVOLUTION",
-   "cover_accent": "ART",
-   "beats": [
-    {
-     "title": "GLOBAL ART ARRIVES?",
-     "accent": "ART",
-     "query": "city skyline",
-     "en": "Did you know Kolkata just became a hotspot for fresh global art?",
-     "ml": "Kolkata-ൽ ഇപ്പോൾ ലോകത്തെ പുതിയ കലകൾ എത്തി എന്ന് നിങ്ങൾക്കറിയാമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "art exhibition hall",
-     "en": "But actually, it’s the second edition of the Bengal Biennale spreading across the city and Shantiniketan.",
-     "ml": "എങ്കിലും, ഇത് ബെംഗാൾ ബിയെന്നേലയുടെ രണ്ടാം പതിപ്പ്, കൊല്കത്തിലും ശാന്തിനികേതനിലും വ്യാപിച്ചു കൊണ്ടിരിക്കുകയാണ്."
-    },
-    {
-     "title": "UNCONVENTIONAL SPACES",
-     "accent": "SPACES",
-     "query": "heritage building interior",
-     "en": "The shows pop up in galleries, heritage sites and even unconventional venues.",
-     "ml": "ഗാലറികളിലും, പൈതൃക സ്ഥലങ്ങളിലും, അപ്രതീക്ഷിത സ്ഥലങ്ങളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു."
-    },
-    {
-     "title": "WORLDWIDE TALENT",
-     "accent": "TALENT",
-     "query": "diverse artists",
-     "en": "Artists from India and abroad, of all ages, are showcasing their work.",
-     "ml": "ഇന്ത്യയിലും വിദേശത്തുമുള്ള, എല്ലാ വയസ്സുകാരും, വിവിധ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു."
-    },
-    {
-     "title": "GET INSPIRED",
-     "accent": "INSPIRED",
-     "query": "teenagers at art",
-     "en": "Young creators can meet these artists, get inspired and spark new projects.",
-     "ml": "യുവ സൃഷ്ടിക്കാർക്ക് ഇവിടെയെത്തി, പ്രചോദനം നേടാനും, പുതിയ പ്രോജക്റ്റുകൾക്ക് ചിന്തകൾ ഉണർത്താനും കഴിയും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students exploring art",
-     "en": "So grab your iPhone, head out, and experience the art wave reshaping Kolkata.",
-     "ml": "അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത്, പുറത്ത് പോയി, കൊല്കത്തിനെ മാറ്റുന്ന ഈ കലാ തരംഗം അനുഭവിക്കുക."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]

@@ -1,5 +1,306 @@
 [
  {
+  "id": "c009efe6401f",
+  "created": "2026-12-02T17:19:02+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delimitation-bill-dmk-mp-kanimozhis-delhi-residence-defaced-traitor-written-on-gate-12406867#publisher=newsstand",
+  "headline": "കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിൽ ‘TRACTOR’ എന്ന ലേബൽ വച്ച് വഞ്ചിതമായി",
+  "hook": "ഒരു രാഷ്ട്രീയ നേതാവിന്റെ വീട് ഗ്രാഫിറ്റി കൊണ്ട് ചിതറിക്കൊണ്ടിരിക്കുകയാണ്.",
+  "what": "ഡിഎംകെ എംപി കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിന്റെ വാതിലിൽ ‘TRACTOR’ എന്ന് എഴുതിയിട്ടുണ്ട്. കോൺഗ്രസ് പഴയ കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനു ശേഷം, ഡിഎംകെ ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടു.",
+  "why": "ഇത് യുവജനങ്ങളുടെ രാഷ്ട്രീയ ചർച്ചകളിലും സ്വാധീനം ചെലുത്താം. വിവരങ്ങൾ അറിയുകയും ശാന്തമായി ചർച്ച ചെയ്യുകയും ചെയ്യുക.",
+  "tags": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ],
+  "say": "ഒരു രാഷ്ട്രീയ നേതാവിന്റെ വീട് ഗ്രാഫിറ്റി കൊണ്ട് ചിതറിക്കൊണ്ടിരിക്കുകയാണ്. ഡിഎംകെ എംപി കാനിമോഴിയുടെ ഡെൽഹി വീട്ടിന്റെ വാതിലിൽ ‘TRACTOR’ എന്ന് എഴുതിയിട്ടുണ്ട്. കോൺഗ്രസ് പഴയ കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനു ശേഷം, ഡിഎംകെ ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടു. ഇത് യുവജനങ്ങളുടെ രാഷ്ട്രീയ ചർച്ചകളിലും സ്വാധീനം ചെലുത്താം. വിവരങ്ങൾ അറിയുക, ശാന്തമായി ചർച്ച ചെയ്യുക.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "Delhi",
+   "DMK",
+   "vandalism",
+   "youth"
+  ],
+  "beats": {
+   "cover": "TRAITOR TAG ON POLITICIAN'S GATE",
+   "cover_accent": "TRAITOR",
+   "beats": [
+    {
+     "title": "TRAITOR TAG?",
+     "accent": "TRAITOR",
+     "query": "graffiti gate",
+     "en": "What if a politician’s home suddenly gets painted with the word ‘Traitor’?",
+     "ml": "ഒരു രാഷ്ട്രീയക്കാരന്റെ വീട്ടില്‍ ‘Traitor’ എന്ന വാക്ക് വരച്ചാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Delhi house",
+     "en": "It happened in Delhi, where DMK MP Kanimozhi’s residence was defaced with that exact tag.",
+     "ml": "ഇത് ഡെലിയിൽ, DMK MP Kanimozhi‑യുടെ വീട്ടിൽ തന്നെ, ആ വാക്ക് എഴുതിയതായിരുന്നു."
+    },
+    {
+     "title": "ALLIANCE BREAK",
+     "accent": "BREAK",
+     "query": "political handshake",
+     "en": "The vandalism came right after the DMK left the INDIA bloc, following Congress ending their decades‑long alliance.",
+     "ml": "കോൺഗ്രസ് അവരുടെ ദീർഘകാല കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനുശേഷം, DMK ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടതിനു ഉടൻ തന്നെ."
+    },
+    {
+     "title": "RISING TENSION",
+     "accent": "TENSION",
+     "query": "students protest",
+     "en": "Such incidents fuel growing political tension across the capital and the states.",
+     "ml": "ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ തലസ്ഥാനത്തും സംസ്ഥാനങ്ങളിലുമുള്ള രാഷ്ട്രീയ തീവ്രത വർധിപ്പിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "youth debate",
+     "en": "For Indian teens, this is a cue to stay informed, discuss responsibly, and shape the future of our democracy.",
+     "ml": "ഇന്ത്യൻ യുവാക്കൾക്ക്, ഇത് വിവരങ്ങൾ അറിയാനും, ശാന്തമായി ചർച്ച ചെയ്യാനും, നമ്മുടെ ജനാധിപത്യം രൂപപ്പെടുത്താനും ഒരു അവസരമാണ്."
+    },
+    {
+     "title": "GET INVOLVED",
+     "accent": "INVOLVED",
+     "query": "social media chat",
+     "en": "Join school debates, follow reliable news, and use your voice on platforms like Instagram or UPI‑based polls.",
+     "ml": "സ്കൂൾ ചർച്ചകളിൽ ചേരൂ, വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരൂ, Instagram, UPI‑പോൾസ് പോലുള്ള പ്ലാറ്റ്ഫോംമുകളിൽ നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ad0e5f9935b7",
+  "created": "2026-12-02T17:19:12+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+  "headline": "നിയമമന്ത്രിയുടെ സ്ത്രീ സീറ്റ്, ഡെലിമിറ്റേഷൻ ബില്ലുകൾ മുന്നോട്ട്",
+  "hook": "ഇത് ചരിത്രപരമായ ലിംഗ സമത്വത്തിന്റെ ചുവടുവെയ്പ്പാണ്",
+  "what": "കേന്ദ്ര നിയമമന്ത്രിയായ മെഘ്വാൽ മൂന്ന് ബില്ലുകൾ അവതരിപ്പിച്ചു. അവയിൽ സ്ത്രീ സീറ്റ് സംവരണം, ഡെലിമിറ്റേഷൻ എന്നിവ ഉൾപ്പെടുന്നു. അദ്ദേഹം രാജ്യസഭ അംഗങ്ങളെ ഈ ബില്ലുകൾ ഏകോപിതമായി അംഗീകരിക്കാൻ ആവശ്യപ്പെട്ടു.",
+  "why": "പാസായാൽ വനിതാ പ്രതിനിധിത്വം വർദ്ധിക്കും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. അതിനാൽ യുവാക്കൾക്ക് ഇതിന്റെ പ്രഭാവം മനസ്സിലാക്കി, വിവരങ്ങൾ അറിയാൻ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "സ്ത്രീസംവരണം",
+   "സംസദം",
+   "നിയമം",
+   "രാഷ്ട്രീയനീതി",
+   "യുവാക്കൾ"
+  ],
+  "say": "ഇത് ചരിത്രപരമായ ലിംഗ സമത്വത്തിന്റെ ചുവടുവെയ്പ്പാണ്. കേന്ദ്ര നിയമമന്ത്രിയായ മെഘ്വാൽ മൂന്ന് ബില്ലുകൾ അവതരിപ്പിച്ചു. അവയിൽ സ്ത്രീ സീറ്റ് സംവരണം, ഡെലിമിറ്റേഷൻ എന്നിവ ഉൾപ്പെടുന്നു. അദ്ദേഹം രാജ്യസഭ അംഗങ്ങളെ ഈ ബില്ലുകൾ ഏകോപിതമായി അംഗീകരിക്കാൻ ആവശ്യപ്പെട്ടു. പാസായാൽ വനിതാ പ്രതിനിധിത്വം വർദ്ധിക്കും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. അതിനാൽ യുവാക്കൾക്ക് ഇതിന്റെ പ്രഭാവം മനസ്സിലാക്കി, വിവരങ്ങൾ അറിയാൻ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "womenreservation",
+   "parliament",
+   "legislation",
+   "politicaljustice",
+   "youth"
+  ],
+  "beats": {
+   "cover": "WILL WOMEN RULE PARLIAMENT?",
+   "cover_accent": "WOMEN",
+   "beats": [
+    {
+     "title": "WOMEN'S QUOTA?",
+     "accent": "QUOTA",
+     "query": "parliament debate",
+     "en": "What if half of India's Parliament seats were reserved for women?",
+     "ml": "എങ്കിൽ ഇന്ത്യയുടെ Parliament‑ന്റെ പകുതിയോളം സീറ്റുകൾ സ്ത്രീകൾക്ക് സംവരണം ചെയ്താൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "law minister speech",
+     "en": "The Union Law Minister just urged the Rajya Sabha to pass three crucial bills.",
+     "ml": "കേന്ദ്ര Law Minister ഇപ്പോൾ Rajya Sabha‑യുടെ അംഗങ്ങളെ മൂന്ന് പ്രധാന ബില്ലുകൾ അംഗീകരിക്കാൻ അഭ്യർത്ഥിച്ചു."
+    },
+    {
+     "title": "WOMEN'S RESERVATION",
+     "accent": "RESERVATION",
+     "query": "women parliament seats",
+     "en": "One bill proposes a 33% reservation for women in the Lok Sabha and state assemblies.",
+     "ml": "ഒരു ബിൽ 33% സ്ത്രീ RESERVATION ലൊക്‌സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും നിർദ്ദേശിക്കുന്നു."
+    },
+    {
+     "title": "CONSTITUENCY REDRAW",
+     "accent": "REDRAW",
+     "query": "map delimitation",
+     "en": "Another bill seeks to redraw constituency boundaries to reflect population changes.",
+     "ml": "മറ്റൊരു ബിൽ ജനസംഖ്യാ മാറ്റങ്ങൾ പ്രതിഫലിപ്പിക്കാൻ constituency അതിർത്തി REDRAW ചെയ്യുന്നു."
+    },
+    {
+     "title": "COMBINED REFORM",
+     "accent": "REFORM",
+     "query": "bills stack",
+     "en": "The third bill bundles these reforms, aiming for a historic overhaul of representation.",
+     "ml": "മൂന്നാം ബിൽ ഈ രണ്ട് REFORM‑കളും ഒറ്റക്കെട്ടായി കൊണ്ടുവരുന്നു, പ്രതിനിധിത്വത്തിൽ ചരിത്രപരമായ മാറ്റം ലക്ഷ്യമിടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers discussion",
+     "en": "If passed, more women in Parliament means policies that better reflect youth and gender issues.",
+     "ml": "പാസായാൽ, കൂടുതൽ സ്ത്രീകൾ നിയമനിർമ്മാണത്തിൽ പങ്കാളികളാകും, യുവജനങ്ങളും ലിംഗ സമത്വവും ബാധിക്കുന്ന നയങ്ങൾ മെച്ചപ്പെടും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "42e577ab683f",
+  "created": "2026-12-02T17:23:47+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "India Education Diary",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUkwNEQ1SWp2VjdXVWZteXpGYnFVSE1hY2FsZGd1S1ZPN3pQdXNIQXExQzA0YjY5UXRZbUJwMGlSM3YyVXpGcmNRY0Z3bFFCVDcwU1FTaDMtalREYUI3Q0hDTXdGekdpdy1QLXVvMVBhWW9ZNWo4WkZYSDFFWHdXQndDbzlpSnpXV0xua0M4NXZjdGpWcjNCTElIVWZYS0RRalpEUHBpc0FJUlFOZ291QmVJN1dmOFpCckE?oc=5",
+  "headline": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്",
+  "hook": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്.",
+  "what": "S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി.",
+  "why": "ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
+  "tags": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ],
+  "say": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ. iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്. S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി. ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
+  "ok": true,
+  "tags_en": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ],
+  "beats": {
+   "cover": "INDIA'S FIRST PIC CHAMPION!",
+   "cover_accent": "CHAMPION",
+   "beats": [
+    {
+     "title": "FIRST PIC WINNER?",
+     "accent": "FIRST",
+     "query": "esports arena crowd",
+     "en": "Who clinched the very first PIC title in 2026?",
+     "ml": "2026‑ൽ ആദ്യത്തെ PIC ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾക്ക് അറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gaming team celebration",
+     "en": "It was S8UL, the Indian squad that lifted the trophy.",
+     "ml": "അതെ, ഇന്ത്യയിലെ S8UL ടീം തന്നെ ട്രോഫി ഉയർത്തി."
+    },
+    {
+     "title": "S8UL'S ROAD",
+     "accent": "ROAD",
+     "query": "team practice gaming",
+     "en": "They battled through group stages, survived tough knock‑outs, and sealed the win in the finals.",
+     "ml": "ഗ്രൂപ്പ് സ്റ്റേജുകൾ, കഠിനമായ നോക്ക്ഔട്ടുകൾ, ഒടുവിൽ ഫൈനലിൽ വിജയം നേടി."
+    },
+    {
+     "title": "iQOO SOUL QUALIFIES",
+     "accent": "SOUL",
+     "query": "player cheering",
+     "en": "Meanwhile, iQoo Soul secured a spot in the PMGC Grand Finals, keeping India's hopes alive.",
+     "ml": "അതേസമയം, iQoo Soul PMGC ഗ്രാൻഡ് ഫൈനലിലേക്ക് പ്രവേശിച്ച് ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്തി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching screens",
+     "en": "For Indian teen gamers, these wins mean more local heroes to cheer and bigger prize pools to dream about.",
+     "ml": "ഇന്ത്യൻ ടെൻ‑ടെൻ ഗെയിമേഴ്സിന്, ഇതു കൂടുതൽ ഹീറോകൾക്കും, വലുതായ സമ്മാനങ്ങളിലേക്കുള്ള സ്വപ്നങ്ങൾക്കും കാരണമാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "1fc080b2e6bc",
+  "created": "2026-12-02T17:23:55+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVGRPVkVyTHpzc093dWNtUV9WWnRZRkRiM1V6UHNEUDNnT1hmWllrSFVPTUt4dkh1RlNyTmRpMklIQmdNc2VmdC1VSnc4Z1RiMFkyMm52N29zQWJEdDlpdDNNMzJ0cnBYLVlvMXg3ek9hamJiSjBzRXNBcEluQm5Xdlc0RUJuNnBDaEo2eWl6anRQLWp0WFZyVjZMaDNvMHdSUGRkQl9MZFZoQnNmenV1X2pUSHpvc183X0JSdERsdVZza2o3NUZGODZ1X3R3TDNWUE04c2JRVXdGOEVXOGpDS01scm9nWnd2aVIzZzdsZklYVFdseDlaRmtpTFl1RVRtYmxRMkE3RDByTE1Fenp0SzBHMUthVzJNR2RJMFV3SmtxSGNsNWdn0gGkAkFVX3lxTE85VElNQ3dqaTRwcXUtdWlGclREV0xJUHQ1QlhxcFdoVjRUMFgtT3MzTDViU0FSYjFPeUI2bDQ3bVFYVnpMaEhkRTk3Q3Rib08zY3JaRjVlQ3JzakVUQWtlMDY4aGF2eUNxZU1QS25XOTg3TnNObWpZZU10eHNkTUNoZ2NsdG9Id1RqRHNfTERxSHRRNGRRd2pVM0FROGw1Y2tPckdSNW9JaW44WjlWa3YxcFFnM3lwQ0MyTm5oWjNjQU8xRzkyMjZURmRUZ2RNQ0FCS1ppZWNpLXhRWnpKMk5ud1NiUjV3Z3BoX0tENnpDbDZ3eTNObGxPd25vYnc4cVU0bWpKWEJPZEtBQzhOZnd5N3dyUWttanpBUkc3ZlFiQTNjTlo?oc=5",
+  "headline": "കേരളം പ്ലസ്‑വൺ 2026 ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ ഓൺലൈൻ",
+  "hook": "നിങ്ങളുടെ മാർക്ക് ഉടൻ ഔദ്യോഗിക സൈറ്റിൽ പരിശോധിക്കൂ.",
+  "what": "കേരള ഹൈസ്കൂൾ എക്സാം ബോർഡ് 2026 പ്ലസ്‑വൺ ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ വെബ്സൈറ്റിൽ പ്രസിദ്ധീകരിച്ചു. വിദ്യാർത്ഥികൾ results.hse.kerala.gov.in-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യാം.",
+  "why": "പുതിയ മാർക്ക് അറിയുന്നത് കോളേജ് പ്രവേശനമോ വീണ്ടും പരീക്ഷയോ പ്ലാൻ ചെയ്യാൻ സഹായിക്കും. സൈറ്റ് സന്ദർശിച്ച് ഫലം കാണുക.",
+  "tags": [
+   "Kerala",
+   "PlusOne",
+   "Results2026",
+   "Education",
+   "Students"
+  ],
+  "say": "നിങ്ങളുടെ മാർക്ക് ഉടൻ ഔദ്യോഗിക സൈറ്റിൽ നോക്കൂ. കേരള ഹൈസ്കൂൾ എക്സാം ബോർഡ് 2026 പ്ലസ്‑വൺ ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ വെബ്സൈറ്റിൽ പ്രസിദ്ധീകരിച്ചു. ഫലങ്ങൾ results.hse.kerala.gov.in-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യാം. പുതിയ മാർക്ക് അറിയുന്നത് കോളേജ് പ്രവേശനമോ വീണ്ടും പരീക്ഷയോ പ്ലാൻ ചെയ്യാൻ സഹായിക്കും. സൈറ്റ് സന്ദർശിച്ച് ഫലം കാണൂ.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "PlusOne",
+   "Results2026",
+   "Education",
+   "Students"
+  ],
+  "beats": {
+   "cover": "YOUR PLUS ONE SCORE, INSTANTLY",
+   "cover_accent": "SCORE",
+   "beats": [
+    {
+     "title": "CHECK YOUR SCORE",
+     "accent": "SCORE",
+     "query": "student checking phone",
+     "en": "Wondering if you can see your Plus One improvement marks instantly?",
+     "ml": "നിങ്ങൾക്ക് നിങ്ങളുടെ പ്ലസ് വൺ ഇംപ്രൂവ്മെന്റ് മാർക്ക് ഉടൻ കാണാൻ സാധിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "computer screen portal",
+     "en": "Actually, the Kerala Higher Secondary board has just posted them online.",
+     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈസ്കൂൾ ബോർഡ് അവയെ ഓൺലൈനിൽ അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്."
+    },
+    {
+     "title": "VISIT THE PORTAL",
+     "accent": "PORTAL",
+     "query": "website homepage",
+     "en": "Go to results.hse.kerala.gov.in on any browser.",
+     "ml": "ഏതെങ്കിലും ബ്രൗസറിൽ results.hse.kerala.gov.in തുറക്കൂ."
+    },
+    {
+     "title": "ENTER YOUR DETAILS",
+     "accent": "DETAILS",
+     "query": "student typing roll number",
+     "en": "Type your enrollment number and date of birth, then tap submit.",
+     "ml": "നിങ്ങളുടെ എൻറോൾമെന്റ് നമ്പറും ജനനതീയതിയും ടൈപ്പ് ചെയ്ത് സബ്മിറ്റ് അമർത്തൂ."
+    },
+    {
+     "title": "DOWNLOAD YOUR MARKS",
+     "accent": "DOWNLOAD",
+     "query": "download PDF on laptop",
+     "en": "Your result shows up instantly – you can view, download or screenshot it.",
+     "ml": "ഫലങ്ങൾ ഉടൻ കാണാം – കാണാം, ഡൗൺലോഡ് ചെയ്യാം, സ്ക്രീൻഷോട്ട് എടുക്കാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "college admission",
+     "en": "With the updated score you can apply to colleges or plan a re‑appear, so act fast.",
+     "ml": "പുതിയ സ്കോർ കൊണ്ട് കോളേജുകൾക്ക് അപേക്ഷിക്കാം, റീ-അപ്പീർ പ്ലാൻ ചെയ്യാം, അതിനാൽ വേഗം ചെയ്യൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "93f36b3a9bfc",
   "created": "2026-12-01T15:24:51+05:30",
   "category": "health",
@@ -1599,158 +1900,5 @@
    "Politics",
    "India"
   ]
- },
- {
-  "id": "bffeba8e8f5b",
-  "created": "2026-11-30T05:00:55+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-  "headline": "AI ദുര്വിനിയോഗം അലാറ്റ്",
-  "hook": "ഡേറ്റകളെ രഹസ്യമായി റെക്കോർഡ് ചെയ്യാൻ AI ഉപയോഗിക്കരുത്",
-  "what": "ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ റൊമാന്റിക് തേടലുകൾ ഓപ്റ്റിമൈസ് ചെയ്യാൻ രഹസ്യമായി ഡേറ്റകൾ ശേഖരിച്ചു. ഇത് അദ്ദേഹത്തിന്റെ പ്രണയ തേടലുകളെ വിശകലനം ചെയ്യാൻ ഉപയോഗിച്ചു",
-  "why": "ഇത് AI യുടെ ഉപയോഗം എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ, ഇന്ത്യയിലെ യുവാക്കൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാൻ പ്രധാനമാണ്",
-  "tags": [
-   "AI നീതിശാസ്ത്രം",
-   "ഉത്തരവാദിത്തമുള്ള സാങ്കേതികവിദ്യ",
-   "ഡേറ്റിംഗ്"
-  ],
-  "say": "ഡേറ്റകൾ രഹസ്യമായി ശേഖരിക്കാൻ AI ഉപയോഗിക്കരുത്. ഒരു ഹെഡ്ജ് ഫണ്ട് മാനേജർ തന്റെ പ്രണയ തേടലുകൾ വിശകലനം ചെയ്യാൻ ഇങ്ങനെ ചെയ്തു. ഇത് എങ്ങനെ ദുര്വിനിയോഗം ചെയ്യാം എന്നതിനെ കുറിച്ച് അറിയിക്കുന്നു. നിങ്ങൾക്ക് AI യെ കുറിച്ച് അറിവ് നേടാന് പ്രധാനമാണ്, പ്രത്യേകിച്ചും വ്യക്തിഗത ബന്ധങ്ങളിൽ.",
-  "ok": true,
-  "tags_en": [
-   "AI ethics",
-   "responsible tech",
-   "dating"
-  ]
- },
- {
-  "id": "73f03e307c25",
-  "created": "2026-11-30T05:01:29+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricinfo",
-  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUhsVDFyQXV3bXVablZHOC10a1N1ZTZyTTlVYUlXeWxHMzF6UHZxZFVlaDFrTTFReVVHQWxMOG1YOUMxdUJCYjVUWHFNaTJ6VDdvdnRBV0xWOFhHQVdiWUdPTXBPZmRwTXlINFFnSzZhb2dBQVVoUXRiS2Y3V193T0NCZEdFb1N0QWlNVHpoRDNXb19jTGk4ckhISDI0cFNqTjlGSlEtY3NhY2NBTzVsVmpLbktETm1TbWVsdjJUNHYzdlJXc1NkZy1n?oc=5",
-  "headline": "പാകിസ്താൻ എ vs ശ്രീലങ്ക എ ഫൈനൽ",
-  "hook": "ഫൈനൽ മത്സരത്തിന്റെ ഫോട്ടോകൾ പുറത്തിറങ്ങി",
-  "what": "പാകിസ്താൻ എയും ശ്രീലങ്ക എയും തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ ലഭ്യമാണ്. പരമ്പരയുടെ ഒരു ത്രില്ലിംഗ് അവസാനമായിരുന്നു മത്സരം.",
-  "why": "യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് മത്സരത്തിലെ ഉറ്റവർദ്ധക മോമെന്റുകൾ കാണാം. അവരുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ പ്രവർത്തനത്തിൽ കാണാൻ ഫോട്ടോകൾ കാണാം.",
-  "tags": [
-   "ക്രിക്കറ്റ്",
-   "പാകിസ്താൻ",
-   "ശ്രീലങ്ക",
-   "സ്പോർട്സ്"
-  ],
-  "say": "പാകിസ്താൻ എ, ശ്രീലങ്ക എ ടീമുകൾ തമ്മിലുള്ള ഫൈനൽ മത്സരം നടന്നു. ഈ മത്സരത്തിന്റെ ഫോട്ടോകൾ ഇപ്പോൾ കാണാം. ക്രിക്കറ്റ് പ്രേമികൾക്ക് ഇത് ഒരു ത്രില്ലിംഗ് അനുഭവമായിരുന്നു. നിങ്ങളുടെ ഇഷ്ടപ്പെട്ട കളിക്കാരെ ആക്ഷൻ കാണാൻ ഫോട്ടോകൾ പരിശോധിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "cricket",
-   "Pakistan",
-   "Sri Lanka",
-   "sports"
-  ]
- },
- {
-  "id": "9695486ebba6",
-  "created": "2026-11-30T05:02:00+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "ESPN India",
-  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV95ZmNGNkZIbE5UMDJvaXV2akNjS1pzRTBwRmNCTFl2dFI0cFo4clI4VGFsRE9LamE4Z1VRZU5mWFU1SEs4YjhMc0ZaWmdiTENvNzQ2aXhOZWFBMkg5RDgwa3o4TlM1VTRoSmJhSkFadVFfaTFnQzlfUXNNZXZzT1F3RW5RQk9OSVhhMERzYk5Ed29XWjlQb25sOWdPeTh4MEliVkN2ek1ac1BrRHE4SGdaYUY0WDY1NEtqcm5Rcno?oc=5",
-  "headline": "ഗുകേഷ് ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ പിന്നിലാകുന്നു",
-  "hook": "ഇന്ത്യൻ ചെസ്സ് കളിക്കാരന് നിർണായക മത്സരത്തിൽ പരാജയപ്പെടുന്നു",
-  "what": "സിന്ദാരോവിനോട് ഗേം 5 തോറ്റ ഗുകേഷ്, ഇപ്പോൾ ചാമ്പ്യൻഷിപ്പിൽ സിന്ദാരോവിന് മുന്നിലുണ്ട്. 47 നീക്കങ്ങൾക്ക് ശേഷം ഗുകേഷ് രാജിവച്ചു. മത്സരത്തിൽ സിന്ദാരോവിന് 3-2 നിലയുണ്ട്.",
-  "why": "ചെസ്സ് ചാമ്പ്യൻഷിപ്പ് കാണുന്ന യുവ ഇന്ത്യൻ ചെസ്സ് ആരാധകർക്ക് ഈ വികസനം പ്രധാനമാണ്. മത്സരത്തിന്റെ ഫലം ചാമ്പ്യനെ നിർണ്ണയിക്കും.",
-  "tags": [
-   "ചെസ്സ്",
-   "ലോക ചാമ്പ്യൻഷിപ്പ്",
-   "ഗുകേഷ്",
-   "സിന്ദാരോവ്"
-  ],
-  "say": "ഗുകേഷ് ചെസ്സ് ചാമ്പ്യൻഷിപ്പിൽ പിന്നിലാകുന്നു. സിന്ദാരോവിനോട് അവസാന മത്സരത്തിൽ പരാജയപ്പെട്ടു. 47 നീക്കങ്ങൾക്ക് ശേഷം ഗുകേഷ് രാജിവച്ചു. ഇപ്പോൾ സിന്ദാരോവിന് മുന്നിലുണ്ട്, 3-2 നിലയിൽ. യുവ ഇന്ത്യൻ ചെസ്സ് ആരാധകർക്ക് ഈ വികസനം പ്രധാനമാണ്. ചാമ്പ്യനെ നിർണ്ണയിക്കാൻ മത്സരത്തിന്റെ ഫലം സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "Chess",
-   "World Championship",
-   "Gukesh",
-   "Sindarov"
-  ]
- },
- {
-  "id": "c78803d6f01e",
-  "created": "2026-11-30T04:10:07+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
-  "headline": "കൊല്കത്തയിൽ രണ്ടാം ബെംഗാൾ ബിയെന്നാൽ കലാ പ്രദർശനം",
-  "hook": "പുതിയ അന്താരാഷ്ട്ര കലാ പ്രദർശനങ്ങൾ നഗരത്തിൽ തുറക്കുന്നു.",
-  "what": "ബെംഗാൾ ബിയെന്നാൽയുടെ രണ്ടാം പതിപ്പ് കൊല്കത്തയും ശാന്തിനികേതന്‍ മുഴുവന്‍ നടക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള വിവിധ തലമുറകളിലെ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു. ഗാലറികളും പൈതൃക സ്ഥലങ്ങളും വിവിധ വേദികളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു.",
-  "why": "യുവ സൃഷ്ടിപരന്മാർക്ക് ലോകം മുഴുവൻ കലാകാരന്മാർ നിന്ന് പ്രചോദനം നേടാൻ ഇത് ഒരു അവസരമാണ്. ഇവിടെ വരിക, സാംസ്കാരിക ദർശനം വിപുലീകരിച്ച്, നിങ്ങളുടെ സ്വന്തം പ്രോജക്റ്റുകൾക്ക് പുതിയ ആശയങ്ങൾ കണ്ടെത്തൂ.",
-  "tags": [
-   "BengalBiennale",
-   "KolkataArt",
-   "YoungArtists",
-   "CulturalScene",
-   "Explore"
-  ],
-  "say": "പുതിയ അന്താരാഷ്ട്ര കലാ പ്രദർശനങ്ങൾ നഗരത്തിൽ തുറക്കുന്നു. ബെംഗാൾ ബിയെന്നാൽയുടെ രണ്ടാം പതിപ്പ് കൊല്കത്തയും ശാന്തിനികേതന്‍ മുഴുവന്‍ നടക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള വിവിധ തലമുറകളിലെ കലാകാരന്മാർ അവരുടെ കൃതികൾ കാണിക്കുന്നു. ഗാലറികളും പൈതൃക സ്ഥലങ്ങളും വിവിധ വേദികളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു. യുവ സൃഷ്ടിപരന്മാർക്ക് ലോകം മുഴുവൻ കലാകാരന്മാർ നിന്ന് പ്രചോദനം നേടാൻ ഇത് ഒരു അവസരമാണ്. ഇവിടെ വരിക, സാംസ്കാരിക ദർശനം വിപുലീകരിച്ച്, നിങ്ങളുടെ സ്വന്തം പ്രോജക്റ്റുകൾക്ക് പുതിയ ആശയങ്ങൾ കണ്ടെത്തൂ.",
-  "ok": true,
-  "tags_en": [
-   "BengalBiennale",
-   "KolkataArt",
-   "YoungArtists",
-   "CulturalScene",
-   "Explore"
-  ],
-  "beats": {
-   "cover": "KOLKATA'S ART REVOLUTION",
-   "cover_accent": "ART",
-   "beats": [
-    {
-     "title": "GLOBAL ART ARRIVES?",
-     "accent": "ART",
-     "query": "city skyline",
-     "en": "Did you know Kolkata just became a hotspot for fresh global art?",
-     "ml": "Kolkata-ൽ ഇപ്പോൾ ലോകത്തെ പുതിയ കലകൾ എത്തി എന്ന് നിങ്ങൾക്കറിയാമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "art exhibition hall",
-     "en": "But actually, it’s the second edition of the Bengal Biennale spreading across the city and Shantiniketan.",
-     "ml": "എങ്കിലും, ഇത് ബെംഗാൾ ബിയെന്നേലയുടെ രണ്ടാം പതിപ്പ്, കൊല്കത്തിലും ശാന്തിനികേതനിലും വ്യാപിച്ചു കൊണ്ടിരിക്കുകയാണ്."
-    },
-    {
-     "title": "UNCONVENTIONAL SPACES",
-     "accent": "SPACES",
-     "query": "heritage building interior",
-     "en": "The shows pop up in galleries, heritage sites and even unconventional venues.",
-     "ml": "ഗാലറികളിലും, പൈതൃക സ്ഥലങ്ങളിലും, അപ്രതീക്ഷിത സ്ഥലങ്ങളിലും പ്രദർശനങ്ങൾ നടക്കുന്നു."
-    },
-    {
-     "title": "WORLDWIDE TALENT",
-     "accent": "TALENT",
-     "query": "diverse artists",
-     "en": "Artists from India and abroad, of all ages, are showcasing their work.",
-     "ml": "ഇന്ത്യയിലും വിദേശത്തുമുള്ള, എല്ലാ വയസ്സുകാരും, വിവിധ കലാകാരന്മാർ അവരുടെ കൃതികൾ പ്രദർശിപ്പിക്കുന്നു."
-    },
-    {
-     "title": "GET INSPIRED",
-     "accent": "INSPIRED",
-     "query": "teenagers at art",
-     "en": "Young creators can meet these artists, get inspired and spark new projects.",
-     "ml": "യുവ സൃഷ്ടിക്കാർക്ക് ഇവിടെയെത്തി, പ്രചോദനം നേടാനും, പുതിയ പ്രോജക്റ്റുകൾക്ക് ചിന്തകൾ ഉണർത്താനും കഴിയും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students exploring art",
-     "en": "So grab your iPhone, head out, and experience the art wave reshaping Kolkata.",
-     "ml": "അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത്, പുറത്ത് പോയി, കൊല്കത്തിനെ മാറ്റുന്ന ഈ കലാ തരംഗം അനുഭവിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

@@ -1,0 +1,88 @@
+{
+ "id": "42e577ab683f",
+ "created": "2026-12-02T17:23:47+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "India Education Diary",
+ "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUkwNEQ1SWp2VjdXVWZteXpGYnFVSE1hY2FsZGd1S1ZPN3pQdXNIQXExQzA0YjY5UXRZbUJwMGlSM3YyVXpGcmNRY0Z3bFFCVDcwU1FTaDMtalREYUI3Q0hDTXdGekdpdy1QLXVvMVBhWW9ZNWo4WkZYSDFFWHdXQndDbzlpSnpXV0xua0M4NXZjdGpWcjNCTElIVWZYS0RRalpEUHBpc0FJUlFOZ291QmVJN1dmOFpCckE?oc=5",
+ "source_count": 3,
+ "provider": "openrouter",
+ "en": {
+  "headline": "S8UL wins first PIC 2026, iQoo Soul qualifies",
+  "hook": "S8UL took the first PIC 2026 title, and iQoo Soul is heading to PMGC Grand Finals.",
+  "what": "S8UL became the champion at the first PIC in 2026. iQoo Soul also qualified for the PMGC Grand Finals.",
+  "why": "It matters to young Indian gamers who follow esports. They can keep watching the next tournament updates.",
+  "tags": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ]
+ },
+ "ml": {
+  "headline": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്",
+  "hook": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്.",
+  "what": "S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി.",
+  "why": "ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
+  "tags": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ],
+  "say": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ. iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്. S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി. ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
+  "ok": true,
+  "tags_en": [
+   "esports",
+   "gaming",
+   "S8UL",
+   "iQooSoul",
+   "PMGC"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA'S FIRST PIC CHAMPION!",
+  "cover_accent": "CHAMPION",
+  "beats": [
+   {
+    "title": "FIRST PIC WINNER?",
+    "accent": "FIRST",
+    "query": "esports arena crowd",
+    "en": "Who clinched the very first PIC title in 2026?",
+    "ml": "2026‑ൽ ആദ്യത്തെ PIC ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾക്ക് അറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "gaming team celebration",
+    "en": "It was S8UL, the Indian squad that lifted the trophy.",
+    "ml": "അതെ, ഇന്ത്യയിലെ S8UL ടീം തന്നെ ട്രോഫി ഉയർത്തി."
+   },
+   {
+    "title": "S8UL'S ROAD",
+    "accent": "ROAD",
+    "query": "team practice gaming",
+    "en": "They battled through group stages, survived tough knock‑outs, and sealed the win in the finals.",
+    "ml": "ഗ്രൂപ്പ് സ്റ്റേജുകൾ, കഠിനമായ നോക്ക്ഔട്ടുകൾ, ഒടുവിൽ ഫൈനലിൽ വിജയം നേടി."
+   },
+   {
+    "title": "iQOO SOUL QUALIFIES",
+    "accent": "SOUL",
+    "query": "player cheering",
+    "en": "Meanwhile, iQoo Soul secured a spot in the PMGC Grand Finals, keeping India's hopes alive.",
+    "ml": "അതേസമയം, iQoo Soul PMGC ഗ്രാൻഡ് ഫൈനലിലേക്ക് പ്രവേശിച്ച് ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്തി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching screens",
+    "en": "For Indian teen gamers, these wins mean more local heroes to cheer and bigger prize pools to dream about.",
+    "ml": "ഇന്ത്യൻ ടെൻ‑ടെൻ ഗെയിമേഴ്സിന്, ഇതു കൂടുതൽ ഹീറോകൾക്കും, വലുതായ സമ്മാനങ്ങളിലേക്കുള്ള സ്വപ്നങ്ങൾക്കും കാരണമാകും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
