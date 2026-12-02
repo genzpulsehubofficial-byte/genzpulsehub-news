@@ -1957,6 +1957,12 @@
    "youtube": "https://youtube.com/shorts/zvfqyEH_j7w",
    "instagram": "ig:18123633776073744",
    "facebook": "skipped (daily cap/pause)"
+  },
+  "1fc080b2e6bc": {
+   "at": "2026-12-02 12:02",
+   "youtube": "https://youtube.com/shorts/PEvYk2ipxwc",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
   }
  }
 }
