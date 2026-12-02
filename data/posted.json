@@ -1975,6 +1975,18 @@
    "youtube": "https://youtube.com/shorts/PEvYk2ipxwc",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
+  },
+  "42e577ab683f": {
+   "at": "2026-12-02 17:44",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17921335926524743",
+   "facebook": "skipped (daily cap/pause)"
+  },
+  "c009efe6401f": {
+   "at": "2026-12-02 17:45",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18289122529291754",
+   "facebook": "skipped (daily cap/pause)"
   }
  }
 }
