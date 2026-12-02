@@ -869,6 +869,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18394946524225335",
    "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
+  },
+  "06ca0df38330": {
+   "at": "2026-12-02 04:57",
+   "youtube": "https://youtube.com/shorts/YqG0mk71qRg",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "skipped (daily cap/pause)"
   }
  },
  "ml": {
@@ -1938,6 +1944,12 @@
    "at": "2026-12-02 02:42",
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17910475239600135",
+   "facebook": "skipped (daily cap/pause)"
+  },
+  "717e118052c9": {
+   "at": "2026-12-02 04:57",
+   "youtube": "https://youtube.com/shorts/zvfqyEH_j7w",
+   "instagram": "ig:18123633776073744",
    "facebook": "skipped (daily cap/pause)"
   }
  }
