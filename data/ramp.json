@@ -1,22 +1,17 @@
 {
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "counts": {
   "en": {
-   "youtube": 3,
-   "instagram": 6
-  },
-  "ml": {
-   "youtube": 3,
-   "instagram": 7
+   "youtube": 1
   }
  },
  "pause": {
   "ml:facebook": 1796257653.023384,
-  "en:facebook": 1796254936.745779
+  "en:facebook": 1796278872.7088902
  },
  "blocked_today": true,
  "last_yt": {
-  "en": 1796204570.5835223,
+  "en": 1796257236.6237526,
   "ml": 1796212928.735822
  },
  "cap": 15
