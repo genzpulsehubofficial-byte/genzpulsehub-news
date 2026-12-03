@@ -3,10 +3,11 @@
  "counts": {
   "en": {
    "youtube": 2,
-   "instagram": 2
+   "instagram": 3,
+   "facebook": 1
   },
   "ml": {
-   "youtube": 1,
+   "youtube": 2,
    "instagram": 3
   }
  },
@@ -17,7 +18,7 @@
  "blocked_today": true,
  "last_yt": {
   "en": 1796274592.7849586,
-  "ml": 1796266255.8033206
+  "ml": 1796281541.505213
  },
  "cap": 15
 }
