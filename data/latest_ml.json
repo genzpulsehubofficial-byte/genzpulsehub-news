@@ -1,5 +1,248 @@
 [
  {
+  "id": "ab342a3b767b",
+  "created": "2026-12-03T08:06:57+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/4-tigers-found-dead-in-wildlife-sanctuary-near-nagpur-probe-on-101796262863230.html",
+  "headline": "നാഗ്പൂർ സംരക്ഷണവനത്തില്‍ നാല് കടുവകള്‍ മരണം, അന്വേഷണം തുടങ്ങി",
+  "hook": "വലിയ മൃഗങ്ങളുടെ അപ്രതീക്ഷിത നഷ്ടം പ്രകൃതിപ്രേമികളില്‍ ആശങ്ക ഉയര്‍ത്തുന്നു.",
+  "what": "നാഗ്പൂർക്ക് സമീപമുള്ള സംരക്ഷണവനത്തില്‍ നാല് കടുവകള്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. പ്രാഥമിക അന്വേഷണം ഒരു പ്രായപൂർത്തിയായ ആണ്‍ കടുവ പ്രദേശവാദയുദ്ധത്തില്‍ മരിച്ചിരിക്കാം എന്ന് സൂചിപ്പിക്കുന്നു, മറ്റ് മരണങ്ങളുടെ കാരണങ്ങള്‍ കണ്ടെത്താന്‍ കൂടുതല്‍ പരിശോധനകള്‍ നടത്തും.",
+  "why": "കാരണം കണ്ടെത്തുന്നത് ശേഷിക്കുന്ന കടുവകളെ സംരക്ഷിക്കാന്‍ സഹായിക്കും; യുവാക്കള്‍ വന്യജീവി സംഘടനകളെ പിന്തുണയ്ക്കുകയോ വിവരങ്ങള്‍ അറിയുകയോ ചെയ്യാം.",
+  "tags": [
+   "കടുവ",
+   "വന്യജീവി",
+   "സംരക്ഷണം",
+   "നാഗ്പൂർ",
+   "സംരക്ഷണവനം"
+  ],
+  "say": "വലിയ മൃഗങ്ങളുടെ അപ്രതീക്ഷിത നഷ്ടം, പ്രകൃതിപ്രേമികളില്‍ ആശങ്ക ഉയര്‍ത്തി. നാഗ്പൂർക്ക് സമീപമുള്ള സംരക്ഷണവനത്തില്‍ നാല് കടുവകള്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. ആദ്യം, ഒരു പ്രായപൂർത്തിയായ ആണ്‍ കടുവ പ്രദേശവാദയുദ്ധത്തില്‍ മരിച്ചിരിക്കാം എന്ന് കണ്ടെത്തി. മറ്റ് മരണകാരണങ്ങള്‍ കണ്ടെത്താന്‍ കൂടുതല്‍ പരിശോധനകള്‍ നടക്കും. കാരണം കണ്ടെത്തി, ശേഷിക്കുന്ന കടുവകളെ സംരക്ഷിക്കാന്‍ സഹായിക്കാം. യുവാക്കള്‍ വന്യജീവി സംഘടനകളെ പിന്തുണയ്ക്കുകയും, വിവരങ്ങള്‍ അറിയുകയും ചെയ്യാം.",
+  "ok": true,
+  "tags_en": [
+   "tigers",
+   "wildlife",
+   "conservation",
+   "Nagpur",
+   "sanctuary"
+  ],
+  "beats": {
+   "cover": "TIGERS VANISH FROM NAGPUR?",
+   "cover_accent": "TIGERS",
+   "beats": [
+    {
+     "title": "WHY TIGERS GONE?",
+     "accent": "TIGERS",
+     "query": "tiger forest",
+     "en": "Four majestic tigers were found dead in a sanctuary near Nagpur. How could this happen?",
+     "ml": "Nagpur-ലെ സങ്കേതത്തില്‍ നാല് വലിയ കടുവകള്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. ഇതെങ്ങനെ സംഭവിച്ചു?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "forest clash",
+     "en": "But actually, early clues point to a territorial fight, not poaching.",
+     "ml": "പക്ഷേ, ആദ്യം കണ്ടെത്തിയ സൂചനകള്‍ പറയുന്നത്, ഇത് വേട്ടയാടലല്ല, പ്രദേശം പിടിച്ചെടുക്കാനുള്ള പോരാട്ടം ആയിരിക്കാം."
+    },
+    {
+     "title": "DISCOVERY DETAILS",
+     "accent": "DISCOVERY",
+     "query": "sanctuary patrol",
+     "en": "Rangers spotted the bodies during a routine patrol and called wildlife officials.",
+     "ml": "റേഞ്ചറുകള്‍ പതിവ് പരിശോധനയില്‍ ശരീരങ്ങള്‍ കണ്ടു, ഉടന്‍ വന്യജീവി ഉദ്യോഗസ്ഥരെ വിളിച്ചു."
+    },
+    {
+     "title": "MIGHTY MALE FALL",
+     "accent": "MALE",
+     "query": "tiger fight",
+     "en": "Forensic signs suggest an adult male may have died fighting another tiger over territory.",
+     "ml": "ഫോറന്‍സിക് പരിശോധനയില്‍ ഒരു പ്രായപൂർത്തിയായ ആണ്‍ കടുവ, പ്രദേശംക്കായി മറ്റൊരു കടുവയുമായി പോരാട്ടത്തില്‍ മരിച്ചതായി കാണുന്നു."
+    },
+    {
+     "title": "INVESTIGATION STARTS",
+     "accent": "INVESTIGATION",
+     "query": "lab testing",
+     "en": "Scientists will now run DNA and toxin tests to confirm the cause of each death.",
+     "ml": "ശാസ്ത്രജ്ഞര്‍ DNA, വിഷം പരിശോധനകള്‍ നടത്തി, ഓരോ മരണം എന്തുകൊണ്ടാണെന്ന് കണ്ടെത്തും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young activists",
+     "en": "Understanding the cause helps protect the remaining tigers and lets us all act to save them.",
+     "ml": "കാരണം അറിയുന്നത് ശേഷിക്കുന്ന കടുവകളെ സംരക്ഷിക്കാന്‍ സഹായിക്കും, ഞങ്ങള്‍ എല്ലാവരും അവരെ രക്ഷിക്കാന്‍ പ്രവര്‍ത്തിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "332556dc7703",
+  "created": "2026-12-03T08:07:06+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html",
+  "headline": "ഗാന്ധി പറയുന്നു: കോൺഗ്രസ് എംപികൾ സമ്മർദ്ദം എടുത്തില്ല",
+  "hook": "കൂടുതൽ എംപികൾ മാറിയിട്ടും, പാർട്ടി ഒറ്റക്കെട്ടായി നിൽക്കുന്നു",
+  "what": "റാഹുൽ ഗാന്ധി, കോൺഗ്രസ് അംഗങ്ങൾ സമ്മർദ്ദം എടുത്തില്ലെന്ന് ഉറപ്പിച്ചു. ചില നിയമനിർവാഹകർ പാർട്ടി വിട്ടു ക്രോസ്‑വോട്ടിംഗ് ചെയ്തതോടെ പ്രക്രിയയ്ക്ക് തടസ്സം ഉണ്ടായി, പക്ഷേ, പാർട്ടി ഐക്യം നിലനിർത്തി.",
+  "why": "യുവജനങ്ങൾക്ക് രാഷ്ട്രീയ മാറ്റങ്ങൾ മനസ്സിലാക്കാൻ, തിരഞ്ഞെടുപ്പുകൾക്ക് മുൻപ് വിവരങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "രാഷ്ട്രീയം",
+   "കോൺഗ്രസ്സ്",
+   "തിരഞ്ഞെടുപ്പ്",
+   "യുവാക്കൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "കൂടുതൽ എംപികൾ മാറിയിട്ടും, പാർട്ടി ഒറ്റക്കെട്ടായി നിൽക്കുന്നു. റാഹുൽ ഗാന്ധി, കോൺഗ്രസ് അംഗങ്ങൾ സമ്മർദ്ദം എടുത്തില്ലെന്ന് ഉറപ്പിച്ചു. ചില നിയമനിർവാഹകർ പാർട്ടി വിട്ടു ക്രോസ്‑വോട്ടിംഗ് ചെയ്തതോടെ പ്രക്രിയയ്ക്ക് തടസ്സം ഉണ്ടായി. പക്ഷേ, പാർട്ടി ഐക്യം നിലനിർത്തി. യുവജനങ്ങൾക്ക് രാഷ്ട്രീയ മാറ്റങ്ങൾ മനസ്സിലാക്കാൻ, തിരഞ്ഞെടുപ്പുകൾക്ക് മുൻപ് വിവരങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "Congress",
+   "election",
+   "youth",
+   "India"
+  ],
+  "beats": {
+   "cover": "CONGRESS STAYS TOGETHER?",
+   "cover_accent": "TOGETHER",
+   "beats": [
+    {
+     "title": "CONGRESS UNBROKEN?",
+     "accent": "UNBROKEN",
+     "query": "parliament interior",
+     "en": "Did you hear that Congress stayed solid even as some lawmakers switched sides?",
+     "ml": "Congress പാർട്ടി ചില MPമാർ പാർട്ടി മാറ്റിയിട്ടും, അതേ സമയം ഉറപ്പായി നിൽക്കുന്നതെന്ന് നിങ്ങൾ കേട്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politician shaking",
+     "en": "But actually, a handful of MPs did defect and even voted against their party.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ ചില MPമാർ പാർട്ടി വിട്ടു, അവരുടെ പാർട്ടി നിലപാടിനെതിരെ വോട്ട് ചെയ്തു."
+    },
+    {
+     "title": "PRESSURE RESISTED",
+     "accent": "PRESSURE",
+     "query": "students studying",
+     "en": "Rahul Gandhi said none of the Congress legislators gave in to any pressure.",
+     "ml": "Rahul Gandhi പറഞ്ഞത്, Congressയുടെ ഏത് നിയമനിർമ്മാതാവും സമ്മർദ്ദം ഏറ്റുവാങ്ങിയില്ല."
+    },
+    {
+     "title": "VOTING DISRUPTED",
+     "accent": "DISRUPTED",
+     "query": "parliament voting",
+     "en": "These cross‑party votes caused chaos in the voting process.",
+     "ml": "ഈ ക്രോസ്‑പാർട്ടി വോട്ടുകൾ വോട്ടിംഗ് പ്രക്രിയയെ കലക്കമായി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "Understanding these shifts helps you make smarter choices in the upcoming elections.",
+     "ml": "ഇത്തരത്തിലുള്ള മാറ്റങ്ങൾ അറിയുന്നത്, വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പുകളിൽ നിങ്ങൾക്ക് ബുദ്ധിമാനായ തീരുമാനങ്ങൾ എടുക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "18f426e0ffdd",
+  "created": "2026-12-03T08:15:10+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
+  "headline": "Quant MF നോക്കുന്നു സിൽവർ, Q4 2026-ൽ വില അടിഭാഗത്തിൽ",
+  "hook": "സിൽവർ അടുത്ത വലിയ നിക്ഷേപം ആകാം, യുവാക്കൾ ശ്രദ്ധിക്കുക.",
+  "what": "Quant Mutual Fund-ന്റെ ഡിസംബർ 2026 ഫാക്ട്ഷീറ്റ് പ്രകാരം, നവംബറിൽ സിൽവർ പ്രധാന തിരഞ്ഞെടുപ്പായി. Q4 2026-ൽ വിലകൾ അടിഭാഗത്തിൽ എത്തിയതോടെ, ഇന്ത്യൻ സ്റ്റോക്കുകളിൽ അവസരങ്ങൾ കാണിക്കുന്നു.",
+  "why": "വിലകൾ അടിഭാഗത്തിൽ എത്തിയാൽ, ഇപ്പോൾ സിൽവറിലും ഇന്ത്യൻ ഇക്വിറ്റികളിലും നിക്ഷേപം ലാഭം കൂട്ടാൻ സഹായിക്കും; അതിനാൽ യുവ നിക്ഷേപകർ മാർക്കറ്റ് ചലനങ്ങൾ പിന്തുടരാം.",
+  "tags": [
+   "സിൽവർ",
+   "നിക്ഷേപം",
+   "യുവാവുകൾ",
+   "ഇന്ത്യൻസ്റ്റോക്ക്",
+   "മാർക്കറ്റ്ഔട്ട്‌ലുക്ക്"
+  ],
+  "say": "സിൽവർ അടുത്ത വലിയ നിക്ഷേപം ആകാം, യുവാക്കൾ ശ്രദ്ധിക്കുക. Quant Mutual Fund-ന്റെ ഡിസംബർ 2026 ഫാക്ട്ഷീറ്റ് പ്രകാരം, നവംബറിൽ സിൽവർ പ്രധാന തിരഞ്ഞെടുപ്പായി. Q4 2026-ൽ വിലകൾ അടിഭാഗത്തിൽ എത്തിയതോടെ, ഇന്ത്യൻ സ്റ്റോക്കുകളിൽ പുതിയ അവസരങ്ങൾ തുറക്കുന്നു. വിലകൾ അടിഭാഗത്തിൽ എത്തിയാൽ, ഇപ്പോൾ സിൽവറിലും ഇന്ത്യൻ ഇക്വിറ്റികളിലും നിക്ഷേപം ലാഭം കൂട്ടാൻ സഹായിക്കും. അതിനാൽ യുവ നിക്ഷേപകർ മാർക്കറ്റ് ചലനങ്ങൾ ശ്രദ്ധിച്ച്, സമയോചിതമായി നിക്ഷേപം ആരംഭിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "silver",
+   "investing",
+   "younginvestors",
+   "IndiaStocks",
+   "marketoutlook"
+  ]
+ },
+ {
+  "id": "d0db8a19baf4",
+  "created": "2026-12-03T08:15:19+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQamlCN0NYRGVqNm9GU3JibTQzaVVDUEF3dW5PaEJkMmxrQ2VQQ2t1c3djM182R0Y4blc1VjV0QmxZN2Q0NnhDeDI0aVUwRDZGWXJ3TVEzYktxdDBVYXR0eVZveVlJODI0OGVaRHdMNVBNN1lwOThERWJIU3gzT0JsZ1E1cW1MeFd6MWs4NWhvVGhoOU5hTkxTUVp0M1Z4aGdqQlh0Y29fZVJud09kSXhabTVkQ0cyVl9IbUtuMHIzYlI4S0RRNUZfTDAxZ3dQS2E1TnE4TExwNFo0cXJybGstUWlPejlNZmJiTGVtUE80emFSYTJ5N2lTRmJESW9GQTE1QTNXaU04N1VKV1F6YlJDWk1JVzV1eWQ1eVh6akUtQkZ6aFQwc2kwVmJwSGdqQTJiWjRuS21FTWdpcVd3cl9ySXJIdDNGVTRXR2xwUFowaDY0UzdtaU9BUW1RZW_SAeICQVVfeXFMUEp1TDU2NmpQc3VKckZFbG93UVBhUnRGSzY4N1JOejJMYVgzbmZjRFdXSllVRWszY2xGSGhNOVBsMmhETXEtTDF0aXZMMGVUVUdrUnlfeEdXaWFUSlgyeUd5eWFrd0pwQjdsWEtpWEdVOExNWlpFQy1veVdEeUNiWW0tdEcxUmFLdlh2Z2xNaFJzcG1acWJQaDVTWk5iMzhTM3RPbF8yLWE2TkJKdFBHdjFlNkFEb2FHaGtQajZRSlJVSWN6SW1LQlVQUlBBM240RkJiWmZPNWQ0Q3Z4M1Q2MDlrOFZ4ckJ2NmM5a1g3RWE2RFZJWWFNSHNYd0VSTF9xSzdaRjNoa0poZnI5UWFfZFcwWXg4X29fXzFVMkVPZWhBOFQwbm9vMW1XMTZfaG03SWh6SUZJZEtUMGRWOVowNXZfc0xUOUFsV0NpVnY4bWd3Mm5WQnFVbGdTM09QckJoTF9B?oc=5",
+  "headline": "ദുൾക്കറിന്റെ ‘ആകാശത്തിൽ ഒരു താര’ ‘ഐം ഗെയിം’നെ 15 മടങ്ങ് മറികടക്കുന്നു",
+  "hook": "13-ാം ദിവസം വരെ സിനിമാ ഹാളുകൾ നിറഞ്ഞു, മത്സരക്കാരനെക്കാൾ വൻ വരുമാനം.",
+  "what": "ദുൾക്കർ സല്മാന്റെ ‘ആകാശത്തിൽ ഒരു താര’ 13 ദിവസം ബോക്സ് ഓഫീസ് ചുറ്റി. അതിന്റെ വരുമാനം ‘ഐം ഗെയിം’യുടെ വരുമാനത്തെക്കാൾ പതിനഞ്ചിലധികം മടങ്ങ് കൂടുതലാണ്.",
+  "why": "യുവജനങ്ങൾക്ക് പ്രാദേശിക സിനിമകളിൽ താൽപ്പര്യം വർധിക്കുന്നു, അതിനാൽ പുതിയ റിലീസുകൾ പരിശോധിക്കാൻ ഇത് ഒരു സൂചന.",
+  "tags": [
+   "ദുൾക്കർ",
+   "തെലുങ്കിസിനം",
+   "ബോക്സോഫീസ്",
+   "ആകാശത്തിൽഒരു താര"
+  ],
+  "say": "13-ാം ദിവസം വരെ സിനിമാ ഹാളുകൾ നിറഞ്ഞു. മത്സരക്കാരനെക്കാൾ വൻ വരുമാനം. ദുൾക്കർ സല്മാന്റെ ‘ആകാശത്തിൽ ഒരു താര’ 13 ദിവസം ബോക്സ് ഓഫീസ് ചുറ്റി. അതിന്റെ വരുമാനം ‘ഐം ഗെയിം’യുടെ വരുമാനത്തെക്കാൾ പതിനഞ്ചിലധികം മടങ്ങ് കൂടുതലാണ്. യുവജനങ്ങൾക്ക് പ്രാദേശിക സിനിമകളിൽ താൽപ്പര്യം വർധിക്കുന്നു. അതിനാൽ പുതിയ റിലീസുകൾ പരിശോധിക്കാൻ ഇത് ഒരു സൂചന.",
+  "ok": true,
+  "tags_en": [
+   "Dulquer",
+   "TeluguCinema",
+   "BoxOffice",
+   "AakasamloOkaTara"
+  ],
+  "beats": {
+   "cover": "DULQUER'S TELUGU BLOCKBUSTER",
+   "cover_accent": "BLOCKBUSTER",
+   "beats": [
+    {
+     "title": "WHAT'S THE BUZZ?",
+     "accent": "BUZZ",
+     "query": "movie theater crowd",
+     "en": "Did you hear that Dulquer’s new Telugu film is smashing records?",
+     "ml": "നിങ്ങൾ കേട്ടോ, ദുൾക്കറിന്റെ പുതിയ ടെലുങ്ക് ചിത്രം റെക്കോർഡുകൾ തകർത്തു എന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "box office numbers",
+     "en": "But actually, it’s not just hype – the numbers prove it.",
+     "ml": "പക്ഷേ, ഇത് വെറും ആവേശമല്ല – സംഖ്യകൾ തന്നെ തെളിയിക്കുന്നു."
+    },
+    {
+     "title": "13TH DAY SUCCESS",
+     "accent": "SUCCESS",
+     "query": "movie poster dulquer",
+     "en": "On its 13th day, ‘Aakasamlo Oka Tara’ is still pulling massive crowds.",
+     "ml": "13-ാം ദിവസം, ‘ആകാശത്തിൽ ഒരു താരം’ ഇപ്പോഴും വലിയ ജനക്കൂട്ടം ആകർഷിക്കുന്നു."
+    },
+    {
+     "title": "15‑FOLD EDGE",
+     "accent": "EDGE",
+     "query": "comparison chart",
+     "en": "Its earnings are more than fifteen times those of the rival ‘I’m Game’.",
+     "ml": "‘I’m Game’ എന്ന ചിത്രത്തെക്കാൾ അതിന്റെ വരുമാനം 15 മടങ്ങ് കൂടുതലാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young audience cinema",
+     "en": "That shows Indian teens are hungry for regional stories, shaping what hits the screens next.",
+     "ml": "ഇത് കാണിക്കുന്നത് ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രദേശിക കഥകളിൽ വലിയ താൽപ്പര്യമുണ്ടെന്ന്, അടുത്തകാലത്തെ സിനിമകളെ സ്വാധീനിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "c009efe6401f",
   "created": "2026-12-02T17:19:02+05:30",
   "category": "headlines",
@@ -1704,201 +1947,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "01d6ef34f5b3",
-  "created": "2026-11-30T14:10:59+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/sports/news/ancy-sojan-wins-38th-jimmy-george-foundation-award-b23wx5si",
-  "headline": "അന്‍സി സോജൻ ജിമ്മി ജോർജ് അവാർഡ് നേടി റെക്കോർഡ് ജംപ്‌ോടെ",
-  "hook": "പുതിയ ദേശീയ റെക്കോർഡോടെ 1 ലക്ഷം രൂപയുടെ പുരസ്കാരം നേടി",
-  "what": "ലോംഗ് ജമ്പർ അന്‍സി സോജൻ 38-ാം ജിമ്മി ജോർജ് ഫൗണ്ടേഷൻ അവാർഡ് 1 ലക്ഷം രൂപയ്ക്ക് ലഭിച്ചു. 6.88 മീറ്റർ ദേശീയ റെക്കോർഡ് സ്ഥാപിക്കുകയും ഏഷ്യൻ ഗെയിംസ്‌യിൽ വെള്ളി മെഡൽ നേടുകയും ചെയ്തതിന് ശേഷം ഇത് ലഭിച്ചു.",
-  "why": "ഇത് ഇന്ത്യൻ കായിക രംഗത്തെ അഭിമാനമാണ്, യുവതാരങ്ങൾക്ക് പ്രചോദനമായി. വരാനിരിക്കുന്ന ട്രാക്ക്‑ഫീൽഡ് ഇവന്റുകൾ ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "കായികം",
-   "അഥ്ലറ്റിക്സ്",
-   "റെക്കോർഡ്",
-   "ജിമ്മി ജോർജ്",
-   "പ്രചോദനം"
-  ],
-  "say": "പുതിയ ദേശീയ റെക്കോർഡോടെ 1 ലക്ഷം രൂപയുടെ പുരസ്കാരം നേടി. ലോംഗ് ജമ്പർ അന്‍സി സോജൻ 38-ാം ജിമ്മി ജോർജ് ഫൗണ്ടേഷൻ അവാർഡ് 1 ലക്ഷം രൂപക്ക് നേടി. 6.88 മീറ്റർ റെക്കോർഡ് സ്ഥാപിച്ച് ഏഷ്യൻ ഗെയിംസ്‌ൽ വെള്ളി മെഡൽ നേടി. ഇത് ഇന്ത്യൻ കായിക രംഗത്തെ അഭിമാനമാണ്, യുവതാരങ്ങൾക്ക് പ്രചോദനമായി. വരാനിരിക്കുന്ന ട്രാക്ക്‑ഫീൽഡ് ഇവന്റുകൾ ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "sports",
-   "athletics",
-   "record",
-   "JimmyGeorge",
-   "inspiration"
-  ],
-  "beats": {
-   "cover": "NATIONAL RECORD ALERT",
-   "cover_accent": "RED",
-   "beats": [
-    {
-     "title": "NATIONAL RECORD?",
-     "accent": "RED",
-     "query": "long jumper athlete",
-     "en": "Ancy Sojan jumped 6.88 meters. That's a new national record.",
-     "ml": "അൻസി സോജൻ. അവൾ 6.88 മീറ്റർ ചെത്തി. റെക്കോർഡ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "BLUE",
-     "query": "Asian Games long jump",
-     "en": "She won silver at the Asian Games. The award was Rs 1,00,000.",
-     "ml": "അവൾ ഏഷ്യൻ ഗേമ്സിൽ വെള്ളി കൊടുത്തു. അവാർഡ് രൂ. 1,00,000."
-    },
-    {
-     "title": "JIMMY GEORGE AWARD",
-     "accent": "GOLD",
-     "query": "award trophy ceremony",
-     "en": "It was the 38th Jimmy George Foundation Award. She earned it.",
-     "ml": "38-ാം ജിമ്മി ജോർജ് ഫൗണ്ടേഷൻ അവാർഡ്. അവൾ ലഭിച്ചു."
-    },
-    {
-     "title": "SIX POINT EIGHT EIGHT",
-     "accent": "SILVER",
-     "query": "measuring tape long jump",
-     "en": "Her jump measured 6.88 meters. It broke the national record.",
-     "ml": "അവളുടെ ജംപ് 6.88 മീറ്റർ. പുതിയ റെക്കോർഡ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "ORANGE",
-     "query": "young athlete running track",
-     "en": "It highlights Indian athletics on the global stage. It inspires young athletes to aim high.",
-     "ml": "ഇന്ത്യയ്ക്ക് ആറ്റ്ലെറ്റിക്സ് മികച്ചത്. ആഗോളതലത്തിൽ. ഇന്ത്യയ്ക്ക് സോയ്? ..."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "1c585cdb9a42",
-  "created": "2026-11-30T04:58:58+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "FXEmpire",
-  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
-  "headline": "ഡോളർ ഉറപ്പോടെ, ഗോൾഡ് $3,690 ലക്ഷ്യം",
-  "hook": "ഡോളർ ശക്തമായിരിക്കുമ്പോൾ, ഗോൾഡിന്റെ വില $3.7k നു സമീപം",
-  "what": "ഗോൾഡ് വില $3,650‑നെക്കാൾ ഉയർന്നു, ഇപ്പോൾ $3,689.87 വരെ എത്തിയിട്ടുണ്ട്. ഡോളർ സ്ഥിരതയോടെ തുടരുന്നു. വാൾ സ്ട്രീറ്റ് വീണ്ടെടുത്തതോടെ വെള്ളിയും കൂടിയിട്ടുണ്ട്. മുൻപ് ഉണ്ടായ വലിയ ഇടിവുകൾക്ക് ശേഷം ഈ ഉയർച്ച ശ്രദ്ധേയമാണ്.",
-  "why": "ഇത് യുവാക്കൾക്ക് സേവിംഗ്സും നിക്ഷേപങ്ങളും ബാധിക്കും; മാർക്കറ്റ് ചലനങ്ങൾ ശ്രദ്ധിച്ച് തീരുമാനമെടുക്കണം.",
-  "tags": [
-   "ഗോൾഡ്",
-   "മാർക്കറ്റ്",
-   "നിക്ഷേപം",
-   "ഇന്ത്യ",
-   "ടീൻസ്"
-  ],
-  "say": "ഡോളർ ശക്തമായിരിക്കുമ്പോൾ, ഗോൾഡിന്റെ വില $3.7k നു സമീപം. ഗോൾഡ് വില $3,650‑നെക്കാൾ ഉയർന്നു, ഇപ്പോൾ $3,689.87 വരെ എത്തിയിട്ടുണ്ട്. ഡോളർ സ്ഥിരതയോടെ തുടരുന്നു. വാൾ സ്ട്രീറ്റ് വീണ്ടെടുത്തതോടെ വെള്ളിയും കൂടിയിട്ടുണ്ട്. മുൻപ് വലിയ ഇടിവുകൾക്ക് ശേഷം ഈ ഉയർച്ച ശ്രദ്ധേയമാണ്. ഇത് യുവാക്കൾക്ക് സേവിംഗ്സും നിക്ഷേപങ്ങളും ബാധിക്കും. മാർക്കറ്റ് ചലനങ്ങൾ ശ്രദ്ധിച്ച് തീരുമാനമെടുക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "gold",
-   "markets",
-   "investing",
-   "india",
-   "teens"
-  ],
-  "beats": {
-   "cover": "GOLD RUSH OR DOLLAR TRAP?",
-   "cover_accent": "GOLD",
-   "beats": [
-    {
-     "title": "GOLD NEAR $3.7K?",
-     "accent": "GOLD",
-     "query": "gold bars closeup",
-     "en": "Gold is hovering just under $3,700 per ounce.",
-     "ml": "Gold ഏകദേശം $3,700 per ounce വരെ എത്തി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "dollar sign rising",
-     "en": "But the real driver is a firm US dollar holding its ground.",
-     "ml": "പക്ഷെ, ഇതിന്റെ പിന്നിൽ ഉറച്ച US ഡോളർ ആണ്."
-    },
-    {
-     "title": "DOLLAR STRENGTH",
-     "accent": "DOLLAR",
-     "query": "us dollar chart",
-     "en": "The dollar stayed steady, keeping gold prices high.",
-     "ml": "ഡോളർ സ്ഥിരമായി നിലകൊണ്ട്, ഗോൾഡിന്റെ വില ഉയർന്ന നിലയിൽ തുടരുന്നു."
-    },
-    {
-     "title": "SILVER SURGE",
-     "accent": "SILVER",
-     "query": "silver coins shining",
-     "en": "Silver jumped too, as investors shift to precious metals.",
-     "ml": "സിൽവർ കൂടി ഉയർന്നു, നിക്ഷേപകർ വിലയേറിയ ലോഹങ്ങളിലേക്കു മാറുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "For Indian teens, rising gold can change how you save or invest, so watch the market before buying any gold‑linked assets.",
-     "ml": "ഇന്ത്യൻ ടീനേജർമാർക്ക്, ഗോൾഡ് വില ഉയരുന്നത് സംരക്ഷണവും നിക്ഷേപവും ബാധിക്കും, അതിനാൽ മാർക്കറ്റ് നോക്കി, ഗോൾഡ്‑ലിങ്കഡ് ആസ്തികളിൽ ചേരുന്നതിനു മുൻപ് ചിന്തിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "05377c984e6a",
-  "created": "2026-11-30T04:59:06+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
-  "headline": "ഒളിമ്പിക് ക്യാമ്പെയിനിനായി സിനിമ പുറത്തിറക്കി",
-  "hook": "പുതിയ സിനിമയോടെ ഒളിമ്പിക്കിനുള്ള രാജ്യത്തെ ആവേശം വർധിച്ചു!",
-  "what": "ഇന്ത്യയുടെ ഒളിമ്പിക് ക്യാമ്പെയിനിനായി ഒരു സിനിമ ലോഞ്ച് ചെയ്തു. 100 ഐക്കോണിക് സ്ഥലങ്ങളിലും, ഓരോ ജില്ലയിലും അത് കാണാൻ അവസരം ലഭിച്ചു. 1.5 ലക്ഷം കൂടുതൽ ആളുകൾ MY Bharat സ്വമേധയാ സൈക്കിൾ റാലികളിൽ, 600‑ത്തിലധികം ജില്ലകളിൽ പങ്കെടുത്തു.",
-  "why": "ഇത് വരാനിരിക്കുന്ന ഒളിമ്പിക്കിനുള്ള രാജ്യത്തിന്റെ ആവേശം കാണിക്കുന്നു, യുവാക്കൾക്ക് കായികം, സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹനം നൽകുന്നു.",
-  "tags": [
-   "olympics",
-   "film",
-   "youth",
-   "cycling",
-   "India"
-  ],
-  "say": "പുതിയ സിനിമയോടെ ഒളിമ്പിക്കിനുള്ള രാജ്യത്തെ ആവേശം വർധിച്ചു! ഇന്ത്യയുടെ ഒളിമ്പിക് ക്യാമ്പെയിനിനായി ഒരു സിനിമ പുറത്തിറക്കി. 100 ഐക്കോണിക് സ്ഥലങ്ങളിലും, ഓരോ ജില്ലയിലും അത് കാണാൻ അവസരം ലഭിച്ചു. 1.5 ലക്ഷം കൂടുതൽ ആളുകൾ MY Bharat സ്വമേധയാ സൈക്കിൾ റാലികളിൽ, 600‑ത്തിലധികം ജില്ലകളിൽ പങ്കെടുത്തു. ഇത് വരാനിരിക്കുന്ന ഒളിമ്പിക്കിനുള്ള രാജ്യത്തിന്റെ ആവേശം കാണിക്കുന്നു, യുവാക്കൾക്ക് കായികം, സമൂഹ പ്രവർത്തനങ്ങളിൽ ചേരാൻ പ്രോത്സാഹനം നൽകുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "olympics",
-   "film",
-   "youth",
-   "cycling",
-   "India"
-  ]
- },
- {
-  "id": "b5557d482777",
-  "created": "2026-11-30T05:00:00+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The News Minute",
-  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
-  "headline": "DMK യുടെ ഡിലിമിറ്റേഷൻ നിലപാട് മാറ്റമില്ല",
-  "hook": "വലിയ യോഗം, പക്ഷേ DMK യുടെ ഡിലിമിറ്റേഷൻ നിലപാടിൽ മാറ്റമില്ല",
-  "what": "DMK പാർട്ടി INDIA ബ്ലോക്ക് നേതാക്കളുമായി യോഗം ചേർന്നു. എന്നാൽ ഡിലിമിറ്റേഷനെക്കുറിച്ചുള്ള അവരുടെ നിലപാട് മാറ്റമില്ല. യോഗം പാർട്ടിയുടെ നിലപാടിൽ മാറ്റം വരുത്തിയില്ല. ഡിലിമിറ്റേഷൻ ഇന്ത്യൻ പാർലമെന്റിൽ ചില പ്രദേശങ്ങളുടെ പ്രതിനിധാനത്തെ ബാധിക്കും.",
-  "why": "ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. കാരണം, ഇത് പാർലമെന്റിൽ അവരുടെ പ്രദേശത്തിന്റെ ശബ്ദത്തെ ബാധിക്കും. അത്തരം വികസനങ്ങളുടെ അർത്ഥം മനസ്സിലാക്കുന്നതിന്, അവരെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "tags": [
-   "ഡിലിമിറ്റേഷൻ",
-   "DMK",
-   "ഇന്ത്യൻ പാർലമെന്റ്",
-   "രാഷ്ട്രീയം",
-   "ഇന്ത്യ"
-  ],
-  "say": "DMK പാർട്ടിയുടെ ഒരു വലിയ യോഗം നടന്നു. പക്ഷേ, ഡിലിമിറ്റേഷൻ എന്ന കാര്യത്തിൽ അവരുടെ നിലപാടിൽ മാറ്റമില്ല. ഇന്ത്യൻ പാർലമെന്റിൽ ചില പ്രദേശങ്ങളുടെ പ്രതിനിധാനത്തെ ഡിലിമിറ്റേഷൻ ബാധിക്കും. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. കാരണം, പാർലമെന്റിൽ അവരുടെ പ്രദേശത്തിന്റെ ശബ്ദത്തെ ഇത് ബാധിക്കും. അതിനാൽ, അത്തരം വികസനങ്ങളെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Delimitation",
-   "DMK",
-   "Indian Parliament",
-   "Politics",
-   "India"
-  ]
  }
 ]

@@ -1,5 +1,255 @@
 [
  {
+  "id": "ab342a3b767b",
+  "created": "2026-12-03T08:06:57+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/4-tigers-found-dead-in-wildlife-sanctuary-near-nagpur-probe-on-101796262863230.html",
+  "headline": "Four tigers found dead in Nagpur sanctuary, investigation starts",
+  "hook": "A sudden loss of big cats raises alarm for wildlife fans.",
+  "what": "Four tigers were discovered dead in a sanctuary close to Nagpur. Early findings hint that an adult male may have died during a territorial clash, while further tests will look into the other deaths.",
+  "why": "Knowing the cause helps protect remaining tigers and guides conservation actions; young people can stay informed or support wildlife groups.",
+  "tags": [
+   "tigers",
+   "wildlife",
+   "conservation",
+   "Nagpur",
+   "sanctuary"
+  ],
+  "beats": {
+   "cover": "TIGERS VANISH FROM NAGPUR?",
+   "cover_accent": "TIGERS",
+   "beats": [
+    {
+     "title": "WHY TIGERS GONE?",
+     "accent": "TIGERS",
+     "query": "tiger forest",
+     "en": "Four majestic tigers were found dead in a sanctuary near Nagpur. How could this happen?",
+     "ml": "Nagpur-ലെ സങ്കേതത്തില്‍ നാല് വലിയ കടുവകള്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. ഇതെങ്ങനെ സംഭവിച്ചു?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "forest clash",
+     "en": "But actually, early clues point to a territorial fight, not poaching.",
+     "ml": "പക്ഷേ, ആദ്യം കണ്ടെത്തിയ സൂചനകള്‍ പറയുന്നത്, ഇത് വേട്ടയാടലല്ല, പ്രദേശം പിടിച്ചെടുക്കാനുള്ള പോരാട്ടം ആയിരിക്കാം."
+    },
+    {
+     "title": "DISCOVERY DETAILS",
+     "accent": "DISCOVERY",
+     "query": "sanctuary patrol",
+     "en": "Rangers spotted the bodies during a routine patrol and called wildlife officials.",
+     "ml": "റേഞ്ചറുകള്‍ പതിവ് പരിശോധനയില്‍ ശരീരങ്ങള്‍ കണ്ടു, ഉടന്‍ വന്യജീവി ഉദ്യോഗസ്ഥരെ വിളിച്ചു."
+    },
+    {
+     "title": "MIGHTY MALE FALL",
+     "accent": "MALE",
+     "query": "tiger fight",
+     "en": "Forensic signs suggest an adult male may have died fighting another tiger over territory.",
+     "ml": "ഫോറന്‍സിക് പരിശോധനയില്‍ ഒരു പ്രായപൂർത്തിയായ ആണ്‍ കടുവ, പ്രദേശംക്കായി മറ്റൊരു കടുവയുമായി പോരാട്ടത്തില്‍ മരിച്ചതായി കാണുന്നു."
+    },
+    {
+     "title": "INVESTIGATION STARTS",
+     "accent": "INVESTIGATION",
+     "query": "lab testing",
+     "en": "Scientists will now run DNA and toxin tests to confirm the cause of each death.",
+     "ml": "ശാസ്ത്രജ്ഞര്‍ DNA, വിഷം പരിശോധനകള്‍ നടത്തി, ഓരോ മരണം എന്തുകൊണ്ടാണെന്ന് കണ്ടെത്തും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young activists",
+     "en": "Understanding the cause helps protect the remaining tigers and lets us all act to save them.",
+     "ml": "കാരണം അറിയുന്നത് ശേഷിക്കുന്ന കടുവകളെ സംരക്ഷിക്കാന്‍ സഹായിക്കും, ഞങ്ങള്‍ എല്ലാവരും അവരെ രക്ഷിക്കാന്‍ പ്രവര്‍ത്തിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "332556dc7703",
+  "created": "2026-12-03T08:07:06+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html",
+  "headline": "Gandhi says Congress MPs stayed firm amid defections",
+  "hook": "Party sticks together even as some lawmakers switch sides",
+  "what": "Rahul Gandhi said none of the Congress legislators gave in to pressure. He noted that the party remained united despite a few members defecting and voting across party lines, which disrupted the voting process.",
+  "why": "Understanding these internal shifts helps young voters stay informed before upcoming elections.",
+  "tags": [
+   "politics",
+   "Congress",
+   "election",
+   "youth",
+   "India"
+  ],
+  "beats": {
+   "cover": "CONGRESS STAYS TOGETHER?",
+   "cover_accent": "TOGETHER",
+   "beats": [
+    {
+     "title": "CONGRESS UNBROKEN?",
+     "accent": "UNBROKEN",
+     "query": "parliament interior",
+     "en": "Did you hear that Congress stayed solid even as some lawmakers switched sides?",
+     "ml": "Congress പാർട്ടി ചില MPമാർ പാർട്ടി മാറ്റിയിട്ടും, അതേ സമയം ഉറപ്പായി നിൽക്കുന്നതെന്ന് നിങ്ങൾ കേട്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politician shaking",
+     "en": "But actually, a handful of MPs did defect and even voted against their party.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ ചില MPമാർ പാർട്ടി വിട്ടു, അവരുടെ പാർട്ടി നിലപാടിനെതിരെ വോട്ട് ചെയ്തു."
+    },
+    {
+     "title": "PRESSURE RESISTED",
+     "accent": "PRESSURE",
+     "query": "students studying",
+     "en": "Rahul Gandhi said none of the Congress legislators gave in to any pressure.",
+     "ml": "Rahul Gandhi പറഞ്ഞത്, Congressയുടെ ഏത് നിയമനിർമ്മാതാവും സമ്മർദ്ദം ഏറ്റുവാങ്ങിയില്ല."
+    },
+    {
+     "title": "VOTING DISRUPTED",
+     "accent": "DISRUPTED",
+     "query": "parliament voting",
+     "en": "These cross‑party votes caused chaos in the voting process.",
+     "ml": "ഈ ക്രോസ്‑പാർട്ടി വോട്ടുകൾ വോട്ടിംഗ് പ്രക്രിയയെ കലക്കമായി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "Understanding these shifts helps you make smarter choices in the upcoming elections.",
+     "ml": "ഇത്തരത്തിലുള്ള മാറ്റങ്ങൾ അറിയുന്നത്, വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പുകളിൽ നിങ്ങൾക്ക് ബുദ്ധിമാനായ തീരുമാനങ്ങൾ എടുക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "18f426e0ffdd",
+  "created": "2026-12-03T08:15:10+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
+  "headline": "Quant MF sees silver rise, expects metal price bottom by Q4 2026",
+  "hook": "Silver could be the next big bet for young investors.",
+  "what": "Quant Mutual Fund’s December 2026 outlook highlights silver as its top pick for November. The fund expects precious metal prices to hit a low point in the fourth quarter of 2026 and signals potential gains in Indian stocks.",
+  "why": "If metal prices turn around, early exposure could boost returns, so teens interested in investing might consider tracking silver and Indian equity trends.",
+  "tags": [
+   "silver",
+   "investing",
+   "younginvestors",
+   "IndiaStocks",
+   "marketoutlook"
+  ],
+  "beats": {
+   "cover": "SILVER SURGE 2026?",
+   "cover_accent": "SILVER",
+   "beats": [
+    {
+     "title": "SILVER'S BIG BET?",
+     "accent": "SILVER",
+     "query": "shiny silver bars",
+     "en": "Could silver be the next big bet for young investors?",
+     "ml": "Silver, youngsters-innu next big bet aakumo?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "financial chart downturn",
+     "en": "But actually, Quant Mutual Fund sees metal prices hitting their lowest point by the fourth quarter of 2026.",
+     "ml": "Pakshe, Quant Mutual Fund-ine prakaram, precious metal prices 2026-ile Q4-ile lowest point-ilekku varum."
+    },
+    {
+     "title": "WHY SILVER?",
+     "accent": "WHY",
+     "query": "silver coins closeup",
+     "en": "The fund picks silver as its top pick for November, expecting a sharp rise after the dip.",
+     "ml": "Fund November-ile top pick aayi silver-ine select cheythu, dip kazhinju sharp rise varum enn predict cheyyunnu."
+    },
+    {
+     "title": "STOCK BOOST?",
+     "accent": "STOCK",
+     "query": "Indian stock market rise",
+     "en": "Alongside, Quant signals potential gains in Indian equities, linking metal recovery to stock market upside.",
+     "ml": "Athupole, Quant Indian equities-ile potential gains-um signal cheyyunnu, metal recovery-um stock market-um linked aayi."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager using phone finance app",
+     "en": "For teens, early exposure to silver and Indian stocks could boost future returns, so start tracking the trends now.",
+     "ml": "Teenagers-ine kaaryam, silver-um Indian stocks-um early exposure cheythal future returns boost aavum, ippo trends track cheyyuka."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "d0db8a19baf4",
+  "created": "2026-12-03T08:15:19+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQamlCN0NYRGVqNm9GU3JibTQzaVVDUEF3dW5PaEJkMmxrQ2VQQ2t1c3djM182R0Y4blc1VjV0QmxZN2Q0NnhDeDI0aVUwRDZGWXJ3TVEzYktxdDBVYXR0eVZveVlJODI0OGVaRHdMNVBNN1lwOThERWJIU3gzT0JsZ1E1cW1MeFd6MWs4NWhvVGhoOU5hTkxTUVp0M1Z4aGdqQlh0Y29fZVJud09kSXhabTVkQ0cyVl9IbUtuMHIzYlI4S0RRNUZfTDAxZ3dQS2E1TnE4TExwNFo0cXJybGstUWlPejlNZmJiTGVtUE80emFSYTJ5N2lTRmJESW9GQTE1QTNXaU04N1VKV1F6YlJDWk1JVzV1eWQ1eVh6akUtQkZ6aFQwc2kwVmJwSGdqQTJiWjRuS21FTWdpcVd3cl9ySXJIdDNGVTRXR2xwUFowaDY0UzdtaU9BUW1RZW_SAeICQVVfeXFMUEp1TDU2NmpQc3VKckZFbG93UVBhUnRGSzY4N1JOejJMYVgzbmZjRFdXSllVRWszY2xGSGhNOVBsMmhETXEtTDF0aXZMMGVUVUdrUnlfeEdXaWFUSlgyeUd5eWFrd0pwQjdsWEtpWEdVOExNWlpFQy1veVdEeUNiWW0tdEcxUmFLdlh2Z2xNaFJzcG1acWJQaDVTWk5iMzhTM3RPbF8yLWE2TkJKdFBHdjFlNkFEb2FHaGtQajZRSlJVSWN6SW1LQlVQUlBBM240RkJiWmZPNWQ0Q3Z4M1Q2MDlrOFZ4ckJ2NmM5a1g3RWE2RFZJWWFNSHNYd0VSTF9xSzdaRjNoa0poZnI5UWFfZFcwWXg4X29fXzFVMkVPZWhBOFQwbm9vMW1XMTZfaG03SWh6SUZJZEtUMGRWOVowNXZfc0xUOUFsV0NpVnY4bWd3Mm5WQnFVbGdTM09QckJoTF9B?oc=5",
+  "headline": "Dulquer’s ‘Aakasamlo Oka Tara’ beats ‘I’m Game’ 15‑fold",
+  "hook": "The Telugu hit is pulling massive crowds, far outpacing its rival.",
+  "what": "The film ‘Aakasamlo Oka Tara’, starring Dulquer Salmaan, logged its 13th day at the box office. Its earnings are reported to be more than fifteen times those of the movie ‘I’m Game’.",
+  "why": "The strong performance shows the growing appetite for regional cinema among youth, and it may influence what movies they choose to watch.",
+  "tags": [
+   "Dulquer",
+   "TeluguCinema",
+   "BoxOffice",
+   "AakasamloOkaTara"
+  ],
+  "beats": {
+   "cover": "DULQUER'S TELUGU BLOCKBUSTER",
+   "cover_accent": "BLOCKBUSTER",
+   "beats": [
+    {
+     "title": "WHAT'S THE BUZZ?",
+     "accent": "BUZZ",
+     "query": "movie theater crowd",
+     "en": "Did you hear that Dulquer’s new Telugu film is smashing records?",
+     "ml": "നിങ്ങൾ കേട്ടോ, ദുൾക്കറിന്റെ പുതിയ ടെലുങ്ക് ചിത്രം റെക്കോർഡുകൾ തകർത്തു എന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "box office numbers",
+     "en": "But actually, it’s not just hype – the numbers prove it.",
+     "ml": "പക്ഷേ, ഇത് വെറും ആവേശമല്ല – സംഖ്യകൾ തന്നെ തെളിയിക്കുന്നു."
+    },
+    {
+     "title": "13TH DAY SUCCESS",
+     "accent": "SUCCESS",
+     "query": "movie poster dulquer",
+     "en": "On its 13th day, ‘Aakasamlo Oka Tara’ is still pulling massive crowds.",
+     "ml": "13-ാം ദിവസം, ‘ആകാശത്തിൽ ഒരു താരം’ ഇപ്പോഴും വലിയ ജനക്കൂട്ടം ആകർഷിക്കുന്നു."
+    },
+    {
+     "title": "15‑FOLD EDGE",
+     "accent": "EDGE",
+     "query": "comparison chart",
+     "en": "Its earnings are more than fifteen times those of the rival ‘I’m Game’.",
+     "ml": "‘I’m Game’ എന്ന ചിത്രത്തെക്കാൾ അതിന്റെ വരുമാനം 15 മടങ്ങ് കൂടുതലാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young audience cinema",
+     "en": "That shows Indian teens are hungry for regional stories, shaping what hits the screens next.",
+     "ml": "ഇത് കാണിക്കുന്നത് ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രദേശിക കഥകളിൽ വലിയ താൽപ്പര്യമുണ്ടെന്ന്, അടുത്തകാലത്തെ സിനിമകളെ സ്വാധീനിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "c009efe6401f",
   "created": "2026-12-02T17:19:02+05:30",
   "category": "headlines",
@@ -2031,264 +2281,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "01d6ef34f5b3",
-  "created": "2026-11-30T14:10:59+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/sports/news/ancy-sojan-wins-38th-jimmy-george-foundation-award-b23wx5si",
-  "headline": "Ancy Sojan clinches Jimmy George Award with record jump",
-  "hook": "A new national record lands her a prestigious cash prize.",
-  "what": "Long jumper Ancy Sojan received the 38th Jimmy George Foundation Award of Rs 1 lakh. She earned it after setting a 6.88 m national record and winning silver at the Asian Games.",
-  "why": "Her achievement highlights Indian athletics on the global stage and inspires young athletes to aim high. Keep an eye on upcoming track events for more role models.",
-  "tags": [
-   "sports",
-   "athletics",
-   "record",
-   "JimmyGeorge",
-   "inspiration"
-  ],
-  "beats": {
-   "cover": "NATIONAL RECORD ALERT",
-   "cover_accent": "RED",
-   "beats": [
-    {
-     "title": "NATIONAL RECORD?",
-     "accent": "RED",
-     "query": "long jumper athlete",
-     "en": "Ancy Sojan jumped 6.88 meters. That's a new national record.",
-     "ml": "അൻസി സോജൻ. അവൾ 6.88 മീറ്റർ ചെത്തി. റെക്കോർഡ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "BLUE",
-     "query": "Asian Games long jump",
-     "en": "She won silver at the Asian Games. The award was Rs 1,00,000.",
-     "ml": "അവൾ ഏഷ്യൻ ഗേമ്സിൽ വെള്ളി കൊടുത്തു. അവാർഡ് രൂ. 1,00,000."
-    },
-    {
-     "title": "JIMMY GEORGE AWARD",
-     "accent": "GOLD",
-     "query": "award trophy ceremony",
-     "en": "It was the 38th Jimmy George Foundation Award. She earned it.",
-     "ml": "38-ാം ജിമ്മി ജോർജ് ഫൗണ്ടേഷൻ അവാർഡ്. അവൾ ലഭിച്ചു."
-    },
-    {
-     "title": "SIX POINT EIGHT EIGHT",
-     "accent": "SILVER",
-     "query": "measuring tape long jump",
-     "en": "Her jump measured 6.88 meters. It broke the national record.",
-     "ml": "അവളുടെ ജംപ് 6.88 മീറ്റർ. പുതിയ റെക്കോർഡ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "ORANGE",
-     "query": "young athlete running track",
-     "en": "It highlights Indian athletics on the global stage. It inspires young athletes to aim high.",
-     "ml": "ഇന്ത്യയ്ക്ക് ആറ്റ്ലെറ്റിക്സ് മികച്ചത്. ആഗോളതലത്തിൽ. ഇന്ത്യയ്ക്ക് സോയ്? ..."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "1c585cdb9a42",
-  "created": "2026-11-30T04:58:58+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "FXEmpire",
-  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
-  "headline": "Gold eyes $3,690 as Dollar stays strong",
-  "hook": "Gold’s bounce could hit near‑$3.7k despite a firm dollar.",
-  "what": "Gold prices rose above $3,650 and are testing $3,689.87 as the US dollar remains steady. Silver also jumped while Wall Street recovered. Analysts note that the rally follows earlier sharp drops in both metals.",
-  "why": "For Indian teens, rising gold can affect savings and investment choices; watch market moves before deciding on any gold‑linked assets.",
-  "tags": [
-   "gold",
-   "markets",
-   "investing",
-   "india",
-   "teens"
-  ],
-  "beats": {
-   "cover": "GOLD RUSH OR DOLLAR TRAP?",
-   "cover_accent": "GOLD",
-   "beats": [
-    {
-     "title": "GOLD NEAR $3.7K?",
-     "accent": "GOLD",
-     "query": "gold bars closeup",
-     "en": "Gold is hovering just under $3,700 per ounce.",
-     "ml": "Gold ഏകദേശം $3,700 per ounce വരെ എത്തി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "dollar sign rising",
-     "en": "But the real driver is a firm US dollar holding its ground.",
-     "ml": "പക്ഷെ, ഇതിന്റെ പിന്നിൽ ഉറച്ച US ഡോളർ ആണ്."
-    },
-    {
-     "title": "DOLLAR STRENGTH",
-     "accent": "DOLLAR",
-     "query": "us dollar chart",
-     "en": "The dollar stayed steady, keeping gold prices high.",
-     "ml": "ഡോളർ സ്ഥിരമായി നിലകൊണ്ട്, ഗോൾഡിന്റെ വില ഉയർന്ന നിലയിൽ തുടരുന്നു."
-    },
-    {
-     "title": "SILVER SURGE",
-     "accent": "SILVER",
-     "query": "silver coins shining",
-     "en": "Silver jumped too, as investors shift to precious metals.",
-     "ml": "സിൽവർ കൂടി ഉയർന്നു, നിക്ഷേപകർ വിലയേറിയ ലോഹങ്ങളിലേക്കു മാറുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "For Indian teens, rising gold can change how you save or invest, so watch the market before buying any gold‑linked assets.",
-     "ml": "ഇന്ത്യൻ ടീനേജർമാർക്ക്, ഗോൾഡ് വില ഉയരുന്നത് സംരക്ഷണവും നിക്ഷേപവും ബാധിക്കും, അതിനാൽ മാർക്കറ്റ് നോക്കി, ഗോൾഡ്‑ലിങ്കഡ് ആസ്തികളിൽ ചേരുന്നതിനു മുൻപ് ചിന്തിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "05377c984e6a",
-  "created": "2026-11-30T04:59:06+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
-  "headline": "Film unveiled to celebrate India's Olympic drive",
-  "hook": "A fresh movie is sparking nationwide excitement for the Olympics!",
-  "what": "Union Minister Mandaviya launched a film marking India's Olympic campaign. The launch was marked at 100 landmark spots and in every district. Over 150,000 MY Bharat volunteers rode bicycles in more than 600 districts as part of the celebrations.",
-  "why": "The event highlights the country's enthusiasm for the upcoming Games and invites young people to join sports and community activities.",
-  "tags": [
-   "olympics",
-   "film",
-   "youth",
-   "cycling",
-   "India"
-  ],
-  "beats": {
-   "cover": "OLYMPIC FEVER HITS INDIA",
-   "cover_accent": "OLYMPIC",
-   "beats": [
-    {
-     "title": "NEW OLYMPIC FILM",
-     "accent": "OLYMPIC",
-     "query": "movie trailer",
-     "en": "A new movie is sparking excitement for the Olympics across India!",
-     "ml": "Indiayile Olympic nakshatrangalude orma swayamvarikkunnu, athu pole thanne undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "bicycle rally",
-     "en": "But actually, it's not just a movie, it's a nationwide movement!",
-     "ml": "Pakshe, athu cinemayude orma thanne alla, desiyile oru nakshatram thanne!"
-    },
-    {
-     "title": "THE LAUNCH",
-     "accent": "LAUNCH",
-     "query": "aerial coastline",
-     "en": "The film was launched at 100 landmark spots and in every district.",
-     "ml": "Cinemayude launch 100 pramukha sthalangalilum, ellam districtukalilum undu."
-    },
-    {
-     "title": "VOLUNTEERS UNITE",
-     "accent": "VOLUNTEERS",
-     "query": "students exam hall",
-     "en": "Over 150,000 MY Bharat volunteers rode bicycles in more than 600 districts.",
-     "ml": "150,000 ilayiram MY Bharat volunteers 600 ilayiram districtukalil bicycle ile undu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "iPhone sports app",
-     "en": "The event invites young people to join sports and community activities, sparking enthusiasm for the upcoming Games.",
-     "ml": "Event young generationine sports, samudayik prasnangalil chernnu aavashyapetta undu, upcoming Gamesine orma swayamvarikkunnu."
-    },
-    {
-     "title": "JOIN THE MOVEMENT",
-     "accent": "MOVEMENT",
-     "query": "UPI payment sports",
-     "en": "So, are you ready to join the Olympic drive and be a part of India's sporting revolution?",
-     "ml": "Ningal Olympic driveil chernnu Indiayude sporting krantiyile bhagavallavarkaayirikkukayo?"
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "b5557d482777",
-  "created": "2026-11-30T05:00:00+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The News Minute",
-  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHBMc0Y4a19CTE9xaVNRMm1OR0dwcTFzMGh2eVMzMlk1WDAzcUlwZEdRRlFTTlpGVXp3MFRRSUlwVk9QN25xN2hvdG9MYmZ4c3hwWW9ZMHJXYWc1b1hSTEc5dHdYUGVwTmZfb1dlSHBRbzZaZTFtVzctRy05ajNESlVkRWtubVNKa1NiTml4OW51ZC1MU1dOWGNsQTBoaklYLTNHX0dGdWN2MFQwV3EzdmhhT1BDYWxyU0FJ?oc=5",
-  "headline": "DMK Stance On Delimitation Remains Unchanged",
-  "hook": "Big meeting, but no change in DMK's delimitation stand",
-  "what": "The DMK party met with INDIA bloc leaders, but its stance on delimitation remains the same. The meeting did not lead to any changes in the party's position. Delimitation could impact the representation of certain regions in the Indian Parliament.",
-  "why": "This matters to young Indians as it could affect the voice of their region in the Parliament. It's essential to stay informed about such developments to understand their implications.",
-  "tags": [
-   "Delimitation",
-   "DMK",
-   "Indian Parliament",
-   "Politics",
-   "India"
-  ],
-  "beats": {
-   "cover": "DMK STANCE UNCHANGED",
-   "cover_accent": "UNCHANGED",
-   "beats": [
-    {
-     "title": "BIG MEETING",
-     "accent": "MEETING",
-     "query": "political party meeting",
-     "en": "A big meeting took place between DMK and INDIA bloc leaders, but what was the outcome?",
-     "ml": "DMK, INDIA bloc leaders ummayude ithu vere oru meeting undu, athinte phalam enna?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "person looking surprised",
-     "en": "But actually, the DMK's stance on delimitation remains unchanged.",
-     "ml": "Pakshe, DMK delimitation stand vereyum marakkathilla."
-    },
-    {
-     "title": "WHAT IS DELIMITATION",
-     "accent": "DELIMITATION",
-     "query": "India map with regions",
-     "en": "Delimitation is the process of redrawing boundaries, which could impact the representation of certain regions in the Indian Parliament.",
-     "ml": "Delimitation enna, nishakalakalude yathartha rekhakal marikkunna prakriya, Indian Parliament ile certain regions ne represent cheyyunna vilakkanam undakum."
-    },
-    {
-     "title": "NO CHANGE IN STANCE",
-     "accent": "STANCE",
-     "query": "person standing firm",
-     "en": "The meeting did not lead to any changes in the party's position.",
-     "ml": "Meeting undayathu party stand vereyum marakkathilla."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians discussing",
-     "en": "This matters to young Indians as it could affect the voice of their region in the Parliament.",
-     "ml": "Young Indians ne ethu swantham region Parliament ile voice undakum, athukondu matter todu."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "students reading news",
-     "en": "It's essential to stay informed about such developments to understand their implications.",
-     "ml": "Ethu pole oru vikasanam anu, athinte artham manassilakku, informed aavashyam undu."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
