@@ -965,6 +965,24 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18362474944168378",
    "facebook": "fb:1856967575492302"
+  },
+  "2f27140a242e": {
+   "at": "2026-12-03 17:30",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1522964966317785"
+  },
+  "a7e1420d8510": {
+   "at": "2026-12-03 17:31",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1844045683603581"
+  },
+  "0cfbc24fd963": {
+   "at": "2026-12-03 17:32",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2605796453275005"
   }
  },
  "ml": {
