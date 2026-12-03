@@ -929,6 +929,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17897697657685846",
    "facebook": "error: {'error': {'message': 'We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More', 'ty"
+  },
+  "834245360ce3": {
+   "at": "2026-12-03 09:46",
+   "youtube": "https://youtube.com/shorts/W9LGmWxd3p0",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "skipped (daily cap/pause)"
   }
  },
  "ml": {
