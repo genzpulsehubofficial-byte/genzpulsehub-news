@@ -1,5 +1,276 @@
 [
  {
+  "id": "752f237e91e9",
+  "created": "2026-12-03T18:03:04+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
+  "headline": "Amit Shah says BJP won't cut SC/ST seats in quota bill",
+  "hook": "No seat cuts for SC/ST – BJP assures Rajya Sabha",
+  "what": "During the debate on the Constitution Amendment Bill and related women‑quota bills, Amit Shah told the Rajya Sabha that the BJP does not indulge in horse‑trading. He said MPs supported the women‑quota measures sincerely and promised there will be no reduction of seats for Scheduled Castes or Scheduled Tribes.",
+  "why": "The statement affects the political representation of marginalized groups and the upcoming women‑quota changes, topics that matter for young voters and activists. Stay informed and watch how these reforms shape future elections.",
+  "tags": [
+   "politics",
+   "womenquota",
+   "SCST",
+   "India",
+   "RajyaSabha"
+  ],
+  "beats": {
+   "cover": "BJP'S SURPRISING PROMISE TO SC/ST",
+   "cover_accent": "PROMISE",
+   "beats": [
+    {
+     "title": "NO SEAT CUTS?",
+     "accent": "SEAT",
+     "query": "parliament debate",
+     "en": "Did the BJP just promise no cuts to SC/ST seats in the new quota bill?",
+     "ml": "BJP SC/ST സീറ്റുകൾ കുറയ്ക്കില്ലെന്ന് വാഗ്ദാനം ചെയ്തോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Amit Shah speaking",
+     "en": "But actually, Amit Shah told the Rajya Sabha the party isn’t doing any horse‑trading.",
+     "ml": "പക്ഷേ, അമിത് ഷാ രാജ്യസഭയിൽ പറഞ്ഞത്, പാർട്ടി ഹോഴ്സ്‑ട്രേഡിംഗ് ഒന്നും ചെയ്യില്ലെന്ന്."
+    },
+    {
+     "title": "DEBATE CONTEXT",
+     "accent": "DEBATE",
+     "query": "constitution amendment bill",
+     "en": "The comment came during the debate on the Constitution Amendment Bill and related women‑quota proposals.",
+     "ml": "ഈ അഭിപ്രായം ഭരണഘടനാ ഭേദഗതി ബിൽ, സ്ത്രീ ക്വോട്ടാ പ്രമേയങ്ങൾ എന്നിവയുടെ ചർച്ചയിൽ പറഞ്ഞതാണ്."
+    },
+    {
+     "title": "MP SUPPORT",
+     "accent": "MP",
+     "query": "parliamentarians voting",
+     "en": "Shah said MPs backed the women‑quota measures sincerely, not for political bargaining.",
+     "ml": "ഷാ പറഞ്ഞു, എംപികൾ സ്ത്രീ ക്വോട്ടാ നടപടികളെ സത്യസന്ധമായി പിന്തുണച്ചുവെന്ന്, രാഷ്ട്രീയ ചതിയല്ലെന്ന്."
+    },
+    {
+     "title": "NO SC/ST REDUCTION",
+     "accent": "SC/ST",
+     "query": "reserved seats",
+     "en": "He promised there will be no reduction of seats reserved for Scheduled Castes or Scheduled Tribes.",
+     "ml": "അദ്ദേഹം ഉറപ്പു നൽകി, ഷെഡ്യൂൾഡ് കാസും ഷെഡ്യൂൾഡ് ട്രൈബ്സും വേണ്ടി സീറ്റ് കുറയില്ലെന്ന്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For young voters, this means the representation of marginalized groups stays intact while women‑quota reforms move forward.",
+     "ml": "യുവ വോട്ടർമാർക്ക്, ഇത് അർത്ഥമാക്കുന്നത്, പിന്നോക്ക വിഭാഗങ്ങളുടെ പ്രതിനിധിത്വം നിലനിർത്തപ്പെടുകയും, സ്ത്രീ ക്വോട്ടാ പരിഷ്കാരങ്ങൾ മുന്നേറുകയും ചെയ്യുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "6ca5d0bf09d0",
+  "created": "2026-12-03T18:03:13+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricket World",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVW9hT3lObUNEMFVoQUh2NWR3OWNRQUtHNmFiMlBhTTBXTEk0c0ZDVGdlWnA5MEQyYVpIMFlNd3NYeEQyam1nZ24tLXM5ZTJxMGJkSE5PR2ltaDJ6T3dsU2ZQLXBfb0l6WnNsVG1tWXIwR0RoWVFRZG55RUZnaHNMa0tyZ1NjSDlFT1gtRXJmWk8tQkM4dWtsMDVqVDJyOFJDb1B3UnNEWQ?oc=5",
+  "headline": "Scorchers clinch super‑over win, book spot in WBBL final",
+  "hook": "A nail‑biting finish sends Perth into the championship showdown.",
+  "what": "In the Women's Big Bash League Challenger, Perth Scorchers edged out Brisbane Heat in a super‑over decider. The victory propels the Scorchers into the tournament’s final.",
+  "why": "The result highlights the rising excitement of women's cricket, inspiring young fans to follow or play the sport. Keep an eye on the upcoming final for more action.",
+  "tags": [
+   "WBBL",
+   "womencricket",
+   "Scorchers",
+   "Heat",
+   "sports"
+  ],
+  "beats": {
+   "cover": "PERTH SCORCHERS CLINCH WBBL FINAL",
+   "cover_accent": "CLINCH",
+   "beats": [
+    {
+     "title": "A NAIL-BITING FINISH",
+     "accent": "FINISH",
+     "query": "nail biting finish",
+     "en": "A nail-biting finish sends Perth into the championship showdown.",
+     "ml": "ഒരു nail-biting finish ആണ്. അത് പെർത്തിനെ championship showdown-ലേക്ക് അയയ്ക്കുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "super over decider",
+     "en": "But actually, the Scorchers won in a super-over decider.",
+     "ml": "പക്ഷേ, ശരിയല്ല. അത് super-over ഡെകിഡറായിരുന്നു."
+    },
+    {
+     "title": "PERTH vs BRISBANE",
+     "accent": "BRISBANE",
+     "query": "scorchers vs heat",
+     "en": "Perth Scorchers faced Brisbane Heat in the Women's Big Bash League Challenger.",
+     "ml": "Perth Scorchers ബിൽഹിൻ ഹീറ്റിനെ എതിരെയായി WBBL Challenger-യിൽ കളിച്ചു."
+    },
+    {
+     "title": "SUPER-OVER DECIDER",
+     "accent": "DECIDER",
+     "query": "super over bowl",
+     "en": "Perth Scorchers edged out Brisbane Heat in a super-over decider.",
+     "ml": "Perth Scorchers ബിൽഹിൻ ഹീറ്റിനെ super-over ഡെകിഡറിൽ എതിരായി നേരിട്ടു."
+    },
+    {
+     "title": "SCORCHERS IN FINAL",
+     "accent": "FINAL",
+     "query": "wbb final",
+     "en": "The victory propels the Scorchers into the tournament's final.",
+     "ml": "വിജയം പെർത്ത് സ്കോർച്ചേഴ്സിനെ ടൂർണമെന്റിന്റെ അവസാനത്തിലേക്ക് അയയ്ക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "women cricket excitement",
+     "en": "The result highlights the rising excitement of women's cricket, inspiring young fans to follow or play the sport. Keep an eye on the upcoming final for more action.",
+     "ml": "ഈ ഫലം വുമൺസ് ക്രിക്കറ്റിന്റെ rising excitement-യെ കാണിക്കുന്നു, ഇളയ ഫാനുകളെ ക്രിക്കറ്റ് പിന്തുടർന്ന് കളിക്കാൻ സ്പർധിപ്പിക്കുന്നു. അടുത്ത അവസാനത്തിന് കാതൽ വയ്ക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "3a66238593aa",
+  "created": "2026-12-03T18:09:10+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLWRHZHFRNWpsbVBlbGxLS3hxblNHbEhpMUpaSDB4SFNyUjVHdW1RMFdEcEkxY3JhTUJQRDFCZG1KdnB6RHc0dW1QRGFhNWRFdElTdjE0S0xLOTR3Y0lGQnVacjJpUlJZbVUwakZiWHFmRDV6eHBaRDVKaXVGYWNLWEdmOUJDMHVGUXNjSlo3c0pqQWdzbldVM29EZk1HUDEyUjd5eEhVTzF0ejh2MzIwbjlSMlN4WGQzSnlLNDNIeEhXNzFIOUx6emZhVG1LTHFobGEyTzNLekFPZ2ZLWjJCUXV2Y3ZCeDFVTzdOc2ZfTWZpd1l6cXNYLTRNTUZOTkFvOGfSAYcCQVVfeXFMTlRtTXNzQmQ3QllnOVduR0pydkZEaUEwNUhfeVlzMGxuUjZtaENZd1dlY3NtdF9fXzgxcG5DUEtkZ05EaFNsbG9teVJkRmt0Yk5tc0RHN0NqMDIyT0ZMSEdvREhBSTNOby1ZNzBRUHBlMUo2a2N3XzU3dDRVcDFzOEFmS2cwRHRfWktWWENuSmVlTEtlRDYxeHJvSGNPallhSC10Z18wQTBKWDZWekplQ1lGLTdQZlg5dG0xUkRpMTNRZUhpZFZEYXR6UHRKdkF1WEY0ZmhKWVQxbjVLbi1VRkVuYnYyUjZvOGw5MXJ1UkxyTHZJSlgzSkRycUkxSGc3bllJLUJLanM?oc=5",
+  "headline": "Salman's 'Maatrubhumi' nets Rs 2.35 cr in pre‑sales",
+  "hook": "Fans have already booked millions of tickets before release.",
+  "what": "The upcoming war drama starring Salman Khan has generated Rs 2.35 crore from advance ticket sales, covering about 3.61 lakh seats and crossing Rs 7.75 crore in gross pre‑sales. Booking levels are reported lower than his recent films Sikandar and Tiger 3.",
+  "why": "The strong early demand shows high interest among young audiences, but the lower booking compared to earlier hits suggests a cautious response; teens should keep an eye on release dates and ticket availability.",
+  "tags": [
+   "Maatrubhumi",
+   "SalmanKhan",
+   "Bollywood",
+   "BoxOffice",
+   "PreSales"
+  ],
+  "beats": {
+   "cover": "SALMAN'S WAR DRAMA: TICKETS FLYING?",
+   "cover_accent": "TICKETS",
+   "beats": [
+    {
+     "title": "MILLIONS BOOKED?",
+     "accent": "MILLIONS",
+     "query": "movie theater crowd",
+     "en": "Did you know millions of tickets are already sold for Salman Khan’s new film?",
+     "ml": "Salman Khan‑ന്റെ പുതിയ സിനിമയ്ക്ക്, ഇതിനകം മില്യൺ ടിക്കറ്റുകൾ ബുക്ക്‌ ചെയ്തു!"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "ticket sales chart",
+     "en": "But the numbers tell a different story.",
+     "ml": "പക്ഷേ, യഥാർത്ഥം numbers‑ൽ മറ്റൊരു കഥയുണ്ട്."
+    },
+    {
+     "title": "PRE‑SALES REVEALED",
+     "accent": "PRE‑SALES",
+     "query": "cash register cinema",
+     "en": "The movie has earned Rs 2.35 crore from advance sales, covering about 3.61 lakh seats.",
+     "ml": "അഡ്വാൻസ് സെയിൽസ്‌ മുതൽ Rs 2.35 ക്രോൺ, ഏകദേശം 3.61 ലക്ഷം സീറ്റുകൾ."
+    },
+    {
+     "title": "TOTAL GROSS",
+     "accent": "GROSS",
+     "query": "cinema gross numbers",
+     "en": "Overall pre‑sales reach Rs 7.75 crore.",
+     "ml": "മൊത്തം പ്രീ‑സെയിൽസ്‌ Rs 7.75 ക്രോൺ വരെ എത്തി."
+    },
+    {
+     "title": "LOWER THAN BEFORE",
+     "accent": "LOWER",
+     "query": "comparison chart movies",
+     "en": "That’s still lower than his recent blockbusters Sikandar and Tiger 3.",
+     "ml": "ഇത് Sikandar, Tiger 3‑നെക്കാൾ കുറവാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching movie",
+     "en": "For us teens, it means watch the release date, grab tickets early, and see if the hype lives up.",
+     "ml": "ഇത് നമ്മൾക്ക് എന്ത് അർത്ഥം? റിലീസ് തീയതി ശ്രദ്ധിക്കുക, ടിക്കറ്റ്‌ മുൻകൂട്ടി ബുക്ക്‌ ചെയ്യുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "68703ecde977",
+  "created": "2026-12-03T18:09:19+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/kalady-university-vc-protest-row-kerala-hc-restores-suspension-of-16-students-i7yhhl03",
+  "headline": "Kerala Court Reinstates Suspension of 16 Kalady University Students",
+  "hook": "Your campus rights could shift after this court ruling.",
+  "what": "The Kerala High Court overturned an earlier order and restored the suspension of 16 students at Kalady Sanskrit University. It also directed that disciplinary action be completed within a month.",
+  "why": "The decision shows how legal steps can impact student protests, urging young people to stay aware of campus rules and legal options.",
+  "tags": [
+   "Kerala",
+   "StudentRights",
+   "CourtNews",
+   "Campus"
+  ],
+  "beats": {
+   "cover": "COURT REINSTATES SUSPENSION",
+   "cover_accent": "COURT",
+   "beats": [
+    {
+     "title": "CAN CAMPUS RIGHTS?",
+     "accent": "CAMPUS",
+     "query": "college protest crowd",
+     "en": "What if a single court ruling could change your campus freedoms overnight?",
+     "ml": "ഒരു കോടതിയുടെ വിധി നിങ്ങളുടെ ക്യാമ്പസ് സ്വാതന്ത്ര്യങ്ങൾ ഒരു രാത്രി തന്നെ മാറ്റി വെക്കാമെന്ന് ചിന്തിച്ചോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "court gavel",
+     "en": "But actually, the Kerala High Court reinstated the suspension of 16 Kalady Sanskrit University students.",
+     "ml": "പക്ഷെ, കേരള ഹൈക്കോടതി 16 കലാദി സംസ്കൃത സർവകലാശാല വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ വീണ്ടും നടപ്പിലാക്കി."
+    },
+    {
+     "title": "COURT REVERSES ORDER",
+     "accent": "REVERSES",
+     "query": "court documents",
+     "en": "Earlier, a lower court had lifted their suspension, letting them back on campus.",
+     "ml": "മുമ്പ്, ഒരു താഴ്ന്ന കോടതിയായിരുന്നു അവരുടെ സസ്പെൻഷൻ ഒഴിവാക്കി, ക്യാമ്പസിലേക്ക് മടങ്ങാൻ അനുവദിച്ചത്."
+    },
+    {
+     "title": "NEW DEADLINE SET",
+     "accent": "DEADLINE",
+     "query": "calendar deadline",
+     "en": "Now the High Court ordered the university to finish disciplinary action within a month.",
+     "ml": "ഇപ്പോൾ ഹൈക്കോടതി സർവകലാശാലക്ക് ഒരു മാസം ഉള്ളിൽ ശാസന നടപടികൾ പൂർത്തിയാക്കാൻ നിർദ്ദേശിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students protest",
+     "en": "This shows how quickly legal moves can affect student protests and your rights.",
+     "ml": "ഇത് കാണിക്കുന്നു, നിയമ നടപടികൾ എത്ര വേഗത്തിൽ വിദ്യാർത്ഥി പ്രക്ഷോഭങ്ങളെയും നിങ്ങളുടെ അവകാശങ്ങളെയും ബാധിക്കാം."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "young people phone",
+     "en": "Stay aware of campus rules and legal options – your future could depend on it.",
+     "ml": "ക്യാമ്പസ് നിയമങ്ങളും നിയമ മാർഗങ്ങളും അറിയാൻ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ ഭാവി അതിലേയ്ക്ക് ബന്ധപ്പെട്ടു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "ab342a3b767b",
   "created": "2026-12-03T08:06:57+05:30",
   "category": "headlines",
@@ -2031,256 +2302,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "93bd7355d2de",
-  "created": "2026-11-30T15:32:19+05:30",
-  "category": "trending",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-sannidhanam-selfie-point-goes-viral-bhu5waak",
-  "headline": "Sabarimala Zero Km Mark Goes Viral",
-  "hook": "A simple milestone is stealing the show at Sabarimala",
-  "what": "A freshly painted milestone at Sabarimala Sannidhanam has become a popular spot for pilgrims to take photos and reels. The milestone marks the starting point of the pilgrimage. It has gone viral across social media",
-  "why": "The milestone has become a must-visit spot for young pilgrims who want to capture their Sabarimala experience on social media. It's a great opportunity for them to share their pilgrimage experience with friends and family",
-  "tags": [
-   "Sabarimala",
-   "Pilgrimage",
-   "Viral",
-   "SocialMedia",
-   "Travel"
-  ],
-  "beats": {
-   "cover": "SABARIMALA GOES VIRAL",
-   "cover_accent": "VIRAL",
-   "beats": [
-    {
-     "title": "WHAT IS IT?",
-     "accent": "IT",
-     "query": "Sabarimala milestone",
-     "en": "A simple milestone at Sabarimala Sannidhanam is stealing the show, but what's so special about it?",
-     "ml": "Sabarimala Sannidhanathu, athu konduyirikkunna oru milestone, enna aanennu, athu konduyirikkunna."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "pilgrims taking photos",
-     "en": "But actually, it's the starting point of the pilgrimage, and that's what's making it so popular.",
-     "ml": "Pakshe, athu pilgrimage-ude starting point aanu, athukondu thanne aayirikkunnu."
-    },
-    {
-     "title": "THE ZERO KM MARK",
-     "accent": "ZERO",
-     "query": "Sabarimala zero km mark",
-     "en": "The freshly painted milestone marks the zero km point, and it's become a must-visit spot for young pilgrims.",
-     "ml": "Puthiya milestone, zero km mark aanu, young pilgrims-ude must-visit spot aanu."
-    },
-    {
-     "title": "SOCIAL MEDIA FRENZY",
-     "accent": "MEDIA",
-     "query": "social media trends",
-     "en": "It's gone viral across social media, with pilgrims sharing their photos and reels.",
-     "ml": "Social media-yil viral aanu, pilgrims-ode photo, reels share cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students with iPhone",
-     "en": "It's a great opportunity for young pilgrims to share their experience with friends and family.",
-     "ml": "Young pilgrims-ode experience share cheyyuka, friends, family-odekku oru nalla avasarom aanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "9e8fc910c94e",
-  "created": "2026-11-30T15:33:28+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-cracks-down-on-mercury-laced-fairness-creams-69-cases-registered-under-operation-soundarya-e2kam4mx",
-  "headline": "Kerala Acts Against Toxic Fairness Creams",
-  "hook": "Toxic beauty products are under scrutiny in Kerala",
-  "what": "The state is taking action against illegal cosmetic products, including fairness creams with mercury. Cases have been registered as part of a crackdown. The move aims to curb the sale and use of such products.",
-  "why": "This matters to young Indians as it affects their health and safety. They should be aware of the products they use and their ingredients.",
-  "tags": [
-   "fairness creams",
-   "mercury",
-   "cosmetic safety",
-   "Kerala"
-  ],
-  "beats": {
-   "cover": "TOXIC BEAUTY ALERT",
-   "cover_accent": "TOXIC",
-   "beats": [
-    {
-     "title": "TOXIC BEAUTY",
-     "accent": "TOXIC",
-     "query": "beauty products shelf",
-     "en": "Toxic beauty products are under scrutiny in Kerala. What's behind this move?",
-     "ml": "Keralathil, toxic beauty products ine scrutiny ille. Enthukondu aanu ithu?"
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "mercury symbol",
-     "en": "But actually, it's about the harmful ingredients like mercury in fairness creams.",
-     "ml": "Pakshe, actually, ithu mercury pooja fairness creams ile ullathu."
-    },
-    {
-     "title": "THE CRACKDOWN",
-     "accent": "CRACKDOWN",
-     "query": "police raid store",
-     "en": "The state is taking action against illegal cosmetic products, with cases being registered.",
-     "ml": "State ile illegal cosmetic products ine action edukkunnu, cases register cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using creams",
-     "en": "This matters to young Indians as it affects their health and safety.",
-     "ml": "Young Indians ine health, safety ine affect cheyyunnu, aanu ithu matters."
-    },
-    {
-     "title": "BE AWARE",
-     "accent": "AWARE",
-     "query": "girl reading label",
-     "en": "Be aware of the products you use and their ingredients, it's crucial for your well-being.",
-     "ml": "Ningal use cheyyunna products, ingredients ine aware aavo, ningalude well-being ine crucial aanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "717e118052c9",
-  "created": "2026-11-30T14:08:15+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzZwdDZ6WVRuM2JSTWZzSFRhaGYxN3pTbVpTOENJNHRYVXg1bGJzRXAxTlhzcDlHcVM5RVVGQTJJX2FsMFlya2p2ekdCU1VXUDlqenRrRHpUMUNXbTNjTGYycFI3T1JyUkt4UWlEUE9QdVVYUS1mZXlhVm52U2lwNnFJNE80N1h6VEJaRXk2QQ?oc=5",
-  "headline": "Aakasamlo Oka Tara Hits 60 Cr Milestone by Day 10",
-  "hook": "The Dulquer Salmaan film is breaking records and moving stars.",
-  "what": "The movie earned roughly 60 crore worldwide by its tenth day, outpacing Lucky Bhaskar's single‑day takings. On day eleven, veteran actor Chiranjeevi invited the cast home, praised their effort and said the story brought him to tears.",
-  "why": "Its box‑office surge highlights the pull of regional cinema for young viewers; consider streaming it to see what the buzz is about.",
-  "tags": [
-   "AakasamloOkaTara",
-   "BoxOffice",
-   "DulquerSalmaan",
-   "Chiranjeevi",
-   "60Crore"
-  ],
-  "beats": {
-   "cover": "REGIONAL CINEMA SHATTERS RECORDS!",
-   "cover_accent": "SHATTERS",
-   "beats": [
-    {
-     "title": "WHAT'S THE BUZZ?",
-     "accent": "BUZZ",
-     "query": "movie theater crowd",
-     "en": "Did you know a new Dulquer Salmaan film just smashed a 60‑crore box‑office mark in just ten days?",
-     "ml": "നിങ്ങൾക്കറിയാമോ, ദുൾക്കർ സൽമാന്റെ പുതിയ സിനിമ പത്ത് ദിവസത്തിനുള്ളിൽ 60 കോടി വരുമാനം നേടി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised reaction",
-     "en": "But actually, it reached that milestone faster than any regional hit this year.",
-     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, ഈ വർഷത്തെ ഏത് പ്രാദേശിക ഹിറ്റിലും വേഗത്തിൽ ഈ ലക്ഷ്യം കൈവരിച്ചു."
-    },
-    {
-     "title": "BOX‑OFFICE SURGE",
-     "accent": "SURGE",
-     "query": "global map earnings",
-     "en": "By day ten, the film earned roughly 60 crore worldwide.",
-     "ml": "പത്ത് ദിവസത്തിൽ, ഈ സിനിമ ലോകമെമ്പാടും ഏകദേശം 60 കോടി സമ്പാദിച്ചു."
-    },
-    {
-     "title": "OUTPACING LUCKY",
-     "accent": "LUCKY",
-     "query": "lucky bhaskar poster",
-     "en": "That outpaced Lucky Bhaskar’s single‑day takings, which never crossed that figure.",
-     "ml": "ഇത് ലക്കി ഭാസ്‌കറിന്റെ ഒരു ദിവസത്തെ വരുമാനത്തെക്കാൾ കൂടുതലാണ്, അത് ഒരിക്കലും ആ സംഖ്യയിൽ എത്താനായില്ല."
-    },
-    {
-     "title": "CHIRANJEEVI PRAISES",
-     "accent": "CHIRANJEEVI",
-     "query": "veteran actor hugging cast",
-     "en": "On day eleven, veteran star Chiranjeevi invited the cast home, saying the story moved him to tears.",
-     "ml": "പതിനൊന്നാം ദിവസം, മുതിർന്ന താരമായ ചിരഞ്ജീവി കാസ്റ്റിനെ വീട്ടിലേക്ക് ക്ഷണിച്ചു, കഥ അദ്ദേഹത്തെ കണ്ണുനീർ വരുത്തി എന്ന് പറഞ്ഞു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching movie",
-     "en": "This surge shows how regional cinema can dominate the screens, so grab your iPhone and stream it to see the hype.",
-     "ml": "ഈ വളർച്ച പ്രാദേശിക സിനിമകൾ സ്ക്രീനുകൾ കൈവശംവെക്കാൻ കഴിയുമെന്ന് കാണിക്കുന്നു, അതിനാൽ നിങ്ങളുടെ iPhone എടുത്ത് സ്റ്റ്രീം ചെയ്ത് ഈ ബസ്‌റ് അനുഭവിക്കൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d5ac9c5eeaeb",
-  "created": "2026-11-30T14:08:24+05:30",
-  "category": "jobs",
-  "breaking": false,
-  "source": "EdexLive",
-  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2pueU9qYkFWcktQZVc0ZUdpQWNrUWRjdUE2NzBTZGozb3ZVLXpLMGN3WGp2aG1jajJVU21uLVp6ODMxdGtzUkF5LXpKWGJvaXFfVHBsVlVUcXVaZF8wLVdoSjBINmlVSlNpOExMMUtfTkhlR1F2WmFCU1FkaDVzUDNZWVlEVVdFcXFDeDMtTGVHMHBLQWJhRTZVV3E4OFZKNS1selRTV2sycmQ30gG6AUFVX3lxTE13SXFIQTlYOG1RRVZMZDVfR2hNT18zVjExVVJzWG5reEVUTVREU0VzUm13U2lUZVUyeEZ1cWVjaFpvQmZWX0ttWEF6bHJaVy1icXNBaDMzN2JVX3g2d21TZkZJakdUVjF1aS1aRGtMRk1EeHRVUlh6TW1zX1h0WC01MW5JRlV0emFrVVpNODhYakZnTWppbXNZeFJnckFDYWhIRmttTC1mQzhOMVhydW5ycmdoX1BnWnlJdw?oc=5",
-  "headline": "Minister urges vacancy forecasting before PSC exams",
-  "hook": "Plan exams around job openings, says minister",
-  "what": "Kerala minister Sunny Joseph said the state should estimate vacant posts before scheduling Public Service Commission exams. He highlighted the need for better alignment between job availability and exam dates.",
-  "why": "For students targeting government jobs, this could mean exam dates are set after vacancy lists are clear, helping them plan their preparation.",
-  "tags": [
-   "PSC",
-   "vacancies",
-   "jobs",
-   "Kerala",
-   "exams"
-  ],
-  "beats": {
-   "cover": "PLAN EXAMS FIRST",
-   "cover_accent": "RED",
-   "beats": [
-    {
-     "title": "RED EXAMS?",
-     "accent": "RED",
-     "query": "minister office kerala",
-     "en": "Kerala minister Sunny Joseph says plan exams around job openings.",
-     "ml": "മന്ത്രി സൺണി ജോസഫ് പറഞ്ഞു. പഠനം ജോലി വേണമെങ്കിൽ മുമ്പത്തെത്താം."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "psc exam hall",
-     "en": "But actually, he said estimate vacant posts before scheduling PSC exams.",
-     "ml": "പക്ഷേ, എന്നാൽ. വെറും പദവികൾ കണക്കാക്കണം. പഠനം ഷെഡ്യൂൾ ചെയ്യണം."
-    },
-    {
-     "title": "VACANCY LIST?",
-     "accent": "VACANCY",
-     "query": "government office vacancy",
-     "en": "The state should estimate vacant posts before scheduling Public Service Commission exams.",
-     "ml": "സർക്കാർ ജോലികൾ എത്രയധികമാണ് എന്ന് കണക്കാക്കണം. പഠനം ഷെഡ്യൂൾ ചെയ്യണം."
-    },
-    {
-     "title": "JOB GAP?",
-     "accent": "GAP",
-     "query": "student with books",
-     "en": "He highlighted better alignment between job availability and exam dates.",
-     "ml": "ജോലി ലഭ്യതയും പഠനവും ചേർന്ന് വേണം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students government exam",
-     "en": "For students targeting government jobs, exam dates could be set after vacancy lists are clear, helping them plan preparation.",
-     "ml": "സർക്കാർ ജോലി തേടുന്ന വിദ്യാർത്ഥികൾക്ക്, പദവി ലഭ്യത തെളിയേല്ലെങ്കിൽ പഠനം ഷെഡ്യൂൾ ചെയ്യാം."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]

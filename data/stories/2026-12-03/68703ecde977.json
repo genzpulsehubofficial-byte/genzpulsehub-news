@@ -1,0 +1,92 @@
+{
+ "id": "68703ecde977",
+ "created": "2026-12-03T18:09:19+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/kalady-university-vc-protest-row-kerala-hc-restores-suspension-of-16-students-i7yhhl03",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala Court Reinstates Suspension of 16 Kalady University Students",
+  "hook": "Your campus rights could shift after this court ruling.",
+  "what": "The Kerala High Court overturned an earlier order and restored the suspension of 16 students at Kalady Sanskrit University. It also directed that disciplinary action be completed within a month.",
+  "why": "The decision shows how legal steps can impact student protests, urging young people to stay aware of campus rules and legal options.",
+  "tags": [
+   "Kerala",
+   "StudentRights",
+   "CourtNews",
+   "Campus"
+  ]
+ },
+ "ml": {
+  "headline": "കേരളം ഹൈക്കോടതി കലാദി സർവകലാശാല വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ പുനഃസ്ഥാപിച്ചു",
+  "hook": "ക്യാമ്പസ് പ്രക്ഷോഭങ്ങളുടെ നിയമഫലങ്ങൾ നിങ്ങൾക്കറിയേണ്ടത് ഇതാ",
+  "what": "കേരളം ഹൈക്കോടതി മുന്‍പത്തെ വിധി മറിച്ച്, കലാദി സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ വീണ്ടും നടപ്പിലാക്കി. കൂടാതെ, ഒരു മാസത്തിനുള്ളിൽ ശിക്ഷാ നടപടികൾ പൂർത്തിയാക്കാൻ കോടതി നിർദ്ദേശിച്ചു.",
+  "why": "ഇത് വിദ്യാർത്ഥി പ്രക്ഷോഭങ്ങളും നിയമപരമായ പ്രത്യാഘാതങ്ങളും തമ്മിലുള്ള ബന്ധം കാണിക്കുന്നു. യുവാക്കൾക്ക് ക്യാമ്പസ് നിയമങ്ങളും അവകാശങ്ങളും അറിയാൻ ഇത് പ്രധാനമാണ്.",
+  "tags": [
+   "കേരളം",
+   "വിദ്യാർത്ഥി അവകാശം",
+   "കോടതി",
+   "ക്യാമ്പസ്"
+  ],
+  "say": "ക്യാമ്പസ് പ്രക്ഷോഭങ്ങളുടെ നിയമഫലങ്ങൾ നിങ്ങൾക്കറിയേണ്ടത് ഇതാ. കേരളം ഹൈക്കോടതി മുന്‍പത്തെ വിധി മറിച്ച്, കലാദി സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ വീണ്ടും നടപ്പിലാക്കി. കൂടാതെ, ഒരു മാസത്തിനുള്ളിൽ ശിക്ഷാ നടപടികൾ പൂർത്തിയാക്കാൻ കോടതി നിർദ്ദേശിച്ചു. ഇത് വിദ്യാർത്ഥി പ്രക്ഷോഭങ്ങളും നിയമപരമായ പ്രത്യാഘാതങ്ങളും തമ്മിലുള്ള ബന്ധം കാണിക്കുന്നു. യുവാക്കൾക്ക് ക്യാമ്പസ് നിയമങ്ങളും അവകാശങ്ങളും അറിയാൻ ഇത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "StudentRights",
+   "CourtNews",
+   "Campus"
+  ]
+ },
+ "beats": {
+  "cover": "COURT REINSTATES SUSPENSION",
+  "cover_accent": "COURT",
+  "beats": [
+   {
+    "title": "CAN CAMPUS RIGHTS?",
+    "accent": "CAMPUS",
+    "query": "college protest crowd",
+    "en": "What if a single court ruling could change your campus freedoms overnight?",
+    "ml": "ഒരു കോടതിയുടെ വിധി നിങ്ങളുടെ ക്യാമ്പസ് സ്വാതന്ത്ര്യങ്ങൾ ഒരു രാത്രി തന്നെ മാറ്റി വെക്കാമെന്ന് ചിന്തിച്ചോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "court gavel",
+    "en": "But actually, the Kerala High Court reinstated the suspension of 16 Kalady Sanskrit University students.",
+    "ml": "പക്ഷെ, കേരള ഹൈക്കോടതി 16 കലാദി സംസ്കൃത സർവകലാശാല വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ വീണ്ടും നടപ്പിലാക്കി."
+   },
+   {
+    "title": "COURT REVERSES ORDER",
+    "accent": "REVERSES",
+    "query": "court documents",
+    "en": "Earlier, a lower court had lifted their suspension, letting them back on campus.",
+    "ml": "മുമ്പ്, ഒരു താഴ്ന്ന കോടതിയായിരുന്നു അവരുടെ സസ്പെൻഷൻ ഒഴിവാക്കി, ക്യാമ്പസിലേക്ക് മടങ്ങാൻ അനുവദിച്ചത്."
+   },
+   {
+    "title": "NEW DEADLINE SET",
+    "accent": "DEADLINE",
+    "query": "calendar deadline",
+    "en": "Now the High Court ordered the university to finish disciplinary action within a month.",
+    "ml": "ഇപ്പോൾ ഹൈക്കോടതി സർവകലാശാലക്ക് ഒരു മാസം ഉള്ളിൽ ശാസന നടപടികൾ പൂർത്തിയാക്കാൻ നിർദ്ദേശിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students protest",
+    "en": "This shows how quickly legal moves can affect student protests and your rights.",
+    "ml": "ഇത് കാണിക്കുന്നു, നിയമ നടപടികൾ എത്ര വേഗത്തിൽ വിദ്യാർത്ഥി പ്രക്ഷോഭങ്ങളെയും നിങ്ങളുടെ അവകാശങ്ങളെയും ബാധിക്കാം."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "young people phone",
+    "en": "Stay aware of campus rules and legal options – your future could depend on it.",
+    "ml": "ക്യാമ്പസ് നിയമങ്ങളും നിയമ മാർഗങ്ങളും അറിയാൻ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ ഭാവി അതിലേയ്ക്ക് ബന്ധപ്പെട്ടു."
+   }
+  ],
+  "ml_ok": true
+ }
+}
