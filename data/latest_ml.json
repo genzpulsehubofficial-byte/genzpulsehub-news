@@ -1,5 +1,285 @@
 [
  {
+  "id": "673e53d22687",
+  "created": "2026-12-04T14:10:33+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Moneycontrol.com",
+  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzM1dG94YlZLZ21RM2s4RkdBM1EyZkZfTkZnanRDUTFUR28tb19DbUYxaUJlWUVjcHlhYVhUR056RmlSTTZMYXgweHg2SnpFNnVHeC05Ymt2Vl9xV1NBaFQtZGNfVFBzbTByMEk4dmwwRzBYbFpzWnRQaG9sRjdBUklmV1NQQWVsLW5wcU9HSXZPd21vZGxMdmM1dm54d3p3QkppTl9iOGhocGhyZjNDaHY2UVpjMmVnWmhiclEtQ3R5QVc5VllwMHVQa0J3SlF1VVBvX0JfSm5zUdIB3wFBVV95cUxOQXhzYjBwUjVNSUlNMFNFX1RCNmFhWE16UUxnQUtVTEVaTGhqRVViZmdBcnRjV3pCQ19HZy1aWmw1ZUxtcjVnN29PS2FzOFRBa0twWWZiWjJ0Tm5aWjZrbWx0TktYZDdRMGE5ZXJxLVlCYmlRalBKQXgxQUxzeUwwRlRzY3ptY1ZodGhGOWNhWUZxb2xPLVdJREphbFR0QjhOX1F4ZnFfMEl0aFZGTTlsNXdiV0haVGxSR3lfNEVlWl9fbTdWSHJENmF1MWtVZHBTTDhGRzRQNmtzTEtlMGR3?oc=5",
+  "headline": "Netflix, Prime Video-ൽ പുതിയ സിനിമകളും സീരീസുകളും വെള്ളിയാഴ്ച",
+  "hook": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇപ്പോൾ വിപുലമായി.",
+  "what": "വെള്ളിയാഴ്ച പ്രധാന OTT പ്ലാറ്റ്ഫോമുകളിൽ നിരവധി പുതിയ ശീർഷകങ്ങൾ വരുന്നു, അതിൽ Mookuthi Amman 2, Scene, Imtiaz Aliയുടെ O Saathi Re, Panchayat സീസൺ 5 എന്നിവ ഉൾപ്പെടുന്നു. Harry Potter and the Philosopher’s Stone കൂടാതെ Netflix, JioHotstar, Prime Video എന്നിവയിൽ മറ്റ് ചില സിനിമകളും ലഭ്യമാണ്.",
+  "why": "ഇവയിലൂടെ യുവാക്കൾക്ക് കൂടുതൽ വിനോദം ലഭിക്കും, അതിനാൽ നിങ്ങളുടെ വാച്ച്ലിസ്റ്റ് തയ്യാറാക്കി പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കുക.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "പുതിയ റിലീസ്",
+   "ബിംജ്",
+   "GenZ"
+  ],
+  "say": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇപ്പോൾ വിപുലമായി. വെള്ളിയാഴ്ച പ്രധാന OTT പ്ലാറ്റ്ഫോമുകളിൽ പുതിയ സിനിമകളും സീരീസുകളും വരുന്നു. Mookuthi Amman 2, Scene, Imtiaz Aliയുടെ O Saathi Re, Panchayat സീസൺ 5 എന്നിവ ഉൾപ്പെടുന്നു. Harry Potter and the Philosopher’s Stone, Netflix, JioHotstar, Prime Video എന്നിവയിൽ മറ്റ് ചില സിനിമകളും ലഭ്യമാണ്. ഇതിലൂടെ യുവാക്കൾക്ക് കൂടുതൽ വിനോദം ലഭിക്കും. അതിനാൽ നിങ്ങളുടെ വാച്ച്ലിസ്റ്റ് തയ്യാറാക്കി പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Netflix",
+   "PrimeVideo",
+   "newreleases",
+   "binge",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "YOUR WEEKEND JUST GOT BIGGER",
+   "cover_accent": "WEEKEND",
+   "beats": [
+    {
+     "title": "BIGGER BINGE?",
+     "accent": "BIGGER",
+     "query": "teenagers watching tv",
+     "en": "Your weekend binge list just got bigger.",
+     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിംജ് ലിസ്റ്റ് ഇനി വലുതായി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, a whole batch of fresh titles drops this Friday.",
+     "ml": "പക്ഷെ, ഈ വെള്ളിയാഴ്ച ഒരു പുതിയ ടൈറ്റിലുകളുടെ കൂട്ടം ഇറങ്ങുന്നു."
+    },
+    {
+     "title": "NEW RELEASES",
+     "accent": "RELEASES",
+     "query": "movie posters collage",
+     "en": "We’ve got Mookuthi Amman 2, the thriller Scene, Imtiaz Ali’s O Saathi Re, and Panchayat season 5.",
+     "ml": "മൂകുത്തി അമ്മ 2, ത്രില്ലർ സീന്‍, ഇംതിയാസ് അലി‌യുടെ O Saathi Re, പഞ്ചായത് സീസൺ 5 എന്നിവ വരുന്നു."
+    },
+    {
+     "title": "ALL PLATFORMS",
+     "accent": "PLATFORMS",
+     "query": "streaming app icons",
+     "en": "They’ll land on Netflix, Prime Video, JioHotstar and even the classic Harry Potter – Philosopher’s Stone joins Netflix.",
+     "ml": "ഇവ Netflix, Prime Video, JioHotstar എന്നിവയിൽ ലഭിക്കും, കൂടാതെ ഹാരി പോട്ടർ – ഫിലോസഫേഴ്സ് സ്റ്റോൺ Netflix‑ലും ചേർക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen with phone",
+     "en": "Gen Z gets more options to stream instantly, so plan your watchlist and enjoy the new content.",
+     "ml": "Gen Z‑ക്ക് കൂടുതൽ ഓപ്ഷനുകൾ, ഉടൻ സ്റ്റ്രീം ചെയ്യാം, അതിനാൽ നിങ്ങളുടെ വാച്ച്ലിസ്റ്റ് പ്ലാൻ ചെയ്ത് പുതിയ കണ്ടെന്റ് ആസ്വദിക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9d8b1624d3e1",
+  "created": "2026-12-04T14:10:42+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+  "headline": "മുൻ പി.ജി.സി. എം.സി. അമരിന്ദർ സിംഗ് ബി.ജി.പി. വിട്ടു കോൺഗ്രസ്‌ക്ക് മടങ്ങി",
+  "hook": "അദ്ദേഹം 2027 തിരഞ്ഞെടുപ്പിൽ മത്സരിക്കില്ല, പക്ഷേ പാർട്ടിയെ പിന്തുണയ്ക്കും.",
+  "what": "മുൻ പഞ്ചാബ് പ്രധാനമന്ത്രിയായ ക്യാപ്റ്റൻ അമരിന്ദർ സിംഗ് ബി.ജി.പി. വിട്ടു, കോൺഗ്രസ്‌ക്ക് മടങ്ങി. അദ്ദേഹം കോൺഗ്രസ് പാർട്ടിയിൽ ചേരുന്നതായി പ്രഖ്യാപിച്ചു.",
+  "why": "ഇത് 2027 തിരഞ്ഞെടുപ്പിന് മുമ്പ് പഞ്ചാബിലെ രാഷ്ട്രീയ സമതുലിതത്വത്തെ ബാധിക്കും, യുവജനങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. സംസ്ഥാനത്തെ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയുക.",
+  "tags": [
+   "പഞ്ചാബ്",
+   "രാഷ്ട്രീയം",
+   "അമരിന്ദർ",
+   "തിരഞ്ഞെടുപ്പ്",
+   "കോൺഗ്രസ്"
+  ],
+  "say": "മുൻ പഞ്ചാബ് പ്രധാനമന്ത്രിയായ ക്യാപ്റ്റൻ അമരിന്ദർ സിംഗ് ബി.ജി.പി. വിട്ടു. ഇപ്പോൾ അദ്ദേഹം കോൺഗ്രസ്‌ക്ക് മടങ്ങി, പാർട്ടിയിൽ ചേരുന്നു. 2027 തിരഞ്ഞെടുപ്പിൽ അദ്ദേഹം മത്സരിക്കില്ല. പക്ഷേ പാർട്ടിയെ പിന്തുണയ്ക്കും. ഇത് 2027 തിരഞ്ഞെടുപ്പിന് മുമ്പ് പഞ്ചാബിലെ രാഷ്ട്രീയ സമതുലിതത്വത്തെ ബാധിക്കും. യുവജനങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും ഇത് സ്വാധീനം ചെലുത്താം. സംസ്ഥാനത്തെ രാഷ്ട്രീയ മാറ്റങ്ങളെക്കുറിച്ച് അറിയുക.",
+  "ok": true,
+  "tags_en": [
+   "Punjab",
+   "Politics",
+   "Amarinder",
+   "Elections",
+   "Congress"
+  ],
+  "beats": {
+   "cover": "EX-PUNJAB CM SWITCHES SIDES",
+   "cover_accent": "SWITCHES",
+   "beats": [
+    {
+     "title": "PUNJAB'S SHOCK MOVE?",
+     "accent": "SHOCK",
+     "query": "Punjab rally",
+     "en": "What if a former chief minister suddenly flips parties just before the next election?",
+     "ml": "ഒരു മുൻ പ്രധാനമന്ത്രി അടുത്ത തെരഞ്ഞെടുപ്പിന് മുമ്പ് പാർട്ടി മാറിയാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politician switching",
+     "en": "Captain Amarinder Singh left the BJP and rejoined the Congress.",
+     "ml": "ക്യാപ്റ്റൻ അമരിന്ദർ സിംഗ് ബി.ജെ.പി. വിട്ടു കോൺഗ്രസ്‌ക്ക് തിരിച്ചു ചേരുന്നു."
+    },
+    {
+     "title": "WHY THE SWITCH?",
+     "accent": "SWITCH",
+     "query": "party meeting",
+     "en": "He says he won’t contest the 2027 polls but will work behind the scenes for Congress.",
+     "ml": "അവൻ 2027 തെരഞ്ഞെടുപ്പിൽ മത്സരിക്കില്ല, പക്ഷേ കോൺഗ്രസ്‌ക്ക് പിന്നിൽ നിന്ന് സഹായിക്കും."
+    },
+    {
+     "title": "BALANCE SHIFT?",
+     "accent": "SHIFT",
+     "query": "Punjab voters",
+     "en": "His move could tilt Punjab’s political balance ahead of the 2027 elections.",
+     "ml": "ഇത് 2027 തെരഞ്ഞെടുപ്പിന് മുൻപ് പഞ്ചാബിലെ രാഷ്ട്രീയ ബാലൻസ് മാറ്റാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For Indian teens, the shift may affect jobs, education and UPI services in Punjab.",
+     "ml": "ഇത് യുവജനങ്ങളുടെ ജോലി, വിദ്യാഭ്യാസം, UPI സേവനങ്ങൾ എന്നിവയെ ബാധിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "0b58c93a8274",
+  "created": "2026-12-04T14:17:11+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The News Mill",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVRoT1c4U0kzVG1VUmFYS2VKZ0RrZEJCUjJqZ3FPNTY4eWVjQTVOeHlXaEF0TDlxNEM1aHRZVTU0NEVvN1lDMngzdTVhdlVsbHY1dTR6YzdndUttWW1lUklMMXRBR0Rvb0s5cTJoaUZCdkxuQWswUjg1NWwyMWYyd252VEl2MWZ3eG90QXV0MUF6SHQxODZr?oc=5",
+  "headline": "ആറിയൻ സൈനി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ചാമ്പ്യന്‍",
+  "hook": "സോളോ പോരാട്ടത്തില്‍ പുതിയ ചാമ്പ്യന്‍ ഉയർന്നു.",
+  "what": "ആറിയൻ സൈനി 43 പോയിന്റുകള്‍ നേടി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ജേതാവായി. ടൂര്‍ണമെന്റ് അദ്ദേഹത്തിന്റെ വിജയത്തോടെ അവസാനിച്ചു.",
+  "why": "ഇത് ഇന്ത്യയിലെ ഇ‑സ്പോർട്സ് രംഗത്തിന്റെ വളർച്ച കാണിക്കുന്നു, യുവാക്കള്‍ക്ക് ഗെയിമിംഗ് കഴിവുകള്‍ മെച്ചപ്പെടുത്താന്‍ പ്രചോദനം നല്‍കും.",
+  "tags": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ],
+  "say": "സോളോ പോരാട്ടത്തില്‍ പുതിയ ചാമ്പ്യന്‍ ഉയർന്നു. ആറിയൻ സൈനി 43 പോയിന്റുകള്‍ നേടി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ജേതാവായി. ടൂര്‍ണമെന്റ് അദ്ദേഹത്തിന്റെ വിജയത്തോടെ അവസാനിച്ചു. ഇത് ഇന്ത്യയിലെ ഇ‑സ്പോർട്സ് രംഗത്തിന്റെ വളർച്ച കാണിക്കുന്നു, യുവാക്കള്‍ക്ക് ഗെയിമിംഗ് കഴിവുകള്‍ മെച്ചപ്പെടുത്താന്‍ പ്രചോദനം നല്‍കും.",
+  "ok": true,
+  "tags_en": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ],
+  "beats": {
+   "cover": "BGMI'S NEW SOLO KING",
+   "cover_accent": "SOLO",
+   "beats": [
+    {
+     "title": "NEW CHAMPION?",
+     "accent": "CHAMPION",
+     "query": "gaming tournament",
+     "en": "The solo battleground just got a new champion.",
+     "ml": "Solo battleground-ൽ ഒരു പുതിയ ചാമ്പ്യൻ വന്നിട്ടുണ്ടു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "player victory",
+     "en": "Aaryan Saini took the Solo Legends Season 2 crown with 43 points.",
+     "ml": "Aaryan Saini 43 പോയിന്റ് നേടി Solo Legends Season 2-ന്റെ ക്രൗൺ പിടിച്ചു."
+    },
+    {
+     "title": "POINTS MATTER",
+     "accent": "POINTS",
+     "query": "scoreboard numbers",
+     "en": "He outscored all rivals, finishing at the top of the leaderboard.",
+     "ml": "അവൻ എല്ലാ എതിരാളികളെയും മറികടന്ന്, ലീഡർബോർഡിന്റെ മുകളിൽ എത്തിയു."
+    },
+    {
+     "title": "ESPORTS RISE",
+     "accent": "ESPORTS",
+     "query": "esports arena",
+     "en": "His win highlights how fast esports is growing across India.",
+     "ml": "ഇത് ഇന്ത്യയിൽ esports എത്ര വേഗത്തിൽ വളരുന്നുവെന്ന് കാണിക്കുന്നു."
+    },
+    {
+     "title": "YOUR TURN?",
+     "accent": "TURN",
+     "query": "teen gamer",
+     "en": "If you love BGMI, this shows you can aim for the top too.",
+     "ml": "നീ BGMI ഇഷ്ടപ്പെടുന്നുവെങ്കിൽ, നീയും മുകളിൽ എത്താൻ ശ്രമിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "32865868a1b1",
+  "created": "2026-12-04T14:17:20+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/explosion-at-guruvayur-flat-two-dead-three-injured-eonmmdw2",
+  "headline": "ഗുരുവായൂരിലെ ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിത്തെറി, രണ്ട് മരണങ്ങള്‍, മൂന്ന് പരിക്കുകൾ",
+  "hook": "മധ്യാഹ്നത്തിൽ ഒരു അപ്രതീക്ഷിത പൊട്ടിത്തെറി കുടുംബങ്ങളെ ദുഃഖത്തിലാക്കി.",
+  "what": "ഗുരുവായൂരിലെ സുര്യമാധവം ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതോടെ മധ്യാഹ്നത്തിൽ സംഭവിച്ചു. ഈ അപകടത്തിൽ രണ്ട് പേർ മരിക്കുകയും മൂന്ന് പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പല യൂണിറ്റുകൾക്കും നാശം സംഭവിച്ചു, ലിഫ്റ്റ് വീണു.",
+  "why": "ഇത്തരത്തിലുള്ള അപകടങ്ങൾ ഗ്യാസ് സിലിണ്ടറുകളുടെ സുരക്ഷിത ഉപയോഗം എത്ര പ്രധാനമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ചോർച്ചകൾ ശ്രദ്ധിച്ച്, സമയത്ത് റിപ്പോർട്ട് ചെയ്യണം.",
+  "tags": [
+   "ഗുരുവായൂർ",
+   "ഗ്യാസ്",
+   "സുരക്ഷ",
+   "വാർത്ത",
+   "ഇന്ത്യ"
+  ],
+  "say": "മധ്യാഹ്നത്തിൽ ഒരു അപ്രതീക്ഷിത പൊട്ടിത്തെറി കുടുംബങ്ങളെ ദുഃഖത്തിലാക്കി. ഗുരുവായൂരിലെ സുര്യമാധവം ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതോടെ രണ്ട് പേർ മരിക്കുകയും മൂന്ന് പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പല യൂണിറ്റുകൾക്കും നാശം സംഭവിച്ചു, ലിഫ്റ്റ് വീണു. ഇത്തരത്തിലുള്ള അപകടങ്ങൾ ഗ്യാസ് സിലിണ്ടറുകളുടെ സുരക്ഷിത ഉപയോഗം എത്ര പ്രധാനമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ചോർച്ചകൾ ശ്രദ്ധിച്ച്, സമയത്ത് റിപ്പോർട്ട് ചെയ്യണം.",
+  "ok": true,
+  "tags_en": [
+   "Guruvayur",
+   "gasblast",
+   "safety",
+   "news",
+   "India"
+  ],
+  "beats": {
+   "cover": "GURUVAYUR FLAT BLAST: WHAT REALLY HAPPENED?",
+   "cover_accent": "BLAST",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "apartment explosion",
+     "en": "A sudden blast ripped through a Guruvayur flat, leaving families in shock.",
+     "ml": "Guruvayur‑ലെ ഒരു ഫ്ലാറ്റിൽ അപ്രതീക്ഷിതമായി പൊട്ടിത്തെറിച്ചു, കുടുംബങ്ങൾ ഞെട്ടി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gas cylinder",
+     "en": "It wasn't a bomb – a gas cylinder in the Suryamadhavam building blew up.",
+     "ml": "ബോംബ് അല്ല, സൂര്യമാധവം കെട്ടിടത്തിലെ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതാണ്."
+    },
+    {
+     "title": "THE BLOWUP",
+     "accent": "BLOWUP",
+     "query": "lift falling",
+     "en": "The explosion killed two, injured three, shattered walls and even sent the lift crashing down.",
+     "ml": "പോക്കിൽ രണ്ട് പേർ മരിച്ചു, മൂന്ന് പേർക്ക് പരിക്ക്, മതിലുകൾ പൊട്ടിയതും ലിഫ്റ്റ് വീണതും."
+    },
+    {
+     "title": "SAFETY CHECKS",
+     "accent": "SAFETY",
+     "query": "gas safety",
+     "en": "Improper handling of cylinders in shared flats is the main risk – regular checks can stop tragedies.",
+     "ml": "പങ്കിടം ഫ്ലാറ്റുകളിൽ സിലിണ്ടറുകൾ ശരിയായി കൈകാര്യം ചെയ്യാത്തതാണു അപകടം, പതിവായി പരിശോധനകൾ നടത്തണം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen safety",
+     "en": "For teens, spotting leaks and reporting them can protect your home and friends.",
+     "ml": "നീ ഒരു ടെൻ, ലീക്ക് കണ്ടാൽ ഉടൻ റിപ്പോർട്ട് ചെയ്യൂ, വീട്ടും സുഹൃത്തുക്കളും സുരക്ഷിതമാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d82480d8dccc",
   "created": "2026-12-04T12:36:43+05:30",
   "category": "entertainment",
@@ -2098,211 +2378,5 @@
    "Scandal",
    "Chips"
   ]
- },
- {
-  "id": "772e1fadcbed",
-  "created": "2026-12-01T02:57:27+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "UN News",
-  "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VYll1VE1YWXpmbzNFQjgtc3FtMDc5cmZTcHN6anZOMTRzV1hBaUZCOWlUakdrcC1EWWNXNkIxbXJPaFRxczFhai1jUkw2S3kxVE5TUEs2VQ?oc=5",
-  "headline": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനം അത്യന്താപേക്ഷിതമാണ്",
-  "hook": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനവും ഉൾപ്പെടുത്തലും അവകാശങ്ങളും ആവശ്യമാണെന്ന് ഐക്യരാഷ്ട്രസഭ മുന്നറിയിപ്പ് നൽകുന്നു.",
-  "what": "എയ്ഡ്സിനെ പരാജയപ്പെടുത്താൻ പ്രവേശനം അത്യന്താപേക്ഷിതമാണെന്ന് ഐക്യരാഷ്ട്രസഭ മുന്നറിയിപ്പ് നൽകിയിരിക്കുന്നു. എയ്ഡ്സ് പ്രതികരണത്തിന് പ്രവേശനം, ഉൾപ്പെടുത്തൽ, അവകാശങ്ങൾ എന്നിവ നയിക്കണമെന്ന് ആഹ്വാനം ചെയ്തിരിക്കുന്നു. ലോകാരോഗ്യ സമൂഹങ്ങൾക്കായി ഗ്ലോബൽ HIV അപ്ഡേറ്റുകൾ നൽകുന്ന വെബിനാർ ഉൾപ്പെടെ വിവിധ പരിപാടികൾ നടക്കുന്നു.",
-  "why": "എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനവും ഉൾപ്പെടുത്തലും പ്രോത്സാഹിപ്പിക്കുന്നതിൽ ഇന്ത്യൻ യുവാക്കൾക്ക് പങ്കുണ്ട്. എയ്ഡ്സിനെ അവസാനിപ്പിക്കാൻ പ്രവേശനത്തിന്റെ പ്രാധാന്യം അവർ അറിഞ്ഞിരിക്കണം.",
-  "tags": [
-   "എയ്ഡ്സ് ബോധവൽക്കരണം",
-   "ലോകാരോഗ്യം",
-   "ഉൾപ്പെടുത്തൽ പ്രധാനമാണ്",
-   "എച്ച്ഐവി അപ്ഡേറ്റ്",
-   "ആരോഗ്യ പ്രവേശനം"
-  ],
-  "say": "എയ്ഡ്സ് എന്ന രോഗത്തെ അവസാനിപ്പിക്കാൻ പ്രവേശനം വളരെ പ്രധാനമാണ്. ഐക്യരാഷ്ട്രസഭ ഇതിനെക്കുറിച്ച് മുന്നറിയിപ്പ് നൽകുന്നു. എയ്ഡ്സിനെ പരാജയപ്പെടുത്താൻ, പ്രവേശനം, ഉൾപ്പെടുത്തൽ, അവകാശങ്ങൾ എന്നിവ നമ്മൾ ശ്രദ്ധിക്കണം. ഇന്ത്യൻ യുവാക്കൾക്ക് ഇതിൽ ഒരു പങ്കുണ്ട്, അതിനാൽ പ്രവേശനത്തിന്റെ പ്രാധാന്യം അവർ മനസ്സിലാക്കണം. ഗ്ലോബൽ HIV അപ്ഡേറ്റുകൾ നൽകുന്ന വെബിനാർ ഉൾപ്പെടെ വിവിധ പരിപാടികൾ നടക്കുന്നുണ്ട്.",
-  "ok": true,
-  "tags_en": [
-   "AIDS Awareness",
-   "Global Health",
-   "Inclusion Matters",
-   "HIV Update",
-   "Health Access"
-  ]
- },
- {
-  "id": "13c0d14606d9",
-  "created": "2026-12-01T02:58:28+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHVxck93ZDY4bHdhSkJtNXVoVzdHWVI0TGRvSWloczNVeno2WWItRUkyWFVOc2dNZE5Yc2xESkRQcVp3U3JCNTVyaUZqVXI4UFBFVE1XVmYtTWRfYzdQQ2x6QnliYl8wU2RhZjVTRjNWZkVoNXowb2lwa0FzWVFPZHdqRmRPTC1Zd1BmUkx3d2dtTjU0NFp6Y2VfczY2dlVZU3dhb0N3YjFfbVEzd0JZc3ZGN0lOWXd1WnhPZXNobWFGUnRpcVFIT0pjR29JMUJlU0lLV2o0OHExNU85Z1N5azJIYUhwM3ZTb3dR?oc=5",
-  "headline": "കേരള സ്പോര്‍ട്സ് പരിഷ്കാരം",
-  "hook": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു",
-  "what": "സ്പോര്‍ട്സ് ഭരണവും തർക്കപരിഹാരവും മാറ്റുന്നതിനായി ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. സ്പോര്‍ട്സ് ഭരിക്കുന്നതും നടത്തുന്നതും എങ്ങനെയെന്ന് ഈ ബിൽ സ്വാധീനിക്കും.",
-  "why": "കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, ഇത് മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത്, പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ പ്രധാനമാണ്.",
-  "tags": [
-   "കേരള സ്പോര്‍ട്സ്",
-   "പുതിയ ബില്ല്",
-   "സ്പോര്‍ട്സ് ഭരണം"
-  ],
-  "say": "കേരളത്തിലെ സ്പോര്‍ട്സ് രംഗത്ത് വലിയ മാറ്റങ്ങൾ വരുന്നു. ഒരു സമഗ്ര സ്പോര്‍ട്സ് ബിൽ അവതരിപ്പിച്ചു. ഇത് സംസ്ഥാനത്തെ സ്പോര്‍ട്സ് മേഖലയെ മെച്ചപ്പെടുത്തും. കേരളത്തിലെ യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്. കാരണം, മികച്ച അവസരങ്ങളും സ്പോര്‍ട്സ് അടിസ്ഥാന സൌകര്യങ്ങളും ഉണ്ടാക്കും. പ്രാദേശിക സ്പോര്‍ട്സിനെ എങ്ങനെ ബാധിക്കുമെന്ന് മനസ്സിലാക്കാൻ, ഈ വികസനങ്ങളെക്കുറിച്ച് അറിഞ്ഞിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Kerala Sports",
-   "New Bill",
-   "Sports Governance"
-  ]
- },
- {
-  "id": "2f27140a242e",
-  "created": "2026-11-30T21:30:48+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
-  "headline": "KTR, Rahul Gandhi‑നെ delimitation‑ൽ ചോദ്യം, ദക്ഷിണം വേണ്ടി പോരാടുന്നോ?",
-  "hook": "തെലങ്കാന്റെ മുതിർന്ന നേതാവ് Rahul Gandhi‑യുടെ ദക്ഷിണം സംബന്ധിച്ച നിലപാട് ഇന്ന് ചോദ്യം ചെയ്യപ്പെടുന്നു.",
-  "what": "KTR, delimitation‑നെക്കുറിച്ച് Rahul Gandhi‑നെ നേരിട്ട് ചോദിച്ചു. ദക്ഷിണം വേണ്ടി അദ്ദേഹം പോരാടുന്നുണ്ടോ എന്ന്.",
-  "why": "delimitation തിരഞ്ഞെടുപ്പിലെ പ്രതിനിധാനം മാറ്റാൻ കഴിയും; അതിനാൽ നേതാക്കളുടെ നിലപാട് അറിയുന്നത് യുവവോട്ടർമാർക്ക് അത്യാവശ്യമാണ്.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "RahulGandhi",
-   "KTR",
-   "South"
-  ],
-  "say": "തെലങ്കാന്റെ മുതിർന്ന നേതാവ് Rahul Gandhi‑യുടെ ദക്ഷിണം സംബന്ധിച്ച നിലപാട് ഇന്ന് ചോദ്യം ചെയ്യപ്പെടുന്നു. KTR, delimitation‑നെക്കുറിച്ച് Rahul Gandhi‑നെ നേരിട്ട് ചോദിച്ചു. ദക്ഷിണം വേണ്ടി അദ്ദേഹം പോരാടുന്നുണ്ടോ എന്ന്. delimitation തിരഞ്ഞെടുപ്പിലെ പ്രതിനിധാനം മാറ്റാൻ കഴിയും; അതിനാൽ നേതാക്കളുടെ നിലപാട് അറിയുന്നത് യുവവോട്ടർമാർക്ക് അത്യാവശ്യമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "delimitation",
-   "RahulGandhi",
-   "KTR",
-   "South"
-  ],
-  "beats": {
-   "cover": "RAHUL, SOUTH, AND DELIM?",
-   "cover_accent": "SOUTH",
-   "beats": [
-    {
-     "title": "RAHUL'S SOUTH?",
-     "accent": "SOUTH",
-     "query": "politician debate",
-     "en": "KTR just asked Rahul Gandhi if he’s really fighting for the South.",
-     "ml": "KTR just Rahul Gandhi‑നെ ചോദിച്ചു, അവൻ സത്യം തന്നെ ദക്ഷിണം വേണ്ടി പോരാടുന്നോ എന്ന്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "close up questioning",
-     "en": "The question wasn’t about policy, it was about the upcoming delimitation.",
-     "ml": "ഇത് നയത്തെക്കുറിച്ചല്ല, വരാനിരിക്കുന്ന delimitation‑നെക്കുറിച്ചാണ്."
-    },
-    {
-     "title": "WHAT IS DELIM?",
-     "accent": "DELIM",
-     "query": "maps redistricting",
-     "en": "Delimitation redraws constituency borders based on population, changing who gets elected.",
-     "ml": "Delimitation ജനസംഖ്യയുടെ അടിസ്ഥാനത്തില്‍ തെരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിര്‍ തിരുത്തി, ആരാണ് തിരഞ്ഞെടുക്കപ്പെടുക എന്നത് മാറ്റുന്നു."
-    },
-    {
-     "title": "KTR'S CHALLENGE",
-     "accent": "CHALLENGE",
-     "query": "senior leader",
-     "en": "KTR wants to know if Rahul’s stance will help the South get more seats.",
-     "ml": "KTR അറിയാന്‍ ആഗ്രഹിക്കുന്നു, Rahul‑ന്റെ നിലപാട് ദക്ഷിണത്തിന് കൂടുതല്‍ സീറ്റുകള്‍ ലഭിക്കുമോ എന്ന്."
-    },
-    {
-     "title": "WHY CARE?",
-     "accent": "CARE",
-     "query": "young voters",
-     "en": "If delimitation shifts seats, it could affect the policies that impact your exams, jobs, and UPI payments.",
-     "ml": "Delimitation സീറ്റുകള്‍ മാറുകയാണെങ്കില്‍ നിങ്ങളുടെ പരീക്ഷ, ജോലികള്‍, UPI പേയ്മെന്‍റ് എന്നിവയെ ബാധിക്കും."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "students news",
-     "en": "Keep an eye on these debates – your vote decides the future map.",
-     "ml": "ഈ ചര്‍ച്ചകള്‍ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ വോട്ട് ഭാവി മാപ്പ് നിര്‍ണയിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b788d190c21a",
-  "created": "2026-11-30T21:30:56+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "India Weekly",
-  "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUEE3bFZFZW9FaVBGYVB3SmNMMUFlUmt0YXZXaW9wOWdQYzAwNlJSbkFIX3pYalRwN0NsQjQtSGhTRFFvRzkwS0pjQmMzZGwzVnY0RFFQZ19lLURxWjBqSG0wbHVtb3hFelZfeXk4YVdlb3VOaVUxUmp3Z3BIZkU?oc=5",
-  "headline": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ: Panchayat 5, O Saathi Re",
-  "hook": "ഇപ്പോൾ തന്നെ പ്ലാറ്റ്ഫോംമുകളിൽ ലഭ്യമായ പുതിയ കണ്ടന്റുകൾ നോക്കൂ.",
-  "what": "ഈ ആഴ്ച Panchayat 5 സീരീസ്, O Saathi Re ഫിലിം, The Man with the Bag മൂവി എന്നിവയും നിരവധി OTT റിലീസുകളും വരുന്നു.",
-  "why": "ജൂനിയർ ദർശകർക്ക് വാരാന്ത്യത്തിൽ ബിംജി ചെയ്യാൻ പുതിയ ഷോകൾ ചേർക്കാം.",
-  "tags": [
-   "OTT",
-   "പുതിയ റിലീസ്",
-   "സ്റ്റ്രീമിംഗ്",
-   "Panchayat",
-   "മൂവീസ്"
-  ],
-  "say": "ഇപ്പോൾ തന്നെ പ്ലാറ്റ്ഫോംമുകളിൽ, പുതിയ കണ്ടന്റുകൾ നോക്കൂ. ഈ ആഴ്ച, Panchayat 5 സീരീസ്, O Saathi Re ഫിലിം, The Man with the Bag മൂവി എന്നിവയും, നിരവധി OTT റിലീസുകളും വരുന്നു. ജൂനിയർ ദർശകർക്ക്, വാരാന്ത്യത്തിൽ ബിംജി ചെയ്യാൻ, പുതിയ ഷോകൾ ചേർക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "OTT",
-   "new releases",
-   "streaming",
-   "Panchayat",
-   "movies"
-  ],
-  "beats": {
-   "cover": "THIS WEEK'S OTT DROP",
-   "cover_accent": "OTT",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "streaming app icons",
-     "en": "New OTT titles are dropping this week.",
-     "ml": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised face",
-     "en": "But actually, there’s more than just one hit.",
-     "ml": "പക്ഷേ, ഒരു ഷോ മാത്രം അല്ല, കൂടുതൽ ഉണ്ട്."
-    },
-    {
-     "title": "PANCHAYAT 5 ARRIVES",
-     "accent": "PANCHAYAT",
-     "query": "village council scene",
-     "en": "The beloved series Panchayat returns with season five.",
-     "ml": "പ്രിയപ്പെട്ട സീരീസ് Panchayat‑ന് സീസൺ 5 വരുന്നു."
-    },
-    {
-     "title": "O SAATHI RE",
-     "accent": "SAATHI",
-     "query": "couple dancing Bollywood",
-     "en": "Bollywood romance O Saathi Re streams now.",
-     "ml": "ബോളിവുഡ് പ്രണയ ചിത്രം O Saathi Re ഇപ്പോൾ സ്ട്രീം ചെയ്യാം."
-    },
-    {
-     "title": "MAN WITH BAG",
-     "accent": "BAG",
-     "query": "mystery thriller poster",
-     "en": "And the thriller The Man with the Bag is also out.",
-     "ml": "മിസ്റ്ററി ത്രില്ലർ The Man with the Bag കൂടി ലഭ്യമാണ്."
-    },
-    {
-     "title": "WHY WATCH?",
-     "accent": "WHY",
-     "query": "teenagers binge watching",
-     "en": "Add them to your weekend binge list and stay ahead of the hype.",
-     "ml": "വീക്കെന്‍ഡ് ബിംജി സെഷനിൽ ഇവ ചേർത്ത് ട്രെൻഡിൽ മുൻപന്തിയിൽ നിൽക്കൂ."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]

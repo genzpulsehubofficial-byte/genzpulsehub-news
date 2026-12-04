@@ -1,0 +1,88 @@
+{
+ "id": "32865868a1b1",
+ "created": "2026-12-04T14:17:20+05:30",
+ "category": "headlines",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/explosion-at-guruvayur-flat-two-dead-three-injured-eonmmdw2",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Gas cylinder blast kills two, injures three in Guruvayur flat",
+  "hook": "A sudden explosion at a Guruvayur apartment left families grieving.",
+  "what": "A gas cylinder exploded around midday at the Suryamadhavam building in Guruvayur. The blast killed two people and wounded three others. It also damaged several apartments and caused the lift to fall.",
+  "why": "Such incidents highlight the need for proper handling of gas cylinders, especially in shared housing. Teens should ensure safety checks and report any leaks promptly.",
+  "tags": [
+   "Guruvayur",
+   "gasblast",
+   "safety",
+   "news",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "ഗുരുവായൂരിലെ ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിത്തെറി, രണ്ട് മരണങ്ങള്‍, മൂന്ന് പരിക്കുകൾ",
+  "hook": "മധ്യാഹ്നത്തിൽ ഒരു അപ്രതീക്ഷിത പൊട്ടിത്തെറി കുടുംബങ്ങളെ ദുഃഖത്തിലാക്കി.",
+  "what": "ഗുരുവായൂരിലെ സുര്യമാധവം ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതോടെ മധ്യാഹ്നത്തിൽ സംഭവിച്ചു. ഈ അപകടത്തിൽ രണ്ട് പേർ മരിക്കുകയും മൂന്ന് പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പല യൂണിറ്റുകൾക്കും നാശം സംഭവിച്ചു, ലിഫ്റ്റ് വീണു.",
+  "why": "ഇത്തരത്തിലുള്ള അപകടങ്ങൾ ഗ്യാസ് സിലിണ്ടറുകളുടെ സുരക്ഷിത ഉപയോഗം എത്ര പ്രധാനമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ചോർച്ചകൾ ശ്രദ്ധിച്ച്, സമയത്ത് റിപ്പോർട്ട് ചെയ്യണം.",
+  "tags": [
+   "ഗുരുവായൂർ",
+   "ഗ്യാസ്",
+   "സുരക്ഷ",
+   "വാർത്ത",
+   "ഇന്ത്യ"
+  ],
+  "say": "മധ്യാഹ്നത്തിൽ ഒരു അപ്രതീക്ഷിത പൊട്ടിത്തെറി കുടുംബങ്ങളെ ദുഃഖത്തിലാക്കി. ഗുരുവായൂരിലെ സുര്യമാധവം ഫ്ലാറ്റില്‍ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതോടെ രണ്ട് പേർ മരിക്കുകയും മൂന്ന് പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പല യൂണിറ്റുകൾക്കും നാശം സംഭവിച്ചു, ലിഫ്റ്റ് വീണു. ഇത്തരത്തിലുള്ള അപകടങ്ങൾ ഗ്യാസ് സിലിണ്ടറുകളുടെ സുരക്ഷിത ഉപയോഗം എത്ര പ്രധാനമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ചോർച്ചകൾ ശ്രദ്ധിച്ച്, സമയത്ത് റിപ്പോർട്ട് ചെയ്യണം.",
+  "ok": true,
+  "tags_en": [
+   "Guruvayur",
+   "gasblast",
+   "safety",
+   "news",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "GURUVAYUR FLAT BLAST: WHAT REALLY HAPPENED?",
+  "cover_accent": "BLAST",
+  "beats": [
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "WHAT",
+    "query": "apartment explosion",
+    "en": "A sudden blast ripped through a Guruvayur flat, leaving families in shock.",
+    "ml": "Guruvayur‑ലെ ഒരു ഫ്ലാറ്റിൽ അപ്രതീക്ഷിതമായി പൊട്ടിത്തെറിച്ചു, കുടുംബങ്ങൾ ഞെട്ടി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "gas cylinder",
+    "en": "It wasn't a bomb – a gas cylinder in the Suryamadhavam building blew up.",
+    "ml": "ബോംബ് അല്ല, സൂര്യമാധവം കെട്ടിടത്തിലെ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതാണ്."
+   },
+   {
+    "title": "THE BLOWUP",
+    "accent": "BLOWUP",
+    "query": "lift falling",
+    "en": "The explosion killed two, injured three, shattered walls and even sent the lift crashing down.",
+    "ml": "പോക്കിൽ രണ്ട് പേർ മരിച്ചു, മൂന്ന് പേർക്ക് പരിക്ക്, മതിലുകൾ പൊട്ടിയതും ലിഫ്റ്റ് വീണതും."
+   },
+   {
+    "title": "SAFETY CHECKS",
+    "accent": "SAFETY",
+    "query": "gas safety",
+    "en": "Improper handling of cylinders in shared flats is the main risk – regular checks can stop tragedies.",
+    "ml": "പങ്കിടം ഫ്ലാറ്റുകളിൽ സിലിണ്ടറുകൾ ശരിയായി കൈകാര്യം ചെയ്യാത്തതാണു അപകടം, പതിവായി പരിശോധനകൾ നടത്തണം."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teen safety",
+    "en": "For teens, spotting leaks and reporting them can protect your home and friends.",
+    "ml": "നീ ഒരു ടെൻ, ലീക്ക് കണ്ടാൽ ഉടൻ റിപ്പോർട്ട് ചെയ്യൂ, വീട്ടും സുഹൃത്തുക്കളും സുരക്ഷിതമാകും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

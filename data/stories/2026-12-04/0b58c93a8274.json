@@ -1,0 +1,88 @@
+{
+ "id": "0b58c93a8274",
+ "created": "2026-12-04T14:17:11+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "The News Mill",
+ "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVRoT1c4U0kzVG1VUmFYS2VKZ0RrZEJCUjJqZ3FPNTY4eWVjQTVOeHlXaEF0TDlxNEM1aHRZVTU0NEVvN1lDMngzdTVhdlVsbHY1dTR6YzdndUttWW1lUklMMXRBR0Rvb0s5cTJoaUZCdkxuQWswUjg1NWwyMWYyd252VEl2MWZ3eG90QXV0MUF6SHQxODZr?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Aaryan Saini clinches BGMI Solo Legends Season 2 title",
+  "hook": "The solo battleground just got a new champion.",
+  "what": "Aaryan Saini emerged victorious in the second season of BGMI Solo Legends, scoring 43 points to secure the top spot. The tournament concluded with his win.",
+  "why": "His triumph showcases the growing esports scene in India and can motivate teens to improve their gaming skills.",
+  "tags": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ]
+ },
+ "ml": {
+  "headline": "ആറിയൻ സൈനി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ചാമ്പ്യന്‍",
+  "hook": "സോളോ പോരാട്ടത്തില്‍ പുതിയ ചാമ്പ്യന്‍ ഉയർന്നു.",
+  "what": "ആറിയൻ സൈനി 43 പോയിന്റുകള്‍ നേടി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ജേതാവായി. ടൂര്‍ണമെന്റ് അദ്ദേഹത്തിന്റെ വിജയത്തോടെ അവസാനിച്ചു.",
+  "why": "ഇത് ഇന്ത്യയിലെ ഇ‑സ്പോർട്സ് രംഗത്തിന്റെ വളർച്ച കാണിക്കുന്നു, യുവാക്കള്‍ക്ക് ഗെയിമിംഗ് കഴിവുകള്‍ മെച്ചപ്പെടുത്താന്‍ പ്രചോദനം നല്‍കും.",
+  "tags": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ],
+  "say": "സോളോ പോരാട്ടത്തില്‍ പുതിയ ചാമ്പ്യന്‍ ഉയർന്നു. ആറിയൻ സൈനി 43 പോയിന്റുകള്‍ നേടി BGMI സോളോ ലെജൻഡ്സ് സീസൺ 2 ജേതാവായി. ടൂര്‍ണമെന്റ് അദ്ദേഹത്തിന്റെ വിജയത്തോടെ അവസാനിച്ചു. ഇത് ഇന്ത്യയിലെ ഇ‑സ്പോർട്സ് രംഗത്തിന്റെ വളർച്ച കാണിക്കുന്നു, യുവാക്കള്‍ക്ക് ഗെയിമിംഗ് കഴിവുകള്‍ മെച്ചപ്പെടുത്താന്‍ പ്രചോദനം നല്‍കും.",
+  "ok": true,
+  "tags_en": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ]
+ },
+ "beats": {
+  "cover": "BGMI'S NEW SOLO KING",
+  "cover_accent": "SOLO",
+  "beats": [
+   {
+    "title": "NEW CHAMPION?",
+    "accent": "CHAMPION",
+    "query": "gaming tournament",
+    "en": "The solo battleground just got a new champion.",
+    "ml": "Solo battleground-ൽ ഒരു പുതിയ ചാമ്പ്യൻ വന്നിട്ടുണ്ടു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "player victory",
+    "en": "Aaryan Saini took the Solo Legends Season 2 crown with 43 points.",
+    "ml": "Aaryan Saini 43 പോയിന്റ് നേടി Solo Legends Season 2-ന്റെ ക്രൗൺ പിടിച്ചു."
+   },
+   {
+    "title": "POINTS MATTER",
+    "accent": "POINTS",
+    "query": "scoreboard numbers",
+    "en": "He outscored all rivals, finishing at the top of the leaderboard.",
+    "ml": "അവൻ എല്ലാ എതിരാളികളെയും മറികടന്ന്, ലീഡർബോർഡിന്റെ മുകളിൽ എത്തിയു."
+   },
+   {
+    "title": "ESPORTS RISE",
+    "accent": "ESPORTS",
+    "query": "esports arena",
+    "en": "His win highlights how fast esports is growing across India.",
+    "ml": "ഇത് ഇന്ത്യയിൽ esports എത്ര വേഗത്തിൽ വളരുന്നുവെന്ന് കാണിക്കുന്നു."
+   },
+   {
+    "title": "YOUR TURN?",
+    "accent": "TURN",
+    "query": "teen gamer",
+    "en": "If you love BGMI, this shows you can aim for the top too.",
+    "ml": "നീ BGMI ഇഷ്ടപ്പെടുന്നുവെങ്കിൽ, നീയും മുകളിൽ എത്താൻ ശ്രമിക്കാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,5 +1,249 @@
 [
  {
+  "id": "673e53d22687",
+  "created": "2026-12-04T14:10:33+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Moneycontrol.com",
+  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzM1dG94YlZLZ21RM2s4RkdBM1EyZkZfTkZnanRDUTFUR28tb19DbUYxaUJlWUVjcHlhYVhUR056RmlSTTZMYXgweHg2SnpFNnVHeC05Ymt2Vl9xV1NBaFQtZGNfVFBzbTByMEk4dmwwRzBYbFpzWnRQaG9sRjdBUklmV1NQQWVsLW5wcU9HSXZPd21vZGxMdmM1dm54d3p3QkppTl9iOGhocGhyZjNDaHY2UVpjMmVnWmhiclEtQ3R5QVc5VllwMHVQa0J3SlF1VVBvX0JfSm5zUdIB3wFBVV95cUxOQXhzYjBwUjVNSUlNMFNFX1RCNmFhWE16UUxnQUtVTEVaTGhqRVViZmdBcnRjV3pCQ19HZy1aWmw1ZUxtcjVnN29PS2FzOFRBa0twWWZiWjJ0Tm5aWjZrbWx0TktYZDdRMGE5ZXJxLVlCYmlRalBKQXgxQUxzeUwwRlRzY3ptY1ZodGhGOWNhWUZxb2xPLVdJREphbFR0QjhOX1F4ZnFfMEl0aFZGTTlsNXdiV0haVGxSR3lfNEVlWl9fbTdWSHJENmF1MWtVZHBTTDhGRzRQNmtzTEtlMGR3?oc=5",
+  "headline": "New Films and Series Drop on Netflix, Prime Video This Friday",
+  "hook": "Your weekend binge list just got bigger.",
+  "what": "A batch of fresh titles lands on major streaming platforms on Friday, including the sequel Mookuthi Amman 2, the film Scene, Imtiaz Ali’s O Saathi Re, and the fifth season of Panchayat. Harry Potter and the Philosopher’s Stone also joins the lineup, along with several other movies across Netflix, JioHotstar and Prime Video.",
+  "why": "These releases give Gen Z more options for entertainment and can be streamed instantly, so plan your watchlist and enjoy the new content.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "newreleases",
+   "binge",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "YOUR WEEKEND JUST GOT BIGGER",
+   "cover_accent": "WEEKEND",
+   "beats": [
+    {
+     "title": "BIGGER BINGE?",
+     "accent": "BIGGER",
+     "query": "teenagers watching tv",
+     "en": "Your weekend binge list just got bigger.",
+     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിംജ് ലിസ്റ്റ് ഇനി വലുതായി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, a whole batch of fresh titles drops this Friday.",
+     "ml": "പക്ഷെ, ഈ വെള്ളിയാഴ്ച ഒരു പുതിയ ടൈറ്റിലുകളുടെ കൂട്ടം ഇറങ്ങുന്നു."
+    },
+    {
+     "title": "NEW RELEASES",
+     "accent": "RELEASES",
+     "query": "movie posters collage",
+     "en": "We’ve got Mookuthi Amman 2, the thriller Scene, Imtiaz Ali’s O Saathi Re, and Panchayat season 5.",
+     "ml": "മൂകുത്തി അമ്മ 2, ത്രില്ലർ സീന്‍, ഇംതിയാസ് അലി‌യുടെ O Saathi Re, പഞ്ചായത് സീസൺ 5 എന്നിവ വരുന്നു."
+    },
+    {
+     "title": "ALL PLATFORMS",
+     "accent": "PLATFORMS",
+     "query": "streaming app icons",
+     "en": "They’ll land on Netflix, Prime Video, JioHotstar and even the classic Harry Potter – Philosopher’s Stone joins Netflix.",
+     "ml": "ഇവ Netflix, Prime Video, JioHotstar എന്നിവയിൽ ലഭിക്കും, കൂടാതെ ഹാരി പോട്ടർ – ഫിലോസഫേഴ്സ് സ്റ്റോൺ Netflix‑ലും ചേർക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen with phone",
+     "en": "Gen Z gets more options to stream instantly, so plan your watchlist and enjoy the new content.",
+     "ml": "Gen Z‑ക്ക് കൂടുതൽ ഓപ്ഷനുകൾ, ഉടൻ സ്റ്റ്രീം ചെയ്യാം, അതിനാൽ നിങ്ങളുടെ വാച്ച്ലിസ്റ്റ് പ്ലാൻ ചെയ്ത് പുതിയ കണ്ടെന്റ് ആസ്വദിക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9d8b1624d3e1",
+  "created": "2026-12-04T14:10:42+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+  "headline": "Ex-Punjab CM Amarinder Singh quits BJP, returns to Congress",
+  "hook": "He won’t contest the 2027 polls but will still back his party.",
+  "what": "Former Punjab chief minister Captain Amarinder Singh announced he has left the BJP and rejoined the Congress party. He said he will not run in the 2027 state elections and will work to help the party win.",
+  "why": "His shift could alter Punjab’s political balance ahead of the 2027 polls, influencing policies that affect young people. Keep an eye on state politics for future impact.",
+  "tags": [
+   "Punjab",
+   "Politics",
+   "Amarinder",
+   "Elections",
+   "Congress"
+  ],
+  "beats": {
+   "cover": "EX-PUNJAB CM SWITCHES SIDES",
+   "cover_accent": "SWITCHES",
+   "beats": [
+    {
+     "title": "PUNJAB'S SHOCK MOVE?",
+     "accent": "SHOCK",
+     "query": "Punjab rally",
+     "en": "What if a former chief minister suddenly flips parties just before the next election?",
+     "ml": "ഒരു മുൻ പ്രധാനമന്ത്രി അടുത്ത തെരഞ്ഞെടുപ്പിന് മുമ്പ് പാർട്ടി മാറിയാൽ എന്താകും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politician switching",
+     "en": "Captain Amarinder Singh left the BJP and rejoined the Congress.",
+     "ml": "ക്യാപ്റ്റൻ അമരിന്ദർ സിംഗ് ബി.ജെ.പി. വിട്ടു കോൺഗ്രസ്‌ക്ക് തിരിച്ചു ചേരുന്നു."
+    },
+    {
+     "title": "WHY THE SWITCH?",
+     "accent": "SWITCH",
+     "query": "party meeting",
+     "en": "He says he won’t contest the 2027 polls but will work behind the scenes for Congress.",
+     "ml": "അവൻ 2027 തെരഞ്ഞെടുപ്പിൽ മത്സരിക്കില്ല, പക്ഷേ കോൺഗ്രസ്‌ക്ക് പിന്നിൽ നിന്ന് സഹായിക്കും."
+    },
+    {
+     "title": "BALANCE SHIFT?",
+     "accent": "SHIFT",
+     "query": "Punjab voters",
+     "en": "His move could tilt Punjab’s political balance ahead of the 2027 elections.",
+     "ml": "ഇത് 2027 തെരഞ്ഞെടുപ്പിന് മുൻപ് പഞ്ചാബിലെ രാഷ്ട്രീയ ബാലൻസ് മാറ്റാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young voters",
+     "en": "For Indian teens, the shift may affect jobs, education and UPI services in Punjab.",
+     "ml": "ഇത് യുവജനങ്ങളുടെ ജോലി, വിദ്യാഭ്യാസം, UPI സേവനങ്ങൾ എന്നിവയെ ബാധിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "0b58c93a8274",
+  "created": "2026-12-04T14:17:11+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The News Mill",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVRoT1c4U0kzVG1VUmFYS2VKZ0RrZEJCUjJqZ3FPNTY4eWVjQTVOeHlXaEF0TDlxNEM1aHRZVTU0NEVvN1lDMngzdTVhdlVsbHY1dTR6YzdndUttWW1lUklMMXRBR0Rvb0s5cTJoaUZCdkxuQWswUjg1NWwyMWYyd252VEl2MWZ3eG90QXV0MUF6SHQxODZr?oc=5",
+  "headline": "Aaryan Saini clinches BGMI Solo Legends Season 2 title",
+  "hook": "The solo battleground just got a new champion.",
+  "what": "Aaryan Saini emerged victorious in the second season of BGMI Solo Legends, scoring 43 points to secure the top spot. The tournament concluded with his win.",
+  "why": "His triumph showcases the growing esports scene in India and can motivate teens to improve their gaming skills.",
+  "tags": [
+   "BGMI",
+   "gaming",
+   "esports",
+   "season2",
+   "champion"
+  ],
+  "beats": {
+   "cover": "BGMI'S NEW SOLO KING",
+   "cover_accent": "SOLO",
+   "beats": [
+    {
+     "title": "NEW CHAMPION?",
+     "accent": "CHAMPION",
+     "query": "gaming tournament",
+     "en": "The solo battleground just got a new champion.",
+     "ml": "Solo battleground-ൽ ഒരു പുതിയ ചാമ്പ്യൻ വന്നിട്ടുണ്ടു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "player victory",
+     "en": "Aaryan Saini took the Solo Legends Season 2 crown with 43 points.",
+     "ml": "Aaryan Saini 43 പോയിന്റ് നേടി Solo Legends Season 2-ന്റെ ക്രൗൺ പിടിച്ചു."
+    },
+    {
+     "title": "POINTS MATTER",
+     "accent": "POINTS",
+     "query": "scoreboard numbers",
+     "en": "He outscored all rivals, finishing at the top of the leaderboard.",
+     "ml": "അവൻ എല്ലാ എതിരാളികളെയും മറികടന്ന്, ലീഡർബോർഡിന്റെ മുകളിൽ എത്തിയു."
+    },
+    {
+     "title": "ESPORTS RISE",
+     "accent": "ESPORTS",
+     "query": "esports arena",
+     "en": "His win highlights how fast esports is growing across India.",
+     "ml": "ഇത് ഇന്ത്യയിൽ esports എത്ര വേഗത്തിൽ വളരുന്നുവെന്ന് കാണിക്കുന്നു."
+    },
+    {
+     "title": "YOUR TURN?",
+     "accent": "TURN",
+     "query": "teen gamer",
+     "en": "If you love BGMI, this shows you can aim for the top too.",
+     "ml": "നീ BGMI ഇഷ്ടപ്പെടുന്നുവെങ്കിൽ, നീയും മുകളിൽ എത്താൻ ശ്രമിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "32865868a1b1",
+  "created": "2026-12-04T14:17:20+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/explosion-at-guruvayur-flat-two-dead-three-injured-eonmmdw2",
+  "headline": "Gas cylinder blast kills two, injures three in Guruvayur flat",
+  "hook": "A sudden explosion at a Guruvayur apartment left families grieving.",
+  "what": "A gas cylinder exploded around midday at the Suryamadhavam building in Guruvayur. The blast killed two people and wounded three others. It also damaged several apartments and caused the lift to fall.",
+  "why": "Such incidents highlight the need for proper handling of gas cylinders, especially in shared housing. Teens should ensure safety checks and report any leaks promptly.",
+  "tags": [
+   "Guruvayur",
+   "gasblast",
+   "safety",
+   "news",
+   "India"
+  ],
+  "beats": {
+   "cover": "GURUVAYUR FLAT BLAST: WHAT REALLY HAPPENED?",
+   "cover_accent": "BLAST",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "apartment explosion",
+     "en": "A sudden blast ripped through a Guruvayur flat, leaving families in shock.",
+     "ml": "Guruvayur‑ലെ ഒരു ഫ്ലാറ്റിൽ അപ്രതീക്ഷിതമായി പൊട്ടിത്തെറിച്ചു, കുടുംബങ്ങൾ ഞെട്ടി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gas cylinder",
+     "en": "It wasn't a bomb – a gas cylinder in the Suryamadhavam building blew up.",
+     "ml": "ബോംബ് അല്ല, സൂര്യമാധവം കെട്ടിടത്തിലെ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതാണ്."
+    },
+    {
+     "title": "THE BLOWUP",
+     "accent": "BLOWUP",
+     "query": "lift falling",
+     "en": "The explosion killed two, injured three, shattered walls and even sent the lift crashing down.",
+     "ml": "പോക്കിൽ രണ്ട് പേർ മരിച്ചു, മൂന്ന് പേർക്ക് പരിക്ക്, മതിലുകൾ പൊട്ടിയതും ലിഫ്റ്റ് വീണതും."
+    },
+    {
+     "title": "SAFETY CHECKS",
+     "accent": "SAFETY",
+     "query": "gas safety",
+     "en": "Improper handling of cylinders in shared flats is the main risk – regular checks can stop tragedies.",
+     "ml": "പങ്കിടം ഫ്ലാറ്റുകളിൽ സിലിണ്ടറുകൾ ശരിയായി കൈകാര്യം ചെയ്യാത്തതാണു അപകടം, പതിവായി പരിശോധനകൾ നടത്തണം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen safety",
+     "en": "For teens, spotting leaks and reporting them can protect your home and friends.",
+     "ml": "നീ ഒരു ടെൻ, ലീക്ക് കണ്ടാൽ ഉടൻ റിപ്പോർട്ട് ചെയ്യൂ, വീട്ടും സുഹൃത്തുക്കളും സുരക്ഷിതമാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d82480d8dccc",
   "created": "2026-12-04T12:36:43+05:30",
   "category": "entertainment",
@@ -2109,269 +2353,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "772e1fadcbed",
-  "created": "2026-12-01T02:57:27+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "UN News",
-  "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VYll1VE1YWXpmbzNFQjgtc3FtMDc5cmZTcHN6anZOMTRzV1hBaUZCOWlUakdrcC1EWWNXNkIxbXJPaFRxczFhai1jUkw2S3kxVE5TUEs2VQ?oc=5",
-  "headline": "Access Key To Ending AIDS",
-  "hook": "UN calls for action to end AIDS through access and inclusion",
-  "what": "The UN has warned that access is crucial to ending AIDS. A call to action has been made to drive the AIDS response with access, inclusion, and rights. This comes as various events and webinars are being held to raise awareness and update communities on the global HIV situation.",
-  "why": "It matters to young Indians as they can be part of the solution by promoting access and inclusion. They should be aware of the importance of access in ending AIDS.",
-  "tags": [
-   "AIDS Awareness",
-   "Global Health",
-   "Inclusion Matters",
-   "HIV Update",
-   "Health Access"
-  ],
-  "beats": {
-   "cover": "CAN ACCESS END AIDS?",
-   "cover_accent": "ACCESS",
-   "beats": [
-    {
-     "title": "IS AIDS CURABLE?",
-     "accent": "AIDS",
-     "query": "medical research lab",
-     "en": "The UN has warned that access is crucial to ending AIDS. A call to action has been made to drive the AIDS response with access, inclusion, and rights.",
-     "ml": "AIDS curable aaniyenko? UN warning icchu, access aavashyam, AIDS end cheyyan."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial cityscape",
-     "en": "But actually, it's not just about finding a cure, it's about making sure everyone has access to the resources they need.",
-     "ml": "Pakshe, actually, oru cure kandittu, ellavarkkum aavashyamulla resources undakkunnathu, athu thanne."
-    },
-    {
-     "title": "WHAT IS ACCESS?",
-     "accent": "ACCESS",
-     "query": "people using UPI app",
-     "en": "Access means making sure everyone can get the help they need, no matter who they are or where they come from.",
-     "ml": "Access entha? Ellavarkkum aavashyamulla sahayam labhichittulla, arthathu, aa oru UPI app use cheyyunna pole."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in exam hall",
-     "en": "It matters to young Indians as they can be part of the solution by promoting access and inclusion.",
-     "ml": "Ithu enna, young Indians nu? Ningal access, inclusion, pracharippichu, solution undakkum."
-    },
-    {
-     "title": "BE THE SOLUTION",
-     "accent": "SOLUTION",
-     "query": "young people volunteering",
-     "en": "You can be part of the solution by raising awareness and updating your community on the global HIV situation.",
-     "ml": "Ningal solution aakkam, awareness koottam, community undakkunnathu, global HIV situation ezhuthi."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "13c0d14606d9",
-  "created": "2026-12-01T02:58:28+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHVxck93ZDY4bHdhSkJtNXVoVzdHWVI0TGRvSWloczNVeno2WWItRUkyWFVOc2dNZE5Yc2xESkRQcVp3U3JCNTVyaUZqVXI4UFBFVE1XVmYtTWRfYzdQQ2x6QnliYl8wU2RhZjVTRjNWZkVoNXowb2lwa0FzWVFPZHdqRmRPTC1Zd1BmUkx3d2dtTjU0NFp6Y2VfczY2dlVZU3dhb0N3YjFfbVEzd0JZc3ZGN0lOWXd1WnhPZXNobWFGUnRpcVFIT0pjR29JMUJlU0lLV2o0OHExNU85Z1N5azJIYUhwM3ZTb3dR?oc=5",
-  "headline": "Kerala Sports Overhaul",
-  "hook": "Big changes coming to Kerala's sports scene",
-  "what": "A comprehensive sports bill has been introduced to change how sports are governed and disputes are resolved in Kerala. This bill aims to improve the overall sports ecosystem. It will impact the way sports are managed and run in the state.",
-  "why": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports. It's essential to stay updated on these developments to understand how they might impact local sports.",
-  "tags": [
-   "Kerala Sports",
-   "New Bill",
-   "Sports Governance"
-  ],
-  "beats": {
-   "cover": "KERALA SPORTS REVAMP",
-   "cover_accent": "REVAMP",
-   "beats": [
-    {
-     "title": "BIG CHANGES",
-     "accent": "CHANGES",
-     "query": "sports stadium",
-     "en": "Big changes are coming to Kerala's sports scene. A new era is about to begin.",
-     "ml": "Keralaile sports rashtriyile valiya maathramulla changal, puthiya yugam aarambikkunnundu."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "government meeting",
-     "en": "But actually, it's a comprehensive sports bill that's been introduced. This bill aims to change how sports are governed.",
-     "ml": "Pakshe, valiya maathramulla sports bill aayittundu, athu sports bhavananathu ezhuththiyathu."
-    },
-    {
-     "title": "WHAT IS IT",
-     "accent": "IT",
-     "query": "law books",
-     "en": "The bill will impact the way sports are managed and run in the state. It will improve the overall sports ecosystem.",
-     "ml": "Bill sports bhavananathu, nirvahikkunnathu, ellam aaswadikkum, mellam sports ecosystem valare nannayittundakum."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "sports management",
-     "en": "The new system will help resolve disputes and improve governance. It's a step towards a better sports future.",
-     "ml": "Puthiya system tikaachalukal thettittu, bhavananam valare nannayittundakum, urappulla sports bhavishyattinu oru padavum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young athletes",
-     "en": "This matters to young Indians in Kerala as it could lead to better opportunities and infrastructure for sports.",
-     "ml": "Keralaile yuvavargalke ithu valiya arthavum, adhikam avasarangalum, infrastructureum undakum."
-    },
-    {
-     "title": "STAY UPDATED",
-     "accent": "UPDATED",
-     "query": "news on iPhone",
-     "en": "It's essential to stay updated on these developments to understand how they might impact local sports.",
-     "ml": "Ee vikasanangalude padi, local sportsine ethra prabhavikkum ennathu manassilakkan, update aakkan avashyamundu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "2f27140a242e",
-  "created": "2026-11-30T21:30:48+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
-  "headline": "KTR grills Rahul Gandhi on delimitation, asks if he backs South",
-  "hook": "A senior Telangana leader challenges Rahul Gandhi on his stance for the South.",
-  "what": "KTR questioned Rahul Gandhi about the delimitation process and asked whether he is fighting for the South.",
-  "why": "Delimitation can reshape political representation, so understanding leaders' positions helps young voters stay informed.",
-  "tags": [
-   "politics",
-   "delimitation",
-   "RahulGandhi",
-   "KTR",
-   "South"
-  ],
-  "beats": {
-   "cover": "RAHUL, SOUTH, AND DELIM?",
-   "cover_accent": "SOUTH",
-   "beats": [
-    {
-     "title": "RAHUL'S SOUTH?",
-     "accent": "SOUTH",
-     "query": "politician debate",
-     "en": "KTR just asked Rahul Gandhi if he’s really fighting for the South.",
-     "ml": "KTR just Rahul Gandhi‑നെ ചോദിച്ചു, അവൻ സത്യം തന്നെ ദക്ഷിണം വേണ്ടി പോരാടുന്നോ എന്ന്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "close up questioning",
-     "en": "The question wasn’t about policy, it was about the upcoming delimitation.",
-     "ml": "ഇത് നയത്തെക്കുറിച്ചല്ല, വരാനിരിക്കുന്ന delimitation‑നെക്കുറിച്ചാണ്."
-    },
-    {
-     "title": "WHAT IS DELIM?",
-     "accent": "DELIM",
-     "query": "maps redistricting",
-     "en": "Delimitation redraws constituency borders based on population, changing who gets elected.",
-     "ml": "Delimitation ജനസംഖ്യയുടെ അടിസ്ഥാനത്തില്‍ തെരഞ്ഞെടുപ്പ് മേഖലകളുടെ അതിര്‍ തിരുത്തി, ആരാണ് തിരഞ്ഞെടുക്കപ്പെടുക എന്നത് മാറ്റുന്നു."
-    },
-    {
-     "title": "KTR'S CHALLENGE",
-     "accent": "CHALLENGE",
-     "query": "senior leader",
-     "en": "KTR wants to know if Rahul’s stance will help the South get more seats.",
-     "ml": "KTR അറിയാന്‍ ആഗ്രഹിക്കുന്നു, Rahul‑ന്റെ നിലപാട് ദക്ഷിണത്തിന് കൂടുതല്‍ സീറ്റുകള്‍ ലഭിക്കുമോ എന്ന്."
-    },
-    {
-     "title": "WHY CARE?",
-     "accent": "CARE",
-     "query": "young voters",
-     "en": "If delimitation shifts seats, it could affect the policies that impact your exams, jobs, and UPI payments.",
-     "ml": "Delimitation സീറ്റുകള്‍ മാറുകയാണെങ്കില്‍ നിങ്ങളുടെ പരീക്ഷ, ജോലികള്‍, UPI പേയ്മെന്‍റ് എന്നിവയെ ബാധിക്കും."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "students news",
-     "en": "Keep an eye on these debates – your vote decides the future map.",
-     "ml": "ഈ ചര്‍ച്ചകള്‍ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ വോട്ട് ഭാവി മാപ്പ് നിര്‍ണയിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b788d190c21a",
-  "created": "2026-11-30T21:30:56+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "India Weekly",
-  "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUEE3bFZFZW9FaVBGYVB3SmNMMUFlUmt0YXZXaW9wOWdQYzAwNlJSbkFIX3pYalRwN0NsQjQtSGhTRFFvRzkwS0pjQmMzZGwzVnY0RFFQZ19lLURxWjBqSG0wbHVtb3hFelZfeXk4YVdlb3VOaVUxUmp3Z3BIZkU?oc=5",
-  "headline": "New OTT titles drop this week: Panchayat 5, O Saathi Re",
-  "hook": "Stream fresh shows and movies hitting platforms right now.",
-  "what": "This week sees the arrival of several OTT releases, including the series Panchayat 5, the film O Saathi Re, and the movie The Man with the Bag.",
-  "why": "Young viewers can add these fresh titles to their watchlist for weekend binge sessions.",
-  "tags": [
-   "OTT",
-   "new releases",
-   "streaming",
-   "Panchayat",
-   "movies"
-  ],
-  "beats": {
-   "cover": "THIS WEEK'S OTT DROP",
-   "cover_accent": "OTT",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "streaming app icons",
-     "en": "New OTT titles are dropping this week.",
-     "ml": "ഈ ആഴ്ച OTT-ൽ പുതിയ ഷോകൾ വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised face",
-     "en": "But actually, there’s more than just one hit.",
-     "ml": "പക്ഷേ, ഒരു ഷോ മാത്രം അല്ല, കൂടുതൽ ഉണ്ട്."
-    },
-    {
-     "title": "PANCHAYAT 5 ARRIVES",
-     "accent": "PANCHAYAT",
-     "query": "village council scene",
-     "en": "The beloved series Panchayat returns with season five.",
-     "ml": "പ്രിയപ്പെട്ട സീരീസ് Panchayat‑ന് സീസൺ 5 വരുന്നു."
-    },
-    {
-     "title": "O SAATHI RE",
-     "accent": "SAATHI",
-     "query": "couple dancing Bollywood",
-     "en": "Bollywood romance O Saathi Re streams now.",
-     "ml": "ബോളിവുഡ് പ്രണയ ചിത്രം O Saathi Re ഇപ്പോൾ സ്ട്രീം ചെയ്യാം."
-    },
-    {
-     "title": "MAN WITH BAG",
-     "accent": "BAG",
-     "query": "mystery thriller poster",
-     "en": "And the thriller The Man with the Bag is also out.",
-     "ml": "മിസ്റ്ററി ത്രില്ലർ The Man with the Bag കൂടി ലഭ്യമാണ്."
-    },
-    {
-     "title": "WHY WATCH?",
-     "accent": "WHY",
-     "query": "teenagers binge watching",
-     "en": "Add them to your weekend binge list and stay ahead of the hype.",
-     "ml": "വീക്കെന്‍ഡ് ബിംജി സെഷനിൽ ഇവ ചേർത്ത് ട്രെൻഡിൽ മുൻപന്തിയിൽ നിൽക്കൂ."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]
