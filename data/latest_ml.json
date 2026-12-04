@@ -1,5 +1,306 @@
 [
  {
+  "id": "41719f4804e0",
+  "created": "2026-12-04T11:25:21+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/fbi-arrests-indian-gangster-major-singh-in-california/article71775886.ece",
+  "headline": "FBI-യാൽ കാലിഫോർണിയയിൽ ഇന്ത്യൻ ഗാംഗ്സ്റ്റർ മേജർ സിംഗ് പിടികൂടി",
+  "hook": "പഞ്ചാബിൽ നിന്നുള്ള അപരാധ ബോസ് അമേരിക്കൻ നിലയിൽ പിടിയിലായി.",
+  "what": "FBI പ്രകാരം, മേജർ സിംഗ്, ജഗ്ഗു ഭഗവന്‍പുരിയാ ഗാംഗുമായി ബന്ധപ്പെട്ടവൻ, കാലിഫോർണിയയിൽ അറസ്റ്റുചെയ്യപ്പെട്ടു. ഈ ഗാംഗ് പഞ്ചാബിൽ ആരംഭിച്ച് അമേരിക്കയും മറ്റ് രാജ്യങ്ങളും ഉൾപ്പെടെ പ്രവർത്തിച്ച ഒരു അന്താരാഷ്ട്ര അപരാധ സംഘടനയാണ്.",
+  "why": "ഇത് അന്തർദേശീയ നിയമം ക്രിമിനൽ നെറ്റ്‌വർക്കുകൾക്കെതിരെ പ്രവർത്തിക്കുന്നതിന്റെ ഉദാഹരണമാണ്, അനിയമ പ്രവർത്തനങ്ങളിൽ നിന്ന് ദൂരം പാലിക്കാൻ യുവാക്കൾക്ക് മുന്നറിയിപ്പ്.",
+  "tags": [
+   "FBI",
+   "gangster",
+   "California",
+   "Punjab",
+   "crime"
+  ],
+  "say": "പഞ്ചാബിൽ നിന്നുള്ള അപരാധ ബോസ്, അമേരിക്കൻ നിലയിൽ പിടിയിലായി. FBI പറയുന്നു, മേജർ സിംഗ്, ജഗ്ഗു ഭഗവന്‍പുരിയാ ഗാംഗുമായി ബന്ധപ്പെട്ടവൻ, കാലിഫോർണിയയിൽ അറസ്റ്റു ചെയ്തു. ഈ ഗാംഗ് പഞ്ചാബിൽ തുടങ്ങിയാണ്, അമേരിക്കയും മറ്റ് രാജ്യങ്ങളും ഉൾപ്പെടെ പ്രവർത്തിച്ച ഒരു അന്താരാഷ്ട്ര അപരാധ സംഘമാണ്. ഇത് അന്തർദേശീയ നിയമം ക്രിമിനൽ നെറ്റ്‌വർക്കുകൾക്കെതിരെ പ്രവർത്തിക്കുന്നതിന്റെ ഉദാഹരണമാണ്. അനിയമ പ്രവർത്തനങ്ങളിൽ നിന്ന് ദൂരം പാലിക്കാൻ യുവാക്കൾക്ക് ഇത് ഒരു മുന്നറിയിപ്പ്.",
+  "ok": true,
+  "tags_en": [
+   "FBI",
+   "gangster",
+   "California",
+   "Punjab",
+   "crime"
+  ],
+  "beats": {
+   "cover": "INDIAN GANGSTER CAUGHT IN USA",
+   "cover_accent": "CAUGHT",
+   "beats": [
+    {
+     "title": "MAJOR GANGSTER CAUGHT?",
+     "accent": "GANGSTER",
+     "query": "handcuffed man",
+     "en": "Did you know a Punjab‑born crime boss was nabbed on U.S. soil?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, പഞ്ചാബിൽ നിന്നുള്ള ക്രൈം ബോസ് അമേരിക്കയിൽ പിടിക്കപ്പെട്ടു?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "map Punjab California",
+     "en": "He isn’t a movie villain – he’s real, and his name is Major Singh.",
+     "ml": "അവൻ സിനിമാ കഥാപാത്രം അല്ല, യഥാർത്ഥം, അദ്ദേഹത്തിന്റെ പേര് മേജർ സിംഗ്."
+    },
+    {
+     "title": "FBI ANNOUNCES ARREST",
+     "accent": "FBI",
+     "query": "FBI press conference",
+     "en": "The FBI confirmed Major Singh’s arrest in California, linking him to the Jaggu Bhagwanpuria gang.",
+     "ml": "FBI പ്രഖ്യാപിച്ചു, മേജർ സിംഗ് കാലിഫോർണിയയിൽ അറസ്റ്റുചെയ്യപ്പെട്ടു, ജഗ്ഗു ഭാഗwanpuria ഗാംഗുമായി ബന്ധമുണ്ട്."
+    },
+    {
+     "title": "TRANSNATIONAL GANG",
+     "accent": "TRANSNATIONAL",
+     "query": "global crime network",
+     "en": "The gang started in Punjab and now operates across the U.S. and other countries.",
+     "ml": "ഈ ഗാംഗ് പഞ്ചാബിൽ ആരംഭിച്ചു, ഇപ്പോൾ യു.എസ്.യും മറ്റു രാജ്യങ്ങളിലുമാണ് പ്രവർത്തിക്കുന്നത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "It shows global police are cracking down on cross‑border crime, so stay away from illegal groups.",
+     "ml": "ഇത് കാണിക്കുന്നു, അന്തർദേശീയ പോലീസ് ക്രോസ്‑ബോർഡർ കുറ്റകൃത്യങ്ങളെ ലക്ഷ്യമിടുന്നു, അതിനാൽ ഗാംഗ് പ്രവർത്തനങ്ങളിൽ നിന്ന് അകന്ന് ഇരിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "6cb51e58303b",
+  "created": "2026-12-04T11:25:30+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/sex-china-trump-sherlock-jensen-huang-grilled-at-senate-hearing-12415080#publisher=newsstand",
+  "headline": "NVIDIAയുടെ ബോസ് ജെൻസൻ ഹുവാങ് ട്രംപ് രണ്ട് തവണ വിളിച്ചതെന്ന് പറഞ്ഞു",
+  "hook": "ടെക് ലോകത്തും രാഷ്ട്രീയത്തിലും അപ്രതീക്ഷിത കോളുകൾ!",
+  "what": "ഒരു സെനറ്റ് ഹിയറിംഗിൽ NVIDIAയുടെ CEO ജെൻസൻ ഹുവാങ് പരിഹാസം നേരിട്ടു. അദ്ദേഹം ട്രംപ് അദ്ദേഹത്തെ രണ്ട് തവണ വിളിച്ചതായി, സ്ഥാനമൊഴിഞ്ഞതിനു ശേഷം വെളിപ്പെടുത്തി.",
+  "why": "ടെക് നേതാക്കളും രാഷ്ട്രീയവുമുള്ള ബന്ധം കാണിക്കുന്നു; യുവാക്കൾക്ക് ഈ രംഗം ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
+  "tags": [
+   "NVIDIA",
+   "JensenHuang",
+   "Trump",
+   "Senate",
+   "Tech"
+  ],
+  "say": "ടെക് ലോകത്തും രാഷ്ട്രീയത്തിലും അപ്രതീക്ഷിത കോളുകൾ! ഒരു സെനറ്റ് ഹിയറിംഗിൽ NVIDIAയുടെ CEO Jensen Huang പരിഹാസം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞു, Trump രണ്ട് തവണ അദ്ദേഹത്തെ വിളിച്ചതായി. അത് അദ്ദേഹം സ്ഥാനമൊഴിഞ്ഞതിനു ശേഷം വെളിപ്പെടുത്തി. ഇതു കാണിക്കുന്നു, ടെക് നേതാക്കളും രാഷ്ട്രീയവുമുള്ള ബന്ധം. യുവാക്കൾക്ക് ഈ രംഗം ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "NVIDIA",
+   "JensenHuang",
+   "Trump",
+   "SenateHearing",
+   "TechNews"
+  ],
+  "beats": {
+   "cover": "WHEN TRUMP CALLS TECH",
+   "cover_accent": "TRUMP",
+   "beats": [
+    {
+     "title": "SURPRISE CALL?",
+     "accent": "CALL",
+     "query": "phone ringing",
+     "en": "Did you know the head of NVIDIA got a surprise call from a former US president?",
+     "ml": "നിങ്ങൾ അറിയാമോ NVIDIAയുടെ ബോസ് ഒരു മുൻ അമേരിക്കൻ പ്രസിഡന്റിൽ നിന്ന് അപ്രതീക്ഷിത കോളു കിട്ടിയെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "senate hearing",
+     "en": "But actually, it happened right after Jensen Huang stepped down from a Senate hearing where he was mocked.",
+     "ml": "പക്ഷേ, ഇത് നടന്നത് Jensen Huang Senate hearing‑ൽ നിന്ന് stepped down ചെയ്ത ശേഷം, അവിടെ അവനെ ചിരിയിലാക്കുമ്പോൾ തന്നെ."
+    },
+    {
+     "title": "TRUMP CALLS TWICE",
+     "accent": "TRUMP",
+     "query": "phone call",
+     "en": "Huang says Trump called him not once, but twice, right after the hearing.",
+     "ml": "Huang പറയുന്നു, Trump അവനെ ഒരു തവണ മാത്രം അല്ല, രണ്ട് തവണയും, hearing‑ക്ക് ശേഷം വിളിച്ചു."
+    },
+    {
+     "title": "WHY THE DRAMA?",
+     "accent": "DRAMA",
+     "query": "tech politics",
+     "en": "Why does a tech CEO get tangled in politics? Because AI chips drive global power.",
+     "ml": "ടെക് CEO‑ക്ക് രാഷ്ട്രീയത്തിൽ കുടുങ്ങാൻ എന്തുകൊണ്ട്? AI ചിപ്പുകൾ ലോക ശക്തി നിർണ്ണയിക്കുന്നതിനാൽ."
+    },
+    {
+     "title": "WHAT IT MEANS",
+     "accent": "MEANS",
+     "query": "teen smartphone",
+     "en": "For Indian teens, it’s a reminder that the gadgets you love are also political tools.",
+     "ml": "ഇന്ത്യൻ യുവാക്കളെക്കായി, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള ഗാഡ്ജറ്റുകൾ രാഷ്ട്രീയ ഉപകരണങ്ങളുമാണ് എന്ന് ഓർമ്മപ്പെടുത്തലാണ് ഇത്."
+    },
+    {
+     "title": "STAY AWARE",
+     "accent": "AWARE",
+     "query": "student thinking",
+     "en": "Stay curious, question the tech‑politics crossover, and shape the future yourself.",
+     "ml": "ആകാംക്ഷയോടെ ഇരിക്കുക, ടെക്‑രാഷ്ട്രീയ ബന്ധം ചോദ്യം ചെയ്യുക, ഭാവി നിങ്ങൾ തന്നെ രൂപപ്പെടുത്തൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "aa37a98e1d47",
+  "created": "2026-12-04T11:34:16+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Indian Express",
+  "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVVoOURGRnRualpfcURObThKNDhfTmhYYXJJUXJYVlI1RlVmZlp0c04yWjVrVXN6NGlyMDQyOGpTT3N2dGI3LVZJR2lRaHNPX0FBVTdQLUNxWWJYNDcxc0gxOXBCdkV0akM1bHl6dDVyZWZqVkhmaWxoRC1nQmhOV0JNcDZseFdONmx2NjZJY2ZmZFgtWVAtc2RxV1puOEJoOExvdno1Q2l1V2xnQi1FV0l2WmllN1BPQ0FObzlVTG85M3FwUXFOLWlhRGthMXN10gHXAUFVX3lxTFBuQ01TczdsUHIxWWliYTc2SmhUSExoMU9yR09IX295MTUxVlRxWEtwbmdSWU1fM2Y0VTlZdVljaWwwSWt6a2JmbzFBU3c0T0ZFb2YyU0FyX3Y0UDNmREhlVVdycXpmZ1NyOEo0bGk2R29qV092OTFZdmhNd1gwYkw4bS1HMGZQaW1iVkdnUEJfUjhIZUVVWWUtTG4xU3g5RUtMdk94bVA1dlhWWGFoWFZSY01FNUJaUUZCRV9mbE9kMkRfblpCVE0tQkVSek5heWdJdk1FQlNn?oc=5",
+  "headline": "മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി; അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല",
+  "hook": "അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല, മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി",
+  "what": "മാതൃഭൂമി മനസ്സിലാക്കലും പുറത്തിറക്കൽ വിവരങ്ങളും ഉണ്ട്. അപൂർവ ലഖിയയുടെ ചലച്ചിത്രത്തിലെ സൈനിക എതിരാളികളെക്കുറിച്ച് അവൾ അറിയുന്നില്ല എന്ന് പറഞ്ഞു. ആദ്യ പ്രതികരണങ്ങൾ സല്മൻ ഖാനെക്കുറിച്ച്, സല്മൻ ഖാൻ ഫെബ്രുവരി 4 പുറത്തിറക്കൽ ഉറപ്പാക്കി, മന്ദഗതി പ്രചാരണങ്ങൾ അവഗണിക്കുന്നു.",
+  "why": "ഇത് പ്രാധാന്യമുള്ളത് കാരണം ചലച്ചിത്രത്തിന് ഉറപ്പായ പുറത്തിറക്കൽ തീയതിയുണ്ട്, ആദ്യ പ്രതികരണങ്ങൾ പ്രസിദ്ധപ്പെടുത്തപ്പെടുന്നു. ഇന്ത്യയിലെ യുവ നിരീക്ഷകർ പുറത്തിറക്കലുകളെക്കുറിച്ച് തറപ്പ് വിവരങ്ങൾ പിന്തുടരുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
+  "tags": [
+   "മാതൃഭൂമി",
+   "സല്മൻ ഖാൻ",
+   "അപൂർവ ലഖിയ",
+   "ചലച്ചിത്രം",
+   "ഇന്ററന്റം"
+  ],
+  "say": "അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല, പക്ഷേ മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി. മാതൃഭൂമി ചലച്ചിത്രത്തിന്റെ റിലീസ് വിവരങ്ങൾ പുറപ്പെടുവിച്ചു. അപൂർവ ലഖിയയുടെ സിനിമയിൽ സൈനിക എതിരാളികളെപ്പറ്റി അവൾ അറിയുന്നില്ലെന്ന് പറഞ്ഞിട്ടുണ്ട്. ആദ്യ പ്രതികരണങ്ങൾ സല്മൻ ഖാനെക്കുറിച്ചാണ്, ഫെബ്രുവരി 4 റിലീസ് ഉറപ്പായി, മന്ദഗതി പ്രചാരണങ്ങൾ അവഗണിക്കുന്നു. ഇത് പ്രധാനമാണ്, കാരണം സിനിമയുടെ റിലീസ് തീയതി ഉറപ്പാണ്, ആദ്യ പ്രതികരണങ്ങൾ പുറത്തുവരുന്നു. ഇന്ത്യയിലെ യുവ നിരീക്ഷകർ ഈ വിവരങ്ങൾ ശ്രദ്ധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "maatrubhumi",
+   "salman khan",
+   "apoorva lakhia",
+   "movierelease",
+   "entertainment"
+  ],
+  "beats": {
+   "cover": "MAATRUBHUMI RELEASE CONFIRMED!",
+   "cover_accent": "RELEASE",
+   "beats": [
+    {
+     "title": "MUST WATCH?",
+     "accent": "WATCH",
+     "query": "movie poster",
+     "en": "Is the new Salman Khan film finally hitting screens?",
+     "ml": "പുതിയ സൽമാൻ ഖാൻ ചിത്രം സ്ക്രീനിൽ വരുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "director interview",
+     "en": "But actually, the director says he knows nothing about any defence issues.",
+     "ml": "എന്നാൽ, ഡയറക്ടർ പറയുന്നു, പ്രതിരോധ പ്രശ്നങ്ങളെക്കുറിച്ച് അവന്‍ ഒന്നും അറിയില്ല."
+    },
+    {
+     "title": "DEFENCE OBJECTIONS?",
+     "accent": "DEFENCE",
+     "query": "military protest",
+     "en": "Reports claimed defence objections, yet Apoorva Lakhia says he’s clueless.",
+     "ml": "പ്രതിരോധവിരുദ്ധ اعتراضകൾ റിപ്പോർട്ട് ചെയ്തു, പക്ഷേ അപൂർവ ലഖിയ പറയുന്നു, അവന്‍ ഒന്നും അറിയില്ല."
+    },
+    {
+     "title": "SALMAN PRAISE",
+     "accent": "SALMAN",
+     "query": "fans cheering",
+     "en": "Early reactions are buzzing, fans love Salman’s performance.",
+     "ml": "ആദ്യ പ്രതികരണങ്ങൾ ചൂടേറിയിട്ടുണ്ട്, ഫാൻമാർ സൽമാന്റെ പ്രകടനം ഇഷ്ടപ്പെട്ടു."
+    },
+    {
+     "title": "DEC 4 RELEASE",
+     "accent": "DEC",
+     "query": "calendar date",
+     "en": "Salman himself confirmed the release on December 4 and shut down delay rumors.",
+     "ml": "സൽമാൻ തന്നെ ഡിസംബർ 4 റിലീസ് ഉറപ്പിച്ചു, വൈകി എന്ന റൂംറുകൾ തള്ളിക്കളഞ്ഞു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching",
+     "en": "So you can mark your calendar and follow live updates for the biggest Bollywood splash.",
+     "ml": "അതിനാൽ നിങ്ങൾക്ക് കലണ്ടറിൽ അടയാളം വെക്കാം, ലൈവ് അപ്ഡേറ്റുകൾ പിന്തുടർന്ന് ഏറ്റവും വലിയ ബോളിവുഡ് ചിത്രം കാണാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f6cf62f55cf9",
+  "created": "2026-12-04T11:34:27+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/rbi-mpc-50-bps-interest-rate-hike-impact-home-loan-emis-rs-30-lakh-rs-50-lakh-rs-1-crore-calculation-for-borrowers-money-11796360308391.html",
+  "headline": "RBI 50 ബേസ്‌പോയിന്റ് Repo Rate ഉയർത്തി, ഹോം ലോൺ EMI വർധിക്കും",
+  "hook": "പുതിയ നിരക്ക് വർധനവോടെ നിങ്ങളുടെ ഹോം ലോൺ EMI ഉയരാൻ സാധ്യത.",
+  "what": "4 ഡിസംബർ RBI Repo Rate‑നെ 50 ബേസ്‌പോയിന്റ് വർധിപ്പിച്ചു; ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ ഉയർച്ച. ഇതു ₹30 ലക്ഷം, ₹50 ലക്ഷം, ₹1 കോടി വരെ ലോൺ എടുത്തവരുടെ EMI‑കളെ ഉയർത്തുകയോ, തിരിച്ചടവ് കാലാവധി നീട്ടുകയോ ചെയ്യും.",
+  "why": "യുവ വായ്പക്കാർ ബജറ്റ് പരിശോധിച്ച്, ഉയർന്ന പേയ്മെന്റുകൾ കൈകാര്യം ചെയ്യാൻ റീഫൈനാൻസ് പോലുള്ള മാർഗങ്ങൾ പരിഗണിക്കണം.",
+  "tags": [
+   "RBI",
+   "ഹോംലോൺ",
+   "EMI",
+   "റേറ്റ്‌ഹൈക്ക്",
+   "ഫിനാൻസ്"
+  ],
+  "say": "പുതിയ നിരക്ക് വർധനവോടെ നിങ്ങളുടെ ഹോം ലോൺ EMI ഉയരാൻ സാധ്യത. 4 ഡിസംബർ RBI Repo Rate‑നെ 50 ബേസ്‌പോയിന്റ് വർധിപ്പിച്ചു. ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ ഉയർച്ച. ഇതു ₹30 ലക്ഷം, ₹50 ലക്ഷം, ₹1 കോടി വരെ ലോൺ എടുത്തവരുടെ EMI‑കളെ ഉയർത്തും, അല്ലെങ്കിൽ തിരിച്ചടവ് കാലാവധി നീട്ടാൻ അവസരം നൽകും. യുവ വായ്പക്കാർ ബജറ്റ് പരിശോധിച്ച്, ഉയർന്ന പേയ്മെന്റുകൾ കൈകാര്യം ചെയ്യാൻ റീഫൈനാൻസ് പോലുള്ള മാർഗങ്ങൾ പരിഗണിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "RBI",
+   "home loan",
+   "EMI",
+   "rate hike",
+   "finance"
+  ],
+  "beats": {
+   "cover": "YOUR HOME LOAN WILL SPIKE!",
+   "cover_accent": "SPIKE",
+   "beats": [
+    {
+     "title": "EMI SURPRISE?",
+     "accent": "SURPRISE",
+     "query": "young couple home loan",
+     "en": "Your monthly housing cost could jump after the latest rate hike.",
+     "ml": "നിങ്ങളുടെ മാസത്തെ ഹൗസ് ചെലവ്, RBIയുടെ പുതിയ റേറ്റ് ഹെയ്ക്ക്‌ ശേഷം ഉയരാൻ സാധ്യതയുണ്ട്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "RBI building",
+     "en": "On Dec 4, the RBI raised the repo rate by 50 basis points, its second hike since October.",
+     "ml": "ഡിസംബർ 4-ന്, RBI 50 ബേസ് പോയിന്റ്‌ കൊണ്ട് റെപ്പോ റേറ്റ്‌ ഉയർത്തി, ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ വർദ്ധനവാണ്."
+    },
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "graph interest rate",
+     "en": "The repo rate is the benchmark banks use to price loans, so a rise means higher borrowing costs.",
+     "ml": "റെപ്പോ റേറ്റ്‌ ബാങ്കുകൾക്ക് വായ്പയുടെ വില നിശ്ചയിക്കാൻ ഉപയോഗിക്കുന്ന ബെഞ്ച്മാർക്ക്, അതിനാൽ ഉയർന്നാൽ വായ്പ ചെലവ് കൂടും."
+    },
+    {
+     "title": "EMI IMPACT",
+     "accent": "IMPACT",
+     "query": "calculator EMIs",
+     "en": "For a ₹30 lakh, ₹50 lakh or ₹1 crore home loan, EMIs will increase, or banks may extend the tenure.",
+     "ml": "₹30 ലക്ഷം, ₹50 ലക്ഷം അല്ലെങ്കിൽ ₹1 കോടി ഹോം ലോൺ എടുക്കുന്നവരുടെ EMI ഉയരും, അല്ലെങ്കിൽ കടം കാലാവധി നീട്ടാം."
+    },
+    {
+     "title": "WHAT TO DO?",
+     "accent": "DO",
+     "query": "student budgeting app",
+     "en": "Young borrowers should review their budgets and consider refinancing to keep payments manageable.",
+     "ml": "യുവ വായ്പക്കാരെ അവരുടെ ബജറ്റ് പരിശോധിച്ച്, റിഫൈനാൻസ് ചെയ്യാൻ പരിഗണിക്കാൻ പറയാം, അതോടെ പേയ്മെന്റുകൾ നിയന്ത്രിക്കാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager smartphone",
+     "en": "Because a higher EMI can bite into your savings, travel plans, or even your next iPhone.",
+     "ml": "EMI കൂടിയാൽ നിങ്ങളുടെ സേവിംഗ്സ്, ട്രാവൽ പ്ലാൻ, അല്ലെങ്കിൽ അടുത്ത iPhone വാങ്ങാൻ ഉള്ള ശേഷി കുറയും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "752f237e91e9",
   "created": "2026-12-03T18:03:04+05:30",
   "category": "headlines",
@@ -1861,196 +2162,6 @@
    "election win",
    "sign language",
    "student achievement"
-  ]
- },
- {
-  "id": "0cfbc24fd963",
-  "created": "2026-11-30T15:28:52+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "iDiva",
-  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQam1nMmdpNnVNM0ZlWUpBbGFCTG5BSjNqdDlzZG1OREJKNkVkNVZVX1lyTW83VGh0ZF9Dd3dSbEJxQlFEQUxqWWY0V0ZNU2hkdWJXQWtYdXNnRnlrTEJteVVCVDRubDRRV3VvTkpYd1I1TXVFNkVxTm5ob196R0loZ3ZpREx6QTExdTdBcHE2YXdBcU44aHlFT3l0ZGVESkVrVmJkVm5udXVzdUxKX1BYaDdvYnFmSi1ZMmk3amtILV9oZWJYMWRqZDN3bmNZZHJuaWJtXzFyMjdoRlpKbHlCdjFn0gHnAUFVX3lxTE14cnVoam5SLTdLZmZxaVoybVJWT3NpODYtQTRUX3pGd1liWTBBbGxka0lFZGRLa3djdnhtSXg0QjNJVWg2VS1jQXpqN1VwZkJwSGd0VjNsZURRQnRuZzI0UjJQVFoyWkFuZi00RUtYMHM3Z2VNbGtIdHFuVmRFalZFSTRCb2xvRmEzVHdkWUk0VG5YZm0zcnB0b2JmRk9jNUNyWUdUQWFEdXJXYTM2a1hEeTVsNGFUdE9zU0lWXzdIc2U2WG5FTFhaaUk0ck0wNzNfbEw3YXNSTG0tTzc4c0dLd3B0RDF3TQ?oc=5",
-  "headline": "മാതൃഭൂമി, ഈത, പഞ്ചായത്ത് സീസൺ 5 ഉൾപ്പെടെ ആഴ്ചയിലെ 6 പുതിയ റിലീസുകൾ",
-  "hook": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇനി പുതുതായി.",
-  "what": "നവംബർ 30 മുതൽ ഡിസംബർ 6 വരെ, തിയേറ്ററിലും OTT-ലും ആഴ്ചയിൽ ആറു പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങുന്നു. ഇതിൽ മാതൃഭൂമി, ഈത, पंचायत സീസൺ 5 ഉൾപ്പെടുന്നു.",
-  "why": "പുതിയ ഉള്ളടക്കം തേടുന്ന ജെൻ Z-ക്കായി ഇവിടെയുണ്ട്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പുകളോ സിനിമാ ഹാളുകളോ പരിശോധിച്ച് കാണാം.",
-  "tags": [
-   "പുതിയറിലീസ്",
-   "ബിംജ്",
-   "പ്രാദേശികചലച്ചിത്രം",
-   "സ്റ്റ്രീമിംഗ്",
-   "പഞ്ചായത്"
-  ],
-  "say": "വീക്കെന്‍ഡ് ബിംജ് പ്ലാൻ ഇനി പുതുതായി. നവംബർ 30 മുതൽ ഡിസംബർ 6 വരെ, തിയേറ്ററിലും OTT-ലും ആഴ്ചയിൽ ആറു പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങുന്നു. ഇതിൽ മാതൃഭൂമി, ഈത, पंचायत സീസൺ 5 ഉൾപ്പെടുന്നു. പുതിയ ഉള്ളടക്കം തേടുന്ന ജെൻ Z-ക്കായി ഇവിടെയുണ്ട്. നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പുകളോ സിനിമാ ഹാളുകളോ പരിശോധിച്ച് കാണാം.",
-  "ok": true,
-  "tags_en": [
-   "newreleases",
-   "binge",
-   "regionalcinema",
-   "streaming",
-   "panchayat"
-  ],
-  "beats": {
-   "cover": "NEW KERALA BINGE ALERT",
-   "cover_accent": "BINGE",
-   "beats": [
-    {
-     "title": "WHAT'S NEW",
-     "accent": "NEW",
-     "query": "movie posters collage",
-     "en": "Your weekend binge list just got a fresh boost with six brand‑new releases.",
-     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിങ്ക് ലിസ്റ്റ് പുതിയ ആറു റിലീസുകളാൽ പുതുക്കി."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "calendar dates November December",
-     "en": "But actually, they’re not all on the same platform – some hit the big screen, others drop straight on streaming.",
-     "ml": "എങ്കിലും, എല്ലാം ഒരേ പ്ലാറ്റ്ഫോം‌മല്ല – ചിലത് സിനിമാ ഹാളുകളിൽ, മറ്റുള്ളവ OTT‑ൽ നേരിട്ട്."
-    },
-    {
-     "title": "THEATRE SHOWS",
-     "accent": "THEATRE",
-     "query": "cinema audience",
-     "en": "Maatrubhumi and Eetha open in theatres from Nov 30, giving you a fresh Malayalam cinema experience.",
-     "ml": "മാതൃഭൂമി, ഈതാ എന്നിവ നവം 30‑ന് സിനിമാ ഹാളുകളിൽ തുറക്കുന്നു, പുതിയ മലയാളം സിനിമാ അനുഭവം."
-    },
-    {
-     "title": "STREAMING DROP",
-     "accent": "STREAMING",
-     "query": "streaming app UI",
-     "en": "Meanwhile, Panchayat’s fifth season streams online from Dec 4, alongside other new series on OTT platforms.",
-     "ml": "അതേസമയം, പഞ്ചായത്തിന്റെ അഞ്ചാം സീസൺ ഡിസം 4‑ന് OTT‑ൽ സ്ട്രീം ചെയ്യും, മറ്റു പുതിയ സീരീസുകളും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching phone",
-     "en": "For Gen Z, these regional stories mean fresh content to binge, discuss, and share on socials.",
-     "ml": "ജനറേഷൻ Z‑ക്ക്, ഈ പ്രദേശിക കഥകൾ പുതിയ കണ്ടന്റ്, ബിംഗ്, ചർച്ച, സോഷ്യലിൽ ഷെയർ ചെയ്യാൻ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "f33ca857c4e8",
-  "created": "2026-11-30T15:29:00+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece",
-  "headline": "സത്നയിലെ ഡമ്പർ-ബസ് കൂട്ടിയിടിയിൽ 26 പേർ മരണം, 12 പേർക്ക് പരിക്ക്",
-  "hook": "മധ്യപ്രദേശിലെ ഒരു അപകടം നിരവധി ജീവൻ എടുത്തു; സർക്കാർ നൽകുന്ന സഹായം അറിയൂ",
-  "what": "മധ്യപ്രദേശിലെ സത്നയിൽ ഒരു ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ച്, ഡമ്പർ ബസിന്റെ മേൽ മറിഞ്ഞു. ഈ സംഭവത്തിൽ 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപയും, പരിക്കേറ്റവർക്കും 50,000 രൂപയും നൽകാൻ പ്രഖ്യാപിച്ചു.",
-  "why": "ഇത്തരത്തിലുള്ള അപകടങ്ങൾ റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം ചൂണ്ടിക്കാണിക്കുന്നു; ബാധിതരുടെ കുടുംബങ്ങൾ സർക്കാർ പ്രഖ്യാപിച്ച നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
-  "tags": [
-   "Satna",
-   "റോഡ്‌സെഫ്റ്റി",
-   "എക്‌സ്‌ഗ്രാറ്റിയ",
-   "MP"
-  ],
-  "say": "മധ്യപ്രദേശിലെ സത്നയിൽ ഡമ്പർ ഒരു ബസുമായി കൂട്ടിയിടിച്ചു. ഡമ്പർ ബസ്‌മേൽ മറിഞ്ഞു. 26 പേർ മരിക്കുകയും 12 പേർക്ക് പരിക്ക് വരുകയും ചെയ്തു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി ഓരോ മരിച്ചവരുടെ കുടുംബത്തിന് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കും 50,000 രൂപ компенсация പ്രഖ്യാപിച്ചു. ഇതു റോഡ് സുരക്ഷയുടെ പ്രാധാന്യം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ബാധിത കുടുംബങ്ങൾ ഈ നഷ്ടപരിഹാരം അപേക്ഷിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "Satna",
-   "roadSafety",
-   "exGratia",
-   "MP"
-  ],
-  "beats": {
-   "cover": "SATNA TRAGEDY: WHAT HAPPENED?",
-   "cover_accent": "TRAGEDY",
-   "beats": [
-    {
-     "title": "DEADLY DUMPER CRASH?",
-     "accent": "CRASH",
-     "query": "dumper crash",
-     "en": "A massive dumper slammed into a bus in Satna, Madhya Pradesh.",
-     "ml": "Satna‑ലെ ഒരു ഡമ്പർ ബസിനോട് ഇടിഞ്ഞു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "bus overturned",
-     "en": "The dumper toppled onto the bus, crushing it and killing 26 people.",
-     "ml": "ഡമ്പർ ബസിന്റെ മേലേക്ക് വീണു, 26 പേർ മരണം."
-    },
-    {
-     "title": "INJURIES & SURVIVORS",
-     "accent": "INJURIES",
-     "query": "injured victims",
-     "en": "Twelve more were injured and rushed to hospitals.",
-     "ml": "കൂടുതൽ 12 പേർ പരിക്കേറ്റു, ആശുപത്രികളിലേക്ക് കൊണ്ടുപോയി."
-    },
-    {
-     "title": "MODI'S COMPENSATION",
-     "accent": "COMPENSATION",
-     "query": "government aid",
-     "en": "Prime Minister Modi announced ₹2 lakh for each deceased family and ₹50,000 for the injured.",
-     "ml": "പ്രധാനമന്ത്രി മോഡി, മരിച്ചവരുടെ കുടുംബങ്ങൾക്ക് 2 ലക്ഷം രൂപ, പരിക്കേറ്റവർക്കു 50,000 രൂപ എന്ന സഹായം പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "family claim",
-     "en": "The payout can help grieving families cover losses, but it also highlights the urgent need for better road safety.",
-     "ml": "ഈ സഹായം കുടുംബങ്ങൾക്ക് നഷ്ടം നിറയ്ക്കാൻ സഹായിക്കും, പക്ഷേ റോഡ് സുരക്ഷ മെച്ചപ്പെടുത്തണം എന്നതും വ്യക്തമാക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "9b3c050cbb82",
-  "created": "2026-11-30T15:29:17+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/21-year-old-shot-dead-by-childhood-friend-over-last-can-of-beer-in-noida-flat/article71759957.ece",
-  "headline": "ബിയറിനെ ചൊല്ലിയുള്ള തർക്കം: നോയിഡയിൽ യുവാവിനെ സുഹൃത്ത് വെടിവെച്ചു",
-  "hook": "അവസാനത്തെ ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ ദാരുണമായ അന്ത്യത്തിൽ.",
-  "what": "സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ കൊല്ലപ്പെട്ടു. മദ്യപിക്കുന്നതിനിടയിൽ ഉണ്ടായ തർക്കത്തിൽ കുട്ടിക്കാലം മുതലുള്ള സുഹൃത്ത് അവനെ വെടിവെച്ചു. പ്രതിയെ പോലീസ് അറസ്റ്റു ചെയ്തു.",
-  "why": "പാർട്ടികളിലും മറ്റു സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് കാണിക്കുന്നു.",
-  "tags": [
-   "നോയിഡ",
-   "ക്രൈം",
-   "വാർത്തകൾ"
-  ],
-  "say": "ബിയർ കാൻ ചൊല്ലിയുള്ള വഴക്കത്തിൽ, ദാരുണമായ അന്ത്യത്തിൽ. നോയിഡയിലെ സെക്ടർ 143B-ലെ ഒരു വാടക ഫ്ലാറ്റിൽ 21 വയസ്സുകാരനെ സുഹൃത്ത് വെടിവെച്ചു. മദ്യപിച്ചുകൊണ്ടിരിക്കുമ്പോൾ തർക്കം പൊട്ടിയതോടെ, അവൻ വെടിവെച്ചു. പോലീസ് പ്രതിയെ അറസ്റ്റു ചെയ്തു. പാർട്ടികളിലും മറ്റ് സാഹചര്യങ്ങളിലും തർക്കങ്ങൾ വർദ്ധിക്കുന്നത് എത്ര അപകടകരമാണെന്ന് ഇത് നമ്മെ ഓർമ്മിപ്പിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "noida",
-   "crime",
-   "news"
-  ]
- },
- {
-  "id": "a7e1420d8510",
-  "created": "2026-11-30T15:30:35+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEVXRG1lZEVwUTR0RmhUdllsZ2Njc1dYLWt4c1ZTQ1BtTnJlYld3TnlRQ004U2p2MUdHX3NOOThpTnp6Rzc0RUswV2ZEcV8tR0ZDRnZYbFYwaVRqZHl4NDNvcm1ONEt0cVFmMjk4dVNTLXlpQUtmME92N09jTjltSlhYMnFiai0yMWo3YmthZTh5aktEb1U3aHVXamREWjZHd2dpNWd3YVd3RFp5S20zVXFDck5hdFlZNTV0X1R6S0NLY2dXMFVDbtIB0AFBVV95cUxPaVJXQU5rZzBselFkdVgyc1M0WEprSHp6a0hKVGoxbnNNb2ZOOVJMSFpiQ0pOaFlaYnBqX05fR2dILWZvMUNxRWRmV01lSHkwR3dvQ0JFcENPNmFvVC1adGgxRzFPSmxVMVpNNUtfcmRJc0tSdWZXWU9xS0xtUjhIMUJ0eGxjX0loVWdYZVpXSF9rdDFVUzA3MG41NlhUdVZFeW1ibnFzZXJtMzI4d3RZSzg4NEVqOHZISTJPdk1ScXUtMVBvSnNQSzNZSTQtdHJG?oc=5",
-  "headline": "ടിവിഎസ് കുടുംബ തർക്കം രൂക്ഷമാകുന്നു",
-  "hook": "ടിവിഎസ് കുടുംബ തർക്കത്തില്‍ സഹോദരനെതിരെ കേസ് കൊടുക്കാന്‍ കോടതി അനുമതി നല്‍കി",
-  "what": "ടിവിഎസ് കുടുംബത്തിലെ രണ്ട് സഹോദരന്മാര്‍ തമ്മിലുള്ള തർക്കത്തില്‍ ഒരു കേസ് നടത്താന്‍ കോടതി അനുമതി നല്‍കിയിരിക്കുന്നു. പങ്കിട്ട തർക്കത്തിലാണ് ഈ കേസ്. കോടതിയുടെ ഈ തീരുമാനം തുടര്‍ന്നുള്ള കുടുംബ തർക്കത്തില്‍ ഒരു പ്രധാന വികസനമാണ്.",
-  "why": "കുടുംബ ബിസിനസ്സുകളില്‍ ലിംഗ പക്ഷപാതത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങള്‍ ഈ കേസ് ഉയര്‍ത്തുന്നുണ്ട്. കുടുംബ ബിസിനസ്സുകളുടെയും നിയമപരമായ തർക്കങ്ങളുടെയും സങ്കീര്‍ണ്ണതകള്‍ മനസ്സിലാക്കാന്‍ യുവ ഇന്ത്യക്കാര്‍ക്ക് ഈ കഥ ശ്രദ്ധിക്കാം.",
-  "tags": [
-   "ടിവിഎസ്",
-   "കുടുംബ തർക്കം",
-   "കോടതി കേസ്",
-   "ബിസിനസ്സ് തർക്കം",
-   "ലിംഗ പക്ഷപാതം"
-  ],
-  "say": "ടിവിഎസ് കുടുംബത്തിലെ ഒരു തർക്കം. സഹോദരനെതിരെ കേസ് കൊടുക്കാന്‍ കോടതി അനുമതി നല്‍കി. ഇത് എന്തിനാണ്? ടിവിഎസ് കുടുംബത്തിലെ രണ്ട് സഹോദരന്മാര്‍ തമ്മിലുള്ള ഒരു തർക്കത്തിലാണ് ഈ കേസ്. കുടുംബ ബിസിനസ്സുകളില്‍ ലിംഗ പക്ഷപാതത്തെക്കുറിച്ച് ചോദ്യങ്ങള്‍ ഉയര്‍ന്നുവരുന്നു. കുടുംബ ബിസിനസ്സുകളുടെയും നിയമപരമായ തർക്കങ്ങളുടെയും സങ്കീര്‍ണ്ണതകള്‍ മനസ്സിലാക്കാന്‍ യുവ ഇന്ത്യക്കാര്‍ക്ക് ഈ കഥ പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "TVS",
-   "family feud",
-   "court case",
-   "business dispute",
-   "gender bias"
   ]
  }
 ]
