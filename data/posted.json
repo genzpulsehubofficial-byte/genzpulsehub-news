@@ -1007,6 +1007,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17899504284427249",
    "facebook": "fb:1552165396777671"
+  },
+  "673e53d22687": {
+   "at": "2026-12-04 11:09",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1626403082082125"
   }
  },
  "ml": {
@@ -2179,6 +2185,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18129871696675514",
    "facebook": "fb:29941733045512517"
+  },
+  "673e53d22687": {
+   "at": "2026-12-04 11:10",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17940901080420261",
+   "facebook": "fb:4824517107823558"
   }
  }
 }
