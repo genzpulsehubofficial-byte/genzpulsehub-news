@@ -1,0 +1,95 @@
+{
+ "id": "6be30f710974",
+ "created": "2026-12-04T12:36:55+05:30",
+ "category": "money",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "RBI MPC sees 7.9% growth, inflation above 6% target",
+  "hook": "India’s economy is booming, but prices are still climbing.",
+  "what": "The RBI’s Monetary Policy Committee released its latest decision after a three‑day meeting. It reported GDP growth of 7.9% year‑on‑year, while retail inflation stayed above the 6% ceiling.",
+  "why": "Strong growth could mean more jobs, but higher inflation may raise everyday costs and affect savings. Keep an eye on any interest‑rate changes that could impact loans or deposits.",
+  "tags": [
+   "economy",
+   "inflation",
+   "RBI",
+   "growth",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "RBI MPC 7.9% വളർച്ച, 6%‑ക്ക് മുകളിലുള്ള വിലവളര്‍പ്പ്",
+  "hook": "വളരെ വേഗത്തില്‍ വളരുന്ന ഇന്ത്യ, പക്ഷേ വിലകള്‍ കൂടി ഉയരുന്നു.",
+  "what": "മൂന്ന് ദിവസത്തെ ചർച്ചകള്‍ക്ക് ശേഷം RBIയുടെ Monetary Policy Committee പുതിയ നയമെടുത്തു. രാജ്യത്തിന്റെ GDP വര്‍ഷംതോറും 7.9% വളര്‍ന്നു, റീട്ടെയില്‍ ഇന്‍ഫ്ലേഷന്‍ 6% പരിധിക്ക് മുകളിലാണ്.",
+  "why": "വളര്‍ച്ച പുതിയ ജോലി സൃഷ്ടിക്കാം, പക്ഷേ ഉയർന്ന വിലകള്‍ ദിനംപ്രതി ചെലവുകള്‍ ബാധിക്കും. പലിശ നിരക്കില്‍ മാറ്റം വരുമോ എന്ന് ശ്രദ്ധിക്കുക, അത് ലോണ്‍ അല്ലെങ്കില്‍ ഡെപ്പോസിറ്റ്‌കളെ ബാധിക്കും.",
+  "tags": [
+   "അര്‍ത്ഥവ്യവസ്ഥ",
+   "ഇന്‍ഫ്ലേഷന്‍",
+   "RBI",
+   "വളര്‍ച്ച",
+   "യുവാക്കള്‍"
+  ],
+  "say": "വളരെ വേഗത്തില്‍ വളരുന്ന ഇന്ത്യ, പക്ഷേ വിലകള്‍ കൂടി ഉയരുന്നു. മൂന്ന് ദിവസത്തെ ചർച്ചകള്‍ക്ക് ശേഷം RBIയുടെ Monetary Policy Committee പുതിയ നയമെടുത്തു. രാജ്യത്തിന്റെ GDP ഈ വര്‍ഷം 7.9% വളര്‍ന്നു, റീട്ടെയില്‍ ഇന്‍ഫ്ലേഷന്‍ 6% പരിധിക്ക് മുകളിലാണ്. വളര്‍ച്ച പുതിയ ജോലി സൃഷ്ടിക്കാം, പക്ഷേ ഉയർന്ന വിലകള്‍ ദിനംപ്രതി ചെലവുകള്‍ ബാധിക്കും. പലിശ നിരക്കില്‍ മാറ്റം വരുമോ എന്ന് ശ്രദ്ധിക്കുക, അത് ലോണ്‍ അല്ലെങ്കില്‍ ഡെപ്പോസിറ്റ്‌കളെ ബാധിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "economy",
+   "inflation",
+   "RBI",
+   "growth",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA'S ECONOMY: GROWTH VS INFLATION",
+  "cover_accent": "GROWTH",
+  "beats": [
+   {
+    "title": "WHAT'S HAPPENING?",
+    "accent": "WHAT'S",
+    "query": "city skyline",
+    "en": "India’s economy is booming, but are prices still climbing?",
+    "ml": "India-inde economy booming aanu, paksha prices still climb aayi irikkunnu?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "RBI meeting",
+    "en": "The RBI’s Monetary Policy Committee just released its latest numbers after a three‑day meeting.",
+    "ml": "RBI-ude Monetary Policy Committee, three‑day meetinginu shesham, innathe numbers release cheythu."
+   },
+   {
+    "title": "GROWTH SURGE",
+    "accent": "GROWTH",
+    "query": "GDP chart",
+    "en": "It recorded a 7.9% year‑on‑year GDP growth.",
+    "ml": "GDP 7.9% year‑on‑year growth record cheythu."
+   },
+   {
+    "title": "INFLATION ALERT",
+    "accent": "INFLATION",
+    "query": "price tags",
+    "en": "Yet retail inflation stayed above the 6% target.",
+    "ml": "Retail inflation 6% targetine koodi kooduthal aayi irikkunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students using phone",
+    "en": "Strong growth could mean more jobs, but higher inflation may raise everyday costs and affect your savings or loan rates.",
+    "ml": "Strong growth jobs nalkum, paksha high inflation daily costs koodi, savings um loan rates um affect cheyyum."
+   },
+   {
+    "title": "WHAT NEXT?",
+    "accent": "NEXT",
+    "query": "interest rate",
+    "en": "Watch for any interest‑rate changes – they’ll hit your UPI payments, education loans, and even your iPhone purchase plans.",
+    "ml": "Interest‑rate changes nokkuka – avar UPI payments, education loans, iPhone purchase plans ellam affect cheyyum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

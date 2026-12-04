@@ -1,0 +1,85 @@
+{
+ "id": "68890ac824a2",
+ "created": "2026-12-04T12:43:21+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-govt-open-talks-kalady-sanskrit-varsity-student-suspension-ptisdqs4cjz",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala Govt Will Discuss Suspension of 16 Kalady Sanskrit Students",
+  "hook": "Your college future could hinge on this talk.",
+  "what": "Sixteen students at Kalady Sanskrit University have been suspended. The state’s Higher Education Minister said the government is ready to negotiate to protect their studies.",
+  "why": "Student suspensions can affect academic progress, so staying informed about policy decisions matters. Keep an eye on any updates if you or peers face similar issues.",
+  "tags": [
+   "Kerala",
+   "Education",
+   "StudentRights",
+   "Kalady"
+  ]
+ },
+ "ml": {
+  "headline": "കേരള സർക്കാർ 16 കലാഢി സംസ്കൃത വിദ്യാർത്ഥികളുടെ സസ്പെന്‍ഷന്‍ ചർച്ച ചെയ്യാൻ തയ്യാറാണ്",
+  "hook": "നിങ്ങളുടെ പഠന ഭാവി ഈ ചർച്ചയിൽ ആശ്രയിച്ചിരിക്കാം.",
+  "what": "കലാഢി സംസ്കൃത സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളെ സസ്പെന്‍ഷന്‍ ചെയ്തിട്ടുണ്ട്. ഉയർന്ന വിദ്യാഭ്യാസ മന്ത്രിയായ ജോൺ, അവരുടെ അക്കാദമിക് ഭാവി സംരക്ഷിക്കാൻ സർക്കാർ ചർച്ചകൾക്ക് തുറന്നിരിക്കുമെന്ന് പറഞ്ഞു.",
+  "why": "വിദ്യാർത്ഥികളുടെ സസ്പെന്‍ഷന്‍ പഠനത്തെ ബാധിക്കാം, അതിനാൽ നയങ്ങളിലെ മാറ്റങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്. ഇത്തരമൊരു സാഹചര്യത്തിൽ സ്വയം അറിയുക.",
+  "tags": [
+   "കേരളം",
+   "വിദ്യാഭ്യാസം",
+   "വിദ്യാർത്ഥി അവകാശം",
+   "കലാഢി"
+  ],
+  "say": "നിങ്ങളുടെ പഠന ഭാവി ഈ ചർച്ചയിൽ ആശ്രയിച്ചിരിക്കാം. കലാഢി സംസ്കൃത സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളെ സസ്പെന്‍ഷന്‍ ചെയ്തിട്ടുണ്ട്. ഉയർന്ന വിദ്യാഭ്യാസ മന്ത്രിയായ ജോൺ, അവരുടെ അക്കാദമിക് ഭാവി സംരക്ഷിക്കാൻ സർക്കാർ ചർച്ചകൾക്ക് തുറന്നിരിക്കുമെന്ന് പറഞ്ഞു. സസ്പെന്‍ഷന്‍ അവരുടെ പഠനത്തെ ബാധിക്കാം, അതിനാൽ നയങ്ങളിലെ മാറ്റങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്. ഇത്തരമൊരു സാഹചര്യത്തിൽ സ്വയം അറിയുക.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "Education",
+   "StudentRights",
+   "Kalady"
+  ]
+ },
+ "beats": {
+  "cover": "YOUR DEGREE HANGS IN BALANCE",
+  "cover_accent": "DEGREE",
+  "beats": [
+   {
+    "title": "COLLEGE FUTURE AT STAKE?",
+    "accent": "FUTURE",
+    "query": "college campus",
+    "en": "What if your college future could be decided in a single meeting?",
+    "ml": "നിങ്ങളുടെ കോളേജ് ഭാവി ഒരു മീറ്റിംഗിൽ തീരുമാനിക്കപ്പെടുമെന്നു ചിന്തിച്ചോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "government building",
+    "en": "Sixteen students from Kalady Sanskrit University have already been suspended.",
+    "ml": "കാളഡി സംസ്കൃത സർവകലാശാലയിലെ പതിനാറു വിദ്യാർത്ഥികളെ സർക്കാർ സസ്പെൻഡ് ചെയ്തിട്ടുണ്ട്."
+   },
+   {
+    "title": "MINISTER STEPS IN",
+    "accent": "MINISTER",
+    "query": "minister speaking",
+    "en": "Kerala's Higher Education Minister says the government is ready to negotiate to protect their studies.",
+    "ml": "കേരളത്തിന്റെ ഹൈയർ എഡ്യൂക്കേഷൻ മിനിസ്ട്രി വിദ്യാർത്ഥികളുടെ പഠനം സംരക്ഷിക്കാൻ ചർച്ച ചെയ്യാൻ തയ്യാറാണെന്ന് പറഞ്ഞു."
+   },
+   {
+    "title": "WHAT'S AT RISK",
+    "accent": "RISK",
+    "query": "students studying",
+    "en": "Suspensions can halt academic progress and delay degrees.",
+    "ml": "സസ്പെൻഷൻകൾ അക്കാദമിക് പുരോഗതിയെ നിർത്തി, ഡിഗ്രി പൂർത്തിയാക്കാൻ വൈകിപ്പിക്കും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young people phone",
+    "en": "Stay updated—any policy change could affect you or your friends right now.",
+    "ml": "അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക—നയത്തിൽ മാറ്റം വന്നാൽ നിങ്ങളുടെ അല്ലെങ്കിൽ സുഹൃത്തുക്കളുടെ പഠനത്തിൽ നേരിട്ട് ബാധിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
