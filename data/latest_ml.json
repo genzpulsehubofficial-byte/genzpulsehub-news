@@ -1,5 +1,278 @@
 [
  {
+  "id": "9344afe3543a",
+  "created": "2026-12-05T15:17:43+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODc0Mno2Q19IM0hMelQxNDZENlh2ZVJmYUtvYk1HbURLa1B6LTZrSXZVSXQxa2llend1SUtCNjRCajBwdG5HbjNDSzRBemhXc3RqLWJqX1hrRHRfTGpWMzFrZUM2VlZBUWRkXzlJSlhmMkt4UHZYUkRTc0t6ekNPaUk3NXlSVWZIb2RGcUVhS3g5OWtoVzB5YUxiSmlVSUYwVFNoTTdTczZiRndmbmtsT2Jjc2RDUUw2RWNoZEhFWnhaTkFuZzVF0gHMAUFVX3lxTE1uanlyYWxsSnVpVlpaNW1JenF0Q2NhMF9xeVhJVWpQTy0zMldSLXhwRUJHWm9HdG5VQndHN1V1VWpZTFlnQkZpZjc0SlNzZG04Zl8weWdrRXNLb2dTZHA3TE9ZWXFYRm40T3ZzaVR2VXhqSld2TnNxX09zZnpadkxqX2d2N3hRRzUtUVBCeDFtQmFPUmYtaHhlV0E4ZDFwaTMtU1VyUjVUZ2g0VDJ5ck0zVkxxUHRSd3J3Zm1uQzBDelp5MU85c2RlZzBndA?oc=5",
+  "headline": "ശബരിമലയിൽ ബുക്കിങ് സ്ലോട്ടുകൾ കൂട്ടി ദേവസ്വം ബോർഡ്",
+  "hook": "ഇനി കാത്തിരിപ്പ് കുറയും, കൂടുതൽ പേർക്ക് ദർശനം!",
+  "what": "ശബരിമലയിൽ online, spot booking സ്ലോട്ടുകൾ വർധിപ്പിക്കാൻ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വലിയ തിരക്ക് ഒഴിവാക്കാനാണ് ഈ നീക്കം.",
+  "why": "തിരക്ക് കുറയുന്നത് മല കയറുന്ന യുവ തീർഥാടകർക്ക് യാത്ര കൂടുതൽ സുരക്ഷിതവും സൗകര്യപ്രദവുമാക്കും.",
+  "tags": [
+   "ശബരിമല",
+   "യാത്ര",
+   "ബുക്കിംഗ്",
+   "പിലഗ്രിമേജ്",
+   "ഇന്ത്യ"
+  ],
+  "say": "കൂടുതൽ slots എത്തി, ഇനി കാത്തിരിപ്പ് കുറയും! ശബരിമലയിൽ online, spot booking സ്ലോട്ടുകൾ വർധിപ്പിക്കാൻ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വലിയ തിരക്ക് നിയന്ത്രിക്കാനാണ് ഈ മാറ്റം. തിരക്ക് കുറഞ്ഞാൽ, മല കയറുന്ന യുവ തീർഥാടകർക്ക് ദർശനം കൂടുതൽ സുരക്ഷിതവും എളുപ്പവുമാകും.",
+  "ok": true,
+  "tags_en": [
+   "Sabarimala",
+   "pilgrimage",
+   "booking",
+   "travel",
+   "India"
+  ],
+  "beats": {
+   "cover": "EASIER SABARIMALA VISITS AHEAD",
+   "cover_accent": "SABARIMALA",
+   "beats": [
+    {
+     "title": "ENDLESS WAITING LINES?",
+     "accent": "WAITING",
+     "query": "crowded temple line",
+     "en": "Planning a visit to Sabarimala and worried about those exhausting, never-ending queues?",
+     "ml": "ശബരിമലയിലേക്ക് പോകാൻ പ്ലാൻ ചെയ്യുമ്പോൾ ആ നീണ്ട ക്യൂ ഓർത്ത് പേടിയാണോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "smartphone booking app",
+     "en": "But actually, the wait is about to get much shorter for pilgrims.",
+     "ml": "എന്നാൽ ഇനി തീർത്ഥാടകർക്ക് അത്രയധികം കാത്തുനിൽക്കേണ്ടി വരില്ല."
+    },
+    {
+     "title": "MORE BOOKING SLOTS",
+     "accent": "SLOTS",
+     "query": "online calendar booking",
+     "en": "The Sabarimala temple authority announced it is expanding online reservation slots.",
+     "ml": "ശബരിമല ക്ഷേത്ര അതോറിറ്റി കൂടുതൽ online reservation slots കൊണ്ടുവരുമെന്ന് പ്രഖ്യാപിച്ചു."
+    },
+    {
+     "title": "BEATING THE RUSH",
+     "accent": "RUSH",
+     "query": "pilgrims walking pathway",
+     "en": "They are also adding more on-spot slots to manage the heavy rush during pilgrimages.",
+     "ml": "തീർത്ഥാടന സമയത്തെ വൻ തിരക്ക് കുറയ്ക്കാൻ on-spot slots കൂടി അധികമായി നൽകുന്നുണ്ട്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young travelers smiling",
+     "en": "Less crowding means the trip will be much safer and smoother for young travelers.",
+     "ml": "തിരക്ക് കുറയുന്നത് യാത്ര പ്ലാൻ ചെയ്യുന്ന ചെറുപ്പക്കാർക്ക് സന്ദർശനം കൂടുതൽ safe ആക്കും, smooth ആക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9a4566e99954",
+  "created": "2026-12-05T15:18:10+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-officials-barred-from-posting-wildlife-videos-ptix90kkwnh",
+  "headline": "ശബരിമലയിലെ വന്യജീവി ദൃശ്യങ്ങൾ social media-യിൽ പങ്കുവെക്കുന്നതിന് ഉദ്യോഗസ്ഥർക്ക് വിലക്ക്",
+  "hook": "ശബരിമല യാത്രയിൽ phone-ൽ ദൃശ്യങ്ങൾ പകർത്താൻ plan ഉണ്ടോ? കർശന നിയന്ത്രണങ്ങൾ വന്നിട്ടുണ്ട്!",
+  "what": "ശബരിമല വനപാതയിലെ വന്യജീവികളുടെ ദൃശ്യങ്ങൾ പകർത്തരുതെന്നും social media-യിൽ പങ്കുവെക്കരുതെന്നും തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് ഉദ്യോഗസ്ഥർക്ക് നിർദേശം നൽകി. ഇതിനൊപ്പം സന്നിധാനത്ത് mobile phone ഉപയോഗിച്ചുള്ള photography-ക്കും കർശന വിലക്കേർപ്പെടുത്തിയിട്ടുണ്ട്.",
+  "why": "ശബരിമല തീർത്ഥാടനത്തിന് പോകുന്നവർ സന്നിധാനത്തെ photo നിയന്ത്രണങ്ങളും വനപാതയിലെ സുരക്ഷാ നിർദേശങ്ങളും കൃത്യമായി പാലിക്കുക.",
+  "tags": [
+   "ശബരിമല",
+   "കേരളം",
+   "വന്യജീവികൾ",
+   "നിയന്ത്രണം"
+  ],
+  "say": "ശബരിമല യാത്രയിൽ phone-ൽ വീഡിയോകൾ പകർത്താൻ plan ഉണ്ടോ? എങ്കിൽ, ചില കർശന നിയന്ത്രണങ്ങൾ വന്നിട്ടുണ്ട്. ശബരിമല വനപാതയിലെ വന്യജീവികളുടെ ദൃശ്യങ്ങൾ പകർത്തരുതെന്നും, social media-യിൽ പങ്കുവെക്കരുതെന്നും, തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് ഉദ്യോഗസ്ഥർക്ക് നിർദേശം നൽകി. ഇതിനൊപ്പം, സന്നിധാനത്ത് mobile phone ഉപയോഗിച്ചുള്ള photography-ക്കും കടുത്ത വിലക്കുണ്ട്. അതുകൊണ്ട് ശബരിമലയിലേക്ക് പോകുന്നവർ, സന്നിധാനത്തെ photo നിയന്ത്രണങ്ങളും, വനപാതയിലെ സുരക്ഷാ നിർദേശങ്ങളും കൃത്യമായി പാലിക്കാൻ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "sabarimala",
+   "keralanews",
+   "wildlife",
+   "socialmediaban"
+  ],
+  "beats": {
+   "cover": "NO MORE SABARIMALA REELS?",
+   "cover_accent": "REELS",
+   "beats": [
+    {
+     "title": "REELS AT SABARIMALA?",
+     "accent": "SABARIMALA",
+     "query": "forest trekking path",
+     "en": "Thinking of filming reels on the Sabarimala route? You need to hear this first.",
+     "ml": "ശബരിമല യാത്രയിൽ അടിപൊളി reels എടുക്കാൻ പ്ലാൻ ഉണ്ടോ? എങ്കിൽ ഇതൊന്ന് കേൾക്കണം."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "smartphone recording ban",
+     "en": "Big new camera rules have just dropped for everyone heading to the temple.",
+     "ml": "കാരണം, ശബരിമല പാതയിൽ ഇപ്പോൾ കർശനമായ പുതിയ ക്യാമറ നിയമങ്ങൾ വന്നിരിക്കുകയാണ്."
+    },
+    {
+     "title": "WILDLIFE VIDEO BAN",
+     "accent": "BAN",
+     "query": "forest wild animals",
+     "en": "The Travancore Devaswom Board has ordered officials not to film or post videos of wildlife found along the trekking path.",
+     "ml": "കാട്ടുപാതയിലെ വന്യമൃഗങ്ങളുടെ വീഡിയോ എടുക്കാനോ social media-യിൽ പോസ്റ്റ് ചെയ്യാനോ പാടില്ലെന്ന് Travancore Devaswom Board ഉദ്യോഗസ്ഥർക്ക് നിർദ്ദേശം നൽകി കഴിഞ്ഞു."
+    },
+    {
+     "title": "NO PHONES AT SANNIDHANAM",
+     "accent": "PHONES",
+     "query": "temple crowd security",
+     "en": "In addition, using mobile phones for photography has been completely banned at Sannidhanam.",
+     "ml": "ഇതിനുപുറമേ, സന്നിധാനത്ത് mobile phones ഉപയോഗിച്ചുള്ള ഫോട്ടോഗ്രഫിക്കും പൂർണ്ണ വിലക്കുണ്ട്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "pilgrims walking forest",
+     "en": "If you or your family are visiting the temple, be aware that phone photography is restricted and forest rules are strictly enforced.",
+     "ml": "നിങ്ങളോ കുടുംബമോ അങ്ങോട്ട് പോകുന്നുണ്ടെങ്കിൽ, ഫോൺ ഫോട്ടോഗ്രഫി നിയന്ത്രണങ്ങളും ഫോറസ്റ്റ് നിയമങ്ങളും കർശനമായി പാലിക്കാൻ ഓർക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "28fbf5d5ea1a",
+  "created": "2026-12-05T15:19:31+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+  "headline": "നിതിൻ ചിത്രം 'ഏലിയാസ് രുക്മിണി' തിയേറ്ററുകളിൽ; ബോക്സ് ഓഫീസിൽ പതിഞ്ഞ തുടക്കം",
+  "hook": "നിതിന്റെ പുതിയ സിനിമയ്ക്ക് തിയേറ്ററുകളിൽ എങ്ങനെയുണ്ട് പ്രതികരണം എന്ന് അറിയണ്ടേ?",
+  "what": "നിതിൻ പ്രധാന വേഷത്തിലെത്തിയ പുതിയ ചിത്രമായ 'ഏലിയാസ് രുക്മിണി'ക്ക് തിയേറ്ററുകളിൽ സാവധാനത്തിലുള്ള തുടക്കമാണ് ലഭിച്ചിരിക്കുന്നത്. കോർപ്പറേറ്റ് കരിയർ ഉപേക്ഷിച്ച് സിനിമയിലെത്തിയ ആഫിയ സയീദിന്റെ ആദ്യ തെലുങ്ക് ചിത്രമാണിത്. മികച്ച അഭിനയ മുഹൂർത്തങ്ങൾ ഉണ്ടെങ്കിലും ഇതൊരു സാധാരണ ഡ്രാമ മാത്രമാണെന്നാണ് ആദ്യ പ്രതികരണങ്ങൾ.",
+  "why": "തിയേറ്ററുകളിലെ ആദ്യ പ്രതികരണങ്ങൾ മനസ്സിലാക്കി ടിക്കറ്റ് എടുക്കാൻ ഇത് പ്രേക്ഷകരെ സഹായിക്കും.",
+  "tags": [
+   "ഏലിയാസ്രുക്മിണി, നിതിൻ, തെലുങ്ക്സിനിമ, ബോക്സ്ഓഫീസ്"
+  ],
+  "say": "നിതിന്റെ പുതിയ സിനിമയ്ക്ക് തിയേറ്ററുകളിൽ എങ്ങനെയുണ്ട് പ്രതികരണം എന്ന് അറിയണ്ടേ? നിതിൻ പ്രധാന വേഷത്തിലെത്തിയ 'ഏലിയാസ് രുക്മിണി'ക്ക്, box office-ൽ പതിഞ്ഞ തുടക്കമാണ് കിട്ടിയിരിക്കുന്നത്. corporate ജോലി ഉപേക്ഷിച്ച് സിനിമയിലെത്തിയ ആഫിയ സയീദിന്റെ ആദ്യ തെലുങ്ക് ചിത്രമാണിത്. മികച്ച ചില അഭിനയ മുഹൂർത്തങ്ങൾ ഉണ്ടെങ്കിലും, ഇതൊരു സാധാരണ drama മാത്രമാണെന്നാണ് ആദ്യ പ്രതികരണങ്ങൾ. തിയേറ്ററുകളിലെ പ്രതികരണങ്ങൾ അറിഞ്ഞ് സിനിമയ്ക്ക് ടിക്കറ്റ് എടുക്കാൻ ഇത് സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AliasRukmini",
+   "Nithiin",
+   "BoxOffice",
+   "TeluguMovies"
+  ],
+  "beats": {
+   "cover": "ALIAS RUKMINI SLOW START",
+   "cover_accent": "RUKMINI",
+   "beats": [
+    {
+     "title": "BIG CINEMA RELEASE?",
+     "accent": "RELEASE",
+     "query": "cinema theatre crowd",
+     "en": "Wondering how actor Nithiin's brand-new relationship drama is actually performing in theatres?",
+     "ml": "നടൻ Nithiin-ന്റെ പുതിയ relationship drama തിയേറ്ററുകളിൽ എങ്ങനെ പോകുന്നു എന്ന് ആലോചിക്കുകയാണോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "empty cinema seats",
+     "en": "But actually, his new Telugu film Alias Rukmini has witnessed a slow opening at the box office.",
+     "ml": "എന്നാൽ അദ്ദേഹത്തിന്റെ പുതിയ Telugu റിലീസായ Alias Rukmini ബോക്സ് ഓഫീസിൽ വളരെ slow ആയ ഒരു തുടക്കമാണ് കണ്ടത്."
+    },
+    {
+     "title": "FROM CORPORATE LIFE",
+     "accent": "CORPORATE",
+     "query": "corporate office worker",
+     "en": "This movie marks the Telugu debut of actor Aafiya Sayed, who stepped away from corporate life to act.",
+     "ml": "corporate ജോലി ഉപേക്ഷിച്ച് അഭിനയത്തിലേക്ക് വന്ന Aafiya Sayed-ന്റെ ആദ്യ Telugu ചിത്രം കൂടിയാണിത്."
+    },
+    {
+     "title": "THE REVIEWS ARE IN",
+     "accent": "REVIEWS",
+     "query": "film critic review",
+     "en": "Initial critical reviews called it an uneven relationship drama, even though they highlighted strong performances.",
+     "ml": "ചിത്രം ഒരു uneven relationship drama ആണെന്നാണ് ആദ്യ റിവ്യൂകൾ പറയുന്നത്. എങ്കിലും താരങ്ങളുടെ മികച്ച performances അവർ എടുത്തുപറയുന്നുണ്ട്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "checking mobile phone",
+     "en": "If you are tracking this weekend's releases, you can check audience and critic reception before heading to theatres.",
+     "ml": "ഈ weekend റിലീസുകൾ ട്രാക്ക് ചെയ്യുന്നവരാണെങ്കിൽ, തിയേറ്ററിലേക്ക് പോകുന്നതിന് മുൻപ് പ്രേക്ഷകരുടെയും critics-ന്റെയും പ്രതികരണങ്ങൾ അറിയാൻ ഇത് സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "2e70ccd8e5bf",
+  "created": "2026-12-05T15:19:57+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Chess.com",
+  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+  "headline": "ലോക ചെസ് ചാമ്പ്യൻഷിപ്പ്: 9-ാം ഗെയിമിൽ ഗുകേഷിനും സിന്ദാരോവിനും സമനില",
+  "hook": "ലോക ചെസ് പോരാട്ടത്തിന്റെ 9-ാം റൗണ്ടിൽ ബോർഡിൽ നടന്നത് കനത്ത പോരാട്ടം.",
+  "what": "FIDE ലോക ചാമ്പ്യൻഷിപ്പിലെ 9-ാം ഗെയിമിൽ ഗുകേഷും സിന്ദാരോവും തമ്മിലുള്ള മത്സരം 41 നീക്കങ്ങൾക്കൊടുവിൽ സമനിലയിൽ അവസാനിച്ചു. 3 പോയിന്റിന്റെ ലീഡ് നേടാനുള്ള അവസരം സിന്ദാരോവിന് നഷ്ടമായെങ്കിലും മത്സരത്തിൽ താരം ആധിപത്യം തുടരുകയാണ്. തിരിച്ചുവരവിനായി കടുത്ത പോരാട്ടമാണ് ഇപ്പോൾ ഗുകേഷ് നടത്തുന്നത്.",
+  "why": "ലോകവേദിയിൽ നടക്കുന്ന ഇന്ത്യയുടെ പോരാട്ടം ശ്രദ്ധിക്കുന്നവർക്ക് ഇനി വരുന്ന ഓരോ ഗെയിമും നിർണായകമാണ്. കിരീടപ്പോരിലേക്ക് തിരിച്ചെത്താൻ ഗുകേഷ് നടത്തുന്ന ഓരോ നീക്കവും ശ്രദ്ധയോടെ കാണാം.",
+  "tags": [
+   "ചെസ്സ്",
+   "ഗുകേഷ്",
+   "സ്പോർട്സ്",
+   "കായികം",
+   "വാർത്തകൾ"
+  ],
+  "say": "ലോക chess പോരാട്ടത്തിന്റെ 9-ാം റൗണ്ടിൽ, ബോർഡിൽ നടന്നത് കട്ട പോരാട്ടം. FIDE ലോക ചാമ്പ്യൻഷിപ്പിലെ 9-ാം game, 41 നീക്കങ്ങൾക്കൊടുവിൽ സമനിലയിലായി. 3 point lead നേടാനുള്ള അവസരം സിന്ദാരോവിന് നഷ്ടമായി, എങ്കിലും മത്സരത്തിൽ താരം ഇപ്പോഴും മുന്നിലാണ്. ശക്തമായ തിരിച്ചുവരവിനായി ഗുകേഷ് പൊരുതുകയാണ്. ഇന്ത്യയുടെ കിരീടപ്പോരാട്ടം ശ്രദ്ധിക്കുന്നവർക്ക്, ഇനി വരുന്ന ഓരോ game-ഉം വളരെ നിർണായകമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "gukesh",
+   "sindarov",
+   "sports",
+   "worldchampionship"
+  ],
+  "beats": {
+   "cover": "GUKESH'S DRAMATIC DRAW!",
+   "cover_accent": "DRAMATIC",
+   "beats": [
+    {
+     "title": "TOTAL CHAOS?",
+     "accent": "CHAOS",
+     "query": "chess board closeup",
+     "en": "Game 9 of the World Chess Championship erupted in total chaos on the board.",
+     "ml": "World Chess Championship-ലെ ഗെയിം 9-ൽ ബോർഡിൽ മുഴുവൻ കലക്കമുണ്ടായി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "young chess player focused",
+     "en": "But actually, it was India’s teenage prodigy Gukesh who went all‑out.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഇന്ത്യയുടെ യുവ ചതുരംഗ പ്രതിഭ ഗുകേഷ്‌ മുഴുവൻ ശ്രമിച്ചു."
+    },
+    {
+     "title": "INTENSE BATTLE",
+     "accent": "BATTLE",
+     "query": "chess pieces moving",
+     "en": "He fought Sindarov for 41 moves, ending in a dramatic draw.",
+     "ml": "അവൻ സിന്ദാരോവിനോട് 41 നീക്കങ്ങൾ വരെ പോരാടി, അതിശയകരമായ ഡ്രോയിൽ അവസാനിച്ചു."
+    },
+    {
+     "title": "MISSED LEAD",
+     "accent": "MISSED",
+     "query": "chess player disappointed",
+     "en": "Sindarov missed a chance to grab a three‑point lead, keeping the match tight.",
+     "ml": "സിന്ദാരോവ് മൂന്ന് പോയിന്റ് ലീഡ് നേടാനുള്ള അവസരം നഷ്ടപ്പെടുത്തി, മത്സരം അടുത്തതാക്കി."
+    },
+    {
+     "title": "COMEBACK TIME",
+     "accent": "COMEBACK",
+     "query": "teenager hopeful",
+     "en": "Now Gukesh must rally in the remaining rounds to keep India’s hopes alive.",
+     "ml": "ഇപ്പോൾ ഗുകേഷ്‌ ശേഷിക്കുന്ന റൗണ്ടുകളിൽ തിരികെ വരാൻ ശ്രമിക്കണം, ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്താൻ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "673e53d22687",
   "created": "2026-12-04T14:10:33+05:30",
   "category": "entertainment",
@@ -2183,200 +2456,6 @@
    "vaccines",
    "health",
    "youth"
-  ]
- },
- {
-  "id": "246511547e8c",
-  "created": "2026-12-01T04:09:49+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Morningstar",
-  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25qcmNpUXNBN1B1ZVZDRFNYNXptd0tfQ09SR2l1QWkwWTBvMDFSNGc1YXl1Q3JDbUtaWE00T0FTMzFtU2V3eXdSZ3Q2UDdTMEdXRzRxZ0ZSMGhwc3BLSFRjcGEzWm10N0NYOXdTV29PTl9PVHVrc0FXblA2bnM5TnlJQVV4RFk0SFhWX1BrQ00tYTFEUkVlWXB5S0RYTjFLcW13VmZoaTJxUURGWUdzX2tyWFFibXJWcEdZ?oc=5",
-  "headline": "GTA 6 ഇറക്കത്തിന്റെ സ്വാധീനം ജിം പോക്കുകാരെയും ബാധിച്ചു",
-  "hook": "പുതിയ ഗെയിം റിലീസ് ജിമ്മിൽ പോകുന്നത് തടയുന്നു",
-  "what": "GTA 6 ന്റെ ഇറക്കം ആളുകളുടെ ജിം റൂട്ടീനെയെയും ബാധിച്ചു. ഗെയ്മർമാർ ജിമ്മിൽ പോകാനുള്ള പകരം ഗെയിം കളിക്കാൻ ഇഷ്ടപ്പെട്ടു. ജിം എറ്റൻഡൻസ് കുറയുന്നതിൽ ഈ സ്വാധീനം പ്രകടമാണ്.",
-  "why": "GTA 6 പോലുള്ള പ്രശസ്തമായ ഗെയിമുകളുടെ ഇറക്കം ദൈനംദിന ശീലങ്ങളെയും അവധിക്കാല പ്രവർത്തനങ്ങളെയും സ്വാധീനിക്കുന്നു, വ്യായാമം ഉൾപ്പെടെ. ഗെയിമിംഗും ശാരീരിക പ്രവർത്തനങ്ങളും തുല്യത പാലിക്കുന്നത് യുവ ഗെയ്മർമാർക്ക് പ്രധാനമാണ്.",
-  "tags": [
-   "GTA6",
-   "ഗെയിമിംഗ്",
-   "ഫിറ്റ്നസ്",
-   "ജിം"
-  ],
-  "say": "GTA 6 പുറത്തിറങ്ങി. ആളുകൾ ജിമ്മിൽ പോകാനുള്ള പകരം, ഈ ഗെയിം കളിക്കാൻ തുടങ്ങി. ജിം എറ്റൻഡൻസ് കുറഞ്ഞു. ഇത് എന്തുകൊണ്ടാണ്. പ്രശസ്തമായ ഗെയിമുകൾ ദൈനംദിന ശീലങ്ങളെ ബാധിക്കുന്നു. ഗെയിമിംഗും വ്യായാമവും തുല്യമായി വേണം, യുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "GTA6",
-   "gaming",
-   "fitness",
-   "gym"
-  ]
- },
- {
-  "id": "4f12a0221c61",
-  "created": "2026-12-01T02:51:32+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
-  "headline": "കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി",
-  "hook": "വിദ്യാർത്ഥികളും സ്റ്റാഫും കോടതിയുടെ ഇടപെടലില്‍ ആശ്വാസം",
-  "what": "കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി. ഇതോടെ അവരുടെ ജോലി നിലനിര്‍ത്തി.",
-  "why": "ഇത് യുവ അധ്യാപകരും സ്റ്റാഫും ജോലിയില്‍ തുടരാന്‍ സഹായിക്കുന്നു. ബന്ധപ്പെട്ടവര്‍ സര്‍വകലാശാലയുടെ അടുത്ത പ്രഖ്യാപനങ്ങള്‍ ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "കേരളം",
-   "കോടതി",
-   "CUSAT",
-   "ജോലി",
-   "വിദ്യാഭ്യാസം"
-  ],
-  "say": "വിദ്യാർത്ഥികളും സ്റ്റാഫും കോടതിയുടെ ഇടപെടലില്‍ ആശ്വാസം. കേരള ഹൈക്കോടതി CUSAT ജീവനക്കാരുടെ സസ്പെന്‍ഷന്‍ റദ്ദാക്കി. ഇതോടെ യുവ അധ്യാപകരും സ്റ്റാഫും ജോലിയില്‍ തുടരാന്‍ കഴിയും. ഇനി സർവകലാശാലയുടെ അടുത്ത പ്രഖ്യാപനങ്ങള്‍ ശ്രദ്ധിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "Court",
-   "CUSAT",
-   "Jobs",
-   "Education"
-  ],
-  "beats": {
-   "cover": "HIGH COURT REVERSES CUSAT SUSPENSION",
-   "cover_accent": "REVERSES",
-   "beats": [
-    {
-     "title": "COURT SAVED JOBS?",
-     "accent": "COURT",
-     "query": "court building exterior",
-     "en": "Did a court just rescue hundreds of university staff?",
-     "ml": "ഒരു കോടതിയാണോ നൂറുകണക്കിന് സർവകലാശാല സ്റ്റാഫിന്റെ ജോലി രക്ഷിച്ചത്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "gavel hitting block",
-     "en": "Actually, the Kerala High Court lifted their suspension.",
-     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈക്കോടതി അവരുടെ സസ്പെൻഷൻ റദ്ദാക്കി."
-    },
-    {
-     "title": "HC REVERSES SUSPENSION",
-     "accent": "REVERSES",
-     "query": "court documents being stamped",
-     "en": "The order restores every suspended employee to their original position.",
-     "ml": "ഈ ഉത്തരവിലൂടെ എല്ലാ സസ്പെൻഡ് ചെയ്ത ജീവനക്കാരെയും അവരുടെ പഴയ സ്ഥാനങ്ങളിലേക്ക് തിരിച്ചു കൊണ്ടു വരുന്നു."
-    },
-    {
-     "title": "STAFF RETURNING",
-     "accent": "RETURNING",
-     "query": "faculty walking campus",
-     "en": "Now teachers and admin staff are back on campus, ready to teach.",
-     "ml": "ഇപ്പോൾ അധ്യാപകരും അഡ്മിൻ സ്റ്റാഫും ക്യാമ്പസിലേക്ക് മടങ്ങി, ക്ലാസുകൾ ആരംഭിക്കാൻ തയ്യാറാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young faculty smiling",
-     "en": "It secures jobs for young faculty and keeps the university running smoothly.",
-     "ml": "ഇത് യുവ ഫാക്കൽറ്റിയുടെ ജോലികൾ ഉറപ്പാക്കുകയും സർവകലാശാലയുടെ പ്രവർത്തനം സുതാര്യമാക്കുകയും ചെയ്യുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d1cb4936c3f9",
-  "created": "2026-12-01T02:51:39+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "Forbes",
-  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaG9ld0EyVDRraGVBRnNsS251Q1JfM2RvUlpqVDFBb1ZJTWhiYV92VjZuOEhNakVvTGlaTElHSkdVdEJISzNZWXBGRk1tMnRWbzFwd29DMU9vVlJ5ZFJYMU5UVHFCTGRwVWU0ajFMRXlBTldFWUh2MVRHclpKLXJlbGlFQjk5RWVqZzNtZ182UzlLd3JPbUx4b0NjQ01Ga1Q2dTZmaS00d0xjRnZiRzd5UnQtQ0h2SXZ4VFd1bjFzNjZJWXE2cWNr?oc=5",
-  "headline": "WhatsApp iOS 15.1‑ലെ iPhone‑കളിൽ പിന്തുണ നിർത്തി",
-  "hook": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുവെങ്കിൽ, ആപ്പ് പ്രവർത്തിക്കാതെ പോകാം.",
-  "what": "ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ WhatsApp പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം.",
-  "why": "പഴയ ഫോൺ ഉപയോഗിക്കുന്നുവെങ്കിൽ, ചാറ്റുകൾ നഷ്ടമാകാം. നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ പരിഗണിക്കുക.",
-  "tags": [
-   "WhatsApp",
-   "iOS",
-   "iPhone",
-   "അപ്ഡേറ്റ്",
-   "ടെക്"
-  ],
-  "say": "പഴയ iPhone‑ൽ WhatsApp ഉപയോഗിക്കുന്നുണ്ടോ? ഇന്ന് മുതൽ iOS 15.1, iOS 15.4 അല്ലെങ്കിൽ അതിനേക്കാൾ പഴയ iPhone, iPad‑കളിൽ ആപ്പ് പ്രവർത്തിക്കില്ല. കുറഞ്ഞത് iOS 15.5 (iPadOS 15.5) വേണം. പഴയ ഫോൺ ഉപയോഗിച്ചാൽ ചാറ്റുകൾ നഷ്ടമാകാം. അതിനാൽ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ ഫോൺ വാങ്ങാൻ പരിഗണിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "WhatsApp",
-   "iOS",
-   "iPhone",
-   "update",
-   "tech"
-  ],
-  "beats": {
-   "cover": "YOUR WHATSAPP MAY STOP!",
-   "cover_accent": "STOP",
-   "beats": [
-    {
-     "title": "WHATSAPP STOPPING?",
-     "accent": "STOPPING",
-     "query": "iPhone WhatsApp notification",
-     "en": "Ever wondered why your WhatsApp might suddenly stop working on your iPhone?",
-     "ml": "നിങ്ങൾക്ക് ഒരിക്കൽ ചിന്തിച്ചിട്ടുണ്ടോ, നിങ്ങളുടെ iPhone‑ൽ WhatsApp അപ്രതീക്ഷിതമായി നിർത്തി പോകാൻ സാധ്യതയുണ്ടെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "software update icon",
-     "en": "But actually, WhatsApp just announced it will drop support for iOS 15.1 and older.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ WhatsApp iOS 15.1 മറ്റും അതിന് മുൻപുള്ള പതിപ്പുകൾക്ക് പിന്തുണ അവസാനിപ്പിക്കുമെന്ന് പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "NEW MINIMUM",
-     "accent": "MINIMUM",
-     "query": "iOS 15.5 update screen",
-     "en": "From today, the app needs at least iOS 15.5 (or iPadOS 15.5) to run.",
-     "ml": "ഇന്ന് മുതൽ, ആപ്പ് പ്രവർത്തിക്കാൻ കുറഞ്ഞത് iOS 15.5 അഥവാ iPadOS 15.5 വേണം."
-    },
-    {
-     "title": "WHAT HAPPENS?",
-     "accent": "HAPPENS",
-     "query": "phone with error message",
-     "en": "If you stay on 15.1 or 15.4, WhatsApp will refuse to open and you’ll lose access to chats.",
-     "ml": "നിങ്ങൾ 15.1 അഥവാ 15.4‑ൽ തുടരുകയാണെങ്കിൽ, WhatsApp തുറക്കാൻ കഴിയില്ല, ചാറ്റുകൾക്കും ആക്‌സസ് നഷ്ടമാകും."
-    },
-    {
-     "title": "WHAT TO DO?",
-     "accent": "DO",
-     "query": "iPhone settings update",
-     "en": "Check your iOS version now and update, or consider a newer iPhone – otherwise you’ll be left out.",
-     "ml": "ഇപ്പോൾ തന്നെ നിങ്ങളുടെ iOS പതിപ്പ് പരിശോധിച്ച് അപ്ഡേറ്റ് ചെയ്യുക, അല്ലെങ്കിൽ പുതിയ iPhone വാങ്ങുക – ഇല്ലെങ്കിൽ നിങ്ങൾക്ക് WhatsApp‑ൽ നിന്ന് പുറത്താക്കപ്പെടും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "834245360ce3",
-  "created": "2026-12-01T02:56:14+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-  "headline": "നിസ്റ്റയ്ക്ക് CEO സ്കാന്ഡൽ ശേഷം വലിയ ബോർഡ് മാറ്റം വേണമെന്ന് പറയുന്നു",
-  "hook": "ഒരു ചെറിയ ചിപ്പ് കമ്പനിയുടെ ബോർഡ് മാറ്റണമെന്ന് സംസാരിക്കുന്നു.",
-  "what": "നിസ്റ്റ പരമ്പരാഗതമായി വലിയ മാറ്റങ്ങൾ വരുത്താൻ ആലോചിക്കുന്നു. ഇത് CEO-നും ആലീ ഹ്യുങ്ങിനുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. അവൾ ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്നു.",
-  "why": "ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട ഒരു ചിപ്പ് കമ്പനിയുടെ നേതൃത്വത്തെക്കുറിച്ചാണ്. ഔദ്യോഗിക പ്രസ്താവനകൾ കാത്തു സൂക്ഷിക്കണം.",
-  "tags": [
-   "നിസ്റ്റ",
-   "സാങ്കേതിക",
-   "ബോർഡ്",
-   "സ്കാന്ഡൽ",
-   "ചിപ്പ്"
-  ],
-  "say": "നിസ്റ്റ എന്ന ചിപ്പ് കമ്പനിയിൽ വലിയ മാറ്റങ്ങൾ വരുന്നു. CEO സ്കാന്ഡൽ കാരണം, ബോർഡ് മാറ്റണമെന്ന് പറയുന്നു. ചൈനയ്ക്ക് വേണ്ടി സൈബർ ദൗത്യം നടത്തിയെന്ന് ആരോപിക്കപ്പെടുന്ന ആലീ ഹ്യുങ്ങിനെ കുറിച്ചാണ് കാര്യം. ഇത് ഇന്ത്യൻ യുവ സാങ്കേതിക വിദ്യാർത്ഥികൾക്ക് പ്രധാനപ്പെട്ട കാര്യമാണ്. എന്തുകൊണ്ടെന്ന് അറിയാൻ, നമ്മൾ കാത്തിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Nvidia",
-   "Tech",
-   "Board",
-   "Scandal",
-   "Chips"
   ]
  }
 ]

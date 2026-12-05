@@ -1,0 +1,88 @@
+{
+ "id": "2e70ccd8e5bf",
+ "created": "2026-12-05T15:19:57+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Chess.com",
+ "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "Gukesh Battles Sindarov To Intense Draw In World Championship Game 9",
+  "hook": "Game 9 of the World Chess Championship just ended in total chaos on the board.",
+  "what": "India's Gukesh went all-out against Sindarov in Game 9 of the FIDE World Championship match, ending in a dramatic 41-move draw. Sindarov missed an opportunity to establish a three-point lead but remains in control overall. Gukesh now faces a tough road ahead as he aims for a comeback.",
+  "why": "Chess fans tracking Indian talent on the global stage can watch Gukesh fight to stay in contention. Every remaining round will be crucial for his comeback hopes.",
+  "tags": [
+   "chess",
+   "gukesh",
+   "sindarov",
+   "sports",
+   "worldchampionship"
+  ]
+ },
+ "ml": {
+  "headline": "ലോക ചെസ് ചാമ്പ്യൻഷിപ്പ്: 9-ാം ഗെയിമിൽ ഗുകേഷിനും സിന്ദാരോവിനും സമനില",
+  "hook": "ലോക ചെസ് പോരാട്ടത്തിന്റെ 9-ാം റൗണ്ടിൽ ബോർഡിൽ നടന്നത് കനത്ത പോരാട്ടം.",
+  "what": "FIDE ലോക ചാമ്പ്യൻഷിപ്പിലെ 9-ാം ഗെയിമിൽ ഗുകേഷും സിന്ദാരോവും തമ്മിലുള്ള മത്സരം 41 നീക്കങ്ങൾക്കൊടുവിൽ സമനിലയിൽ അവസാനിച്ചു. 3 പോയിന്റിന്റെ ലീഡ് നേടാനുള്ള അവസരം സിന്ദാരോവിന് നഷ്ടമായെങ്കിലും മത്സരത്തിൽ താരം ആധിപത്യം തുടരുകയാണ്. തിരിച്ചുവരവിനായി കടുത്ത പോരാട്ടമാണ് ഇപ്പോൾ ഗുകേഷ് നടത്തുന്നത്.",
+  "why": "ലോകവേദിയിൽ നടക്കുന്ന ഇന്ത്യയുടെ പോരാട്ടം ശ്രദ്ധിക്കുന്നവർക്ക് ഇനി വരുന്ന ഓരോ ഗെയിമും നിർണായകമാണ്. കിരീടപ്പോരിലേക്ക് തിരിച്ചെത്താൻ ഗുകേഷ് നടത്തുന്ന ഓരോ നീക്കവും ശ്രദ്ധയോടെ കാണാം.",
+  "tags": [
+   "ചെസ്സ്",
+   "ഗുകേഷ്",
+   "സ്പോർട്സ്",
+   "കായികം",
+   "വാർത്തകൾ"
+  ],
+  "say": "ലോക chess പോരാട്ടത്തിന്റെ 9-ാം റൗണ്ടിൽ, ബോർഡിൽ നടന്നത് കട്ട പോരാട്ടം. FIDE ലോക ചാമ്പ്യൻഷിപ്പിലെ 9-ാം game, 41 നീക്കങ്ങൾക്കൊടുവിൽ സമനിലയിലായി. 3 point lead നേടാനുള്ള അവസരം സിന്ദാരോവിന് നഷ്ടമായി, എങ്കിലും മത്സരത്തിൽ താരം ഇപ്പോഴും മുന്നിലാണ്. ശക്തമായ തിരിച്ചുവരവിനായി ഗുകേഷ് പൊരുതുകയാണ്. ഇന്ത്യയുടെ കിരീടപ്പോരാട്ടം ശ്രദ്ധിക്കുന്നവർക്ക്, ഇനി വരുന്ന ഓരോ game-ഉം വളരെ നിർണായകമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "gukesh",
+   "sindarov",
+   "sports",
+   "worldchampionship"
+  ]
+ },
+ "beats": {
+  "cover": "GUKESH'S DRAMATIC DRAW!",
+  "cover_accent": "DRAMATIC",
+  "beats": [
+   {
+    "title": "TOTAL CHAOS?",
+    "accent": "CHAOS",
+    "query": "chess board closeup",
+    "en": "Game 9 of the World Chess Championship erupted in total chaos on the board.",
+    "ml": "World Chess Championship-ലെ ഗെയിം 9-ൽ ബോർഡിൽ മുഴുവൻ കലക്കമുണ്ടായി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "young chess player focused",
+    "en": "But actually, it was India’s teenage prodigy Gukesh who went all‑out.",
+    "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഇന്ത്യയുടെ യുവ ചതുരംഗ പ്രതിഭ ഗുകേഷ്‌ മുഴുവൻ ശ്രമിച്ചു."
+   },
+   {
+    "title": "INTENSE BATTLE",
+    "accent": "BATTLE",
+    "query": "chess pieces moving",
+    "en": "He fought Sindarov for 41 moves, ending in a dramatic draw.",
+    "ml": "അവൻ സിന്ദാരോവിനോട് 41 നീക്കങ്ങൾ വരെ പോരാടി, അതിശയകരമായ ഡ്രോയിൽ അവസാനിച്ചു."
+   },
+   {
+    "title": "MISSED LEAD",
+    "accent": "MISSED",
+    "query": "chess player disappointed",
+    "en": "Sindarov missed a chance to grab a three‑point lead, keeping the match tight.",
+    "ml": "സിന്ദാരോവ് മൂന്ന് പോയിന്റ് ലീഡ് നേടാനുള്ള അവസരം നഷ്ടപ്പെടുത്തി, മത്സരം അടുത്തതാക്കി."
+   },
+   {
+    "title": "COMEBACK TIME",
+    "accent": "COMEBACK",
+    "query": "teenager hopeful",
+    "en": "Now Gukesh must rally in the remaining rounds to keep India’s hopes alive.",
+    "ml": "ഇപ്പോൾ ഗുകേഷ്‌ ശേഷിക്കുന്ന റൗണ്ടുകളിൽ തിരികെ വരാൻ ശ്രമിക്കണം, ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്താൻ."
+   }
+  ],
+  "ml_ok": true
+ }
+}

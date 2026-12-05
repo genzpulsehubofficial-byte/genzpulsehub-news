@@ -1,0 +1,82 @@
+{
+ "id": "28fbf5d5ea1a",
+ "created": "2026-12-05T15:19:31+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Sacnilk",
+ "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "Nithiin's New Film Alias Rukmini Sees Slow Box Office Start",
+  "hook": "Curious about how Nithiin's new relationship drama is doing in theatres?",
+  "what": "Actor Nithiin's new Telugu release Alias Rukmini has witnessed a slow opening at the box office. The movie marks the Telugu debut of actor Aafiya Sayed, who stepped away from corporate life to act. Initial critical reviews have highlighted strong performances despite calling it an uneven relationship drama.",
+  "why": "Movie buffs tracking this weekend's new cinema releases can check audience and critic reception before heading to theatres.",
+  "tags": [
+   "AliasRukmini",
+   "Nithiin",
+   "BoxOffice",
+   "TeluguMovies"
+  ]
+ },
+ "ml": {
+  "headline": "നിതിൻ ചിത്രം 'ഏലിയാസ് രുക്മിണി' തിയേറ്ററുകളിൽ; ബോക്സ് ഓഫീസിൽ പതിഞ്ഞ തുടക്കം",
+  "hook": "നിതിന്റെ പുതിയ സിനിമയ്ക്ക് തിയേറ്ററുകളിൽ എങ്ങനെയുണ്ട് പ്രതികരണം എന്ന് അറിയണ്ടേ?",
+  "what": "നിതിൻ പ്രധാന വേഷത്തിലെത്തിയ പുതിയ ചിത്രമായ 'ഏലിയാസ് രുക്മിണി'ക്ക് തിയേറ്ററുകളിൽ സാവധാനത്തിലുള്ള തുടക്കമാണ് ലഭിച്ചിരിക്കുന്നത്. കോർപ്പറേറ്റ് കരിയർ ഉപേക്ഷിച്ച് സിനിമയിലെത്തിയ ആഫിയ സയീദിന്റെ ആദ്യ തെലുങ്ക് ചിത്രമാണിത്. മികച്ച അഭിനയ മുഹൂർത്തങ്ങൾ ഉണ്ടെങ്കിലും ഇതൊരു സാധാരണ ഡ്രാമ മാത്രമാണെന്നാണ് ആദ്യ പ്രതികരണങ്ങൾ.",
+  "why": "തിയേറ്ററുകളിലെ ആദ്യ പ്രതികരണങ്ങൾ മനസ്സിലാക്കി ടിക്കറ്റ് എടുക്കാൻ ഇത് പ്രേക്ഷകരെ സഹായിക്കും.",
+  "tags": [
+   "ഏലിയാസ്രുക്മിണി, നിതിൻ, തെലുങ്ക്സിനിമ, ബോക്സ്ഓഫീസ്"
+  ],
+  "say": "നിതിന്റെ പുതിയ സിനിമയ്ക്ക് തിയേറ്ററുകളിൽ എങ്ങനെയുണ്ട് പ്രതികരണം എന്ന് അറിയണ്ടേ? നിതിൻ പ്രധാന വേഷത്തിലെത്തിയ 'ഏലിയാസ് രുക്മിണി'ക്ക്, box office-ൽ പതിഞ്ഞ തുടക്കമാണ് കിട്ടിയിരിക്കുന്നത്. corporate ജോലി ഉപേക്ഷിച്ച് സിനിമയിലെത്തിയ ആഫിയ സയീദിന്റെ ആദ്യ തെലുങ്ക് ചിത്രമാണിത്. മികച്ച ചില അഭിനയ മുഹൂർത്തങ്ങൾ ഉണ്ടെങ്കിലും, ഇതൊരു സാധാരണ drama മാത്രമാണെന്നാണ് ആദ്യ പ്രതികരണങ്ങൾ. തിയേറ്ററുകളിലെ പ്രതികരണങ്ങൾ അറിഞ്ഞ് സിനിമയ്ക്ക് ടിക്കറ്റ് എടുക്കാൻ ഇത് സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AliasRukmini",
+   "Nithiin",
+   "BoxOffice",
+   "TeluguMovies"
+  ]
+ },
+ "beats": {
+  "cover": "ALIAS RUKMINI SLOW START",
+  "cover_accent": "RUKMINI",
+  "beats": [
+   {
+    "title": "BIG CINEMA RELEASE?",
+    "accent": "RELEASE",
+    "query": "cinema theatre crowd",
+    "en": "Wondering how actor Nithiin's brand-new relationship drama is actually performing in theatres?",
+    "ml": "നടൻ Nithiin-ന്റെ പുതിയ relationship drama തിയേറ്ററുകളിൽ എങ്ങനെ പോകുന്നു എന്ന് ആലോചിക്കുകയാണോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "empty cinema seats",
+    "en": "But actually, his new Telugu film Alias Rukmini has witnessed a slow opening at the box office.",
+    "ml": "എന്നാൽ അദ്ദേഹത്തിന്റെ പുതിയ Telugu റിലീസായ Alias Rukmini ബോക്സ് ഓഫീസിൽ വളരെ slow ആയ ഒരു തുടക്കമാണ് കണ്ടത്."
+   },
+   {
+    "title": "FROM CORPORATE LIFE",
+    "accent": "CORPORATE",
+    "query": "corporate office worker",
+    "en": "This movie marks the Telugu debut of actor Aafiya Sayed, who stepped away from corporate life to act.",
+    "ml": "corporate ജോലി ഉപേക്ഷിച്ച് അഭിനയത്തിലേക്ക് വന്ന Aafiya Sayed-ന്റെ ആദ്യ Telugu ചിത്രം കൂടിയാണിത്."
+   },
+   {
+    "title": "THE REVIEWS ARE IN",
+    "accent": "REVIEWS",
+    "query": "film critic review",
+    "en": "Initial critical reviews called it an uneven relationship drama, even though they highlighted strong performances.",
+    "ml": "ചിത്രം ഒരു uneven relationship drama ആണെന്നാണ് ആദ്യ റിവ്യൂകൾ പറയുന്നത്. എങ്കിലും താരങ്ങളുടെ മികച്ച performances അവർ എടുത്തുപറയുന്നുണ്ട്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "checking mobile phone",
+    "en": "If you are tracking this weekend's releases, you can check audience and critic reception before heading to theatres.",
+    "ml": "ഈ weekend റിലീസുകൾ ട്രാക്ക് ചെയ്യുന്നവരാണെങ്കിൽ, തിയേറ്ററിലേക്ക് പോകുന്നതിന് മുൻപ് പ്രേക്ഷകരുടെയും critics-ന്റെയും പ്രതികരണങ്ങൾ അറിയാൻ ഇത് സഹായിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

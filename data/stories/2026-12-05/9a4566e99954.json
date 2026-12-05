@@ -1,0 +1,85 @@
+{
+ "id": "9a4566e99954",
+ "created": "2026-12-05T15:18:10+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-officials-barred-from-posting-wildlife-videos-ptix90kkwnh",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "Sabarimala Officials Banned From Posting Wildlife Videos on Social Media",
+  "hook": "Thinking of filming reels on the Sabarimala route? Big camera rules just dropped.",
+  "what": "The Travancore Devaswom Board has ordered officials not to film or post videos of wildlife found along the forest trekking path. In addition, using mobile phones for photography has been banned at Sannidhanam.",
+  "why": "If you or your family are visiting the temple, be aware that phone photography is restricted and forest rules are strictly enforced.",
+  "tags": [
+   "sabarimala",
+   "keralanews",
+   "wildlife",
+   "socialmediaban"
+  ]
+ },
+ "ml": {
+  "headline": "ശബരിമലയിലെ വന്യജീവി ദൃശ്യങ്ങൾ social media-യിൽ പങ്കുവെക്കുന്നതിന് ഉദ്യോഗസ്ഥർക്ക് വിലക്ക്",
+  "hook": "ശബരിമല യാത്രയിൽ phone-ൽ ദൃശ്യങ്ങൾ പകർത്താൻ plan ഉണ്ടോ? കർശന നിയന്ത്രണങ്ങൾ വന്നിട്ടുണ്ട്!",
+  "what": "ശബരിമല വനപാതയിലെ വന്യജീവികളുടെ ദൃശ്യങ്ങൾ പകർത്തരുതെന്നും social media-യിൽ പങ്കുവെക്കരുതെന്നും തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് ഉദ്യോഗസ്ഥർക്ക് നിർദേശം നൽകി. ഇതിനൊപ്പം സന്നിധാനത്ത് mobile phone ഉപയോഗിച്ചുള്ള photography-ക്കും കർശന വിലക്കേർപ്പെടുത്തിയിട്ടുണ്ട്.",
+  "why": "ശബരിമല തീർത്ഥാടനത്തിന് പോകുന്നവർ സന്നിധാനത്തെ photo നിയന്ത്രണങ്ങളും വനപാതയിലെ സുരക്ഷാ നിർദേശങ്ങളും കൃത്യമായി പാലിക്കുക.",
+  "tags": [
+   "ശബരിമല",
+   "കേരളം",
+   "വന്യജീവികൾ",
+   "നിയന്ത്രണം"
+  ],
+  "say": "ശബരിമല യാത്രയിൽ phone-ൽ വീഡിയോകൾ പകർത്താൻ plan ഉണ്ടോ? എങ്കിൽ, ചില കർശന നിയന്ത്രണങ്ങൾ വന്നിട്ടുണ്ട്. ശബരിമല വനപാതയിലെ വന്യജീവികളുടെ ദൃശ്യങ്ങൾ പകർത്തരുതെന്നും, social media-യിൽ പങ്കുവെക്കരുതെന്നും, തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് ഉദ്യോഗസ്ഥർക്ക് നിർദേശം നൽകി. ഇതിനൊപ്പം, സന്നിധാനത്ത് mobile phone ഉപയോഗിച്ചുള്ള photography-ക്കും കടുത്ത വിലക്കുണ്ട്. അതുകൊണ്ട് ശബരിമലയിലേക്ക് പോകുന്നവർ, സന്നിധാനത്തെ photo നിയന്ത്രണങ്ങളും, വനപാതയിലെ സുരക്ഷാ നിർദേശങ്ങളും കൃത്യമായി പാലിക്കാൻ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "sabarimala",
+   "keralanews",
+   "wildlife",
+   "socialmediaban"
+  ]
+ },
+ "beats": {
+  "cover": "NO MORE SABARIMALA REELS?",
+  "cover_accent": "REELS",
+  "beats": [
+   {
+    "title": "REELS AT SABARIMALA?",
+    "accent": "SABARIMALA",
+    "query": "forest trekking path",
+    "en": "Thinking of filming reels on the Sabarimala route? You need to hear this first.",
+    "ml": "ശബരിമല യാത്രയിൽ അടിപൊളി reels എടുക്കാൻ പ്ലാൻ ഉണ്ടോ? എങ്കിൽ ഇതൊന്ന് കേൾക്കണം."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "smartphone recording ban",
+    "en": "Big new camera rules have just dropped for everyone heading to the temple.",
+    "ml": "കാരണം, ശബരിമല പാതയിൽ ഇപ്പോൾ കർശനമായ പുതിയ ക്യാമറ നിയമങ്ങൾ വന്നിരിക്കുകയാണ്."
+   },
+   {
+    "title": "WILDLIFE VIDEO BAN",
+    "accent": "BAN",
+    "query": "forest wild animals",
+    "en": "The Travancore Devaswom Board has ordered officials not to film or post videos of wildlife found along the trekking path.",
+    "ml": "കാട്ടുപാതയിലെ വന്യമൃഗങ്ങളുടെ വീഡിയോ എടുക്കാനോ social media-യിൽ പോസ്റ്റ് ചെയ്യാനോ പാടില്ലെന്ന് Travancore Devaswom Board ഉദ്യോഗസ്ഥർക്ക് നിർദ്ദേശം നൽകി കഴിഞ്ഞു."
+   },
+   {
+    "title": "NO PHONES AT SANNIDHANAM",
+    "accent": "PHONES",
+    "query": "temple crowd security",
+    "en": "In addition, using mobile phones for photography has been completely banned at Sannidhanam.",
+    "ml": "ഇതിനുപുറമേ, സന്നിധാനത്ത് mobile phones ഉപയോഗിച്ചുള്ള ഫോട്ടോഗ്രഫിക്കും പൂർണ്ണ വിലക്കുണ്ട്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "pilgrims walking forest",
+    "en": "If you or your family are visiting the temple, be aware that phone photography is restricted and forest rules are strictly enforced.",
+    "ml": "നിങ്ങളോ കുടുംബമോ അങ്ങോട്ട് പോകുന്നുണ്ടെങ്കിൽ, ഫോൺ ഫോട്ടോഗ്രഫി നിയന്ത്രണങ്ങളും ഫോറസ്റ്റ് നിയമങ്ങളും കർശനമായി പാലിക്കാൻ ഓർക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "9344afe3543a",
+ "created": "2026-12-05T15:17:43+05:30",
+ "category": "headlines",
+ "region": "kl",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODc0Mno2Q19IM0hMelQxNDZENlh2ZVJmYUtvYk1HbURLa1B6LTZrSXZVSXQxa2llend1SUtCNjRCajBwdG5HbjNDSzRBemhXc3RqLWJqX1hrRHRfTGpWMzFrZUM2VlZBUWRkXzlJSlhmMkt4UHZYUkRTc0t6ekNPaUk3NXlSVWZIb2RGcUVhS3g5OWtoVzB5YUxiSmlVSUYwVFNoTTdTczZiRndmbmtsT2Jjc2RDUUw2RWNoZEhFWnhaTkFuZzVF0gHMAUFVX3lxTE1uanlyYWxsSnVpVlpaNW1JenF0Q2NhMF9xeVhJVWpQTy0zMldSLXhwRUJHWm9HdG5VQndHN1V1VWpZTFlnQkZpZjc0SlNzZG04Zl8weWdrRXNLb2dTZHA3TE9ZWXFYRm40T3ZzaVR2VXhqSld2TnNxX09zZnpadkxqX2d2N3hRRzUtUVBCeDFtQmFPUmYtaHhlV0E4ZDFwaTMtU1VyUjVUZ2g0VDJ5ck0zVkxxUHRSd3J3Zm1uQzBDelp5MU85c2RlZzBndA?oc=5",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Sabarimala Board Expands Booking Slots to Cut Crowds",
+  "hook": "More slots mean less waiting for pilgrims.",
+  "what": "The Sabarimala temple authority announced it will add more online and on‑spot reservation slots. The move aims to reduce the heavy rush during pilgrimages.",
+  "why": "Less crowding can make the visit safer and smoother for young travelers planning a trip.",
+  "tags": [
+   "Sabarimala",
+   "pilgrimage",
+   "booking",
+   "travel",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "ശബരിമലയിൽ ബുക്കിങ് സ്ലോട്ടുകൾ കൂട്ടി ദേവസ്വം ബോർഡ്",
+  "hook": "ഇനി കാത്തിരിപ്പ് കുറയും, കൂടുതൽ പേർക്ക് ദർശനം!",
+  "what": "ശബരിമലയിൽ online, spot booking സ്ലോട്ടുകൾ വർധിപ്പിക്കാൻ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വലിയ തിരക്ക് ഒഴിവാക്കാനാണ് ഈ നീക്കം.",
+  "why": "തിരക്ക് കുറയുന്നത് മല കയറുന്ന യുവ തീർഥാടകർക്ക് യാത്ര കൂടുതൽ സുരക്ഷിതവും സൗകര്യപ്രദവുമാക്കും.",
+  "tags": [
+   "ശബരിമല",
+   "യാത്ര",
+   "ബുക്കിംഗ്",
+   "പിലഗ്രിമേജ്",
+   "ഇന്ത്യ"
+  ],
+  "say": "കൂടുതൽ slots എത്തി, ഇനി കാത്തിരിപ്പ് കുറയും! ശബരിമലയിൽ online, spot booking സ്ലോട്ടുകൾ വർധിപ്പിക്കാൻ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വലിയ തിരക്ക് നിയന്ത്രിക്കാനാണ് ഈ മാറ്റം. തിരക്ക് കുറഞ്ഞാൽ, മല കയറുന്ന യുവ തീർഥാടകർക്ക് ദർശനം കൂടുതൽ സുരക്ഷിതവും എളുപ്പവുമാകും.",
+  "ok": true,
+  "tags_en": [
+   "Sabarimala",
+   "pilgrimage",
+   "booking",
+   "travel",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "EASIER SABARIMALA VISITS AHEAD",
+  "cover_accent": "SABARIMALA",
+  "beats": [
+   {
+    "title": "ENDLESS WAITING LINES?",
+    "accent": "WAITING",
+    "query": "crowded temple line",
+    "en": "Planning a visit to Sabarimala and worried about those exhausting, never-ending queues?",
+    "ml": "ശബരിമലയിലേക്ക് പോകാൻ പ്ലാൻ ചെയ്യുമ്പോൾ ആ നീണ്ട ക്യൂ ഓർത്ത് പേടിയാണോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "smartphone booking app",
+    "en": "But actually, the wait is about to get much shorter for pilgrims.",
+    "ml": "എന്നാൽ ഇനി തീർത്ഥാടകർക്ക് അത്രയധികം കാത്തുനിൽക്കേണ്ടി വരില്ല."
+   },
+   {
+    "title": "MORE BOOKING SLOTS",
+    "accent": "SLOTS",
+    "query": "online calendar booking",
+    "en": "The Sabarimala temple authority announced it is expanding online reservation slots.",
+    "ml": "ശബരിമല ക്ഷേത്ര അതോറിറ്റി കൂടുതൽ online reservation slots കൊണ്ടുവരുമെന്ന് പ്രഖ്യാപിച്ചു."
+   },
+   {
+    "title": "BEATING THE RUSH",
+    "accent": "RUSH",
+    "query": "pilgrims walking pathway",
+    "en": "They are also adding more on-spot slots to manage the heavy rush during pilgrimages.",
+    "ml": "തീർത്ഥാടന സമയത്തെ വൻ തിരക്ക് കുറയ്ക്കാൻ on-spot slots കൂടി അധികമായി നൽകുന്നുണ്ട്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young travelers smiling",
+    "en": "Less crowding means the trip will be much safer and smoother for young travelers.",
+    "ml": "തിരക്ക് കുറയുന്നത് യാത്ര പ്ലാൻ ചെയ്യുന്ന ചെറുപ്പക്കാർക്ക് സന്ദർശനം കൂടുതൽ safe ആക്കും, smooth ആക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
