@@ -1,0 +1,85 @@
+{
+ "id": "2980119bdce7",
+ "created": "2026-12-06T23:48:26+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/car-plunges-into-gujarat-canal-4-cops-killed-ex-armyman-swims-to-safety-12426308#publisher=newsstand",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Car Falls Into Canal",
+  "hook": "Tragic accident claims lives of cops in Gujarat",
+  "what": "A car plunged into a canal in Gujarat, resulting in the deaths of four police officers. Two bystanders were also injured in the incident. An ex-armyman managed to swim to safety.",
+  "why": "This incident highlights the importance of road safety and being prepared for emergencies. It's a reminder for young Indians to be cautious while traveling.",
+  "tags": [
+   "Gujarat",
+   "car accident",
+   "road safety",
+   "tragedy"
+  ]
+ },
+ "ml": {
+  "headline": "കാർ കാൽവായിലേക്ക് വീണു",
+  "hook": "ഗുജരാത്തിൽ ദുര്യോഗം, പോലീസുകാർ മരിച്ചു",
+  "what": "ഗുജരാത്തിലെ ഒരു കാൽവായിൽ ഒരു കാർ വീണ് 4 പോലീസുകാർ മരിച്ചു. 2 ബൈക്കുകാർക്ക് പരിക്കേറ്റു. ഒരു മുൻ സൈനികൻ സുരക്ഷിതമായി നീന്തിയെത്തി.",
+  "why": "റോഡ് സുരക്ഷയുടെ പ്രാധാന്യത്തെക്കുറിച്ചും ആകസ്മികങ്ങൾക്ക് തയ്യാറെടുക്കുന്നതിന്റെ പ്രാധാന്യത്തെക്കുറിച്ചും ഈ സംഭവം ഓർമ്മിപ്പിക്കുന്നു. യാത്ര ചെയ്യുമ്പോൾ ജാഗ്രത പാലിക്കാൻ യുവ ഇന്ത്യക്കാർക്ക് ഓർമ്മപ്പെടുത്തുന്നു.",
+  "tags": [
+   "ഗുജരാത്ത്",
+   "കാർ അപകടം",
+   "റോഡ് സുരക്ഷ",
+   "ദുര്യോഗം"
+  ],
+  "say": "ഗുജരാത്തിൽ ഒരു ദുര്യോഗം നടന്നു. ഒരു കാർ കാൽവായിലേക്ക് വീണു. 4 പോലീസുകാർ മരിച്ചു. 2 ബൈക്കുകാർക്ക് പരിക്കേറ്റു. ഒരു മുൻ സൈനികൻ സുരക്ഷിതമായി നീന്തിയെത്തി. ഇത് യാത്ര ചെയ്യുമ്പോൾ ജാഗ്രത പാലിക്കണം എന്ന് ഓർമ്മപ്പെടുത്തുന്നു. റോഡ് സുരക്ഷ വളരെ പ്രധാനമാണ്. ആകസ്മികങ്ങൾക്ക് തയ്യാറെടുക്കുന്നത് രക്ഷയാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Gujarat",
+   "car accident",
+   "road safety",
+   "tragedy"
+  ]
+ },
+ "beats": {
+  "cover": "COPS DIE IN CANAL",
+  "cover_accent": "COPS",
+  "beats": [
+   {
+    "title": "TRAGIC ACCIDENT",
+    "accent": "TRAGIC",
+    "query": "car accident footage",
+    "en": "A tragic accident in Gujarat has claimed the lives of four police officers. A car fell into a canal, resulting in their deaths.",
+    "ml": "Gujarat ile ethiyoru tragic accident, 4 police udyogastharkku jeevitham harichu. Car canal ile veezhumbrannu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial canal footage",
+    "en": "But actually, this incident wasn't just a simple accident. It involved a car plunging into a canal, putting many lives at risk.",
+    "ml": "Pakshe, ithu oru sadharanamaya accident alla, car canal ile veezhumbrannu, aanayum polulla jeevitham risk ilakkum."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "emergency response team",
+    "en": "Two bystanders were injured in the incident, while an ex-armyman managed to swim to safety. This incident raises questions about emergency preparedness.",
+    "ml": "2 bystanders kayambeejeduthu, ex-armyman oru albhuthamaya sthitiyil nirapadhichu, ethu oru prashnamundakki vazhthu, emergency ayaadhanam ennu."
+   },
+   {
+    "title": "ROAD SAFETY",
+    "accent": "SAFETY",
+    "query": "road safety awareness",
+    "en": "This incident highlights the importance of road safety and being prepared for emergencies. It's a crucial reminder for all of us.",
+    "ml": "Ithu road safety, emergency ayaadhanam enna vishesham undakki vazhthu, nammalokke oru prashnamundakki vazhthu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians traveling",
+    "en": "So, why does this matter to you? As a young Indian, it's essential to be cautious while traveling and to prioritize road safety.",
+    "ml": "Ningalode virodham, ennu ithu nammalokke ennu vishesham undakki vazhthu? Nammal young Indians aayirunnu, travelingl kayum, road safety oru pradhanam undakki vazhthu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

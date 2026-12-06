@@ -1,0 +1,95 @@
+{
+ "id": "3c0c5f373bef",
+ "created": "2026-12-06T23:46:14+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Congress clinches half of Ladakh hill council seats",
+  "hook": "A major win for Congress in Ladakh's local bodies.",
+  "what": "The party secured 50 out of 100 seats in the Ladakh Autonomous Hill Development Council elections, while the BJP won 20 seats. Congress also gained control of the Leh Municipal Committee.",
+  "why": "This shift could influence development projects and youth opportunities in the region. Stay informed about local governance changes.",
+  "tags": [
+   "Ladakh",
+   "Congress",
+   "BJP",
+   "local elections",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "ലഡാഖ് ഹിൽ കൗൺസിലിൽ പകുതി സീറ്റുകളുമായി കോൺഗ്രസ്",
+  "hook": "ലഡാഖിലെ പ്രാദേശിക ഭരണകൂടങ്ങളിൽ കോൺഗ്രസിന് വൻ വിജയം.",
+  "what": "ലഡാഖ് ഓട്ടോണമസ് ഹിൽ ഡെവലപ്‌മെന്റ് കൗൺസിൽ തിരഞ്ഞെടുപ്പിൽ 100 സീറ്റുകളിൽ 50 എണ്ണം കോൺഗ്രസ് സ്വന്തമാക്കി. BJP-ക്ക് 20 സീറ്റുകൾ മാത്രമാണ് ലഭിച്ചത്. കൂടാതെ ലെഹ് മുനിസിപ്പൽ കമ്മിറ്റിയുടെ നിയന്ത്രണവും കോൺഗ്രസ് കൈക്കലാക്കി.",
+  "why": "ഈ വിജയം പ്രദേശത്തെ വികസന പദ്ധതികളിലും യുവാക്കൾക്കുള്ള അവസരങ്ങളിലും വലിയ മാറ്റങ്ങൾ ഉണ്ടാക്കിയേക്കാം. പ്രാദേശിക ഭരണത്തിലെ ഈ മാറ്റങ്ങൾ ശ്രദ്ധേയമാണ്.",
+  "tags": [
+   "Ladakh",
+   "Congress",
+   "BJP",
+   "പ്രാദേശികതിരഞ്ഞെടുപ്പ്",
+   "യുവാക്കൾ"
+  ],
+  "say": "ലഡാഖിൽ നിന്ന് ഒരു വലിയ വാർത്തയാണ് വരുന്നത്. അവിടുത്തെ പ്രാദേശിക ഭരണകൂടങ്ങളിൽ കോൺഗ്രസിന് വൻ വിജയമായി. Ladakh Autonomous Hill Development Council തിരഞ്ഞെടുപ്പിൽ, 100 സീറ്റുകളിൽ 50 എണ്ണം കോൺഗ്രസ് നേടി. BJP-ക്ക് കിട്ടിയത് വെറും 20 സീറ്റുകൾ മാത്രം. അതുപോലെ Leh Municipal Committee-യുടെ നിയന്ത്രണവും ഇപ്പോൾ കോൺഗ്രസിന്റെ കൈയിലാണ്. ഈ മാറ്റം ലഡാഖിലെ വികസന കാര്യങ്ങളിലും, യുവാക്കൾക്കുള്ള ജോലി സാധ്യതകളിലും വലിയ സ്വാധീനം ചെലുത്തിയേക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Ladakh",
+   "Congress",
+   "BJP",
+   "local elections",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "LADAKH ELECTION RESULTS",
+  "cover_accent": "RESULTS",
+  "beats": [
+   {
+    "title": "BIG WIN FOR CONGRESS",
+    "accent": "CONGRESS",
+    "query": "election results board",
+    "en": "Congress has secured a major win in Ladakh's local elections. They won 50 out of 100 seats in the Ladakh Autonomous Hill Development Council elections.",
+    "ml": "Congress, Ladakh ile local election il won 50 seats, 100 il undu, Ladakh Autonomous Hill Development Council election il."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "election map Ladakh",
+    "en": "But actually, this win could have a bigger impact than you think. The BJP won 20 seats, but Congress gained control of the Leh Municipal Committee.",
+    "ml": "Pakshe, actually, ithu vila wonnum valare vishalamaya impact undu, BJP 20 seats won, Congress Leh Municipal Committee ile control undu."
+   },
+   {
+    "title": "HOW DID IT HAPPEN",
+    "accent": "HAPPEN",
+    "query": "voters queue Ladakh",
+    "en": "So, how did Congress manage to secure half of the seats? The people of Ladakh have spoken, and their votes have made a difference.",
+    "ml": "Congress 50 seats ethiyathu, athu eppam happened, Ladakh ile janangal voted, avare vote made a difference."
+   },
+   {
+    "title": "WHAT DOES IT MEAN",
+    "accent": "MEAN",
+    "query": "development projects Ladakh",
+    "en": "This shift in power could influence development projects and youth opportunities in the region. It's essential to stay informed about local governance changes.",
+    "ml": "Ithu power shift, development projects ile youth opportunities ile influence cheyyum, local governance changes ile informed aanothiriyaam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing news",
+    "en": "So, why does this matter to you? Staying updated on local news can help you understand the changes happening around you.",
+    "ml": "Ithu enikku ethra matter undo, local news ile updated aanothiriyaam, ningalude choril happening changes manasilaavanothiriyaam."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "iPhone news app",
+    "en": "Stay informed, and stay ahead. Follow local news and updates to be in the know.",
+    "ml": "Informed aanothiriyaam, ahead aanothiriyaam, local news ile updates follow cheyyuo, ningalude know ile aanothiriyaam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

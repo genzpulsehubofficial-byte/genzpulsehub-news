@@ -1,0 +1,82 @@
+{
+ "id": "3cab62cb98ba",
+ "created": "2026-12-06T23:47:36+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlRuQTI1cjBoV2dhckdKbUIwMlJWS0hHMTB1TVVScU1rX2w5bUdlNGNldFNSYjRSXzBDa0lTVDZ4d2N4REM5SExWdG50MC1VcFNsYm5Lc2s3aG5pVWxhSWYwYnRHTWt5VWk3SHRWY2VHZ09LalBSeWF5R080aFQyQXVqX3ZGeWhXWGR6TGFaZ182NE1SaGNWSzdTQWpiWElFTXdQZ1puR2p1dlBkM2RELW5yeGJrWUlReXZYa0VXVHgxTlZpYWVQajRRM1k2Vjl6QmhNSWpwU3Q1WnVHZ1U2blNUd9IB6AFBVV95cUxNMXdtSE9hN1dlUVQ5UUVuZUJaRHJPaVhRaWFNQ1NHc1g2dFZEYTFlN0VrQWVWcS1zNXlFS3dmT0N1N1JERTU1TVpMVEFjYVNlMTd6dzROem9PNVZ6bUNHaDc4S3I3eGJDckR3bVNrd2ZVNXBza2xSUWRFSTk3bDVRSkNHNkFjaGF4ODZzcjFxc1FGVy10RWdobS1UUWlhRHZQSS1MZVk2UEtlVmlTVXdnZkYyZ1ZuOXhnaVRBT1VZeFQ3REtFcWZ3YWRqekVuUWVTTGljcHR1NkJMcTdOWXJ1NGo0Rk5SUV94?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Kerala Leaders Clash",
+  "hook": "Christmas Eve sparks controversy in Kerala politics",
+  "what": "A dispute has arisen among Kerala leaders regarding the Parliament sitting on Christmas Eve. The leaders are at odds over the scheduling. This has led to a clash between them.",
+  "why": "This matter is significant for young Indians as it affects the political landscape of Kerala. It's essential for them to stay informed about such developments.",
+  "tags": [
+   "Kerala Politics",
+   "Christmas Eve",
+   "Parliament"
+  ]
+ },
+ "ml": {
+  "headline": "കേരളത്തിലെ നേതാക്കൾക്കിടയിൽ അഭിപ്രായവ്യത്യാസം",
+  "hook": "ക്രിസ്മസ് ഈവിലെ പാർലമെന്റ് സമ്മേളനം വിവാദത്തിലേക്ക് നയിക്കുന്നു",
+  "what": "ക്രിസ്മസ് ഈവിന് പാർലമെന്റ് സമ്മേളനം നടക്കും. ഷെഡ്യൂളിലെ മാറ്റം കാരണം കേരളത്തിലെ നേതാക്കൾക്കിടയിൽ തകരാറ് ഉണ്ടായിരിക്കുന്നു.",
+  "why": "കേരളത്തിന്റെ രാഷ്ട്രീയ ഘടനയെ ഇത് സ്വാധീനിക്കുന്നതിനാൽ ഇത് യുവാക്കൾക്ക് പ്രധാനപ്പെട്ടതാണ്. ഈ കാര്യങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "കേരള രാഷ്ട്രീയം",
+   "ക്രിസ്മസ് ഈവ്",
+   "പാർലമെന്റ്"
+  ],
+  "say": "ക്രിസ്മസ് ഈവിന് പാർലമെന്റ് സമ്മേളനം നടക്കും. ഇത് കേരളത്തിലെ നേതാക്കൾക്കിടയിൽ വിവാദത്തിലേക്ക് നയിക്കുന്നു. ഷെഡ്യൂളിലെ മാറ്റമാണ് കാരണം. കേരളത്തിന്റെ രാഷ്ട്രീയ ചിത്രത്തെ ഇത് ബാധിക്കുന്നതിനാൽ, യുവാക്കൾക്ക് ഇത് അറിയുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala Politics",
+   "Christmas Eve",
+   "Parliament"
+  ]
+ },
+ "beats": {
+  "cover": "KERALA CHRISTMAS CLASH",
+  "cover_accent": "CLASH",
+  "beats": [
+   {
+    "title": "CHRISTMAS EVE CONTROVERSY",
+    "accent": "CONTROVERSY",
+    "query": "political news headlines",
+    "en": "A dispute has arisen among Kerala leaders regarding the Parliament sitting on Christmas Eve. This has sparked a controversy in Kerala politics.",
+    "ml": "Kerala rajyathil, Christmas Eve, parliament adhivasam, sambandichathu oru vivadam undayirunnu. Kerala rajyathile, iyathu oru vivadamaya sthitiyil ettithurannu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Kerala politicians arguing",
+    "en": "But actually, the issue is about the scheduling of the Parliament sitting. The leaders are at odds over this.",
+    "ml": "Pakshe, vibhinnam, parliament adhivasam schedule, sambandichathu oru prashnam anu. Netaikal oru pidivillekkulla prashnam anu."
+   },
+   {
+    "title": "WHAT IS HAPPENING",
+    "accent": "HAPPENING",
+    "query": "Kerala news updates",
+    "en": "The clash between the leaders has led to a significant dispute in Kerala politics. This is affecting the political landscape of the state.",
+    "ml": "Netaikalude pidivu, Kerala rajyathil oru mahattaya vivadam undayirunnu. Iyathu Kerala rajyathile rajneetik sthitiyeyil swayamadhikaram undakuvarunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians on smartphones",
+    "en": "This matter is significant for young Indians as it affects the political landscape of Kerala. It's essential for them to stay informed about such developments.",
+    "ml": "Iyathu yuvavargalke, vyapariyaya anu, Kerala rajyathile rajneetik sthitiyil swayamadhikaram undakuvarunnu. Iyathu pole, yuvavargal iyathokke shradhichirikkenda, anu."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "UPI news app",
+    "en": "Stay updated with the latest news and developments in Kerala politics. Download a news app or follow reliable sources to stay informed.",
+    "ml": "Kerala rajyathile, navinatamacharithram, anu, upyogikarikkenda. Oru news app, download cheytheda, athava visvasaniya srotangalude paathyam, anu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

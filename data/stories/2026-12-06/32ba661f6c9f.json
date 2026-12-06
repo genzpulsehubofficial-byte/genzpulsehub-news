@@ -1,0 +1,85 @@
+{
+ "id": "32ba661f6c9f",
+ "created": "2026-12-06T23:47:03+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricbuzz",
+ "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0xVR2lyeVRMZmdJdVY1aVFWak5oVmdvczBqUmo4RHNaVnBYUjVKLVZjVVRSR2RRS2NfT2p4dkFkeTZFTmllajYxdG1JdV93RlVnN3h1c3RpZGxVOHJoczRxZk1fdkVDNkZMWlp4Z0R2TDZyOTVVN0FQc0hMSkpabFh0cnY5Y1huWFE?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "International League T20 Updates",
+  "hook": "Catch the latest cricket action live",
+  "what": "The International League T20 2026 is underway with exciting matches. MI Emirates faced Sharjah Warriorz in the 20th match. Other teams like Dubai Capitals and Desert Vipers are also in action.",
+  "why": "Young cricket fans can stay updated with the latest scores, schedules, and news. They can follow their favorite teams and players in the league.",
+  "tags": [
+   "cricket",
+   "ILT20",
+   "live scores",
+   "match updates"
+  ]
+ },
+ "ml": {
+  "headline": "അന്താരാഷ്ട്ര ലീഗ് T20 പുതിയ വിവരങ്ങൾ",
+  "hook": "നേരിട്ടുള്ള ക്രിക്കറ്റ് രസകരമായ കായിക മത്സരങ്ങൾ കാണാം",
+  "what": "2026-ലെ അന്താരാഷ്ട്ര ലീഗ് T20 തുടങ്ങി, ശക്തമായ മത്സരങ്ങളോടെ. MI എമിറേറ്റ്സ് ശാർജ വാരിയേഴ്സിനെതിരെ 20-ാം മത്സരത്തിൽ കളിച്ചു. ദുബായ് കപ്പിറ്റൽസ്, ഡെസേർട്ട് വൈപ്പറുകൾ എന്നീ ടീമുകളും മത്സരത്തിലുണ്ട്.",
+  "why": "യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് ഏറ്റവും പുതിയ സ്കോറുകൾ, ഷെഡ്യൂളുകൾ, വാർത്തകൾ ലഭിക്കും. അവർക്ക് ഇഷ്ടപ്പെട്ട ടീമുകളും കളിക്കാരും ലീഗിൽ പിന്തുടരാം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ILT20",
+   "ലൈവ് സ്കോറുകൾ",
+   "മത്സര അപ്ഡേറ്റുകൾ"
+  ],
+  "say": "2026-ലെ അന്താരാഷ്ട്ര ലീഗ് T20 തുടങ്ങി. നേരിട്ടുള്ള ക്രിക്കറ്റ് രസകരമായ കായിക മത്സരങ്ങൾ കാണാം. MI എമിറേറ്റ്സ്, ശാർജ വാരിയേഴ്സ്, ദുബായ് കപ്പിറ്റൽസ്, ഡെസേർട്ട് വൈപ്പറുകൾ എന്നീ ടീമുകൾ മത്സരിക്കുന്നു. യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് ഏറ്റവും പുതിയ സ്കോറുകൾ, ഷെഡ്യൂളുകൾ, വാർത്തകൾ ലഭിക്കും. നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ട ടീമുകളും കളിക്കാരും ലീഗിൽ പിന്തുടരാം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "ILT20",
+   "live scores",
+   "match updates"
+  ]
+ },
+ "beats": {
+  "cover": "LIVE CRICKET ACTION",
+  "cover_accent": "LIVE",
+  "beats": [
+   {
+    "title": "CRICKET FEVER",
+    "accent": "CRICKET",
+    "query": "cricket stadium",
+    "en": "The International League T20 2026 is underway with exciting matches. Catch the latest cricket action live!",
+    "ml": "International League T20 2026 aarambichu, pradhana mathukal undu. Live cricket action ethu paathukka."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cricket teams logo",
+    "en": "But actually, it's not just about one team, many teams like MI Emirates, Sharjah Warriorz, Dubai Capitals, and Desert Vipers are in action.",
+    "ml": "Pakshe, orikkalude team aanennu, MI Emirates, Sharjah Warriorz, Dubai Capitals, Desert Vipers ennua teams undu."
+   },
+   {
+    "title": "MATCH UPDATES",
+    "accent": "UPDATES",
+    "query": "cricket score board",
+    "en": "The 20th match was between MI Emirates and Sharjah Warriorz, with more exciting matches to come.",
+    "ml": "20-am match MI Emirates um Sharjah Warriorz um aayirunnu, ippol more exciting mathukal varum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching cricket",
+    "en": "Young cricket fans can stay updated with the latest scores, schedules, and news.",
+    "ml": "Young cricket fans latest scores, schedules, news ennua paathukka anayum."
+   },
+   {
+    "title": "STAY TUNED",
+    "accent": "TUNED",
+    "query": "iPhone with cricket app",
+    "en": "They can follow their favorite teams and players in the league using UPI, app, or website.",
+    "ml": "Avargal UPI, app, or website usuu favorite teams, players ennua follow chaayum."
+   }
+  ],
+  "ml_ok": false
+ }
+}
