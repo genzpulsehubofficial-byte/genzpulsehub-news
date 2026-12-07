@@ -1,22 +1,22 @@
 {
  "en": {
   "tech": 0.632,
-  "money": 0.672,
-  "headlines": 0.817,
+  "money": 0.654,
+  "headlines": 0.778,
   "jobs": 0.83,
-  "entertainment": 1.512,
-  "sports": 1.375,
+  "entertainment": 1.534,
+  "sports": 1.181,
   "health": 0.71,
   "trending": 0.9
  },
  "ml": {
-  "money": 0.701,
-  "kerala": 1.017,
+  "money": 0.676,
+  "kerala": 1.047,
   "jobs": 0.846,
-  "entertainment": 1.46,
+  "entertainment": 1.495,
   "tech": 1.31,
-  "headlines": 0.685,
-  "sports": 0.752,
+  "headlines": 0.778,
+  "sports": 0.714,
   "health": 1.153,
   "trending": 1.039
  }
