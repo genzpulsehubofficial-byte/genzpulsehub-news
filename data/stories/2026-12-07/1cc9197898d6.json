@@ -1,0 +1,88 @@
+{
+ "id": "1cc9197898d6",
+ "created": "2026-12-07T15:27:46+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/supreme-court-on-salman-khans-maatrubhumi-song-row-madirapan-karenge-saare-why-did-you-show-army-in-bad-light-12428075#publisher=newsstand",
+ "source_count": 4,
+ "provider": "groq",
+ "en": {
+  "headline": "Supreme Court questions army portrayal in Maatrubhumi song",
+  "hook": "A popular track shows soldiers partying – the court steps in.",
+  "what": "The Supreme Court raised concerns about the song “Madirapan Karenge Saare” from the film Maatrubhumi. The visuals depict uniformed soldiers drinking and dancing. Officials say this could present the army in a negative light.",
+  "why": "Young viewers may see the army in a casual light, affecting respect for the forces. It's a reminder to check content for sensitive portrayals before sharing.",
+  "tags": [
+   "SupremeCourt",
+   "Army",
+   "Maatrubhumi",
+   "SongControversy",
+   "YouthMedia"
+  ]
+ },
+ "ml": {
+  "headline": "Supreme Court ചോദിച്ചു മാതൃഭൂമി ഗാനത്തിലെ സൈനിക ചിത്രീകരണം",
+  "hook": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു.",
+  "what": "Supreme Court “Madirapan Karenge Saare” എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഈ ഗാനത്തില്‍ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാം എന്ന് അവർ പറയുന്നു.",
+  "why": "യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇടയാക്കാം, അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കുക.",
+  "tags": [
+   "SupremeCourt",
+   "Army",
+   "Maatrubhumi",
+   "SongControversy",
+   "YouthMedia"
+  ],
+  "say": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു. Supreme Court ‘Madirapan Karenge Saare’ എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഗാനത്തിൽ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. അവർ പറയുന്നു, ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാൻ ഇടയാകും. യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇത് കാരണമാകാം. അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "SupremeCourt",
+   "Army",
+   "Maatrubhumi",
+   "SongControversy",
+   "YouthMedia"
+  ]
+ },
+ "beats": {
+  "cover": "WHEN SONGS SHOW SOLDIERS PARTYING",
+  "cover_accent": "SOLDIERS",
+  "beats": [
+   {
+    "title": "ARMY ON SCREEN?",
+    "accent": "ARMY",
+    "query": "movie song soldiers",
+    "en": "A catchy song shows soldiers drinking and dancing. Is that okay?",
+    "ml": "ഒരു ഹിറ്റുള്ള ഗാനത്തിൽ സൈനികർ കുടിച്ചും നൃത്തം ചെയ്തും കാണിക്കുന്നു. അതെന്ത് ശരി?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "court gavel",
+    "en": "The Supreme Court stepped in, questioning the portrayal.",
+    "ml": "എന്നാൽ സുപ്രീം കോടതി ഇടപെട്ടു, ആ ചിത്രീകരണം ചോദ്യം ചെയ്തു."
+   },
+   {
+    "title": "COURT'S CONCERN",
+    "accent": "COURT",
+    "query": "legal documents",
+    "en": "Officials say showing uniformed troops in a casual light could damage the army’s image.",
+    "ml": "അധികാരികൾ പറയുന്നു, യൂണിഫോം ധരിച്ച സൈനികരെ സാധാരണ ജീവിതത്തിൽ കാണിക്കുന്നത് സൈന്യത്തിന്റെ ഇമേജ് നശിപ്പിക്കാം."
+   },
+   {
+    "title": "YOUTH IMPACT",
+    "accent": "YOUTH",
+    "query": "teenagers watching phone",
+    "en": "Young viewers might start seeing the army as just another party crew.",
+    "ml": "യുവാക്കൾക്ക് സൈന്യം ഒരു പാർട്ടി ഗ്രൂപ്പായി തോന്നാൻ സാധ്യതയുണ്ട്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "respect flag",
+    "en": "Respect for the forces shapes national pride, so we must watch what we share.",
+    "ml": "ഫോഴ്‌സുകളോടുള്ള ആദരം രാജ്യത്തിന്റെ അഭിമാനത്തെ രൂപപ്പെടുത്തുന്നു, അതിനാൽ നാം പങ്കിടുന്ന ഉള്ളടക്കം ശ്രദ്ധിക്കണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

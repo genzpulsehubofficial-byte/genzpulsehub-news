@@ -1,0 +1,95 @@
+{
+ "id": "dc7ef1356747",
+ "created": "2026-12-07T15:28:43+05:30",
+ "category": "headlines",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/crime/after-kozhikode-train-borne-gang-reaches-kannur-5-member-armed-burglary-team-sparks-fear-f9tn7c8i",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Armed Gang Spotted In Kannur",
+  "hook": "A group of armed burglars is on the loose in Kerala",
+  "what": "An armed gang of five members was spotted on CCTV in Kannur. They are linked to a burglary in Kozhikode. The gang targeted locks and doors, sparking fear in the area.",
+  "why": "This incident matters to young Indians as it highlights the need for vigilance and safety in their communities. They should be aware of their surroundings and report any suspicious activity to the authorities.",
+  "tags": [
+   "Kerala",
+   "crime",
+   "burglary",
+   "safety",
+   "vigilance"
+  ]
+ },
+ "ml": {
+  "headline": "കണ്ണൂരിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം",
+  "hook": "കേരളത്തിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം ഉണ്ടെന്ന റിപ്പോർട്ട്",
+  "what": "കണ്ണൂരിലെ തഴേച്ചോവ്വയിൽ സിസിടിവി കാമറകൾക്ക് മുന്നിൽ ആയുധങ്ങൾ പിടിച്ച അഞ്ച് പേരെ കണ്ടെത്തി. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ഇവർ ബന്ധപ്പെട്ടിരിക്കുന്നു. താളക്കട്ടും വാതിലുകളും തകർത്ത് ഭയം പടർത്തിയെന്ന് പറയപ്പെടുന്നു.",
+  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രധാനമായ ഈ സംഭവം, സമൂഹത്തിലെ സുരക്ഷയുടെ പ്രാധാന്യം എടുത്തുകാണിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് റിപ്പോർട്ട് ചെയ്യാൻ യുവാക്കൾ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "കേരളം",
+   "കുറ്റകൃത്യം",
+   "മോഷണം",
+   "സുരക്ഷ",
+   "ജാഗ്രത"
+  ],
+  "say": "കണ്ണൂരിൽ ആയുധം പിടിച്ച മോഷ്ടാക്കൾ പിടിയിലായി. 5 പേരുണ്ടത്രേ ഈ സംഘത്തിൽ. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ബന്ധമുണ്ട്. താളക്കട്ടും വാതിലുകളും തകർത്തു, ഭയം പടർത്തി. ഇത് നമ്മുടെ സുരക്ഷ എത്ര പ്രധാനമോ അത് മനസ്സിലാക്കാൻ നമ്മളെ പ്രേരിപ്പിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് പറയാൻ മറക്കരുത്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "crime",
+   "burglary",
+   "safety",
+   "vigilance"
+  ]
+ },
+ "beats": {
+  "cover": "ARMED GANG ON LOOSE",
+  "cover_accent": "LOOSE",
+  "beats": [
+   {
+    "title": "ARMED GANG SPOTTED",
+    "accent": "GANG",
+    "query": "CCTV footage",
+    "en": "A group of armed burglars is on the loose in Kerala, sparking fear in the area. They were spotted on CCTV in Kannur.",
+    "ml": "Kerala-yil oru armed gang oru burglar aayirunnu, area-yil bhayam undakunnu. Kannur-il CCTV-il ichu kazhinjappol."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial Kannur",
+    "en": "But actually, this gang is linked to a burglary in Kozhikode, and their methods are causing concern.",
+    "ml": "Pakshe, actually, ithu gang Kozhikode-il nadannna oru burglary-um aayirunnu, avare ethu method-il undayirunnu."
+   },
+   {
+    "title": "THEIR MODUS OPERANDI",
+    "accent": "MODUS",
+    "query": "locks and doors",
+    "en": "The gang targeted locks and doors, using their weapons to break in.",
+    "ml": "Gang locks-um, doors-um target chaythu, avare ethu aayudhathodulla break in cheythu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students talking",
+    "en": "This incident matters to young Indians as it highlights the need for vigilance and safety in their communities.",
+    "ml": "Ithu incident young Indians-ne undakunna oru avashyam aanu, avare ethu community-yil vigilance-um, safety-um undakunnathu."
+   },
+   {
+    "title": "STAY VIGILANT",
+    "accent": "VIGILANT",
+    "query": "person on phone",
+    "en": "They should be aware of their surroundings and report any suspicious activity to the authorities.",
+    "ml": "Avare ethu surroundings-e kayanna, suspicious activity ethu authorities-ne report cheyyanam."
+   },
+   {
+    "title": "STAY SAFE",
+    "accent": "SAFE",
+    "query": "people walking together",
+    "en": "By being vigilant, young Indians can help keep their communities safe.",
+    "ml": "Vigilant aanennu, young Indians avare ethu community safe aanennu sahayikkum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

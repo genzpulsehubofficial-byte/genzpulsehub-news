@@ -1,5 +1,232 @@
 [
  {
+  "id": "1cc9197898d6",
+  "created": "2026-12-07T15:27:46+05:30",
+  "category": "entertainment",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/supreme-court-on-salman-khans-maatrubhumi-song-row-madirapan-karenge-saare-why-did-you-show-army-in-bad-light-12428075#publisher=newsstand",
+  "headline": "Supreme Court ചോദിച്ചു മാതൃഭൂമി ഗാനത്തിലെ സൈനിക ചിത്രീകരണം",
+  "hook": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു.",
+  "what": "Supreme Court “Madirapan Karenge Saare” എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഈ ഗാനത്തില്‍ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാം എന്ന് അവർ പറയുന്നു.",
+  "why": "യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇടയാക്കാം, അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കുക.",
+  "tags": [
+   "SupremeCourt",
+   "Army",
+   "Maatrubhumi",
+   "SongControversy",
+   "YouthMedia"
+  ],
+  "say": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു. Supreme Court ‘Madirapan Karenge Saare’ എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഗാനത്തിൽ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. അവർ പറയുന്നു, ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാൻ ഇടയാകും. യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇത് കാരണമാകാം. അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "SupremeCourt",
+   "Army",
+   "Maatrubhumi",
+   "SongControversy",
+   "YouthMedia"
+  ],
+  "beats": {
+   "cover": "WHEN SONGS SHOW SOLDIERS PARTYING",
+   "cover_accent": "SOLDIERS",
+   "beats": [
+    {
+     "title": "ARMY ON SCREEN?",
+     "accent": "ARMY",
+     "query": "movie song soldiers",
+     "en": "A catchy song shows soldiers drinking and dancing. Is that okay?",
+     "ml": "ഒരു ഹിറ്റുള്ള ഗാനത്തിൽ സൈനികർ കുടിച്ചും നൃത്തം ചെയ്തും കാണിക്കുന്നു. അതെന്ത് ശരി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "court gavel",
+     "en": "The Supreme Court stepped in, questioning the portrayal.",
+     "ml": "എന്നാൽ സുപ്രീം കോടതി ഇടപെട്ടു, ആ ചിത്രീകരണം ചോദ്യം ചെയ്തു."
+    },
+    {
+     "title": "COURT'S CONCERN",
+     "accent": "COURT",
+     "query": "legal documents",
+     "en": "Officials say showing uniformed troops in a casual light could damage the army’s image.",
+     "ml": "അധികാരികൾ പറയുന്നു, യൂണിഫോം ധരിച്ച സൈനികരെ സാധാരണ ജീവിതത്തിൽ കാണിക്കുന്നത് സൈന്യത്തിന്റെ ഇമേജ് നശിപ്പിക്കാം."
+    },
+    {
+     "title": "YOUTH IMPACT",
+     "accent": "YOUTH",
+     "query": "teenagers watching phone",
+     "en": "Young viewers might start seeing the army as just another party crew.",
+     "ml": "യുവാക്കൾക്ക് സൈന്യം ഒരു പാർട്ടി ഗ്രൂപ്പായി തോന്നാൻ സാധ്യതയുണ്ട്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "respect flag",
+     "en": "Respect for the forces shapes national pride, so we must watch what we share.",
+     "ml": "ഫോഴ്‌സുകളോടുള്ള ആദരം രാജ്യത്തിന്റെ അഭിമാനത്തെ രൂപപ്പെടുത്തുന്നു, അതിനാൽ നാം പങ്കിടുന്ന ഉള്ളടക്കം ശ്രദ്ധിക്കണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "489de3f6bdc6",
+  "created": "2026-12-07T15:27:55+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece",
+  "headline": "സുപ്രീം കോടതി മാനിപ്പൂരിലെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം ആവശ്യപ്പെട്ടു",
+  "hook": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ പുതിയ മുന്നേറ്റം.",
+  "what": "മെയ് 4, 2023-ലെ സംഭവത്തിൽ മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്.",
+  "why": "ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണയ്ക്ക് അത്യാവശ്യമാണ്; ഇത് ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ശ്രദ്ധ നൽകുന്നു.",
+  "tags": [
+   "മാനിപ്പൂർ",
+   "സുപ്രീംകോടതി",
+   "സി.ബി.ഐ",
+   "ന്യായം",
+   "സർവൈവർ"
+  ],
+  "say": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ ഒരു പുതിയ മുന്നേറ്റം. മെയ് 4, 2023-ന് മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്. ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണക്ക് അത്യാവശ്യമാണ്, ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ഇത് ശ്രദ്ധ നൽകുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "Manipur",
+   "SupremeCourt",
+   "CBI",
+   "Justice",
+   "Survivor"
+  ],
+  "beats": {
+   "cover": "MANIPUR'S THIRD SURVIVOR SPEAKS",
+   "cover_accent": "SURVIVOR",
+   "beats": [
+    {
+     "title": "THIRD SURVIVOR?",
+     "accent": "SURVIVOR",
+     "query": "courtroom interior",
+     "en": "What if the third survivor of Manipur’s brutal attacks finally gets to speak?",
+     "ml": "Manipur‑ലെ ആ ക്രൂരമായ ആക്രമണത്തിൽ മൂന്നാമത്തെ ജീവന്‍ രക്ഷപ്പെട്ടവൾ finally സംസാരിക്കാൻ കഴിയുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "gavel slam",
+     "en": "But actually, the Supreme Court just ordered a crucial step.",
+     "ml": "പക്ഷേ, Supreme Court ഇപ്പോൾ ഒരു പ്രധാന ചുവടു എടുത്തു."
+    },
+    {
+     "title": "SC ORDERS INTERPRETER",
+     "accent": "INTERPRETER",
+     "query": "interpreter speaking",
+     "en": "The Court told the CBI to provide an interpreter so she can give testimony in her own language.",
+     "ml": "Court CBI‑നെ പറഞ്ഞത്, അവൾക്ക് സ്വന്തം ഭാഷയിൽ സാക്ഷ്യം പറയാൻ ഒരു interpreter നൽകാൻ."
+    },
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "HAPPENED",
+     "query": "mob protest",
+     "en": "On May 4, 2023, a mob in Thoubal stripped and paraded three Kuki‑Zo women during ethnic clashes.",
+     "ml": "2023‑മെയ് 4‑ന്, Thoubal‑ൽ ഒരു കൂട്ടം ആളുകൾ മൂന്ന് Kuki‑Zo സ്ത്രീകളെ strip ചെയ്ത് parade ചെയ്തു, ജാതി കലഹത്തിന്റെ ഭാഗമായിരുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "justice scales",
+     "en": "Speaking in her language ensures a fair trial and shows justice can reach even the most vulnerable.",
+     "ml": "അവൾക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ കഴിയുന്നത് നീതിയുള്ള വിചാരണ ഉറപ്പാക്കും, ഏറ്റവും ദുര്‍ബലരായവർക്കും നീതി എത്തുമെന്ന് കാണിക്കും."
+    },
+    {
+     "title": "YOUR VOICE MATTERS",
+     "accent": "VOICE",
+     "query": "teenagers using phone",
+     "en": "When the system listens, every young Indian can trust that their rights are protected.",
+     "ml": "സിസ്റ്റം കേൾക്കുമ്പോൾ, ഓരോ യുവ ഇന്ത്യക്കാരനും അവരുടെ അവകാശങ്ങൾ സംരക്ഷിക്കപ്പെടുമെന്ന് വിശ്വസിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "dc7ef1356747",
+  "created": "2026-12-07T15:28:43+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/crime/after-kozhikode-train-borne-gang-reaches-kannur-5-member-armed-burglary-team-sparks-fear-f9tn7c8i",
+  "headline": "കണ്ണൂരിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം",
+  "hook": "കേരളത്തിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം ഉണ്ടെന്ന റിപ്പോർട്ട്",
+  "what": "കണ്ണൂരിലെ തഴേച്ചോവ്വയിൽ സിസിടിവി കാമറകൾക്ക് മുന്നിൽ ആയുധങ്ങൾ പിടിച്ച അഞ്ച് പേരെ കണ്ടെത്തി. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ഇവർ ബന്ധപ്പെട്ടിരിക്കുന്നു. താളക്കട്ടും വാതിലുകളും തകർത്ത് ഭയം പടർത്തിയെന്ന് പറയപ്പെടുന്നു.",
+  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രധാനമായ ഈ സംഭവം, സമൂഹത്തിലെ സുരക്ഷയുടെ പ്രാധാന്യം എടുത്തുകാണിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് റിപ്പോർട്ട് ചെയ്യാൻ യുവാക്കൾ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "കേരളം",
+   "കുറ്റകൃത്യം",
+   "മോഷണം",
+   "സുരക്ഷ",
+   "ജാഗ്രത"
+  ],
+  "say": "കണ്ണൂരിൽ ആയുധം പിടിച്ച മോഷ്ടാക്കൾ പിടിയിലായി. 5 പേരുണ്ടത്രേ ഈ സംഘത്തിൽ. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ബന്ധമുണ്ട്. താളക്കട്ടും വാതിലുകളും തകർത്തു, ഭയം പടർത്തി. ഇത് നമ്മുടെ സുരക്ഷ എത്ര പ്രധാനമോ അത് മനസ്സിലാക്കാൻ നമ്മളെ പ്രേരിപ്പിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് പറയാൻ മറക്കരുത്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "crime",
+   "burglary",
+   "safety",
+   "vigilance"
+  ]
+ },
+ {
+  "id": "5072abac132d",
+  "created": "2026-12-07T15:29:31+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/guruvayur-temple-explosion-kerala-hc-safety-report-k5041jys",
+  "headline": "ഗുരുവായൂർ ക്ഷേത്ര സുരക്ഷ അന്വേഷിക്കപ്പെടുന്നു",
+  "hook": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി.",
+  "what": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള ഒരു സ്ഫോടനത്തിൽ മരണമടഞ്ഞവരുണ്ട്. കേരള ഹൈക്കോടതി ഇതിനെക്കുറിച്ച് ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ പ്രസ്തുത മാസ്റ്റർ പ്ലാനിന്റെ അടിസ്ഥാനത്തിൽ, തീസുരക്ഷാ സൌകര്യങ്ങളുടെ ആവശ്യകതകൾ കോടതി അധികാരികളോട് അളക്കാൻ ആവശ്യപ്പെട്ടിരിക്കുന്നു.",
+  "why": "ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ ഏറ്റവും പ്രധാനമാണ്. പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകളുടെ പ്രാധാന്യത്തെക്കുറിച്ച് യുവ ഇന്ത്യക്കാരെ ബോധവത്കരിക്കുന്നു.",
+  "tags": [
+   "ഗുരുവായൂർ ക്ഷേത്രം",
+   "സുരക്ഷാ മാപ്പിംഗ്",
+   "കേരള ഹൈക്കോടതി",
+   "സ്ഫോടനം"
+  ],
+  "say": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുണ്ടായ സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി. ഇതിനെക്കുറിച്ച് കേരള ഹൈക്കോടതി ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ സുരക്ഷാ സൌകര്യങ്ങൾ പരിശോധിക്കപ്പെടുന്നു. ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ പ്രധാനമാണ്, അതുകൊണ്ട് പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകൾ മെച്ചപ്പെടുത്തേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Guruvayur Temple",
+   "Safety Measures",
+   "Kerala High Court",
+   "Explosion"
+  ]
+ },
+ {
+  "id": "af9182159b60",
+  "created": "2026-12-07T15:30:49+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Gizmodo",
+  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vU1JObGh4dkt3dVo2bWhjeWJqbVBzSEF3Qjc1bFpmTXlnUkZSTV9ialN5Y0hVbFFxQXlqRFNaMFNEQXJtcUFpQXhPWEd2LWlmSVlDa3RMQ3QxNlBVanhNSE5kUXBRZmk2cjlqTWtHWmZpUUVUN0kteg?oc=5",
+  "headline": "സ്പൈഡർ മാൻ ബിയോണ്ട് ട്രെയിലർ",
+  "hook": "സ്പൈഡർ മാൻ ഷോഡൗൺ ആരംഭിക്കുന്നു",
+  "what": "സ്പൈഡർ മാൻ: ബിയോണ്ട് ദ സ്പൈഡർ വെർസ് എന്ന സിനിമയുടെ ട്രെയിലർ ഇറങ്ങി. മൈൽസ് മോറാലെസ് പ്രോളറുമായി ഏറ്റുമുട്ടുന്നു. 2027-ൽ പുറത്തിറങ്ങുമെന്ന് പ്രതീക്ഷിക്കുന്ന ഈ സിനിമ, IMAX-നായി ചിത്രീകരിച്ച ആദ്യ അനിമേറ്റഡ് സിനിമയായിരിക്കും. ആക്ഷൻ പാക്കേജ് ചെയ്ത കഥാപാത്രത്തെക്കുറിച്ച് ട്രെയിലർ ഒരു ഒലിക്കിറി നൽകുന്നു",
+  "why": "സ്പൈഡർ മാൻ പരമ്പരയുടെ ആരാധകരായ യുവ ഇന്ത്യക്കാർക്ക് ഈ സിനിമ പ്രധാനമാണ്. വ്യത്യസ്ത സ്പൈഡർ മാൻ ലോകങ്ങളുടെ സംയോജനം കാണാൻ ആവേശത്തോടെ കാത്തിരിക്കുന്നു. സിനിമയുടെ പുറത്തിറങ്ങലിനെക്കുറിച്ചുള്ള കൂടുതൽ അപ്ഡേറ്റുകൾക്കായി അവർ ശ്രദ്ധിക്കണം",
+  "tags": [
+   "സ്പൈഡർമാൻ",
+   "അനിമേറ്റഡ് സിനിമ",
+   "IMAX",
+   "സൂപ്പർഹീറോ"
+  ],
+  "say": "സ്പൈഡർ മാൻ ആരാധകർക്ക് ഒരു സിനിമ വരുന്നു. സ്പൈഡർ മാൻ: ബിയോണ്ട് ദ സ്പൈഡർ വെർസ് എന്നാണ് സിനിമയുടെ പേര്. ട്രെയിലർ ഇറങ്ങിയിരിക്കുന്നു. മൈൽസ് മോറാലെസ് പ്രോളറുമായി ഏറ്റുമുട്ടുന്നു. 2027-ൽ പുറത്തിറങ്ങുമെന്ന് പ്രതീക്ഷിക്കുന്നു. ഈ സിനിമ, IMAX-നായി ചിത്രീകരിച്ച ആദ്യ അനിമേറ്റഡ് സിനിമയായിരിക്കും. സ്പൈഡർ മാൻ പരമ്പരയുടെ ആരാധകർക്ക് ഈ സിനിമ പ്രധാനമാണ്. വ്യത്യസ്ത സ്പൈഡർ മാൻ ലോകങ്ങളുടെ സംയോജനം കാണാൻ ആവേശത്തോടെ കാത്തിരിക്കുന്നു. സിനിമയുടെ പുറത്തിറങ്ങലിനെക്കുറിച്ചുള്ള കൂടുതൽ അപ്ഡേറ്റുകൾക്കായി നിങ്ങൾ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "SpiderMan",
+   "AnimatedMovie",
+   "IMAX",
+   "Superhero"
+  ]
+ },
+ {
   "id": "e97199f5b1d2",
   "created": "2026-12-06T23:45:57+05:30",
   "category": "entertainment",
@@ -2278,188 +2505,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "eb3d48758c4e",
-  "created": "2026-12-01T15:25:20+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1pfTF9KcUFISTQ5eTBCeHdmUTFEUUJoNHg5b05iM0VOaWl2WWFGVVdNMXVnR0F2Y21LNWszQzZkaWQyV0g1c05hT09JdWZDdzl3d3RaaE96bVRPcGpORlF1MS1iQ0Q3eVF4UmdUZExkN2VXUDVKb1hHYW5oc1dmalBaSFhhTW5EbF83cHpQbkVmT195eXZYVFlSdzdYdlZHYTVfbGVUZks3dzFRQXpSM180bW81eG5Zak01ckdZNlJlVkxXLUllZFZBbFk2TlNfb2o5WNIB3AFBVV95cUxPMkV3RGlJaWQ1dzJ4b0Z5WUl4dzBzR0Jna2xzdVcyQ2FTZHRaYV9SVVA0X2Z1UDdrVEVWVFhqZXRScVp2bC1JNzNWeFVsNS1MOHVMMW92djM3Ti1IbV8xejF5SnBtQmVRSXFNdk5NN2dsb3lqdl9WVFBHM3RVSkYyMEVXbm5LNnRleWFGTmFKdUdMeXVFeC0xYWNvRWlwX21ZZTVRY0FqTFZCd1VDSE9YNjZnUmx0eDlOSzJWQWwwZzVXaWFTeDZrLV85TUtQUHB6SU1vd3lxb0o5Ymg5?oc=5",
-  "headline": "VD Satheesan പറയുന്നു ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് AI നിരീക്ഷണത്തെക്കുറിച്ചാണ്",
-  "hook": "അവൻ വ്യക്തമാക്കിയതു: ഇത് കോളുകൾ കേടാക്കുന്നതല്ല, AI നിരീക്ഷണമാണ്.",
-  "what": "കേരളത്തിന്റെ നിയമമന്ത്രിയായ VD Satheesan, ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് സംബന്ധിച്ച് വിമർശനം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞത്, ആ അഭിപ്രായം പരമ്പരാഗത കോളുകൾ കേടാക്കുന്നതല്ല, AI‑അധിഷ്ഠിത നിരീക്ഷണത്തെക്കുറിച്ചാണെന്ന്.",
-  "why": "ഇത് യുവാക്കൾക്ക് സ്വകാര്യതയും പുതിയ സാങ്കേതികവിദ്യയുടെ സ്വാധീനവും മനസ്സിലാക്കാൻ സഹായിക്കും. AI നിരീക്ഷണ ഉപകരണങ്ങളും ഡാറ്റാ സുരക്ഷയും കുറിച്ച് ജാഗ്രത പാലിക്കുക.",
-  "tags": [
-   "VD Satheesan",
-   "AI നിരീക്ഷണം",
-   "സ്വകാര്യത",
-   "കേരളം",
-   "ടെക്"
-  ],
-  "say": "VD Satheesan പറഞ്ഞു: ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പ് AI നിരീക്ഷണത്തെക്കുറിച്ചാണ്. അദ്ദേഹം ഫോൺ‑ടാപ്പിംഗ് കുറിപ്പിനെക്കുറിച്ച് വിമർശനം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞത്, ഇത് കോളുകൾ കേടാക്കുന്നില്ല, AI‑അധിഷ്ഠിത നിരീക്ഷണമാണ്. ഇത് യുവാക്കൾക്ക് സ്വകാര്യതയും പുതിയ സാങ്കേതികവിദ്യയുടെ സ്വാധീനവും മനസ്സിലാക്കാൻ സഹായിക്കും. AI നിരീക്ഷണ ഉപകരണങ്ങളും ഡാറ്റാ സുരക്ഷയും കുറിച്ച് ജാഗ്രത പാലിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "VD Satheesan",
-   "AI surveillance",
-   "privacy",
-   "Kerala",
-   "tech"
-  ]
- },
- {
-  "id": "c0ddecf7b418",
-  "created": "2026-12-01T05:09:14+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-makes-gayatri-mantra-recitation-mandatory-during-morning-assembly-in-govt-schools/article71762365.ece",
-  "headline": "ഉത്തരാഖണ്ഡം സ്കൂളുകളിൽ ഗായത്രി മന്ത്രം നിർബന്ധിതം",
-  "hook": "നിങ്ങളുടെ സ്കൂൾ പ്രഭാതം ഇനി മന്ത്രം പാടലോടെ തുടങ്ങാം.",
-  "what": "ഉത്തരാഖണ്ഡം സംസ്ഥാന സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം വായിക്കാൻ നിർദ്ദേശിച്ചു. പ്രധാനമന്ത്രി പുഷ്കർ സിംഗ് ധാമി വിദ്യാർത്ഥികളെ ഇതിൽ നിർബന്ധിതമാക്കില്ലെന്ന് വ്യക്തമാക്കി.",
-  "why": "പൊതു വിദ്യാഭ്യാസത്തിൽ മത ചടങ്ങൾ ഉൾപ്പെടുത്തുന്നത് വിദ്യാർത്ഥികളും മാതാപിതാക്കളും അവരുടെ അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ ആവശ്യകത ഉയർത്തുന്നു.",
-  "tags": [
-   "ഉത്തരാഖണ്ഢ",
-   "പാഠശാലനയം",
-   "ഗായത്രിമന്ത്രം",
-   "വിദ്യാഭ്യാസം"
-  ],
-  "say": "നിങ്ങളുടെ സ്കൂൾ പ്രഭാതം ഇനി ഗായത്രി മന്ത്രം പാടലോടെ തുടങ്ങും. ഉത്തരാഖണ്ഡം സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം വായിക്കാൻ നിർദ്ദേശിച്ചു. പ്രധാനമന്ത്രി പുഷ്കർ സിംഗ് ധാമി വിദ്യാർത്ഥികളെ ഇതിൽ നിർബന്ധിതമാക്കില്ലെന്ന് പറഞ്ഞു. മത ചടങ്ങൾ പൊതുവിദ്യാഭ്യാസത്തിൽ ഉൾപ്പെടുത്തുന്നത്, വിദ്യാർത്ഥികളും മാതാപിതാക്കളും അവരുടെ അവകാശങ്ങൾ അറിയേണ്ടതിന്റെ ആവശ്യം ഉയർത്തുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "Uttarakhand",
-   "schoolpolicy",
-   "GayatriMantra",
-   "education"
-  ],
-  "beats": {
-   "cover": "YOUR SCHOOL MAY CHANT",
-   "cover_accent": "CHANT",
-   "beats": [
-    {
-     "title": "MORNING MANTRA?",
-     "accent": "MANTRA",
-     "query": "school assembly",
-     "en": "Imagine walking into your school assembly and hearing a chant you’ve never heard before.",
-     "ml": "നിങ്ങൾ സ്കൂൾ പ്രഭാത അസംബ്ലിയിൽ പ്രവേശിച്ച്, മുമ്പ് കേട്ടിട്ടില്ലാത്ത ഒരു മന്ത്രം കേൾക്കാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "government order",
-     "en": "The Uttarakhand government has officially ordered the Gayatri Mantra to be recited in every government school’s morning assembly.",
-     "ml": "ഉത്തരാഖണ്ഡ് സർക്കാർ എല്ലാ സർക്കാർ സ്കൂളുകളിലും പ്രഭാത അസംബ്ലിയിൽ ഗായത്രി മന്ത്രം ചൊല്ലാൻ നിർദ്ദേശം നൽകി."
-    },
-    {
-     "title": "WHAT IS GAYATRI?",
-     "accent": "GAYATRI",
-     "query": "Gayatri mantra",
-     "en": "The Gayatri Mantra is a 24‑syllable Vedic hymn praising the sun, traditionally sung at sunrise.",
-     "ml": "ഗായത്രി മന്ത്രം 24 അക്ഷരങ്ങളുള്ള ഒരു വേദിക സങ്കീർത്തനമാണ്, സൂര്യനെ സ്തുതിച്ച് പ്രഭാതത്തിൽ പാടപ്പെടുന്നു."
-    },
-    {
-     "title": "VOLUNTARY OR NOT?",
-     "accent": "VOLUNTARY",
-     "query": "students choosing",
-     "en": "Chief Minister Pushkar Singh Dhami says students won’t be forced, but the chant will be on the official agenda.",
-     "ml": "മുഖ്യമന്ത്രി പുഷ്കർ സിംഗ് ധാമി പറയുന്നു, വിദ്യാർത്ഥികളെ നിർബന്ധിക്കില്ല, പക്ഷേ മന്ത്രം ഔദ്യോഗിക ക്രമത്തിൽ ഉൾപ്പെടും."
-    },
-    {
-     "title": "YOUR RIGHTS?",
-     "accent": "RIGHTS",
-     "query": "parents protest",
-     "en": "Parents and students can voice concerns, as mixing religion with public education raises legal questions.",
-     "ml": "മാതാപിതാക്കളും വിദ്യാർത്ഥികളും അവരുടെ ആശങ്കകൾ പ്രകടിപ്പിക്കാൻ കഴിയും, കാരണം മതം പൊതു വിദ്യാഭ്യാസത്തിൽ ചേർക്കുന്നത് നിയമപരമായ ചോദ്യങ്ങൾ ഉയർത്തുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young people",
-     "en": "Knowing this policy helps you protect your freedom to speak, pray, or stay silent in school.",
-     "ml": "ഈ നയം അറിയുന്നത്, സ്കൂളിൽ നിങ്ങൾക്ക് സംസാരിക്കാനും, പ്രാർത്ഥിക്കാനും, അല്ലെങ്കിൽ മൗനം പാലിക്കാനും ഉള്ള സ്വാതന്ത്ര്യം സംരക്ഷിക്കാൻ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "a63aa8addda2",
-  "created": "2026-12-01T05:09:24+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/nagaland/skeletal-remains-of-39-naga-ancestors-buried-in-kohima-after-decades-in-uk-museum/article71761906.ece",
-  "headline": "യുകെയിൽ നിന്നു തിരികെ വന്ന 39 നാഗാ പൂർവികരുടെ അവശിഷ്ടങ്ങൾ കൊഹിമയിൽ അടക്കം",
-  "hook": "വർഷങ്ങളോളം വിദേശത്തിരുന്ന നമ്മുടെ ചരിത്രം, ഒടുവിൽ സ്വന്തം മണ്ണിൽ ഉറങ്ങുന്നു.",
-  "what": "പിറ്റ് റിവേഴ്സ് മ്യൂസിയത്തിൽ സൂക്ഷിച്ചിരുന്ന 39 നാഗാ പൂർവികരുടെ അസ്ഥി അവശിഷ്ടങ്ങൾ, ഇന്ത്യയിലേക്ക് കൊണ്ടുവന്ന് കൊഹിമയിൽ അടക്കപ്പെട്ടു. പ്രതിനിധി സംഘം അവയുടെ വംശാവലി കണ്ടെത്താൻ ശ്രമിക്കില്ലെന്ന്, അവയെ മുഴുവൻ നാഗാ സമൂഹം സ്വന്തമെന്ന് പറഞ്ഞു.",
-  "why": "ഇത് സാംസ്കാരിക പൈതൃകത്തെ മാനിക്കുന്നതിന്റെ പ്രാധാന്യം കാണിക്കുന്നു, യുവാക്കൾക്ക് സ്വന്തം ചരിത്രത്തെക്കുറിച്ച് കൂടുതൽ അറിയാൻ പ്രചോദനമാകും.",
-  "tags": [
-   "നാഗാ",
-   "പൈതൃകം",
-   "വാപസ്‌സ്ഥാപനം",
-   "ചരിത്രം",
-   "കൊഹിമ"
-  ],
-  "say": "വർഷങ്ങളോളം വിദേശത്തിരുന്ന നമ്മുടെ ചരിത്രം, ഒടുവിൽ സ്വന്തം മണ്ണിൽ ഉറങ്ങുന്നു. പിറ്റ് റിവേഴ്സ് മ്യൂസിയത്തിൽ സൂക്ഷിച്ചിരുന്ന 39 നാഗാ പൂർവികരുടെ അസ്ഥി അവശിഷ്ടങ്ങൾ, ഇന്ത്യയിലേക്ക് കൊണ്ടുവന്ന് കൊഹിമയിൽ അടക്കപ്പെട്ടു. പ്രതിനിധി സംഘം അവയുടെ വംശാവലി കണ്ടെത്താൻ ശ്രമിക്കില്ലെന്ന്, അവയെ മുഴുവൻ നാഗാ സമൂഹം സ്വന്തമെന്ന് പറഞ്ഞു. ഇതു സാംസ്കാരിക പൈതൃകത്തെ മാനിക്കുന്നതിന്റെ പ്രാധാന്യം കാണിക്കുന്നു, യുവാക്കൾക്ക് സ്വന്തം ചരിത്രത്തെക്കുറിച്ച് കൂടുതൽ അറിയാൻ പ്രചോദനമാകും.",
-  "ok": true,
-  "tags_en": [
-   "Naga heritage",
-   "repatriation",
-   "IndiaUK",
-   "cultural roots",
-   "history"
-  ]
- },
- {
-  "id": "e147b32a9522",
-  "created": "2026-12-01T05:10:29+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-  "headline": "ഇൻഷുറൻസ് കമ്പനിയെ ബാധിച്ച ടെക്ക് പരാജയം",
-  "hook": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല.",
-  "what": "ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു, ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു.",
-  "why": "ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. പ്രത്യേകിച്ച് ഉപയോഗിക്കുന്ന സേവനങ്ങളിൽ സാധ്യമായ സ്വാധീനം കൊണ്ട് യുവ ഇന്ത്യക്കാർക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
-  "tags": [
-   "ടെക്ക് പരാജയം",
-   "ഇൻഷുറൻസ്",
-   "സിസ്റ്റം പരാജയം"
-  ],
-  "say": "ഒരു പ്രധാന ഇൻഷുറൻസ് കമ്പനിയുടെ സിസ്റ്റങ്ങൾ ഒരാഴ്ച കഴിഞ്ഞിട്ടും പ്രവർത്തിക്കുന്നില്ല. ഒരു വലിയ ഇൻഷുറൻസ് കമ്പനി ഒരു ടെക്ക് പരാജയത്തിന് സാക്ഷ്യം വഹിക്കുന്നു. ഇത് ഒരാഴ്ചയിലേറെയായി നീണ്ടുനിൽക്കുന്നു. ചില സിസ്റ്റങ്ങൾ തിരിച്ചെത്തിയിട്ടുണ്ട്, എന്നാൽ കാരണം ഇപ്പോഴും അജ്ഞാതമാണ്. ജീവനക്കാർ Reddit-ൽ സഹായം തേടുന്നു. ഇത് പ്രധാനപ്പെട്ടതാണ്, കാരണം ഇത് കമ്പനി പ്രവർത്തിക്കുന്നതും അതിന്റെ ഉപഭോക്താക്കളെ സേവിക്കുന്നതും ബാധിക്കുന്നു. നിങ്ങൾക്ക് ഇൻഷുറൻസ് പോലീസ് ഉണ്ടെങ്കിൽ, ഇത് നിങ്ങളുടെ ജോലിക്ക് സ്വാധീനം ചെലുത്തിയേക്കാം. അതുകൊണ്ട്, നിങ്ങൾക്ക് ഇത് ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
-  "ok": true,
-  "tags_en": [
-   "tech outage",
-   "insurance",
-   "system failure"
-  ]
- },
- {
-  "id": "45b85183f4d8",
-  "created": "2026-12-01T05:11:35+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-  "headline": "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
-  "hook": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ പരിപാടി",
-  "what": "ഒരു കൺസ്യൂമർ ഗാഡ്ജറ്റ് ഷോയിൽ ചില തണുത്ത യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ കണ്ടെത്തി. ഇവ ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങളായിരിക്കും. IFA Berlin എന്ന ഇടത്താണ് ഇവയെ കണ്ടെത്തിയത്.",
-  "why": "സമ്മാന ആശയങ്ങൾക്കായി ഈ ഗാഡ്ജറ്റുകൾ പരിഗണിക്കുന്നത് നന്നായിരിക്കും. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു മികച്ച തിരഞ്ഞെടുപ്പായിരിക്കും.",
-  "tags": [
-   "യൂറോപ്യൻ ഗാഡ്ജറ്റുകൾ",
-   "ടെക്ക് സമ്മാനങ്ങൾ",
-   "ഗാഡ്ജറ്റ് ഷോ",
-   "ഹോളിഡേ സീസൺ",
-   "ടെക്ക് പ്രിയന്മാർ"
-  ],
-  "say": "ഹോളിഡേ സീസണിൽ സമ്മാനം ചെയ്യാൻ നിങ്ങൾ തിരഞ്ഞെടുക്കാൻ പോകുന്നുണ്ട്. ടെക്ക് പ്രിയന്മാർക്ക് മികച്ച സമ്മാനങ്ങൾ ആയിരിക്കും ഇത്. IFA Berlin എന്ന ഷോയിൽ നിന്നുള്ള ഗാഡ്ജറ്റുകൾ. നിങ്ങളുടെ ജീവിതത്തിലെ ടെക്ക് ആരാധകർക്ക് ഇവ വളരെ നല്ല ഒരു തിരഞ്ഞെടുപ്പായിരിക്കും. സമ്മാനം ചെയ്യാൻ നിങ്ങൾക്ക് ഇത് ഒരു മികച്ച ആശയമായിരിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "European gadgets",
-   "tech gifts",
-   "gadgets show",
-   "holiday season",
-   "tech lovers"
-  ]
  }
 ]

@@ -1,0 +1,85 @@
+{
+ "id": "5072abac132d",
+ "created": "2026-12-07T15:29:31+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/guruvayur-temple-explosion-kerala-hc-safety-report-k5041jys",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Guruvayur Temple Safety Probed",
+  "hook": "Explosion near temple kills three, sparks safety concerns",
+  "what": "An explosion near Guruvayur temple has resulted in fatalities. The Kerala High Court is now seeking a report on the incident. The court has also asked for an assessment of fire safety facilities at the temple.",
+  "why": "The incident highlights the need for robust safety measures at public places. Young Indians should be aware of the importance of safety protocols in crowded areas.",
+  "tags": [
+   "Guruvayur Temple",
+   "Safety Measures",
+   "Kerala High Court",
+   "Explosion"
+  ]
+ },
+ "ml": {
+  "headline": "ഗുരുവായൂർ ക്ഷേത്ര സുരക്ഷ അന്വേഷിക്കപ്പെടുന്നു",
+  "hook": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി.",
+  "what": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള ഒരു സ്ഫോടനത്തിൽ മരണമടഞ്ഞവരുണ്ട്. കേരള ഹൈക്കോടതി ഇതിനെക്കുറിച്ച് ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ പ്രസ്തുത മാസ്റ്റർ പ്ലാനിന്റെ അടിസ്ഥാനത്തിൽ, തീസുരക്ഷാ സൌകര്യങ്ങളുടെ ആവശ്യകതകൾ കോടതി അധികാരികളോട് അളക്കാൻ ആവശ്യപ്പെട്ടിരിക്കുന്നു.",
+  "why": "ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ ഏറ്റവും പ്രധാനമാണ്. പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകളുടെ പ്രാധാന്യത്തെക്കുറിച്ച് യുവ ഇന്ത്യക്കാരെ ബോധവത്കരിക്കുന്നു.",
+  "tags": [
+   "ഗുരുവായൂർ ക്ഷേത്രം",
+   "സുരക്ഷാ മാപ്പിംഗ്",
+   "കേരള ഹൈക്കോടതി",
+   "സ്ഫോടനം"
+  ],
+  "say": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുണ്ടായ സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി. ഇതിനെക്കുറിച്ച് കേരള ഹൈക്കോടതി ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ സുരക്ഷാ സൌകര്യങ്ങൾ പരിശോധിക്കപ്പെടുന്നു. ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ പ്രധാനമാണ്, അതുകൊണ്ട് പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകൾ മെച്ചപ്പെടുത്തേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Guruvayur Temple",
+   "Safety Measures",
+   "Kerala High Court",
+   "Explosion"
+  ]
+ },
+ "beats": {
+  "cover": "TEMPLE SAFETY UNDER SCRUTINY",
+  "cover_accent": "SAFETY",
+  "beats": [
+   {
+    "title": "TEMPLE TRAGEDY",
+    "accent": "TRAGEDY",
+    "query": "explosion aftermath",
+    "en": "An explosion near Guruvayur temple has killed three people, sparking safety concerns. The incident has raised questions about the safety measures in place.",
+    "ml": "Guruvayur kshetram adyantam oru explosion, 3 perala marichu, suraksha bindu vilichu thudangunnu. Ithyam suraksha binimdakal undakkiyathu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "courtroom proceedings",
+    "en": "But actually, the Kerala High Court has taken notice of the incident and is seeking a report on what happened. The court wants to know if the temple has adequate fire safety facilities.",
+    "ml": "Pakshe, Kerala High Court ithe vilichu oru report aavashyam undakkiyirunnu, engane ithu sampannghandathu. Kshetramil fire safety suvidhangal undengil ennu court arinjikkunnu."
+   },
+   {
+    "title": "SAFETY PROTOCOLS",
+    "accent": "PROTOCOLS",
+    "query": "fire safety equipment",
+    "en": "The court's move highlights the importance of having robust safety protocols in public places, especially in crowded areas like temples.",
+    "ml": "Courtinte nakki, janakeeya sthalangalil, pokkiri sthalangalilengilum suraksha binimdakal undakkiya avashyam undu, kshetrangalilum."
+   },
+   {
+    "title": "WHAT WENT WRONG",
+    "accent": "WRONG",
+    "query": "investigation footage",
+    "en": "The incident is under investigation, and the report will help identify what went wrong and how to prevent such incidents in the future.",
+    "ml": "Ithu anzum investigationil akkiyirikkunnu, report kandu engane ithu sampannghandathu, pinne ippol athu pole oru incident undakayathu ennu manassilakkiyirikkum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in discussion",
+    "en": "So, why does this matter to you? It's because safety protocols are crucial in crowded areas, and being aware of them can save lives.",
+    "ml": "Ningalude viyil ithe ennu vyavaharikkunnu, engane janakeeya sthalangalil suraksha binimdakal pradhanam anu, athu arinjikkalum jeevitam rakshikkalum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

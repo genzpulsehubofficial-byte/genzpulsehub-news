@@ -1,0 +1,95 @@
+{
+ "id": "489de3f6bdc6",
+ "created": "2026-12-07T15:27:55+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Supreme Court directs interpreter for third Manipur survivor",
+  "hook": "A new step in Manipur’s sexual violence case.",
+  "what": "The Supreme Court has asked the CBI to provide an interpreter so the third survivor of the May 4, 2023 attacks can give her testimony. The attacks involved a mob stripping and parading three Kuki‑Zo women in Thoubal district during ethnic clashes.",
+  "why": "Ensuring the survivor can speak in her language is crucial for a fair trial, highlighting the importance of justice for victims of violence.",
+  "tags": [
+   "Manipur",
+   "SupremeCourt",
+   "CBI",
+   "Justice",
+   "Survivor"
+  ]
+ },
+ "ml": {
+  "headline": "സുപ്രീം കോടതി മാനിപ്പൂരിലെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം ആവശ്യപ്പെട്ടു",
+  "hook": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ പുതിയ മുന്നേറ്റം.",
+  "what": "മെയ് 4, 2023-ലെ സംഭവത്തിൽ മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്.",
+  "why": "ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണയ്ക്ക് അത്യാവശ്യമാണ്; ഇത് ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ശ്രദ്ധ നൽകുന്നു.",
+  "tags": [
+   "മാനിപ്പൂർ",
+   "സുപ്രീംകോടതി",
+   "സി.ബി.ഐ",
+   "ന്യായം",
+   "സർവൈവർ"
+  ],
+  "say": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ ഒരു പുതിയ മുന്നേറ്റം. മെയ് 4, 2023-ന് മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്. ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണക്ക് അത്യാവശ്യമാണ്, ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ഇത് ശ്രദ്ധ നൽകുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "Manipur",
+   "SupremeCourt",
+   "CBI",
+   "Justice",
+   "Survivor"
+  ]
+ },
+ "beats": {
+  "cover": "MANIPUR'S THIRD SURVIVOR SPEAKS",
+  "cover_accent": "SURVIVOR",
+  "beats": [
+   {
+    "title": "THIRD SURVIVOR?",
+    "accent": "SURVIVOR",
+    "query": "courtroom interior",
+    "en": "What if the third survivor of Manipur’s brutal attacks finally gets to speak?",
+    "ml": "Manipur‑ലെ ആ ക്രൂരമായ ആക്രമണത്തിൽ മൂന്നാമത്തെ ജീവന്‍ രക്ഷപ്പെട്ടവൾ finally സംസാരിക്കാൻ കഴിയുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "gavel slam",
+    "en": "But actually, the Supreme Court just ordered a crucial step.",
+    "ml": "പക്ഷേ, Supreme Court ഇപ്പോൾ ഒരു പ്രധാന ചുവടു എടുത്തു."
+   },
+   {
+    "title": "SC ORDERS INTERPRETER",
+    "accent": "INTERPRETER",
+    "query": "interpreter speaking",
+    "en": "The Court told the CBI to provide an interpreter so she can give testimony in her own language.",
+    "ml": "Court CBI‑നെ പറഞ്ഞത്, അവൾക്ക് സ്വന്തം ഭാഷയിൽ സാക്ഷ്യം പറയാൻ ഒരു interpreter നൽകാൻ."
+   },
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "HAPPENED",
+    "query": "mob protest",
+    "en": "On May 4, 2023, a mob in Thoubal stripped and paraded three Kuki‑Zo women during ethnic clashes.",
+    "ml": "2023‑മെയ് 4‑ന്, Thoubal‑ൽ ഒരു കൂട്ടം ആളുകൾ മൂന്ന് Kuki‑Zo സ്ത്രീകളെ strip ചെയ്ത് parade ചെയ്തു, ജാതി കലഹത്തിന്റെ ഭാഗമായിരുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "justice scales",
+    "en": "Speaking in her language ensures a fair trial and shows justice can reach even the most vulnerable.",
+    "ml": "അവൾക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ കഴിയുന്നത് നീതിയുള്ള വിചാരണ ഉറപ്പാക്കും, ഏറ്റവും ദുര്‍ബലരായവർക്കും നീതി എത്തുമെന്ന് കാണിക്കും."
+   },
+   {
+    "title": "YOUR VOICE MATTERS",
+    "accent": "VOICE",
+    "query": "teenagers using phone",
+    "en": "When the system listens, every young Indian can trust that their rights are protected.",
+    "ml": "സിസ്റ്റം കേൾക്കുമ്പോൾ, ഓരോ യുവ ഇന്ത്യക്കാരനും അവരുടെ അവകാശങ്ങൾ സംരക്ഷിക്കപ്പെടുമെന്ന് വിശ്വസിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
