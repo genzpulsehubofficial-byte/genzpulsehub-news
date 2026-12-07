@@ -1,0 +1,85 @@
+{
+ "id": "9ceec582fc1b",
+ "created": "2026-12-07T17:48:16+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbHNxOXpuZFpMT01kUVpkSGZ1UVZGWWw5bVhCSmkydjk5UjZfX0k0RHJXWHJqS0dXazJKV0s5NmhSSXVjX0JFZ3JKdFVBUWZya2xxbUczd0ZMeERjSmFFMGduYXphamhCSXp0X3dXci1GYlJ2SG5La1dKa1NicGZrSUxCOG9mN3ZTVjBLUVpnSHV5RE1veEM1NGd5RWQ3VjEzWUhYeTFKOVk3VGRCdm9BUF9uQXpVaXcwZkxxZU0tLWsxRldkQUlXZXYtZURETDdhTER5RHI2RERzVWxXa3ZfcEIzNVktd9IB6wFBVV95cUxQX3ExU1BscU9IYXdhY2xqSGdGZU9rUm0yaTZsdjhodi16RDJmQnpHZ0pSM1ZKdmxUOWVyQW94RWtpUjRMZHJTNUZiOEFJa1NKSmVveER6akhVZXp5M0hXc3dNSnJyNEplSXRvYklVcm9VWGxXOG8tU210Q3lUR2xPZGUwaHZ4ck1yWjN2Mm8tWkF3bU1EQTRDVUFOWUV3bC1qQU8tRVNqQUUwNF82YWZyZ0s3WHZyT0JHaUJxczFyUUI4bVYwYzl2S3hGYm5VTnpORmVYMlJGSlp6aDZ4bDJIQnprc1RMYy1lNjlF?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "BGMI Air Launched",
+  "hook": "New gaming option for low storage devices",
+  "what": "BGMI Air is a lighter version of the game, suitable for devices with limited storage. It is designed to provide a similar gaming experience. The launch aims to cater to gamers with storage constraints.",
+  "why": "This launch matters to young Indian gamers who want to play the game without worrying about storage space. They can now consider this option for a smoother gaming experience.",
+  "tags": [
+   "gaming",
+   "tech",
+   "BGMI",
+   "low storage"
+  ]
+ },
+ "ml": {
+  "headline": "BGMI Air ഇന്ത്യയിൽ എത്തി",
+  "hook": "കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് പുതിയ ഗെയിമിംഗ് ഓപ്ഷൻ",
+  "what": "BGMI Air എന്നത് ഗെയിമിന്റെ ഒരു ലൈറ്റ് പതിപ്പാണ്. പരിമിതമായ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് അനുയോജ്യമാണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നതിനായി ഇത് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്കായി ലക്ഷ്യമിട്ടുള്ളതാണ് ഈ ലോഞ്ച്.",
+  "why": "സ്റ്റോറേജ് സ്പേസ് പറ്റി ആകുലപ്പെടാതെ ഗെയിം കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ലോഞ്ച് പ്രധാനമാണ്. ഇപ്പോൾ അവർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
+  "tags": [
+   "ഗെയിമിംഗ്",
+   "ടെക്ക്",
+   "BGMI",
+   "കുറഞ്ഞ സ്റ്റോറേജ്"
+  ],
+  "say": "BGMI Air ഇന്ത്യയിൽ എത്തി. കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഫോൺ ഉപയോഗിക്കുന്നവർക്ക് ഇത് ഒരു മികച്ച ഗെയിമിംഗ് ഓപ്ഷൻ ആണ്. BGMI Air, ഒരു ലൈറ്റ് പതിപ്പ് ആണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്ക് വേണ്ടിയാണ് ഇത് ലക്ഷ്യമിട്ടുള്ളത്. ഇപ്പോൾ, യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "gaming",
+   "tech",
+   "BGMI",
+   "low storage"
+  ]
+ },
+ "beats": {
+  "cover": "NEW GAMING OPTION",
+  "cover_accent": "GAMING",
+  "beats": [
+   {
+    "title": "LOW STORAGE?",
+    "accent": "STORAGE",
+    "query": "low storage phone",
+    "en": "Are you tired of deleting apps to make space for your favorite games? BGMI Air is here to change that.",
+    "ml": "Ningalude phone ile storage kamayaano? BGMI Air ningalude problem solve cheyyum."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "gaming phone comparison",
+    "en": "But actually, BGMI Air is a lighter version of the game that provides a similar gaming experience.",
+    "ml": "Pakshe, BGMI Air aanu oru lighter version, athu pole ullu gaming experience tharanjayum."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "app size comparison",
+    "en": "It's designed for devices with limited storage, so you can play without worrying about space.",
+    "ml": "Ithu limited storage ullu devices ine designed, ningal kuravukal illathe play cheyyam."
+   },
+   {
+    "title": "WHO BENEFITS",
+    "accent": "BENEFITS",
+    "query": "young gamers playing",
+    "en": "This launch matters to young Indian gamers who want to play the game without worrying about storage space.",
+    "ml": "Ithu launch Indian young gamers ine matter to, avare storage space ine kuravukal illathe game play cheyyanam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "smiling gamer",
+    "en": "Now you can consider this option for a smoother gaming experience.",
+    "ml": "Ippol ningal BGMI Air consider cheyyam, athu smoother gaming experience kodukkum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

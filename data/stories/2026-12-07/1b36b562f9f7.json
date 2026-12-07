@@ -1,0 +1,88 @@
+{
+ "id": "1b36b562f9f7",
+ "created": "2026-12-07T17:46:50+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "ChessBase",
+ "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtqYm9jbjBTZzJORUlSbXBSaC13VWlSNHZPUE9GZlN1X0VSUFJrR0xTVENUZFJsQ2lyWmgzY1djeG1pU1hkX0ZscmV4LTFsS2pkbW9zUHNOclFzb2E0LWpGSlBkMFBkNHE2WWdnc3dMVnVPd2piQlo2azZETVZOdnZB?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Sindarov’s defence halts Gukesh in Geneva Game 10",
+  "hook": "Watch how a bold defence turned the tide in a world title clash.",
+  "what": "In the tenth game of the World Chess Championship in Geneva, Sindarov used a strong defence to stop Gukesh’s attack. Daniel King provided a detailed analysis of the game. A press conference followed, and former champion Dibyendu Barua urged Gukesh to play more aggressively in the upcoming rounds.",
+  "why": "The match features two of India’s top young players, showing the country’s rise in chess. Aspiring players can study the analysis to sharpen their own strategies.",
+  "tags": [
+   "chess",
+   "WorldChampionship",
+   "Geneva",
+   "Gukesh",
+   "Sindarov"
+  ]
+ },
+ "ml": {
+  "headline": "സിന്ദറോവിന്റെ പ്രതിരോധം ജിനീവയിലെ ഗെയിം 10-ൽ ഗുകേഷിനെ തടഞ്ഞു",
+  "hook": "ഒരു ധൈര്യമായ പ്രതിരോധം എങ്ങനെ ലോക ചാമ്പ്യൻഷിപ്പിന്റെ വഴിയെ മാറ്റി എന്ന് നോക്കൂ!",
+  "what": "ജിനീവയിൽ നടന്ന ലോക ചസ് ചാമ്പ്യൻഷിപ്പിന്റെ 10-ാം ഗെയിമിൽ, സിന്ദറോവ് ശക്തമായ പ്രതിരോധം ഉപയോഗിച്ച് ഗുകേഷിന്റെ ആക്രമണം നിർത്തി. ഡാനിയൽ കിംഗ് ആ കളിയുടെ വിശദമായ വിശകലനം അവതരിപ്പിച്ചു. ഒരു പ്രസ്സ് കോൺഫറൻസ് നടന്നു, മുൻ ചാമ്പ്യൻ ദിബ്യേന്ദു ബറുവ ഗുകേഷിന് അടുത്ത ഗെയിമുകളിൽ കൂടുതൽ ആക്രമണപരമായ കളി കാണിക്കണമെന്ന് നിർദ്ദേശിച്ചു.",
+  "why": "ഇത് ഇന്ത്യയിലെ രണ്ട് യുവ ചസ് താരങ്ങളുടെ മത്സരമാണ്, രാജ്യത്തിന്റെ ചസ് വളർച്ചയെ തെളിയിക്കുന്നു. യുവ കളിക്കാർ ഈ വിശകലനം പഠിച്ച് തങ്ങളുടെ തന്ത്രം മെച്ചപ്പെടുത്താം.",
+  "tags": [
+   "chess",
+   "WorldChampionship",
+   "Geneva",
+   "Gukesh",
+   "Sindarov"
+  ],
+  "say": "ജിനീവയിൽ നടക്കുന്ന ലോക ചസ് ചാമ്പ്യൻഷിപ്പിന്റെ 10-ാം ഗെയിമിൽ, സിന്ദറോവ് ഗുകേഷിനെ തടഞ്ഞു. ഡാനിയൽ കിംഗ് ഈ ഗെയിമിന്റെ വിശകലനം പറഞ്ഞു. ഗുകേഷിന് അടുത്ത ഗെയിമുകളിൽ കൂടുതൽ ആക്രമണപരമായി കളിക്കണം. ഇത് ഇന്ത്യയിലെ യുവ ചസ് താരങ്ങളുടെ മത്സരമാണ്. യുവ കളിക്കാർക്ക് ഈ ഗെയിമിൽ നിന്ന് പഠിക്കാൻ കഴിയും.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "WorldChampionship",
+   "Geneva",
+   "Gukesh",
+   "Sindarov"
+  ]
+ },
+ "beats": {
+  "cover": "CHESS TITANS CLASH",
+  "cover_accent": "TITANS",
+  "beats": [
+   {
+    "title": "WAS GUKESH UNSTOPPABLE?",
+    "accent": "UNSTOPPABLE",
+    "query": "chess players competing",
+    "en": "Gukesh was on a roll, but was he really unstoppable? His opponent had other plans.",
+    "ml": "Gukesh adichu poyirunnu, athu shariyayaanu, ennu karuthunnu. Athanude shatru Sindarov ine oru plan undayirunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "chess board closeup",
+    "en": "But actually, Sindarov's defence was the game-changer. He used a strong defence to stop Gukesh's attack.",
+    "ml": "Pakshe, Sindarovude defence aanu game changer. Avalude balamaya defence Gukeshude attack stop cheythu."
+   },
+   {
+    "title": "HOW DID HE DO IT?",
+    "accent": "IT",
+    "query": "chess analysis animation",
+    "en": "Daniel King provided a detailed analysis of the game, showing how Sindarov outmaneuvered Gukesh.",
+    "ml": "Daniel King game analaysis cheythu, Sindarov eppol Gukeshude outmaneuver cheythirunnu ennu kaanichchu."
+   },
+   {
+    "title": "WHAT'S NEXT FOR GUKESH?",
+    "accent": "NEXT",
+    "query": "press conference room",
+    "en": "Former champion Dibyendu Barua urged Gukesh to play more aggressively in the upcoming rounds.",
+    "ml": "Former champion Dibyendu Barua Gukeshude upcoming rounds il more aggressively play cheyyanam ennu aavashyapetta."
+   },
+   {
+    "title": "WHY IT MATTERS TO YOU",
+    "accent": "YOU",
+    "query": "young chess players studying",
+    "en": "The match features two of India's top young players, showing the country's rise in chess. Aspiring players can study the analysis to sharpen their own strategies.",
+    "ml": "Match il Indiaude top young players aanu, deshathinte chess iluleya growth kanichchu. Aspiring players analaysis padichu avare swantham strategies tijaarichal aavashyam undu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

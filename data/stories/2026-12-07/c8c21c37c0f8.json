@@ -1,0 +1,88 @@
+{
+ "id": "c8c21c37c0f8",
+ "created": "2026-12-07T17:45:53+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/india-biennale-26-live-updates-pm-modi-address-art-architecture-design-cultural-show-at-purana-qila-delhi-latest-news-101796643049465.html",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "PM Modi to open India Biennale 2026 at Purana Qila",
+  "hook": "Delhi’s historic fort is about to become a massive open‑air art gallery.",
+  "what": "Prime Minister Narendra Modi will inaugurate the India Biennale 2026 at Purana Qila. The festival will feature contemporary works from Indian and international artists, turning the heritage site into a public exhibition space.",
+  "why": "Young people can discover fresh art trends and meet creators, which may spark interest in creative careers. Check the schedule for free‑entry days and plan a visit.",
+  "tags": [
+   "art",
+   "biennale",
+   "Delhi",
+   "culture",
+   "PMModi"
+  ]
+ },
+ "ml": {
+  "headline": "PM മോഡി India Biennale 2026 പുരാണാ കില്ലില്‍ തുറക്കുന്നു",
+  "hook": "ഡെലിയുടെ ചരിത്രപരമായ കോട്ടയെ ഒരു വമ്പന്‍ തുറന്ന ഗാലറിയാക്കി മാറ്റാന്‍ കലാ മേള വരുന്നു.",
+  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി പുരാണാ കില്ലില്‍ India Biennale 2026 ആരംഭിക്കും. ഇന്ത്യയും വിദേശവും നിന്നുള്ള സമകാലിക കലാകാരന്മാരുടെ കൃതികള്‍ ഇവിടെ പ്രദര്‍ശിപ്പിക്കും, കോട്ടയെ തുറന്ന ഗാലറിയാക്കി മാറ്റും.",
+  "why": "യുവാക്കൾക്ക് പുതിയ കലാ പ്രവണതകൾ കാണാനും സൃഷ്ടികളുമായി ബന്ധം സ്ഥാപിക്കാനും അവസരം ലഭിക്കും. സൗജന്യ പ്രവേശന ദിവസങ്ങള്‍ക്കായി ഷെഡ്യൂൾ പരിശോധിച്ച് സന്ദർശനം പ്ലാൻ ചെയ്യുക.",
+  "tags": [
+   "കല",
+   "biennale",
+   "Delhi",
+   "സംസ്കാരം",
+   "PMModi"
+  ],
+  "say": "ഡെലിയുടെ പഴയ കോട്ട, ഇനി ഒരു വലിയ തുറന്ന ഗാലറിയായി മാറും! പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി 2026‑ൽ പുരാണാ കില്ലിൽ India Biennale ആരംഭിക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള സമകാലിക കലാകാരന്മാർ അവരുടെ കൃതികൾ ഇവിടെ പ്രദർശിപ്പിക്കും. കോട്ടയെ തുറന്ന ഗാലറിയാക്കി മാറ്റും. ഇത് യുവാക്കൾക്ക് പുതിയ കലാ പ്രവണതകൾ കാണാനും, കലാകാരന്മാരുമായി നേരിട്ട് ബന്ധം സ്ഥാപിക്കാനും മികച്ച അവസരമാണ്. സൗജന്യ പ്രവേശന ദിവസങ്ങൾ ഉണ്ടാകും, അതിനാൽ ഷെഡ്യൂൾ പരിശോധിച്ച് നിങ്ങളുടെ സന്ദർശനം പ്ലാൻ ചെയ്യൂ.",
+  "ok": true,
+  "tags_en": [
+   "art",
+   "biennale",
+   "Delhi",
+   "culture",
+   "PMModi"
+  ]
+ },
+ "beats": {
+  "cover": "PURANA QILA BECOMES ART HUB",
+  "cover_accent": "ART",
+  "beats": [
+   {
+    "title": "MASSIVE ART FEST?",
+    "accent": "ART",
+    "query": "Purana Qila aerial",
+    "en": "Delhi’s historic fort is about to become a massive open‑air art gallery.",
+    "ml": "ഡെലിയുടെ പഴയ കോട്ട, പുരാണ കില്ല, ഒരു വലിയ തുറന്ന‑വായു ആർട്ട് ഗാലറിയായി മാറുകയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "PM Modi speech",
+    "en": "Prime Minister Narendra Modi will officially open the India Biennale 2026 right here at Purana Qila.",
+    "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇന്ത്യാ ബിയന്‍നെല്ലെ 2026‑ന്റെ ഉദ്ഘാടനം ഇവിടെ തന്നെ ചെയ്യുന്നു."
+   },
+   {
+    "title": "GLOBAL CREATORS",
+    "accent": "GLOBAL",
+    "query": "contemporary art exhibition",
+    "en": "The Biennale will showcase contemporary works from Indian and international artists, turning the heritage walls into a living canvas.",
+    "ml": "ഇവിടെ ഇന്ത്യൻ, അന്താരാഷ്ട്ര കലാകാരന്മാർ്റെ ആധുനിക കൃതികൾ പ്രദർശിപ്പിക്കും, ചരിത്ര ഭിത്തികളെ ജീവൻ നിറഞ്ഞ കാൻവാസാക്കി മാറ്റും."
+   },
+   {
+    "title": "FREE ENTRY DAYS",
+    "accent": "FREE",
+    "query": "young people art festival",
+    "en": "Many days are free‑entry, so you can wander the galleries without spending a rupee.",
+    "ml": "ചില ദിവസങ്ങൾ സൗജന്യ പ്രവേശനം, അതിനാൽ നിങ്ങൾക്ക് ഒരു രൂപയും ചെലവില്ലാതെ സഞ്ചരിക്കാൻ കഴിയും."
+   },
+   {
+    "title": "YOUR CREATIVE FUTURE",
+    "accent": "CREATIVE",
+    "query": "teenagers art workshop",
+    "en": "Seeing fresh art trends and meeting creators can spark your own creative career – check the schedule and plan a visit!",
+    "ml": "പുതിയ ആർട്ട് ട്രെൻഡുകൾ കാണുകയും സൃഷ്ടാക്കളെ കണ്ടുമുട്ടുകയും ചെയ്യുന്നത്, നിങ്ങളുടെ സൃഷ്ടിപരമായ കരിയറിനെ പ്രചോദിപ്പിക്കാം – ഷെഡ്യൂൾ നോക്കി പ്ലാൻ ചെയ്യൂ!"
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "eef1d631b405",
+ "created": "2026-12-07T17:46:03+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/punjab/assailants-open-fire-at-sad-district-presidents-office-in-ludhiana-no-one-hurt/article71786713.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Gunfire at Ludhiana SAD office, no injuries reported",
+  "hook": "Two bikers opened fire on a political office, but nobody was hurt",
+  "what": "CCTV footage captured two individuals on a bike shooting at the shutter of the Shiromani Akali Dal district president's office in Ludhiana. Police confirmed that no one was injured.",
+  "why": "The incident raises concerns about security at political venues. Stay updated on local safety alerts.",
+  "tags": [
+   "Ludhiana",
+   "SAD",
+   "Gunfire",
+   "Police"
+  ]
+ },
+ "ml": {
+  "headline": "ലുധിയാനയിലെ എസ്‌എഡി ഓഫിസിൽ തോക്കുവെടി, ആരും പരിക്കേറ്റില്ല",
+  "hook": "രണ്ട് ബൈക്കുകളിൽ സവാരി ചെയ്തവരും ഓഫിസിന്റെ ഷട്ടറിലേക്ക് തോക്കുവെടി നടത്തി, പക്ഷേ ആരും പരിക്കേറ്റില്ല",
+  "what": "CCTV ക്യാമറയിൽ രണ്ട് ബൈക്കുകളിൽ സവാരി ചെയ്യുന്ന ആളുകൾ ലുധിയാനയിലെ എസ്‌എഡി ജില്ലാ പ്രസിഡന്റിന്റെ ഓഫിസിന്റെ ഷട്ടറിലേക്ക് വെടിവെക്കുന്നത് കാണിച്ചു. പോലീസ് ഉറപ്പു നൽകി, ആരും പരിക്കേറ്റിട്ടില്ലെന്ന്.",
+  "why": "ഇത്തരത്തിലുള്ള ആക്രമണങ്ങൾ രാഷ്ട്രീയ സ്ഥലങ്ങളുടെ സുരക്ഷാ പ്രശ്നം ചൂണ്ടിക്കാണിക്കുന്നു. നിങ്ങളുടെ പ്രദേശത്തെ സുരക്ഷാ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ലുധിയാന",
+   "എസ്‌എഡി",
+   "തോക്കുവെടി",
+   "പോലീസ്"
+  ],
+  "say": "ലുധിയാനയിലെ എസ്‌എഡി ഓഫിസിൽ 2 ബൈക്കുകളിൽ സവാരി ചെയ്തവരുടെ തോക്കുവെടി. ഷട്ടറിലേക്ക് വെടി അടിച്ചു, പക്ഷേ ആരും പരിക്കേറ്റില്ല. CCTV ക്യാമറയിൽ മുഴുവൻ സംഭവം പിടിച്ചു. പോലീസ് ഉറപ്പു നൽകി, ആരും പരിക്കേറ്റിട്ടില്ലെന്ന്. ഇത്തരത്തിലുള്ള ആക്രമണങ്ങൾ രാഷ്ട്രീയ സ്ഥലങ്ങളുടെ സുരക്ഷാ പ്രശ്നം ചൂണ്ടിക്കാണിക്കുന്നു. നിങ്ങളുടെ പ്രദേശത്തെ സുരക്ഷാ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Ludhiana",
+   "SAD",
+   "Gunfire",
+   "Police"
+  ]
+ },
+ "beats": {
+  "cover": "SHOOTOUT AT POLITICAL OFFICE",
+  "cover_accent": "SHOOTOUT",
+  "beats": [
+   {
+    "title": "A SUDDEN ATTACK?",
+    "accent": "ATTACK",
+    "query": "police siren lights",
+    "en": "Imagine two bikers pulling up and suddenly opening fire on a political office.",
+    "ml": "രണ്ട് ബൈക്കർമാർ വന്ന് ഒരു പൊളിറ്റിക്കൽ ഓഫീസിന് നേരെ വെടിയുതിർക്കുന്നത് ഒന്ന് ആലോചിച്ചു നോക്കൂ."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cctv footage screen",
+    "en": "But actually, the gunfire only hit the office shutter. Nobody was injured.",
+    "ml": "പക്ഷേ സത്യത്തിൽ, വെടിയുണ്ടകൾ പതിച്ചത് ഓഫീസിന്റെ ഷട്ടറിലാണ്. ആർക്കും പരിക്കേറ്റില്ല."
+   },
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "HAPPENED",
+    "query": "ludhiana city street",
+    "en": "This happened at the Shiromani Akali Dal district president's office in Ludhiana.",
+    "ml": "ലുധിയാനയിലെ Shiromani Akali Dal ജില്ലാ പ്രസിഡന്റിന്റെ ഓഫീസിലാണ് ഈ സംഭവം നടന്നത്."
+   },
+   {
+    "title": "CAUGHT ON CAMERA",
+    "accent": "CAMERA",
+    "query": "security camera zoom",
+    "en": "The entire attack was captured on CCTV footage, which police are now using to investigate.",
+    "ml": "ഈ ആക്രമണം മുഴുവൻ CCTV footage-ൽ പതിഞ്ഞിട്ടുണ്ട്. പോലീസ് ഇപ്പോൾ അന്വേഷണം നടത്തുകയാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "security guard patrol",
+    "en": "It raises a big question about security at political venues. Always stay updated on local safety alerts.",
+    "ml": "പൊളിറ്റിക്കൽ ഓഫീസുകളിലെ സെക്യൂരിറ്റിയെക്കുറിച്ച് ഇത് വലിയൊരു ചോദ്യം ഉയർത്തുന്നു. ലോക്കൽ സേഫ്റ്റി അലേർട്ടുകൾ എപ്പോഴും ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

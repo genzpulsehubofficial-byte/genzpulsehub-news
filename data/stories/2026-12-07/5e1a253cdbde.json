@@ -1,0 +1,95 @@
+{
+ "id": "5e1a253cdbde",
+ "created": "2026-12-07T17:47:36+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGlLcHdsTlU4UHFITjhuOGhfMDg1cmhJQ1RoOEk3a0RnWlBxR0lnMUtmQUU4SjJqNTZLeUVWRXduVDFZckpPQm14a3JrLUJ2WmZQcjkwb1Z1V0p1VkhGdGxtS0NTdEtNRmNZUHN4amlQODczYzFDdDhMV2dOcFlIcEQ2bzAyN294Z3VkWFlabjliT2RDMVIyRUVYN3B5dEpRWVhnQy1FNFFKNU1tZVZCVlc4RTM3QQ?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Kottayam Junction Turns Accident Hub",
+  "hook": "Motorists beware of this notorious spot in Kottayam",
+  "what": "Kanjikuzhy junction in Kottayam has become prone to accidents. The junction is turning out to be a danger zone for motorists. Several accidents have occurred here.",
+  "why": "It's crucial for young drivers to be cautious while navigating through this junction. They should be aware of the potential hazards to ensure their safety.",
+  "tags": [
+   "Kottayam",
+   "Accident",
+   "Motorists",
+   "Safety",
+   "Junction"
+  ]
+ },
+ "ml": {
+  "headline": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ അപകടത്തിന്റെ കേന്ദ്രമായി",
+  "hook": "കോട്ടയത്തിലെ അപകടകരമായ സ്ഥലത്തെക്കുറിച്ച് ഡ്രൈവർമാർ അറിഞ്ഞിരിക്കേണ്ടത്",
+  "what": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷനിൽ അപകടങ്ങൾ പെരുകുന്നു. മോട്ടോർ വാഹനങ്ങൾക്ക് അപകടകരമായ പ്രദേശമായി ഈ ജംഗ്ഷൻ മാറിയിരിക്കുന്നു.",
+  "why": "പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ ഈ ജംഗ്ഷനിലൂടെ കടന്നുപോകുമ്പോൾ ശ്രദ്ധിക്കണം. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
+  "tags": [
+   "കോട്ടയം",
+   "അപകടം",
+   "മോട്ടോര്‍ വാഹനങ്ങള്‍",
+   "സുരക്ഷ",
+   "ജംഗ്ഷന്‍"
+  ],
+  "say": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ. ഇവിടെ അപകടങ്ങൾ പെരുകുന്നു. ഡ്രൈവർമാർക്ക് ശ്രദ്ധിക്കണം. പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kottayam",
+   "Accident",
+   "Motorists",
+   "Safety",
+   "Junction"
+  ]
+ },
+ "beats": {
+  "cover": "DEADLY JUNCTION ALERT",
+  "cover_accent": "DEADLY",
+  "beats": [
+   {
+    "title": "ACCIDENT HUB",
+    "accent": "ACCIDENT",
+    "query": "car accident footage",
+    "en": "Kottayam Junction has become a notorious spot for accidents, beware motorists! Several accidents have occurred here.",
+    "ml": "Kottayam Junction 1 accident hub aayi, motorists beware! Ithu 1 danger zone aayi, ivalkku several accidents nadannu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial junction view",
+    "en": "But actually, it's the Kanjikuzhy junction in Kottayam that's turning out to be a danger zone for motorists.",
+    "ml": "Pakshe, actually, Kottayam ile Kanjikuzhy junction thanne motorists ku 1 danger zone aayirunnu."
+   },
+   {
+    "title": "WHY IT HAPPENS",
+    "accent": "HAPPENS",
+    "query": "traffic congestion footage",
+    "en": "The junction is prone to accidents due to various reasons, making it crucial for young drivers to be cautious.",
+    "ml": "Ithu junction ile accidents nadakkunna reason uk 1 um, young drivers ku cautious aakkanda, athu 1 importance undu."
+   },
+   {
+    "title": "SAFETY TIPS",
+    "accent": "TIPS",
+    "query": "driving school footage",
+    "en": "Young drivers should be aware of the potential hazards to ensure their safety while navigating through this junction.",
+    "ml": "Young drivers ku ithu junction ile potential hazards ine aware aakkanda, safety ensure cheyyanda."
+   },
+   {
+    "title": "STAY ALERT",
+    "accent": "ALERT",
+    "query": "warning sign footage",
+    "en": "So, stay alert and cautious while driving through Kottayam Junction to avoid accidents.",
+    "ml": "Athu kondenam, Kottayam Junction ile driving cheyyumbol alert aakkanda, cautious aakkanda, accidents vitu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students driving footage",
+    "en": "Why it matters to you: your safety is in your hands, so be careful on the road!",
+    "ml": "Ithu ennekan: ningalude safety ningalude kaiyil undu, so road ile careful aakkanda!"
+   }
+  ],
+  "ml_ok": false
+ }
+}

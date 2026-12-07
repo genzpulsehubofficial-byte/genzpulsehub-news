@@ -1,5 +1,225 @@
 [
  {
+  "id": "c8c21c37c0f8",
+  "created": "2026-12-07T17:45:53+05:30",
+  "category": "entertainment",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/india-biennale-26-live-updates-pm-modi-address-art-architecture-design-cultural-show-at-purana-qila-delhi-latest-news-101796643049465.html",
+  "headline": "PM മോഡി India Biennale 2026 പുരാണാ കില്ലില്‍ തുറക്കുന്നു",
+  "hook": "ഡെലിയുടെ ചരിത്രപരമായ കോട്ടയെ ഒരു വമ്പന്‍ തുറന്ന ഗാലറിയാക്കി മാറ്റാന്‍ കലാ മേള വരുന്നു.",
+  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി പുരാണാ കില്ലില്‍ India Biennale 2026 ആരംഭിക്കും. ഇന്ത്യയും വിദേശവും നിന്നുള്ള സമകാലിക കലാകാരന്മാരുടെ കൃതികള്‍ ഇവിടെ പ്രദര്‍ശിപ്പിക്കും, കോട്ടയെ തുറന്ന ഗാലറിയാക്കി മാറ്റും.",
+  "why": "യുവാക്കൾക്ക് പുതിയ കലാ പ്രവണതകൾ കാണാനും സൃഷ്ടികളുമായി ബന്ധം സ്ഥാപിക്കാനും അവസരം ലഭിക്കും. സൗജന്യ പ്രവേശന ദിവസങ്ങള്‍ക്കായി ഷെഡ്യൂൾ പരിശോധിച്ച് സന്ദർശനം പ്ലാൻ ചെയ്യുക.",
+  "tags": [
+   "കല",
+   "biennale",
+   "Delhi",
+   "സംസ്കാരം",
+   "PMModi"
+  ],
+  "say": "ഡെലിയുടെ പഴയ കോട്ട, ഇനി ഒരു വലിയ തുറന്ന ഗാലറിയായി മാറും! പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി 2026‑ൽ പുരാണാ കില്ലിൽ India Biennale ആരംഭിക്കുന്നു. ഇന്ത്യയും വിദേശവും നിന്നുള്ള സമകാലിക കലാകാരന്മാർ അവരുടെ കൃതികൾ ഇവിടെ പ്രദർശിപ്പിക്കും. കോട്ടയെ തുറന്ന ഗാലറിയാക്കി മാറ്റും. ഇത് യുവാക്കൾക്ക് പുതിയ കലാ പ്രവണതകൾ കാണാനും, കലാകാരന്മാരുമായി നേരിട്ട് ബന്ധം സ്ഥാപിക്കാനും മികച്ച അവസരമാണ്. സൗജന്യ പ്രവേശന ദിവസങ്ങൾ ഉണ്ടാകും, അതിനാൽ ഷെഡ്യൂൾ പരിശോധിച്ച് നിങ്ങളുടെ സന്ദർശനം പ്ലാൻ ചെയ്യൂ.",
+  "ok": true,
+  "tags_en": [
+   "art",
+   "biennale",
+   "Delhi",
+   "culture",
+   "PMModi"
+  ],
+  "beats": {
+   "cover": "PURANA QILA BECOMES ART HUB",
+   "cover_accent": "ART",
+   "beats": [
+    {
+     "title": "MASSIVE ART FEST?",
+     "accent": "ART",
+     "query": "Purana Qila aerial",
+     "en": "Delhi’s historic fort is about to become a massive open‑air art gallery.",
+     "ml": "ഡെലിയുടെ പഴയ കോട്ട, പുരാണ കില്ല, ഒരു വലിയ തുറന്ന‑വായു ആർട്ട് ഗാലറിയായി മാറുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "PM Modi speech",
+     "en": "Prime Minister Narendra Modi will officially open the India Biennale 2026 right here at Purana Qila.",
+     "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇന്ത്യാ ബിയന്‍നെല്ലെ 2026‑ന്റെ ഉദ്ഘാടനം ഇവിടെ തന്നെ ചെയ്യുന്നു."
+    },
+    {
+     "title": "GLOBAL CREATORS",
+     "accent": "GLOBAL",
+     "query": "contemporary art exhibition",
+     "en": "The Biennale will showcase contemporary works from Indian and international artists, turning the heritage walls into a living canvas.",
+     "ml": "ഇവിടെ ഇന്ത്യൻ, അന്താരാഷ്ട്ര കലാകാരന്മാർ്റെ ആധുനിക കൃതികൾ പ്രദർശിപ്പിക്കും, ചരിത്ര ഭിത്തികളെ ജീവൻ നിറഞ്ഞ കാൻവാസാക്കി മാറ്റും."
+    },
+    {
+     "title": "FREE ENTRY DAYS",
+     "accent": "FREE",
+     "query": "young people art festival",
+     "en": "Many days are free‑entry, so you can wander the galleries without spending a rupee.",
+     "ml": "ചില ദിവസങ്ങൾ സൗജന്യ പ്രവേശനം, അതിനാൽ നിങ്ങൾക്ക് ഒരു രൂപയും ചെലവില്ലാതെ സഞ്ചരിക്കാൻ കഴിയും."
+    },
+    {
+     "title": "YOUR CREATIVE FUTURE",
+     "accent": "CREATIVE",
+     "query": "teenagers art workshop",
+     "en": "Seeing fresh art trends and meeting creators can spark your own creative career – check the schedule and plan a visit!",
+     "ml": "പുതിയ ആർട്ട് ട്രെൻഡുകൾ കാണുകയും സൃഷ്ടാക്കളെ കണ്ടുമുട്ടുകയും ചെയ്യുന്നത്, നിങ്ങളുടെ സൃഷ്ടിപരമായ കരിയറിനെ പ്രചോദിപ്പിക്കാം – ഷെഡ്യൂൾ നോക്കി പ്ലാൻ ചെയ്യൂ!"
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "eef1d631b405",
+  "created": "2026-12-07T17:46:03+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/punjab/assailants-open-fire-at-sad-district-presidents-office-in-ludhiana-no-one-hurt/article71786713.ece",
+  "headline": "ലുധിയാനയിലെ എസ്‌എഡി ഓഫിസിൽ തോക്കുവെടി, ആരും പരിക്കേറ്റില്ല",
+  "hook": "രണ്ട് ബൈക്കുകളിൽ സവാരി ചെയ്തവരും ഓഫിസിന്റെ ഷട്ടറിലേക്ക് തോക്കുവെടി നടത്തി, പക്ഷേ ആരും പരിക്കേറ്റില്ല",
+  "what": "CCTV ക്യാമറയിൽ രണ്ട് ബൈക്കുകളിൽ സവാരി ചെയ്യുന്ന ആളുകൾ ലുധിയാനയിലെ എസ്‌എഡി ജില്ലാ പ്രസിഡന്റിന്റെ ഓഫിസിന്റെ ഷട്ടറിലേക്ക് വെടിവെക്കുന്നത് കാണിച്ചു. പോലീസ് ഉറപ്പു നൽകി, ആരും പരിക്കേറ്റിട്ടില്ലെന്ന്.",
+  "why": "ഇത്തരത്തിലുള്ള ആക്രമണങ്ങൾ രാഷ്ട്രീയ സ്ഥലങ്ങളുടെ സുരക്ഷാ പ്രശ്നം ചൂണ്ടിക്കാണിക്കുന്നു. നിങ്ങളുടെ പ്രദേശത്തെ സുരക്ഷാ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ലുധിയാന",
+   "എസ്‌എഡി",
+   "തോക്കുവെടി",
+   "പോലീസ്"
+  ],
+  "say": "ലുധിയാനയിലെ എസ്‌എഡി ഓഫിസിൽ 2 ബൈക്കുകളിൽ സവാരി ചെയ്തവരുടെ തോക്കുവെടി. ഷട്ടറിലേക്ക് വെടി അടിച്ചു, പക്ഷേ ആരും പരിക്കേറ്റില്ല. CCTV ക്യാമറയിൽ മുഴുവൻ സംഭവം പിടിച്ചു. പോലീസ് ഉറപ്പു നൽകി, ആരും പരിക്കേറ്റിട്ടില്ലെന്ന്. ഇത്തരത്തിലുള്ള ആക്രമണങ്ങൾ രാഷ്ട്രീയ സ്ഥലങ്ങളുടെ സുരക്ഷാ പ്രശ്നം ചൂണ്ടിക്കാണിക്കുന്നു. നിങ്ങളുടെ പ്രദേശത്തെ സുരക്ഷാ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Ludhiana",
+   "SAD",
+   "Gunfire",
+   "Police"
+  ],
+  "beats": {
+   "cover": "SHOOTOUT AT POLITICAL OFFICE",
+   "cover_accent": "SHOOTOUT",
+   "beats": [
+    {
+     "title": "A SUDDEN ATTACK?",
+     "accent": "ATTACK",
+     "query": "police siren lights",
+     "en": "Imagine two bikers pulling up and suddenly opening fire on a political office.",
+     "ml": "രണ്ട് ബൈക്കർമാർ വന്ന് ഒരു പൊളിറ്റിക്കൽ ഓഫീസിന് നേരെ വെടിയുതിർക്കുന്നത് ഒന്ന് ആലോചിച്ചു നോക്കൂ."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cctv footage screen",
+     "en": "But actually, the gunfire only hit the office shutter. Nobody was injured.",
+     "ml": "പക്ഷേ സത്യത്തിൽ, വെടിയുണ്ടകൾ പതിച്ചത് ഓഫീസിന്റെ ഷട്ടറിലാണ്. ആർക്കും പരിക്കേറ്റില്ല."
+    },
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "HAPPENED",
+     "query": "ludhiana city street",
+     "en": "This happened at the Shiromani Akali Dal district president's office in Ludhiana.",
+     "ml": "ലുധിയാനയിലെ Shiromani Akali Dal ജില്ലാ പ്രസിഡന്റിന്റെ ഓഫീസിലാണ് ഈ സംഭവം നടന്നത്."
+    },
+    {
+     "title": "CAUGHT ON CAMERA",
+     "accent": "CAMERA",
+     "query": "security camera zoom",
+     "en": "The entire attack was captured on CCTV footage, which police are now using to investigate.",
+     "ml": "ഈ ആക്രമണം മുഴുവൻ CCTV footage-ൽ പതിഞ്ഞിട്ടുണ്ട്. പോലീസ് ഇപ്പോൾ അന്വേഷണം നടത്തുകയാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "security guard patrol",
+     "en": "It raises a big question about security at political venues. Always stay updated on local safety alerts.",
+     "ml": "പൊളിറ്റിക്കൽ ഓഫീസുകളിലെ സെക്യൂരിറ്റിയെക്കുറിച്ച് ഇത് വലിയൊരു ചോദ്യം ഉയർത്തുന്നു. ലോക്കൽ സേഫ്റ്റി അലേർട്ടുകൾ എപ്പോഴും ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "1b36b562f9f7",
+  "created": "2026-12-07T17:46:50+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "ChessBase",
+  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtqYm9jbjBTZzJORUlSbXBSaC13VWlSNHZPUE9GZlN1X0VSUFJrR0xTVENUZFJsQ2lyWmgzY1djeG1pU1hkX0ZscmV4LTFsS2pkbW9zUHNOclFzb2E0LWpGSlBkMFBkNHE2WWdnc3dMVnVPd2piQlo2azZETVZOdnZB?oc=5",
+  "headline": "സിന്ദറോവിന്റെ പ്രതിരോധം ജിനീവയിലെ ഗെയിം 10-ൽ ഗുകേഷിനെ തടഞ്ഞു",
+  "hook": "ഒരു ധൈര്യമായ പ്രതിരോധം എങ്ങനെ ലോക ചാമ്പ്യൻഷിപ്പിന്റെ വഴിയെ മാറ്റി എന്ന് നോക്കൂ!",
+  "what": "ജിനീവയിൽ നടന്ന ലോക ചസ് ചാമ്പ്യൻഷിപ്പിന്റെ 10-ാം ഗെയിമിൽ, സിന്ദറോവ് ശക്തമായ പ്രതിരോധം ഉപയോഗിച്ച് ഗുകേഷിന്റെ ആക്രമണം നിർത്തി. ഡാനിയൽ കിംഗ് ആ കളിയുടെ വിശദമായ വിശകലനം അവതരിപ്പിച്ചു. ഒരു പ്രസ്സ് കോൺഫറൻസ് നടന്നു, മുൻ ചാമ്പ്യൻ ദിബ്യേന്ദു ബറുവ ഗുകേഷിന് അടുത്ത ഗെയിമുകളിൽ കൂടുതൽ ആക്രമണപരമായ കളി കാണിക്കണമെന്ന് നിർദ്ദേശിച്ചു.",
+  "why": "ഇത് ഇന്ത്യയിലെ രണ്ട് യുവ ചസ് താരങ്ങളുടെ മത്സരമാണ്, രാജ്യത്തിന്റെ ചസ് വളർച്ചയെ തെളിയിക്കുന്നു. യുവ കളിക്കാർ ഈ വിശകലനം പഠിച്ച് തങ്ങളുടെ തന്ത്രം മെച്ചപ്പെടുത്താം.",
+  "tags": [
+   "chess",
+   "WorldChampionship",
+   "Geneva",
+   "Gukesh",
+   "Sindarov"
+  ],
+  "say": "ജിനീവയിൽ നടക്കുന്ന ലോക ചസ് ചാമ്പ്യൻഷിപ്പിന്റെ 10-ാം ഗെയിമിൽ, സിന്ദറോവ് ഗുകേഷിനെ തടഞ്ഞു. ഡാനിയൽ കിംഗ് ഈ ഗെയിമിന്റെ വിശകലനം പറഞ്ഞു. ഗുകേഷിന് അടുത്ത ഗെയിമുകളിൽ കൂടുതൽ ആക്രമണപരമായി കളിക്കണം. ഇത് ഇന്ത്യയിലെ യുവ ചസ് താരങ്ങളുടെ മത്സരമാണ്. യുവ കളിക്കാർക്ക് ഈ ഗെയിമിൽ നിന്ന് പഠിക്കാൻ കഴിയും.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "WorldChampionship",
+   "Geneva",
+   "Gukesh",
+   "Sindarov"
+  ]
+ },
+ {
+  "id": "5e1a253cdbde",
+  "created": "2026-12-07T17:47:36+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGlLcHdsTlU4UHFITjhuOGhfMDg1cmhJQ1RoOEk3a0RnWlBxR0lnMUtmQUU4SjJqNTZLeUVWRXduVDFZckpPQm14a3JrLUJ2WmZQcjkwb1Z1V0p1VkhGdGxtS0NTdEtNRmNZUHN4amlQODczYzFDdDhMV2dOcFlIcEQ2bzAyN294Z3VkWFlabjliT2RDMVIyRUVYN3B5dEpRWVhnQy1FNFFKNU1tZVZCVlc4RTM3QQ?oc=5",
+  "headline": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ അപകടത്തിന്റെ കേന്ദ്രമായി",
+  "hook": "കോട്ടയത്തിലെ അപകടകരമായ സ്ഥലത്തെക്കുറിച്ച് ഡ്രൈവർമാർ അറിഞ്ഞിരിക്കേണ്ടത്",
+  "what": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷനിൽ അപകടങ്ങൾ പെരുകുന്നു. മോട്ടോർ വാഹനങ്ങൾക്ക് അപകടകരമായ പ്രദേശമായി ഈ ജംഗ്ഷൻ മാറിയിരിക്കുന്നു.",
+  "why": "പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ ഈ ജംഗ്ഷനിലൂടെ കടന്നുപോകുമ്പോൾ ശ്രദ്ധിക്കണം. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
+  "tags": [
+   "കോട്ടയം",
+   "അപകടം",
+   "മോട്ടോര്‍ വാഹനങ്ങള്‍",
+   "സുരക്ഷ",
+   "ജംഗ്ഷന്‍"
+  ],
+  "say": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ. ഇവിടെ അപകടങ്ങൾ പെരുകുന്നു. ഡ്രൈവർമാർക്ക് ശ്രദ്ധിക്കണം. പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kottayam",
+   "Accident",
+   "Motorists",
+   "Safety",
+   "Junction"
+  ]
+ },
+ {
+  "id": "9ceec582fc1b",
+  "created": "2026-12-07T17:48:16+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbHNxOXpuZFpMT01kUVpkSGZ1UVZGWWw5bVhCSmkydjk5UjZfX0k0RHJXWHJqS0dXazJKV0s5NmhSSXVjX0JFZ3JKdFVBUWZya2xxbUczd0ZMeERjSmFFMGduYXphamhCSXp0X3dXci1GYlJ2SG5La1dKa1NicGZrSUxCOG9mN3ZTVjBLUVpnSHV5RE1veEM1NGd5RWQ3VjEzWUhYeTFKOVk3VGRCdm9BUF9uQXpVaXcwZkxxZU0tLWsxRldkQUlXZXYtZURETDdhTER5RHI2RERzVWxXa3ZfcEIzNVktd9IB6wFBVV95cUxQX3ExU1BscU9IYXdhY2xqSGdGZU9rUm0yaTZsdjhodi16RDJmQnpHZ0pSM1ZKdmxUOWVyQW94RWtpUjRMZHJTNUZiOEFJa1NKSmVveER6akhVZXp5M0hXc3dNSnJyNEplSXRvYklVcm9VWGxXOG8tU210Q3lUR2xPZGUwaHZ4ck1yWjN2Mm8tWkF3bU1EQTRDVUFOWUV3bC1qQU8tRVNqQUUwNF82YWZyZ0s3WHZyT0JHaUJxczFyUUI4bVYwYzl2S3hGYm5VTnpORmVYMlJGSlp6aDZ4bDJIQnprc1RMYy1lNjlF?oc=5",
+  "headline": "BGMI Air ഇന്ത്യയിൽ എത്തി",
+  "hook": "കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് പുതിയ ഗെയിമിംഗ് ഓപ്ഷൻ",
+  "what": "BGMI Air എന്നത് ഗെയിമിന്റെ ഒരു ലൈറ്റ് പതിപ്പാണ്. പരിമിതമായ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് അനുയോജ്യമാണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നതിനായി ഇത് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്കായി ലക്ഷ്യമിട്ടുള്ളതാണ് ഈ ലോഞ്ച്.",
+  "why": "സ്റ്റോറേജ് സ്പേസ് പറ്റി ആകുലപ്പെടാതെ ഗെയിം കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ലോഞ്ച് പ്രധാനമാണ്. ഇപ്പോൾ അവർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
+  "tags": [
+   "ഗെയിമിംഗ്",
+   "ടെക്ക്",
+   "BGMI",
+   "കുറഞ്ഞ സ്റ്റോറേജ്"
+  ],
+  "say": "BGMI Air ഇന്ത്യയിൽ എത്തി. കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഫോൺ ഉപയോഗിക്കുന്നവർക്ക് ഇത് ഒരു മികച്ച ഗെയിമിംഗ് ഓപ്ഷൻ ആണ്. BGMI Air, ഒരു ലൈറ്റ് പതിപ്പ് ആണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്ക് വേണ്ടിയാണ് ഇത് ലക്ഷ്യമിട്ടുള്ളത്. ഇപ്പോൾ, യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "gaming",
+   "tech",
+   "BGMI",
+   "low storage"
+  ]
+ },
+ {
   "id": "1cc9197898d6",
   "created": "2026-12-07T15:27:46+05:30",
   "category": "entertainment",
@@ -2125,382 +2345,6 @@
      "query": "social media chat",
      "en": "Join school debates, follow reliable news, and use your voice on platforms like Instagram or UPI‑based polls.",
      "ml": "സ്കൂൾ ചർച്ചകളിൽ ചേരൂ, വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരൂ, Instagram, UPI‑പോൾസ് പോലുള്ള പ്ലാറ്റ്ഫോംമുകളിൽ നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "ad0e5f9935b7",
-  "created": "2026-12-02T17:19:12+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
-  "headline": "നിയമമന്ത്രിയുടെ സ്ത്രീ സീറ്റ്, ഡെലിമിറ്റേഷൻ ബില്ലുകൾ മുന്നോട്ട്",
-  "hook": "ഇത് ചരിത്രപരമായ ലിംഗ സമത്വത്തിന്റെ ചുവടുവെയ്പ്പാണ്",
-  "what": "കേന്ദ്ര നിയമമന്ത്രിയായ മെഘ്വാൽ മൂന്ന് ബില്ലുകൾ അവതരിപ്പിച്ചു. അവയിൽ സ്ത്രീ സീറ്റ് സംവരണം, ഡെലിമിറ്റേഷൻ എന്നിവ ഉൾപ്പെടുന്നു. അദ്ദേഹം രാജ്യസഭ അംഗങ്ങളെ ഈ ബില്ലുകൾ ഏകോപിതമായി അംഗീകരിക്കാൻ ആവശ്യപ്പെട്ടു.",
-  "why": "പാസായാൽ വനിതാ പ്രതിനിധിത്വം വർദ്ധിക്കും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. അതിനാൽ യുവാക്കൾക്ക് ഇതിന്റെ പ്രഭാവം മനസ്സിലാക്കി, വിവരങ്ങൾ അറിയാൻ ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "സ്ത്രീസംവരണം",
-   "സംസദം",
-   "നിയമം",
-   "രാഷ്ട്രീയനീതി",
-   "യുവാക്കൾ"
-  ],
-  "say": "ഇത് ചരിത്രപരമായ ലിംഗ സമത്വത്തിന്റെ ചുവടുവെയ്പ്പാണ്. കേന്ദ്ര നിയമമന്ത്രിയായ മെഘ്വാൽ മൂന്ന് ബില്ലുകൾ അവതരിപ്പിച്ചു. അവയിൽ സ്ത്രീ സീറ്റ് സംവരണം, ഡെലിമിറ്റേഷൻ എന്നിവ ഉൾപ്പെടുന്നു. അദ്ദേഹം രാജ്യസഭ അംഗങ്ങളെ ഈ ബില്ലുകൾ ഏകോപിതമായി അംഗീകരിക്കാൻ ആവശ്യപ്പെട്ടു. പാസായാൽ വനിതാ പ്രതിനിധിത്വം വർദ്ധിക്കും, യുവജനങ്ങളുടെ നയങ്ങളിലേക്കുള്ള സ്വാധീനം കൂടും. അതിനാൽ യുവാക്കൾക്ക് ഇതിന്റെ പ്രഭാവം മനസ്സിലാക്കി, വിവരങ്ങൾ അറിയാൻ ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "womenreservation",
-   "parliament",
-   "legislation",
-   "politicaljustice",
-   "youth"
-  ],
-  "beats": {
-   "cover": "WILL WOMEN RULE PARLIAMENT?",
-   "cover_accent": "WOMEN",
-   "beats": [
-    {
-     "title": "WOMEN'S QUOTA?",
-     "accent": "QUOTA",
-     "query": "parliament debate",
-     "en": "What if half of India's Parliament seats were reserved for women?",
-     "ml": "എങ്കിൽ ഇന്ത്യയുടെ Parliament‑ന്റെ പകുതിയോളം സീറ്റുകൾ സ്ത്രീകൾക്ക് സംവരണം ചെയ്താൽ എന്താകും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "law minister speech",
-     "en": "The Union Law Minister just urged the Rajya Sabha to pass three crucial bills.",
-     "ml": "കേന്ദ്ര Law Minister ഇപ്പോൾ Rajya Sabha‑യുടെ അംഗങ്ങളെ മൂന്ന് പ്രധാന ബില്ലുകൾ അംഗീകരിക്കാൻ അഭ്യർത്ഥിച്ചു."
-    },
-    {
-     "title": "WOMEN'S RESERVATION",
-     "accent": "RESERVATION",
-     "query": "women parliament seats",
-     "en": "One bill proposes a 33% reservation for women in the Lok Sabha and state assemblies.",
-     "ml": "ഒരു ബിൽ 33% സ്ത്രീ RESERVATION ലൊക്‌സഭയിലും സംസ്ഥാന അസംബ്ലികളിലും നിർദ്ദേശിക്കുന്നു."
-    },
-    {
-     "title": "CONSTITUENCY REDRAW",
-     "accent": "REDRAW",
-     "query": "map delimitation",
-     "en": "Another bill seeks to redraw constituency boundaries to reflect population changes.",
-     "ml": "മറ്റൊരു ബിൽ ജനസംഖ്യാ മാറ്റങ്ങൾ പ്രതിഫലിപ്പിക്കാൻ constituency അതിർത്തി REDRAW ചെയ്യുന്നു."
-    },
-    {
-     "title": "COMBINED REFORM",
-     "accent": "REFORM",
-     "query": "bills stack",
-     "en": "The third bill bundles these reforms, aiming for a historic overhaul of representation.",
-     "ml": "മൂന്നാം ബിൽ ഈ രണ്ട് REFORM‑കളും ഒറ്റക്കെട്ടായി കൊണ്ടുവരുന്നു, പ്രതിനിധിത്വത്തിൽ ചരിത്രപരമായ മാറ്റം ലക്ഷ്യമിടുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers discussion",
-     "en": "If passed, more women in Parliament means policies that better reflect youth and gender issues.",
-     "ml": "പാസായാൽ, കൂടുതൽ സ്ത്രീകൾ നിയമനിർമ്മാണത്തിൽ പങ്കാളികളാകും, യുവജനങ്ങളും ലിംഗ സമത്വവും ബാധിക്കുന്ന നയങ്ങൾ മെച്ചപ്പെടും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "42e577ab683f",
-  "created": "2026-12-02T17:23:47+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "India Education Diary",
-  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUkwNEQ1SWp2VjdXVWZteXpGYnFVSE1hY2FsZGd1S1ZPN3pQdXNIQXExQzA0YjY5UXRZbUJwMGlSM3YyVXpGcmNRY0Z3bFFCVDcwU1FTaDMtalREYUI3Q0hDTXdGekdpdy1QLXVvMVBhWW9ZNWo4WkZYSDFFWHdXQndDbzlpSnpXV0xua0M4NXZjdGpWcjNCTElIVWZYS0RRalpEUHBpc0FJUlFOZ291QmVJN1dmOFpCckE?oc=5",
-  "headline": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്",
-  "hook": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ; iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്.",
-  "what": "S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി.",
-  "why": "ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
-  "tags": [
-   "esports",
-   "gaming",
-   "S8UL",
-   "iQooSoul",
-   "PMGC"
-  ],
-  "say": "S8UL 2026-ലെ ആദ്യ PIC‑യിൽ ചാമ്പ്യൻ. iQOO Soul PMGC‑ക്ക് ക്വലിഫൈഡ്. S8UL‑ന്റെ ടീം ആദ്യ PIC‑യിൽ വിജയിച്ചു. iQOO Soul ടീം PMGC‑ക്ക് യോഗ്യത നേടി. ഇത് ഇന്ത്യയിലെ യുവ ഗെയിമർമാർക്ക് വലിയ അവസരമാണ്. ഇനി വരുന്ന മത്സരങ്ങൾ കാണാൻ എല്ലാവരും ഉത്സുകരാണ്.",
-  "ok": true,
-  "tags_en": [
-   "esports",
-   "gaming",
-   "S8UL",
-   "iQooSoul",
-   "PMGC"
-  ],
-  "beats": {
-   "cover": "INDIA'S FIRST PIC CHAMPION!",
-   "cover_accent": "CHAMPION",
-   "beats": [
-    {
-     "title": "FIRST PIC WINNER?",
-     "accent": "FIRST",
-     "query": "esports arena crowd",
-     "en": "Who clinched the very first PIC title in 2026?",
-     "ml": "2026‑ൽ ആദ്യത്തെ PIC ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾക്ക് അറിയാമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "gaming team celebration",
-     "en": "It was S8UL, the Indian squad that lifted the trophy.",
-     "ml": "അതെ, ഇന്ത്യയിലെ S8UL ടീം തന്നെ ട്രോഫി ഉയർത്തി."
-    },
-    {
-     "title": "S8UL'S ROAD",
-     "accent": "ROAD",
-     "query": "team practice gaming",
-     "en": "They battled through group stages, survived tough knock‑outs, and sealed the win in the finals.",
-     "ml": "ഗ്രൂപ്പ് സ്റ്റേജുകൾ, കഠിനമായ നോക്ക്ഔട്ടുകൾ, ഒടുവിൽ ഫൈനലിൽ വിജയം നേടി."
-    },
-    {
-     "title": "iQOO SOUL QUALIFIES",
-     "accent": "SOUL",
-     "query": "player cheering",
-     "en": "Meanwhile, iQoo Soul secured a spot in the PMGC Grand Finals, keeping India's hopes alive.",
-     "ml": "അതേസമയം, iQoo Soul PMGC ഗ്രാൻഡ് ഫൈനലിലേക്ക് പ്രവേശിച്ച് ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്തി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching screens",
-     "en": "For Indian teen gamers, these wins mean more local heroes to cheer and bigger prize pools to dream about.",
-     "ml": "ഇന്ത്യൻ ടെൻ‑ടെൻ ഗെയിമേഴ്സിന്, ഇതു കൂടുതൽ ഹീറോകൾക്കും, വലുതായ സമ്മാനങ്ങളിലേക്കുള്ള സ്വപ്നങ്ങൾക്കും കാരണമാകും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "1fc080b2e6bc",
-  "created": "2026-12-02T17:23:55+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "The Times of India",
-  "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVGRPVkVyTHpzc093dWNtUV9WWnRZRkRiM1V6UHNEUDNnT1hmWllrSFVPTUt4dkh1RlNyTmRpMklIQmdNc2VmdC1VSnc4Z1RiMFkyMm52N29zQWJEdDlpdDNNMzJ0cnBYLVlvMXg3ek9hamJiSjBzRXNBcEluQm5Xdlc0RUJuNnBDaEo2eWl6anRQLWp0WFZyVjZMaDNvMHdSUGRkQl9MZFZoQnNmenV1X2pUSHpvc183X0JSdERsdVZza2o3NUZGODZ1X3R3TDNWUE04c2JRVXdGOEVXOGpDS01scm9nWnd2aVIzZzdsZklYVFdseDlaRmtpTFl1RVRtYmxRMkE3RDByTE1Fenp0SzBHMUthVzJNR2RJMFV3SmtxSGNsNWdn0gGkAkFVX3lxTE85VElNQ3dqaTRwcXUtdWlGclREV0xJUHQ1QlhxcFdoVjRUMFgtT3MzTDViU0FSYjFPeUI2bDQ3bVFYVnpMaEhkRTk3Q3Rib08zY3JaRjVlQ3JzakVUQWtlMDY4aGF2eUNxZU1QS25XOTg3TnNObWpZZU10eHNkTUNoZ2NsdG9Id1RqRHNfTERxSHRRNGRRd2pVM0FROGw1Y2tPckdSNW9JaW44WjlWa3YxcFFnM3lwQ0MyTm5oWjNjQU8xRzkyMjZURmRUZ2RNQ0FCS1ppZWNpLXhRWnpKMk5ud1NiUjV3Z3BoX0tENnpDbDZ3eTNObGxPd25vYnc4cVU0bWpKWEJPZEtBQzhOZnd5N3dyUWttanpBUkc3ZlFiQTNjTlo?oc=5",
-  "headline": "കേരളം പ്ലസ്‑വൺ 2026 ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ ഓൺലൈൻ",
-  "hook": "നിങ്ങളുടെ മാർക്ക് ഉടൻ ഔദ്യോഗിക സൈറ്റിൽ പരിശോധിക്കൂ.",
-  "what": "കേരള ഹൈസ്കൂൾ എക്സാം ബോർഡ് 2026 പ്ലസ്‑വൺ ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ വെബ്സൈറ്റിൽ പ്രസിദ്ധീകരിച്ചു. വിദ്യാർത്ഥികൾ results.hse.kerala.gov.in-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യാം.",
-  "why": "പുതിയ മാർക്ക് അറിയുന്നത് കോളേജ് പ്രവേശനമോ വീണ്ടും പരീക്ഷയോ പ്ലാൻ ചെയ്യാൻ സഹായിക്കും. സൈറ്റ് സന്ദർശിച്ച് ഫലം കാണുക.",
-  "tags": [
-   "Kerala",
-   "PlusOne",
-   "Results2026",
-   "Education",
-   "Students"
-  ],
-  "say": "നിങ്ങളുടെ മാർക്ക് ഉടൻ ഔദ്യോഗിക സൈറ്റിൽ നോക്കൂ. കേരള ഹൈസ്കൂൾ എക്സാം ബോർഡ് 2026 പ്ലസ്‑വൺ ഇംപ്രൂവ്മെന്റ് ഫലങ്ങൾ വെബ്സൈറ്റിൽ പ്രസിദ്ധീകരിച്ചു. ഫലങ്ങൾ results.hse.kerala.gov.in-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യാം. പുതിയ മാർക്ക് അറിയുന്നത് കോളേജ് പ്രവേശനമോ വീണ്ടും പരീക്ഷയോ പ്ലാൻ ചെയ്യാൻ സഹായിക്കും. സൈറ്റ് സന്ദർശിച്ച് ഫലം കാണൂ.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "PlusOne",
-   "Results2026",
-   "Education",
-   "Students"
-  ],
-  "beats": {
-   "cover": "YOUR PLUS ONE SCORE, INSTANTLY",
-   "cover_accent": "SCORE",
-   "beats": [
-    {
-     "title": "CHECK YOUR SCORE",
-     "accent": "SCORE",
-     "query": "student checking phone",
-     "en": "Wondering if you can see your Plus One improvement marks instantly?",
-     "ml": "നിങ്ങൾക്ക് നിങ്ങളുടെ പ്ലസ് വൺ ഇംപ്രൂവ്മെന്റ് മാർക്ക് ഉടൻ കാണാൻ സാധിക്കുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "computer screen portal",
-     "en": "Actually, the Kerala Higher Secondary board has just posted them online.",
-     "ml": "വാസ്തവത്തിൽ, കേരള ഹൈസ്കൂൾ ബോർഡ് അവയെ ഓൺലൈനിൽ അപ്‌ലോഡ് ചെയ്തിട്ടുണ്ട്."
-    },
-    {
-     "title": "VISIT THE PORTAL",
-     "accent": "PORTAL",
-     "query": "website homepage",
-     "en": "Go to results.hse.kerala.gov.in on any browser.",
-     "ml": "ഏതെങ്കിലും ബ്രൗസറിൽ results.hse.kerala.gov.in തുറക്കൂ."
-    },
-    {
-     "title": "ENTER YOUR DETAILS",
-     "accent": "DETAILS",
-     "query": "student typing roll number",
-     "en": "Type your enrollment number and date of birth, then tap submit.",
-     "ml": "നിങ്ങളുടെ എൻറോൾമെന്റ് നമ്പറും ജനനതീയതിയും ടൈപ്പ് ചെയ്ത് സബ്മിറ്റ് അമർത്തൂ."
-    },
-    {
-     "title": "DOWNLOAD YOUR MARKS",
-     "accent": "DOWNLOAD",
-     "query": "download PDF on laptop",
-     "en": "Your result shows up instantly – you can view, download or screenshot it.",
-     "ml": "ഫലങ്ങൾ ഉടൻ കാണാം – കാണാം, ഡൗൺലോഡ് ചെയ്യാം, സ്ക്രീൻഷോട്ട് എടുക്കാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "college admission",
-     "en": "With the updated score you can apply to colleges or plan a re‑appear, so act fast.",
-     "ml": "പുതിയ സ്കോർ കൊണ്ട് കോളേജുകൾക്ക് അപേക്ഷിക്കാം, റീ-അപ്പീർ പ്ലാൻ ചെയ്യാം, അതിനാൽ വേഗം ചെയ്യൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "93f36b3a9bfc",
-  "created": "2026-12-01T15:24:51+05:30",
-  "category": "health",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
-  "headline": "തമിഴ്നാട് 70 വയസ്സിനു മുകളിലുള്ളവർക്കു സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ്",
-  "hook": "70 വയസ്സും അതിലധികവുമുള്ള മുതിർന്നവർക്ക് സംസ്ഥാനത്ത് സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ് ലഭിക്കും.",
-  "what": "സംസ്ഥാന സർക്കാർ 70 വയസ്സോ അതിലധികമോ ഉള്ള എല്ലാ നിവാസികൾക്കും സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ് നൽകുന്ന പദ്ധതി പ്രഖ്യാപിച്ചു. വരുമാനപരിധി ഇല്ല.",
-  "why": "ഇത് കുടുംബങ്ങൾക്ക് മുതിർന്നവരുടെ ചികിത്സാ ചെലവുകൾ കുറയ്ക്കാൻ സഹായിക്കും. ഭാവിയിൽ പദ്ധതിയുടെ വിശദാംശങ്ങൾ ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "തമിഴ്നാട്",
-   "മുതിർന്നവർ",
-   "ആരോഗ്യഇൻഷുറൻസ്",
-   "സൗജന്യം"
-  ],
-  "say": "70 വയസ്സോ അതിലധികമോ ഉള്ളവർക്കു സൗജന്യ ആരോഗ്യ ഇന്‍ഷുറൻസ്! തമിഴ്നാട് സർക്കാർ എല്ലാ 70 വയസ്സും അതിലധികവുമുള്ള നിവാസികൾക്ക് വരുമാനപരിധി ഇല്ലാതെ ഈ ഇന്‍ഷുറൻസ് നൽകും. ഇതിലൂടെ കുടുംബങ്ങളുടെ ചികിത്സാ ചെലവ് കുറയും. പദ്ധതിയുടെ കൂടുതൽ വിവരങ്ങൾ ഉടൻ അറിയാം.",
-  "ok": true,
-  "tags_en": [
-   "TamilNadu",
-   "seniorcare",
-   "healthinsurance",
-   "freecover"
-  ],
-  "beats": {
-   "cover": "FREE HEALTH COVER FOR SENIORS!",
-   "cover_accent": "FREE",
-   "beats": [
-    {
-     "title": "FREE INSURANCE?",
-     "accent": "FREE",
-     "query": "elderly couple smiling",
-     "en": "Did you know seniors 70 and above in Tamil Nadu can get health insurance absolutely free?",
-     "ml": "നിങ്ങൾക്കറിയാമോ, തമിഴ്നാട്ടിലെ 70 വയസ്സിന് മുകളിലുള്ളവർക്കു ആരോഗ്യ ഇൻഷുറൻസ് പൂർണ്ണമായി സൗജന്യമായി ലഭിക്കുന്നു?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "government building Tamil Nadu",
-     "en": "But actually, the state government just launched a scheme covering every resident aged 70 or more—no income test needed.",
-     "ml": "പക്ഷേ, സർക്കാർ ഇപ്പോൾ 70 വയസ്സോ അതിലധികമോ ഉള്ള ഓരോ നിവാസിക്കും, വരുമാന പരിശോധന ഇല്ലാതെ, ഒരു പദ്ധതി ആരംഭിച്ചു."
-    },
-    {
-     "title": "WHO QUALIFIES?",
-     "accent": "QUALIFIES",
-     "query": "senior citizen ID card",
-     "en": "If you’re 70 or older and live in Tamil Nadu, you’re automatically eligible.",
-     "ml": "നിങ്ങൾ 70 വയസ്സോ അതിലധികമോ, തമിഴ്നാട്ടിൽ താമസിക്കുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് സ്വയമേവ യോഗ്യത ലഭിക്കും."
-    },
-    {
-     "title": "WHAT’S COVERED?",
-     "accent": "COVERED",
-     "query": "hospital ward doctor",
-     "en": "The plan pays for hospitalisation, surgeries and medicines at government and empanelled private hospitals.",
-     "ml": "ഈ പദ്ധതിയിലൂടെ ആശുപത്രി പ്രവേശനം, ശസ്ത്രക്രിയ, മരുന്നുകൾ എന്നിവയ്ക്ക് പണം അടയ്ക്കേണ്ടതില്ല."
-    },
-    {
-     "title": "HOW TO ENROLL?",
-     "accent": "ENROLL",
-     "query": "senior citizen applying at office",
-     "en": "You just need to register at your local health office or online—no paperwork proving income.",
-     "ml": "നിങ്ങൾക്ക് നിങ്ങളുടെ സമീപത്തെ ആരോഗ്യ ഓഫിസിൽ അല്ലെങ്കിൽ ഓൺലൈനിൽ രജിസ്റ്റർ ചെയ്യാം—വരുമാന തെളിവ് ആവശ്യമില്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young family with grandparents",
-     "en": "This safety net eases the financial burden on young families, letting them focus on caring for their elders.",
-     "ml": "ഇത് യുവ കുടുംബങ്ങൾക്ക് ചെലവു ഭാരം കുറയ്ക്കും, മുതിർന്നവരെ സ്നേഹത്തോടെ സംരക്ഷിക്കാൻ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6b3e7c857602",
-  "created": "2026-12-01T15:25:01+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
-  "headline": "ബെംഗളൂരു AI സ്റ്റാർട്ടപ്പ് 27 മില്യൺ ഡോളർ സീഡ് ഫണ്ടിംഗ് നേടി",
-  "hook": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി.",
-  "what": "ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു.",
-  "why": "ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
-  "tags": [
-   "AI",
-   "സ്റ്റാർട്ടപ്പ്",
-   "ഫണ്ടിംഗ്",
-   "ബെംഗളൂർ",
-   "ടെക്"
-  ],
-  "say": "പുതിയ AI സംരംഭം വലിയ പിന്തുണ നേടി. ബെംഗളൂരുവിൽ സ്ഥിതി ചെയ്യുന്ന Soket AI, ഏകദേശം ₹249 കോടി (≈ $27 മില്യൺ) സീഡ് റൗണ്ട് പൂർത്തിയാക്കി. ഇതിൽ സർക്കാർ പിന്തുണയും ഉൾപ്പെടുന്നു. കമ്പനി 120 ബില്യൺ പാരാമീറ്ററുള്ള AI മോഡൽ നിർമ്മിക്കാൻ ലക്ഷ്യമിടുന്നു. ഇത്തരമൊരു നിക്ഷേപം ഇന്ത്യയിലെ AI വികസനം വേഗത്തിലാക്കും. യുവജനങ്ങൾക്ക് പുതിയ ജോലി അവസരങ്ങളും സാങ്കേതിക കഴിവുകൾ നേടാനുള്ള വഴികളും തുറക്കും.",
-  "ok": true,
-  "tags_en": [
-   "AI",
-   "startup",
-   "funding",
-   "Bengaluru",
-   "tech"
-  ],
-  "beats": {
-   "cover": "BENGALURU'S AI REVOLUTION",
-   "cover_accent": "REVOLUTION",
-   "beats": [
-    {
-     "title": "BIG MONEY ALERT",
-     "accent": "MONEY",
-     "query": "stack of cash",
-     "en": "A massive amount of money just landed in Bengaluru. A new AI startup secured a huge investment.",
-     "ml": "Bengaluru-ൽ ഒരു വലിയ തുക എത്തിയിരിക്കുന്നു. ഒരു പുതിയ AI startup വമ്പൻ ഇൻവെസ്റ്റ്‌മെന്റ് സ്വന്തമാക്കിയിരിക്കുകയാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "confused teenager",
-     "en": "But actually, this isn't just any small funding. We are talking about a massive $27 million.",
-     "ml": "പക്ഷേ ഇത് വെറുമൊരു ചെറിയ തുകയല്ല. ഏകദേശം $27 million, അതായത് ₹249 crore ആണ് ഇതിന്റെ വലിപ്പം."
-    },
-    {
-     "title": "THE SOKET PLAN",
-     "accent": "SOKET",
-     "query": "server room blinking lights",
-     "en": "Soket AI is the name behind this. They are building a massive 120-billion-parameter AI model.",
-     "ml": "Soket AI ആണ് ഈ പ്ലാനിന് പിന്നിൽ. അവർ ഒരു 120-billion-parameter AI model ആണ് വികസിപ്പിക്കുന്നത്."
-    },
-    {
-     "title": "GOVERNMENT BACKING",
-     "accent": "BACKING",
-     "query": "government building",
-     "en": "This seed round even includes government support. It's a huge boost for local tech.",
-     "ml": "ഈ funding-ൽ ഗവൺമെന്റ് സപ്പോർട്ടും ഉണ്ട്. നമ്മുടെ ലോക്കൽ ടെക് ലോകത്തിന് ഇതൊരു വലിയ ബൂസ്റ്റാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "indian youth coding",
-     "en": "Why should you care? This could mean massive new jobs and services for Indian youth.",
-     "ml": "ഇത് നിങ്ങളെ എങ്ങനെ ബാധിക്കും? വരാനിരിക്കുന്ന കാലത്ത് ഇന്ത്യൻ യുവാക്കൾക്ക് പുതിയ ജോലികളും സർവീസുകളും ഇതിലൂടെ ലഭിക്കും."
-    },
-    {
-     "title": "STAY READY",
-     "accent": "READY",
-     "query": "person studying laptop",
-     "en": "Keep an eye on new AI tools. Start skilling up in data science now!",
-     "ml": "പുതിയ AI tools ശ്രദ്ധിക്കുക. ഇപ്പോൾ തന്നെ data science പഠിച്ചു തുടങ്ങിക്കോളൂ!"
     }
    ],
    "ml_ok": true
