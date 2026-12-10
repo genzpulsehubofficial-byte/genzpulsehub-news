@@ -1,0 +1,85 @@
+{
+ "id": "44106c7a5c03",
+ "created": "2026-12-11T02:44:42+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-rebukes-noida-dm-medha-roopam-for-describing-journalist-as-andolan-jeevi-101796931343321.html",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "Allahabad High Court Reprimands Noida DM Over Remarks Against Journalist",
+  "hook": "The High Court called out an official for using informal political words against a reporter.",
+  "what": "The Allahabad High Court pulled up Noida District Magistrate Medha Roopam for labeling a journalist as an 'andolan jeevi'. The judges noted that this choice of words mirrored political speech rather than the cold, formal communication expected from an administrator.",
+  "why": "It shows how courts hold government officials accountable for maintaining professional and neutral language.",
+  "tags": [
+   "AllahabadHC",
+   "NoidaDM",
+   "LegalNews",
+   "Journalism"
+  ]
+ },
+ "ml": {
+  "headline": "മാധ്യമപ്രവർത്തകനെതിരായ പരാമർശത്തിൽ നോയിഡ DM-ന് അലഹബാദ് ഹൈക്കോടതിയുടെ രൂക്ഷവിമർശനം",
+  "hook": "മാധ്യമപ്രവർത്തകനെതിരെ മോശം വാക്ക് ഉപയോഗിച്ചതിന് IAS ഉദ്യോഗസ്ഥയെ രൂക്ഷമായി വിമർശിച്ച് ഹൈക്കോടതി.",
+  "what": "മാധ്യമപ്രവർത്തകനെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതിന് നോയിഡ ജില്ലാ മജിസ്‌ട്രേറ്റ് മേധാ രൂപത്തിനെ അലഹബാദ് ഹൈക്കോടതി ശാസിച്ചു. ഇത്തരം ഭാഷ ഉദ്യോഗസ്ഥർ പാലിക്കേണ്ട ഔദ്യോഗിക രീതിയല്ലെന്നും രാഷ്ട്രീയ പ്രസംഗത്തിന് തുല്യമാണെന്നും കോടതി ചൂണ്ടിക്കാട്ടി.",
+  "why": "ഉദ്യോഗസ്ഥർ ഔദ്യോഗിക കാര്യങ്ങളിൽ എപ്പോഴും നിഷ്പക്ഷവും മാന്യവുമായ ഭാഷ മാത്രമേ ഉപയോഗിക്കാവൂ എന്ന് ഈ സംഭവം വ്യക്തമാക്കുന്നു.",
+  "tags": [
+   "അലഹബാദ്ഹൈക്കോടതി",
+   "നോയിഡ",
+   "നിയമവാർത്തകൾ",
+   "ഇന്ത്യൻകോടതി"
+  ],
+  "say": "ഒരു മാധ്യമപ്രവർത്തകനെ മോശമായി സംസാരിച്ച IAS ഓഫീസർക്ക്, കോടതിയിൽ നിന്ന് ശക്തമായ താക്കീത്. നോയിഡ DM മേധാ രൂപത്തിനാണ്, അലഹബാദ് High Court-ന്റെ ശാസന കിട്ടിയത്. മാധ്യമപ്രവർത്തകനെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതായിരുന്നു കേസ്. ഇതൊരു ഉദ്യോഗസ്ഥയുടെ വാക്കുകളല്ലെന്നും, രാഷ്ട്രീയക്കാരുടെ പ്രസംഗം പോലെയുണ്ടെന്നും കോടതി പറഞ്ഞു. ഔദ്യോഗിക സ്ഥാനങ്ങളിൽ ഇരിക്കുന്നവർ എപ്പോഴും നിഷ്പക്ഷതയും മാന്യതയും പാലിക്കണമെന്ന് കോടതി ഓർമ്മിപ്പിച്ചു.",
+  "ok": true,
+  "tags_en": [
+   "AllahabadHC",
+   "NoidaDM",
+   "LegalNews",
+   "Journalism"
+  ]
+ },
+ "beats": {
+  "cover": "CAN OFFICIALS USE POLITICAL WORDS?",
+  "cover_accent": "POLITICAL",
+  "beats": [
+   {
+    "title": "WORDS HAVE CONSEQUENCES",
+    "accent": "CONSEQUENCES",
+    "query": "court judge gavel",
+    "en": "Can a top government official speak like an active politician? A recent court reprimand just drew the line.",
+    "ml": "ഒരു ഉന്നത ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥന് ഒരു രാഷ്ട്രീയക്കാരനെപ്പോലെ സംസാരിക്കാൻ കഴിയുമോ? അങ്ങനെയൊരു അതിർവരമ്പ് ഇപ്പോൾ കോടതി വ്യക്തമാക്കിയിരിക്കുകയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "high court building",
+    "en": "The High Court intervened when an officer used informal political words against a reporter.",
+    "ml": "എന്നാൽ ഒരു ഉദ്യോഗസ്ഥ ഒരു reporter-ക്ക് എതിരെ രാഷ്ട്രീയ വാക്കുകൾ ഉപയോഗിച്ചപ്പോൾ, High Court നേരിട്ട് ഇടപെട്ടു."
+   },
+   {
+    "title": "THE CONTROVERSIAL LABEL",
+    "accent": "LABEL",
+    "query": "journalist taking notes",
+    "en": "The issue began when Noida District Magistrate Medha Roopam labeled a journalist as an 'andolan jeevi'.",
+    "ml": "നോയിഡ District Magistrate മേധാ രൂപം, ഒരു journalist-നെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതാണ് പ്രശ്നങ്ങൾക്ക് തുടക്കമിട്ടത്."
+   },
+   {
+    "title": "NOT POLITICAL SPEECH",
+    "accent": "POLITICAL",
+    "query": "courtroom judges bench",
+    "en": "The Allahabad High Court pulled up the official. Judges noted that this mirrored political speech rather than cold, formal administrative communication.",
+    "ml": "അലഹബാദ് High Court ഉദ്യോഗസ്ഥയെ ശാസിച്ചു. ഭരണാധികാരികളിൽ നിന്ന് പ്രതീക്ഷിക്കുന്ന ഔദ്യോഗിക ഭാഷയ്ക്ക് പകരം, ഇത് രാഷ്ട്രീയ പ്രസംഗം പോലെയാണെന്ന് ജഡ്ജിമാർ ചൂണ്ടിക്കാട്ടി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "justice scale balance",
+    "en": "This matters because it shows how courts hold officials accountable for maintaining neutral and professional language.",
+    "ml": "ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥർ എപ്പോഴും നിഷ്പക്ഷവും ഔദ്യോഗികവുമായ ഭാഷ പാലിക്കണമെന്ന് കോടതികൾ ഉറപ്പാക്കുന്നു എന്നതിൻ്റെ തെളിവാണിത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

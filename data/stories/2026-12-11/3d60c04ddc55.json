@@ -1,0 +1,92 @@
+{
+ "id": "3d60c04ddc55",
+ "created": "2026-12-11T02:46:46+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Hindustan Times",
+ "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ2ZoYURPd0JaNmpmWmVEamI3WFlHNWxoWmRkNGpueGdTYWViZmdkaVV5V1hqWE1kWWVYeVhNVkNreFd0MnhMUWRrc01FZHYtNjlxdkxFRGhsZ1Q0RXM2UWhicldoVjBqelRGUmpIRE01QTlmRUVza0hnN05KRV9wMVd5LUpseC1YV0xSWThvTVBTWTdRRjFRWXlFTHFpZEs3dTItUjdJQmt6WVZ2MHEtNEJMRk5ieklEVFg2ZHlKNjVSZWpSSm5EOFFDQTBJUWdxaERSQUNjUDY3emtSVEhCTjFndk9HMFFmQUI3SWxaVEhQajR6bUt2X3gyWU1qOWl6VFV5bVVOYTIzOEZUX1ZXb2NyUmZEMFA2V01obkJUc9IBpAJBVV95cUxPazRaWlFoMk9rVlJ3RWc1MFZCYmhGSk5RMkgwWnpjeDJWYVV1U2xEVHVHLWJmQUFrbnczd1ZnaElGeWZyUTNqTGZwQVdzM192anNKcHlfVF9MYXVDSHJIMmU2QTRTWUhUanNWSEVtTDJRXzZaWXpucTZqdGs2ekJjQXd6SmliSWFEdUxiNzRRSzhySUFTTEluZlJWMTQ5M2VLY2FlRFhFVkVZYW1XeFE3SkJBLUYwYXJCWEcyLU10Y21ub2M2YXJJYm1qRHB0TWpKRktMNWhWa091T1NlMHAxTEtqbTdlQUN0RWdMMEY5aVlJUUdRRngtckNRcU1RYVlac3hBajh5WUtRLTlQLXYzQ0JXbGUxb1lSZ2toS1VOaW1ubFVt?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Maatrubhumi earns under ₹30 cr in first week",
+  "hook": "Salman's war drama sees flat earnings after day six.",
+  "what": "The film collected about ₹26.5 cr by day five and rose to ₹28 cr on day six. By the end of day seven the total stayed below ₹30 cr, showing no further growth.",
+  "why": "Box‑office performance signals audience interest; teens may choose other releases or wait for streaming.",
+  "tags": [
+   "Maatrubhumi",
+   "SalmanKhan",
+   "BoxOffice",
+   "Bollywood"
+  ]
+ },
+ "ml": {
+  "headline": "മാതൃഭൂമി റിപ്പോർട്ട്: ആദ്യ ആഴ്ചയിൽ 30 കോടിക്ക് താഴെ വരുമാനം",
+  "hook": "സല്മന്റെ യുദ്ധചിത്രം ആറാം ദിവസം മുതൽ വളർച്ചയില്ല.",
+  "what": "പഞ്ചാം ദിവസം വരെ ഏകദേശം 26.5 കോടി നേടി; ആറാം ദിവസം 28 കോടി ആയി. ഏഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെ തന്നെ തുടരുന്നു, വളർച്ചയില്ലെന്ന് കാണിക്കുന്നു.",
+  "why": "ബോക്സ് ഓഫീസ് നിലയിലൂടെ സിനിമയുടെ ജനപ്രിയത അറിയാം; യുവാക്കൾ മറ്റ് ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുകയോ, സ്റ്റ്രീമിംഗ് കാത്തിരിക്കുകയോ ചെയ്യാം.",
+  "tags": [
+   "മാതൃഭൂമി",
+   "സല്മാൻ‌ഖാൻ",
+   "ബോക്സോഫീസ്",
+   "ബോളിവുഡ്"
+  ],
+  "say": "സല്മന്റെ യുദ്ധചിത്രം ആറാം ദിവസം മുതൽ വളർച്ചയില്ല. പഞ്ചാം ദിവസം വരെ ഏകദേശം 26.5 കോടി നേടി, ആറാം ദിവസം 28 കോടി ആയി. ഏഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെ തന്നെ തുടരുന്നു. ബോക്സ് ഓഫീസ് നിലയിലൂടെ സിനിമയുടെ ജനപ്രിയത അറിയാം; യുവാക്കൾ മറ്റ് ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുകയോ, സ്റ്റ്രീമിംഗ് കാത്തിരിക്കുകയോ ചെയ്യാം.",
+  "ok": true,
+  "tags_en": [
+   "Maatrubhumi",
+   "SalmanKhan",
+   "BoxOffice",
+   "Bollywood"
+  ]
+ },
+ "beats": {
+  "cover": "SALMAN'S WAR DRAMA FLATLINES",
+  "cover_accent": "FLATLINES",
+  "beats": [
+   {
+    "title": "BOX OFFICE SURPRISE?",
+    "accent": "SURPRISE",
+    "query": "movie theater crowd",
+    "en": "Did you know Salman’s latest war drama barely crossed ₹30 crore in its first week?",
+    "ml": "Salman-ന്റെ പുതിയ യുദ്ധ ചിത്രം ആദ്യ ആഴ്ചയിൽ 30 കോടിക്ക് താഴെ മാത്രമേ വരുമാനം നേടി എന്ന് നിങ്ങൾ അറിഞ്ഞോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "film earnings chart",
+    "en": "But actually, the numbers stalled after day six.",
+    "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ആറാം ദിവസം കഴിഞ്ഞ് വരുമാനം നിർത്തി."
+   },
+   {
+    "title": "DAY‑BY‑DAY GROWTH",
+    "accent": "GROWTH",
+    "query": "calendar numbers",
+    "en": "It earned about ₹26.5 crore by day five, rose to ₹28 crore on day six.",
+    "ml": "പഞ്ചാം ദിവസം വരെ ഏകദേശം ₹26.5 കോടി, ആറാം ദിവസം ₹28 കോടിയായി."
+   },
+   {
+    "title": "FLATLINE WEEKEND",
+    "accent": "FLATLINE",
+    "query": "empty theater seats",
+    "en": "By day seven, the total stayed below ₹30 crore, showing no further rise.",
+    "ml": "എഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെയായി, വളർച്ചയില്ല."
+   },
+   {
+    "title": "WHAT THIS MEANS",
+    "accent": "MEANS",
+    "query": "teenagers watching phone",
+    "en": "For us teens, it means the buzz is shifting to other releases or waiting for the film on streaming platforms.",
+    "ml": "ഇത് ഞങ്ങള്ക്ക് അർത്ഥമാക്കുന്നത്, ശ്രദ്ധ മറ്റ് സിനിമകളിലേക്കോ, അല്ലെങ്കിൽ സ്റ്റ്രീമിംഗ് ആപ്പുകളിൽ കാത്തിരിക്കാനോ മാറുന്നു."
+   },
+   {
+    "title": "COMING TO STREAMING",
+    "accent": "STREAMING",
+    "query": "streaming icons",
+    "en": "Soon it might hit OTT services, where you can watch it on your iPhone or TV.",
+    "ml": "വേഗത്തിൽ ഇത് OTT-ലേക്ക് വരും, നിങ്ങളുടെ iPhone അല്ലെങ്കിൽ TV-യിൽ കാണാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

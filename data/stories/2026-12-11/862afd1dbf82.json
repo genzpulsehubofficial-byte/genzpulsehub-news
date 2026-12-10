@@ -1,0 +1,92 @@
+{
+ "id": "862afd1dbf82",
+ "created": "2026-12-11T02:46:36+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "FBI Data Breach Exposes Personal Records Of 100,000 Individuals",
+  "hook": "Even the world's most famous investigative agencies face serious digital security breaches.",
+  "what": "A data breach at the FBI has exposed the personal details of 100,000 individuals, according to US lawmaker Rep. Jamie Raskin. The lawmaker also accused the FBI director of attempting to hide a second security breach at the agency this year.",
+  "why": "It shows that cyber threats can hit top security networks, serving as a reminder of how vulnerable personal data can be online.",
+  "tags": [
+   "cybersecurity",
+   "databreach",
+   "fbi",
+   "technews"
+  ]
+ },
+ "ml": {
+  "headline": "എഫ്.ബി.ഐയിൽ വൻ ഡാറ്റാ ചോർച്ച; ഒരു ലക്ഷത്തോളം പേരുടെ വിവരങ്ങൾ പുറത്തായി",
+  "hook": "വൻകിട അന്വേഷണ ഏജൻസികൾ പോലും സൈബർ വീഴ്ചകളിൽ നിന്ന് പൂർണ്ണമായും സുരക്ഷിതരല്ലെന്ന് വ്യക്തമാക്കുന്ന വാർത്ത.",
+  "what": "അമേരിക്കൻ അന്വേഷണ ഏജൻസിയായ എഫ്.ബി.ഐയിൽ ഉണ്ടായ ഡാറ്റാ ചോർച്ചയിൽ ഒരു ലക്ഷത്തോളം ആളുകളുടെ സ്വകാര്യ വിവരങ്ങൾ പുറത്തായതായി യു.എസ് ജനപ്രതിനിധി ജാമി റാസ്കിൻ വ്യക്തമാക്കി. ഈ വർഷം ഏജൻസിയിലുണ്ടായ രണ്ടാമത്തെ ഡാറ്റാ ചോർച്ച മറച്ചുവെക്കാൻ എഫ്.ബി.ഐ ഡയറക്ടർ ശ്രമിച്ചതായും അദ്ദേഹം ആരോപിച്ചു.",
+  "why": "ലോകത്തിലെ ഏറ്റവും വലിയ ഏജൻസികൾക്ക് പോലും സൈബർ സുരക്ഷാ വീഴ്ചകൾ സംഭവിക്കാമെന്നും, വിവരങ്ങളുടെ സംരക്ഷണം എത്രത്തോളം പ്രധാനമാണെന്നും ഈ സംഭവം ഓർമ്മിപ്പിക്കുന്നു.",
+  "tags": [
+   "ഡാറ്റാചോർച്ച",
+   "എഫ്ബിഐ",
+   "സൈബർസുരക്ഷ",
+   "ടെക്വാർത്തകൾ"
+  ],
+  "say": "വൻകിട അന്വേഷണ ഏജൻസികൾ പോലും, സൈബർ വീഴ്ചകളിൽ നിന്ന് പൂർണ്ണമായി സേഫല്ല. അമേരിക്കൻ അന്വേഷണ ഏജൻസിയായ FBI-യിൽ വലിയൊരു data leak ഉണ്ടായിരിക്കുകയാണ്. ഏതാണ്ട് 1 ലക്ഷം ആളുകളുടെ സ്വകാര്യ വിവരങ്ങളാണ് പുറത്തായത്. US ജനപ്രതിനിധിയായ Jamie Raskin ആണ് ഈ വിവരം പുറത്തുവിട്ടത്. ഈ വർഷം ഏജൻസിയിൽ ഉണ്ടായ രണ്ടാമത്തെ data ചോർച്ച മറച്ചുവെക്കാൻ, FBI director ശ്രമിച്ചു എന്നും അദ്ദേഹം ആരോപിക്കുന്നുണ്ട്. വമ്പൻ ഏജൻസികൾക്ക് പോലും cyber security വീഴ്ചകൾ സംഭവിക്കാം എന്നും, data സുരക്ഷിതമായി സൂക്ഷിക്കേണ്ടത് എത്ര പ്രധാനമാണ് എന്നും, ഈ സംഭവം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "cybersecurity",
+   "databreach",
+   "fbi",
+   "technews"
+  ]
+ },
+ "beats": {
+  "cover": "FBI HACKED: ARE YOU SAFE?",
+  "cover_accent": "HACKED",
+  "beats": [
+   {
+    "title": "WHO'S REALLY SAFE?",
+    "accent": "SAFE",
+    "query": "cybersecurity lock",
+    "en": "Even the FBI, the world’s top investigative agency, got hacked.",
+    "ml": "ലോകത്തിലെ ഏറ്റവും വലിയ അന്വേഷണ ഏജൻസി FBI‑യും ഹാക്ക്‌ ചെയ്തു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "server breach",
+    "en": "A breach exposed personal data of 100,000 people.",
+    "ml": "ഒരു ഡാറ്റാ ബ്രീച്ച് 100,000 ആളുകളുടെ വ്യക്തിഗത വിവരങ്ങൾ പുറത്ത് വെച്ചു."
+   },
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "WHAT",
+    "query": "data leak screen",
+    "en": "Names, addresses, and more were leaked.",
+    "ml": "പേരുകൾ, വിലാസങ്ങൾ, മറ്റ് വിവരങ്ങൾ എല്ലാം ചോർന്നു."
+   },
+   {
+    "title": "SECOND BREACH?",
+    "accent": "SECOND",
+    "query": "secret files",
+    "en": "Rep. Jamie Raskin says the FBI director tried to hide a second breach this year.",
+    "ml": "റിപ്പബ്ലിക്കൻ പ്രതിനിധി ജെയ്മി റാസ്കിൻ പറയുന്നു, FBI ഡയറക്ടർ ഈ വർഷം രണ്ടാമത്തെ ബ്രീച്ച് മറച്ചുവെക്കാൻ ശ്രമിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teen using phone",
+    "en": "If the FBI can be hacked, your own data on apps and UPI isn’t safe.",
+    "ml": "FBI‑ക്കും ഹാക്ക്‌ ആയാൽ, നിങ്ങളുടെ iPhone, UPI, ആപ്പുകൾ里的 ഡാറ്റയും സുരക്ഷിതമല്ല."
+   },
+   {
+    "title": "STAY SAFE",
+    "accent": "SAFE",
+    "query": "cybersecurity tips",
+    "en": "Use strong passwords, enable 2FA, and keep apps updated.",
+    "ml": "ശക്തമായ പാസ്‌വേഡ് ഉപയോഗിക്കുക, 2FA ഓൺ ചെയ്യുക, ആപ്പുകൾ അപ്ഡേറ്റ് ചെയ്യുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

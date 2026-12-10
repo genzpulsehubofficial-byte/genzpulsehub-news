@@ -1,0 +1,88 @@
+{
+ "id": "af7408909761",
+ "created": "2026-12-11T02:45:22+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-opens-order-on-noida-dm-medha-roopam-with-quote-from-how-democracies-die-book-nsa-detention-powers-101796924715549.html",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Allahabad HC cites ‘How Democracies Die’ in Noida DM order",
+  "hook": "A top court used a democracy‑study book to frame a local official’s case.",
+  "what": "The Allahabad High Court issued an order involving Noida Deputy Mayor Medha Roopam. The order included a quotation from the 2018 book ‘How Democracies Die’. The book says modern democracies can erode through elections and legal processes.",
+  "why": "It shows how legal decisions can reference broader ideas about democracy, reminding youths to stay aware of how institutions work. Understanding such references can help them follow civic debates.",
+  "tags": [
+   "court",
+   "democracy",
+   "news",
+   "india",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "'How Democracies Die' ഉദ്ധരിച്ച് അലഹബാദ് HC; നോയിഡ DM-ന്റെ കേസിൽ കോടതി പരാമർശം",
+  "hook": "ഒരു ഉദ്യോഗസ്ഥയുടെ കേസിൽ ജനാധിപത്യത്തെക്കുറിച്ചുള്ള പ്രശസ്തമായ പുസ്തകം ഉദ്ധരിച്ച് ഹൈക്കോടതി.",
+  "what": "നോയിഡ DM മേധാ രൂപവുമായി ബന്ധപ്പെട്ട കേസിൽ അലഹബാദ് ഹൈക്കോടതി ഒരു ഉത്തരവ് പുറപ്പെടുവിച്ചു. 2018-ൽ പ്രസിദ്ധീകരിച്ച 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഇതിൽ ഉദ്ധരിച്ചത്. തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമനടപടികളിലൂടെയും തന്നെ ഇന്നത്തെ ജനാധിപത്യങ്ങൾ തകർച്ചയിലേക്ക് പോകാൻ സാധ്യതയുണ്ടെന്ന് ഈ പുസ്തകം വ്യക്തമാക്കുന്നു.",
+  "why": "കോടതി ഉത്തരവുകൾ ജനാധിപത്യത്തിന്റെ വലിയ ആശയങ്ങളുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത്. ഭരണഘടനാ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് യുവാക്കൾ അറിഞ്ഞിരിക്കണം. ഇത്തരം കാര്യങ്ങൾ ശ്രദ്ധിക്കുന്നത് പൗരബോധമുള്ള ചർച്ചകളിൽ പങ്കാളികളാകാൻ സഹായിക്കും.",
+  "tags": [
+   "കോടതി",
+   "ജനാധിപത്യം",
+   "വാർത്ത",
+   "ഇന്ത്യ",
+   "യുവാക്കൾ"
+  ],
+  "say": "അലഹബാദ് HC പുറപ്പെടുവിച്ച ഒരു ഉത്തരവാണ് ഇപ്പോൾ ശ്രദ്ധ നേടുന്നത്. നോയിഡ DM മേധാ രൂപം ഉൾപ്പെട്ട കേസിലാണ് കോടതിയുടെ ഈ ഇടപെടൽ. 2018-ൽ ഇറങ്ങിയ, 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഇതിൽ ഉദ്ധരിച്ചത്. തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമപരമായ വഴികളിലൂടെയും തന്നെ, ജനാധിപത്യങ്ങൾ പിന്നോട്ട് പോകാൻ സാധ്യതയുണ്ടെന്ന് ഈ പുസ്തകം പറയുന്നുണ്ട്. കോടതി തീരുമാനങ്ങൾ ജനാധിപത്യ മൂല്യങ്ങളുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു എന്നാണ് ഇത് കാണിക്കുന്നത്. നമ്മുടെ ജനാധിപത്യ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നാമും ശ്രദ്ധിക്കേണ്ടതുണ്ട്. ഇത്തരം കാര്യങ്ങൾ മനസ്സിലാക്കുന്നത്, വലിയ ചർച്ചകളിൽ വ്യക്തതയോടെ ഇടപെടാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "court",
+   "democracy",
+   "news",
+   "india",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "WHY DID COURT QUOTE THIS?",
+  "cover_accent": "QUOTE",
+  "beats": [
+   {
+    "title": "COURT CITES A BOOK?",
+    "accent": "BOOK?",
+    "query": "judge courtroom gavel",
+    "en": "Why would a top Indian court quote a famous political book while deciding an official's case?",
+    "ml": "ഒരു ഉദ്യോഗസ്ഥന്റെ കേസ് പരിഗണിക്കുമ്പോൾ, ഒരു ഹൈക്കോടതി എന്തിനാണ് ഒരു രാഷ്ട്രീയ പുസ്തകത്തെ പരാമർശിച്ചത്?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY...",
+    "query": "high court exterior",
+    "en": "This happened at the Allahabad High Court, in an order involving Noida Deputy Mayor Medha Roopam.",
+    "ml": "അലഹബാദ് High Court-ലാണ് ഇത് സംഭവിച്ചത്. നോയിഡ Deputy Mayor മേധ രൂപവുമായി ബന്ധപ്പെട്ട ഉത്തരവിലായിരുന്നു അത്."
+   },
+   {
+    "title": "HOW DEMOCRACIES DIE",
+    "accent": "DEMOCRACIES",
+    "query": "reading book library",
+    "en": "The court's order included a quotation from the 2018 book, 'How Democracies Die'.",
+    "ml": "2018-ൽ ഇറങ്ങിയ 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഉദ്ധരിച്ചത്."
+   },
+   {
+    "title": "THE BIG WARNING",
+    "accent": "WARNING",
+    "query": "voting ballot box",
+    "en": "The book points out that modern democracies can actually erode through elections and legal processes.",
+    "ml": "തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമപരമായ നടപടികളിലൂടെയും പോലും ആധുനിക ജനാധിപത്യം തകർന്നടിയാം എന്നാണ് ഈ പുസ്തകം പറയുന്നത്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenager reading phone",
+    "en": "It shows how court orders reference wider democratic ideas, reminding us to watch how institutions work and follow civic debates.",
+    "ml": "നമ്മുടെ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നിരീക്ഷിക്കാൻ ഇത്തരം കോടതി പരാമർശങ്ങൾ നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ഇത് പൊതുചർച്ചകളെ അടുത്തറിയാൻ നമ്മെ സഹായിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

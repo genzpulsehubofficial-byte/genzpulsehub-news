@@ -1,5 +1,293 @@
 [
  {
+  "id": "44106c7a5c03",
+  "created": "2026-12-11T02:44:42+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-rebukes-noida-dm-medha-roopam-for-describing-journalist-as-andolan-jeevi-101796931343321.html",
+  "headline": "മാധ്യമപ്രവർത്തകനെതിരായ പരാമർശത്തിൽ നോയിഡ DM-ന് അലഹബാദ് ഹൈക്കോടതിയുടെ രൂക്ഷവിമർശനം",
+  "hook": "മാധ്യമപ്രവർത്തകനെതിരെ മോശം വാക്ക് ഉപയോഗിച്ചതിന് IAS ഉദ്യോഗസ്ഥയെ രൂക്ഷമായി വിമർശിച്ച് ഹൈക്കോടതി.",
+  "what": "മാധ്യമപ്രവർത്തകനെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതിന് നോയിഡ ജില്ലാ മജിസ്‌ട്രേറ്റ് മേധാ രൂപത്തിനെ അലഹബാദ് ഹൈക്കോടതി ശാസിച്ചു. ഇത്തരം ഭാഷ ഉദ്യോഗസ്ഥർ പാലിക്കേണ്ട ഔദ്യോഗിക രീതിയല്ലെന്നും രാഷ്ട്രീയ പ്രസംഗത്തിന് തുല്യമാണെന്നും കോടതി ചൂണ്ടിക്കാട്ടി.",
+  "why": "ഉദ്യോഗസ്ഥർ ഔദ്യോഗിക കാര്യങ്ങളിൽ എപ്പോഴും നിഷ്പക്ഷവും മാന്യവുമായ ഭാഷ മാത്രമേ ഉപയോഗിക്കാവൂ എന്ന് ഈ സംഭവം വ്യക്തമാക്കുന്നു.",
+  "tags": [
+   "അലഹബാദ്ഹൈക്കോടതി",
+   "നോയിഡ",
+   "നിയമവാർത്തകൾ",
+   "ഇന്ത്യൻകോടതി"
+  ],
+  "say": "ഒരു മാധ്യമപ്രവർത്തകനെ മോശമായി സംസാരിച്ച IAS ഓഫീസർക്ക്, കോടതിയിൽ നിന്ന് ശക്തമായ താക്കീത്. നോയിഡ DM മേധാ രൂപത്തിനാണ്, അലഹബാദ് High Court-ന്റെ ശാസന കിട്ടിയത്. മാധ്യമപ്രവർത്തകനെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതായിരുന്നു കേസ്. ഇതൊരു ഉദ്യോഗസ്ഥയുടെ വാക്കുകളല്ലെന്നും, രാഷ്ട്രീയക്കാരുടെ പ്രസംഗം പോലെയുണ്ടെന്നും കോടതി പറഞ്ഞു. ഔദ്യോഗിക സ്ഥാനങ്ങളിൽ ഇരിക്കുന്നവർ എപ്പോഴും നിഷ്പക്ഷതയും മാന്യതയും പാലിക്കണമെന്ന് കോടതി ഓർമ്മിപ്പിച്ചു.",
+  "ok": true,
+  "tags_en": [
+   "AllahabadHC",
+   "NoidaDM",
+   "LegalNews",
+   "Journalism"
+  ],
+  "beats": {
+   "cover": "CAN OFFICIALS USE POLITICAL WORDS?",
+   "cover_accent": "POLITICAL",
+   "beats": [
+    {
+     "title": "WORDS HAVE CONSEQUENCES",
+     "accent": "CONSEQUENCES",
+     "query": "court judge gavel",
+     "en": "Can a top government official speak like an active politician? A recent court reprimand just drew the line.",
+     "ml": "ഒരു ഉന്നത ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥന് ഒരു രാഷ്ട്രീയക്കാരനെപ്പോലെ സംസാരിക്കാൻ കഴിയുമോ? അങ്ങനെയൊരു അതിർവരമ്പ് ഇപ്പോൾ കോടതി വ്യക്തമാക്കിയിരിക്കുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "high court building",
+     "en": "The High Court intervened when an officer used informal political words against a reporter.",
+     "ml": "എന്നാൽ ഒരു ഉദ്യോഗസ്ഥ ഒരു reporter-ക്ക് എതിരെ രാഷ്ട്രീയ വാക്കുകൾ ഉപയോഗിച്ചപ്പോൾ, High Court നേരിട്ട് ഇടപെട്ടു."
+    },
+    {
+     "title": "THE CONTROVERSIAL LABEL",
+     "accent": "LABEL",
+     "query": "journalist taking notes",
+     "en": "The issue began when Noida District Magistrate Medha Roopam labeled a journalist as an 'andolan jeevi'.",
+     "ml": "നോയിഡ District Magistrate മേധാ രൂപം, ഒരു journalist-നെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതാണ് പ്രശ്നങ്ങൾക്ക് തുടക്കമിട്ടത്."
+    },
+    {
+     "title": "NOT POLITICAL SPEECH",
+     "accent": "POLITICAL",
+     "query": "courtroom judges bench",
+     "en": "The Allahabad High Court pulled up the official. Judges noted that this mirrored political speech rather than cold, formal administrative communication.",
+     "ml": "അലഹബാദ് High Court ഉദ്യോഗസ്ഥയെ ശാസിച്ചു. ഭരണാധികാരികളിൽ നിന്ന് പ്രതീക്ഷിക്കുന്ന ഔദ്യോഗിക ഭാഷയ്ക്ക് പകരം, ഇത് രാഷ്ട്രീയ പ്രസംഗം പോലെയാണെന്ന് ജഡ്ജിമാർ ചൂണ്ടിക്കാട്ടി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "justice scale balance",
+     "en": "This matters because it shows how courts hold officials accountable for maintaining neutral and professional language.",
+     "ml": "ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥർ എപ്പോഴും നിഷ്പക്ഷവും ഔദ്യോഗികവുമായ ഭാഷ പാലിക്കണമെന്ന് കോടതികൾ ഉറപ്പാക്കുന്നു എന്നതിൻ്റെ തെളിവാണിത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "af7408909761",
+  "created": "2026-12-11T02:45:22+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-opens-order-on-noida-dm-medha-roopam-with-quote-from-how-democracies-die-book-nsa-detention-powers-101796924715549.html",
+  "headline": "'How Democracies Die' ഉദ്ധരിച്ച് അലഹബാദ് HC; നോയിഡ DM-ന്റെ കേസിൽ കോടതി പരാമർശം",
+  "hook": "ഒരു ഉദ്യോഗസ്ഥയുടെ കേസിൽ ജനാധിപത്യത്തെക്കുറിച്ചുള്ള പ്രശസ്തമായ പുസ്തകം ഉദ്ധരിച്ച് ഹൈക്കോടതി.",
+  "what": "നോയിഡ DM മേധാ രൂപവുമായി ബന്ധപ്പെട്ട കേസിൽ അലഹബാദ് ഹൈക്കോടതി ഒരു ഉത്തരവ് പുറപ്പെടുവിച്ചു. 2018-ൽ പ്രസിദ്ധീകരിച്ച 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഇതിൽ ഉദ്ധരിച്ചത്. തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമനടപടികളിലൂടെയും തന്നെ ഇന്നത്തെ ജനാധിപത്യങ്ങൾ തകർച്ചയിലേക്ക് പോകാൻ സാധ്യതയുണ്ടെന്ന് ഈ പുസ്തകം വ്യക്തമാക്കുന്നു.",
+  "why": "കോടതി ഉത്തരവുകൾ ജനാധിപത്യത്തിന്റെ വലിയ ആശയങ്ങളുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത്. ഭരണഘടനാ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് യുവാക്കൾ അറിഞ്ഞിരിക്കണം. ഇത്തരം കാര്യങ്ങൾ ശ്രദ്ധിക്കുന്നത് പൗരബോധമുള്ള ചർച്ചകളിൽ പങ്കാളികളാകാൻ സഹായിക്കും.",
+  "tags": [
+   "കോടതി",
+   "ജനാധിപത്യം",
+   "വാർത്ത",
+   "ഇന്ത്യ",
+   "യുവാക്കൾ"
+  ],
+  "say": "അലഹബാദ് HC പുറപ്പെടുവിച്ച ഒരു ഉത്തരവാണ് ഇപ്പോൾ ശ്രദ്ധ നേടുന്നത്. നോയിഡ DM മേധാ രൂപം ഉൾപ്പെട്ട കേസിലാണ് കോടതിയുടെ ഈ ഇടപെടൽ. 2018-ൽ ഇറങ്ങിയ, 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഇതിൽ ഉദ്ധരിച്ചത്. തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമപരമായ വഴികളിലൂടെയും തന്നെ, ജനാധിപത്യങ്ങൾ പിന്നോട്ട് പോകാൻ സാധ്യതയുണ്ടെന്ന് ഈ പുസ്തകം പറയുന്നുണ്ട്. കോടതി തീരുമാനങ്ങൾ ജനാധിപത്യ മൂല്യങ്ങളുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു എന്നാണ് ഇത് കാണിക്കുന്നത്. നമ്മുടെ ജനാധിപത്യ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നാമും ശ്രദ്ധിക്കേണ്ടതുണ്ട്. ഇത്തരം കാര്യങ്ങൾ മനസ്സിലാക്കുന്നത്, വലിയ ചർച്ചകളിൽ വ്യക്തതയോടെ ഇടപെടാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "court",
+   "democracy",
+   "news",
+   "india",
+   "youth"
+  ],
+  "beats": {
+   "cover": "WHY DID COURT QUOTE THIS?",
+   "cover_accent": "QUOTE",
+   "beats": [
+    {
+     "title": "COURT CITES A BOOK?",
+     "accent": "BOOK?",
+     "query": "judge courtroom gavel",
+     "en": "Why would a top Indian court quote a famous political book while deciding an official's case?",
+     "ml": "ഒരു ഉദ്യോഗസ്ഥന്റെ കേസ് പരിഗണിക്കുമ്പോൾ, ഒരു ഹൈക്കോടതി എന്തിനാണ് ഒരു രാഷ്ട്രീയ പുസ്തകത്തെ പരാമർശിച്ചത്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY...",
+     "query": "high court exterior",
+     "en": "This happened at the Allahabad High Court, in an order involving Noida Deputy Mayor Medha Roopam.",
+     "ml": "അലഹബാദ് High Court-ലാണ് ഇത് സംഭവിച്ചത്. നോയിഡ Deputy Mayor മേധ രൂപവുമായി ബന്ധപ്പെട്ട ഉത്തരവിലായിരുന്നു അത്."
+    },
+    {
+     "title": "HOW DEMOCRACIES DIE",
+     "accent": "DEMOCRACIES",
+     "query": "reading book library",
+     "en": "The court's order included a quotation from the 2018 book, 'How Democracies Die'.",
+     "ml": "2018-ൽ ഇറങ്ങിയ 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഉദ്ധരിച്ചത്."
+    },
+    {
+     "title": "THE BIG WARNING",
+     "accent": "WARNING",
+     "query": "voting ballot box",
+     "en": "The book points out that modern democracies can actually erode through elections and legal processes.",
+     "ml": "തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമപരമായ നടപടികളിലൂടെയും പോലും ആധുനിക ജനാധിപത്യം തകർന്നടിയാം എന്നാണ് ഈ പുസ്തകം പറയുന്നത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager reading phone",
+     "en": "It shows how court orders reference wider democratic ideas, reminding us to watch how institutions work and follow civic debates.",
+     "ml": "നമ്മുടെ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നിരീക്ഷിക്കാൻ ഇത്തരം കോടതി പരാമർശങ്ങൾ നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ഇത് പൊതുചർച്ചകളെ അടുത്തറിയാൻ നമ്മെ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "862afd1dbf82",
+  "created": "2026-12-11T02:46:36+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+  "headline": "എഫ്.ബി.ഐയിൽ വൻ ഡാറ്റാ ചോർച്ച; ഒരു ലക്ഷത്തോളം പേരുടെ വിവരങ്ങൾ പുറത്തായി",
+  "hook": "വൻകിട അന്വേഷണ ഏജൻസികൾ പോലും സൈബർ വീഴ്ചകളിൽ നിന്ന് പൂർണ്ണമായും സുരക്ഷിതരല്ലെന്ന് വ്യക്തമാക്കുന്ന വാർത്ത.",
+  "what": "അമേരിക്കൻ അന്വേഷണ ഏജൻസിയായ എഫ്.ബി.ഐയിൽ ഉണ്ടായ ഡാറ്റാ ചോർച്ചയിൽ ഒരു ലക്ഷത്തോളം ആളുകളുടെ സ്വകാര്യ വിവരങ്ങൾ പുറത്തായതായി യു.എസ് ജനപ്രതിനിധി ജാമി റാസ്കിൻ വ്യക്തമാക്കി. ഈ വർഷം ഏജൻസിയിലുണ്ടായ രണ്ടാമത്തെ ഡാറ്റാ ചോർച്ച മറച്ചുവെക്കാൻ എഫ്.ബി.ഐ ഡയറക്ടർ ശ്രമിച്ചതായും അദ്ദേഹം ആരോപിച്ചു.",
+  "why": "ലോകത്തിലെ ഏറ്റവും വലിയ ഏജൻസികൾക്ക് പോലും സൈബർ സുരക്ഷാ വീഴ്ചകൾ സംഭവിക്കാമെന്നും, വിവരങ്ങളുടെ സംരക്ഷണം എത്രത്തോളം പ്രധാനമാണെന്നും ഈ സംഭവം ഓർമ്മിപ്പിക്കുന്നു.",
+  "tags": [
+   "ഡാറ്റാചോർച്ച",
+   "എഫ്ബിഐ",
+   "സൈബർസുരക്ഷ",
+   "ടെക്വാർത്തകൾ"
+  ],
+  "say": "വൻകിട അന്വേഷണ ഏജൻസികൾ പോലും, സൈബർ വീഴ്ചകളിൽ നിന്ന് പൂർണ്ണമായി സേഫല്ല. അമേരിക്കൻ അന്വേഷണ ഏജൻസിയായ FBI-യിൽ വലിയൊരു data leak ഉണ്ടായിരിക്കുകയാണ്. ഏതാണ്ട് 1 ലക്ഷം ആളുകളുടെ സ്വകാര്യ വിവരങ്ങളാണ് പുറത്തായത്. US ജനപ്രതിനിധിയായ Jamie Raskin ആണ് ഈ വിവരം പുറത്തുവിട്ടത്. ഈ വർഷം ഏജൻസിയിൽ ഉണ്ടായ രണ്ടാമത്തെ data ചോർച്ച മറച്ചുവെക്കാൻ, FBI director ശ്രമിച്ചു എന്നും അദ്ദേഹം ആരോപിക്കുന്നുണ്ട്. വമ്പൻ ഏജൻസികൾക്ക് പോലും cyber security വീഴ്ചകൾ സംഭവിക്കാം എന്നും, data സുരക്ഷിതമായി സൂക്ഷിക്കേണ്ടത് എത്ര പ്രധാനമാണ് എന്നും, ഈ സംഭവം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "cybersecurity",
+   "databreach",
+   "fbi",
+   "technews"
+  ],
+  "beats": {
+   "cover": "FBI HACKED: ARE YOU SAFE?",
+   "cover_accent": "HACKED",
+   "beats": [
+    {
+     "title": "WHO'S REALLY SAFE?",
+     "accent": "SAFE",
+     "query": "cybersecurity lock",
+     "en": "Even the FBI, the world’s top investigative agency, got hacked.",
+     "ml": "ലോകത്തിലെ ഏറ്റവും വലിയ അന്വേഷണ ഏജൻസി FBI‑യും ഹാക്ക്‌ ചെയ്തു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "server breach",
+     "en": "A breach exposed personal data of 100,000 people.",
+     "ml": "ഒരു ഡാറ്റാ ബ്രീച്ച് 100,000 ആളുകളുടെ വ്യക്തിഗത വിവരങ്ങൾ പുറത്ത് വെച്ചു."
+    },
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "data leak screen",
+     "en": "Names, addresses, and more were leaked.",
+     "ml": "പേരുകൾ, വിലാസങ്ങൾ, മറ്റ് വിവരങ്ങൾ എല്ലാം ചോർന്നു."
+    },
+    {
+     "title": "SECOND BREACH?",
+     "accent": "SECOND",
+     "query": "secret files",
+     "en": "Rep. Jamie Raskin says the FBI director tried to hide a second breach this year.",
+     "ml": "റിപ്പബ്ലിക്കൻ പ്രതിനിധി ജെയ്മി റാസ്കിൻ പറയുന്നു, FBI ഡയറക്ടർ ഈ വർഷം രണ്ടാമത്തെ ബ്രീച്ച് മറച്ചുവെക്കാൻ ശ്രമിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen using phone",
+     "en": "If the FBI can be hacked, your own data on apps and UPI isn’t safe.",
+     "ml": "FBI‑ക്കും ഹാക്ക്‌ ആയാൽ, നിങ്ങളുടെ iPhone, UPI, ആപ്പുകൾ里的 ഡാറ്റയും സുരക്ഷിതമല്ല."
+    },
+    {
+     "title": "STAY SAFE",
+     "accent": "SAFE",
+     "query": "cybersecurity tips",
+     "en": "Use strong passwords, enable 2FA, and keep apps updated.",
+     "ml": "ശക്തമായ പാസ്‌വേഡ് ഉപയോഗിക്കുക, 2FA ഓൺ ചെയ്യുക, ആപ്പുകൾ അപ്ഡേറ്റ് ചെയ്യുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "3d60c04ddc55",
+  "created": "2026-12-11T02:46:46+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Hindustan Times",
+  "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ2ZoYURPd0JaNmpmWmVEamI3WFlHNWxoWmRkNGpueGdTYWViZmdkaVV5V1hqWE1kWWVYeVhNVkNreFd0MnhMUWRrc01FZHYtNjlxdkxFRGhsZ1Q0RXM2UWhicldoVjBqelRGUmpIRE01QTlmRUVza0hnN05KRV9wMVd5LUpseC1YV0xSWThvTVBTWTdRRjFRWXlFTHFpZEs3dTItUjdJQmt6WVZ2MHEtNEJMRk5ieklEVFg2ZHlKNjVSZWpSSm5EOFFDQTBJUWdxaERSQUNjUDY3emtSVEhCTjFndk9HMFFmQUI3SWxaVEhQajR6bUt2X3gyWU1qOWl6VFV5bVVOYTIzOEZUX1ZXb2NyUmZEMFA2V01obkJUc9IBpAJBVV95cUxPazRaWlFoMk9rVlJ3RWc1MFZCYmhGSk5RMkgwWnpjeDJWYVV1U2xEVHVHLWJmQUFrbnczd1ZnaElGeWZyUTNqTGZwQVdzM192anNKcHlfVF9MYXVDSHJIMmU2QTRTWUhUanNWSEVtTDJRXzZaWXpucTZqdGs2ekJjQXd6SmliSWFEdUxiNzRRSzhySUFTTEluZlJWMTQ5M2VLY2FlRFhFVkVZYW1XeFE3SkJBLUYwYXJCWEcyLU10Y21ub2M2YXJJYm1qRHB0TWpKRktMNWhWa091T1NlMHAxTEtqbTdlQUN0RWdMMEY5aVlJUUdRRngtckNRcU1RYVlac3hBajh5WUtRLTlQLXYzQ0JXbGUxb1lSZ2toS1VOaW1ubFVt?oc=5",
+  "headline": "മാതൃഭൂമി റിപ്പോർട്ട്: ആദ്യ ആഴ്ചയിൽ 30 കോടിക്ക് താഴെ വരുമാനം",
+  "hook": "സല്മന്റെ യുദ്ധചിത്രം ആറാം ദിവസം മുതൽ വളർച്ചയില്ല.",
+  "what": "പഞ്ചാം ദിവസം വരെ ഏകദേശം 26.5 കോടി നേടി; ആറാം ദിവസം 28 കോടി ആയി. ഏഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെ തന്നെ തുടരുന്നു, വളർച്ചയില്ലെന്ന് കാണിക്കുന്നു.",
+  "why": "ബോക്സ് ഓഫീസ് നിലയിലൂടെ സിനിമയുടെ ജനപ്രിയത അറിയാം; യുവാക്കൾ മറ്റ് ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുകയോ, സ്റ്റ്രീമിംഗ് കാത്തിരിക്കുകയോ ചെയ്യാം.",
+  "tags": [
+   "മാതൃഭൂമി",
+   "സല്മാൻ‌ഖാൻ",
+   "ബോക്സോഫീസ്",
+   "ബോളിവുഡ്"
+  ],
+  "say": "സല്മന്റെ യുദ്ധചിത്രം ആറാം ദിവസം മുതൽ വളർച്ചയില്ല. പഞ്ചാം ദിവസം വരെ ഏകദേശം 26.5 കോടി നേടി, ആറാം ദിവസം 28 കോടി ആയി. ഏഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെ തന്നെ തുടരുന്നു. ബോക്സ് ഓഫീസ് നിലയിലൂടെ സിനിമയുടെ ജനപ്രിയത അറിയാം; യുവാക്കൾ മറ്റ് ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുകയോ, സ്റ്റ്രീമിംഗ് കാത്തിരിക്കുകയോ ചെയ്യാം.",
+  "ok": true,
+  "tags_en": [
+   "Maatrubhumi",
+   "SalmanKhan",
+   "BoxOffice",
+   "Bollywood"
+  ],
+  "beats": {
+   "cover": "SALMAN'S WAR DRAMA FLATLINES",
+   "cover_accent": "FLATLINES",
+   "beats": [
+    {
+     "title": "BOX OFFICE SURPRISE?",
+     "accent": "SURPRISE",
+     "query": "movie theater crowd",
+     "en": "Did you know Salman’s latest war drama barely crossed ₹30 crore in its first week?",
+     "ml": "Salman-ന്റെ പുതിയ യുദ്ധ ചിത്രം ആദ്യ ആഴ്ചയിൽ 30 കോടിക്ക് താഴെ മാത്രമേ വരുമാനം നേടി എന്ന് നിങ്ങൾ അറിഞ്ഞോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "film earnings chart",
+     "en": "But actually, the numbers stalled after day six.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ആറാം ദിവസം കഴിഞ്ഞ് വരുമാനം നിർത്തി."
+    },
+    {
+     "title": "DAY‑BY‑DAY GROWTH",
+     "accent": "GROWTH",
+     "query": "calendar numbers",
+     "en": "It earned about ₹26.5 crore by day five, rose to ₹28 crore on day six.",
+     "ml": "പഞ്ചാം ദിവസം വരെ ഏകദേശം ₹26.5 കോടി, ആറാം ദിവസം ₹28 കോടിയായി."
+    },
+    {
+     "title": "FLATLINE WEEKEND",
+     "accent": "FLATLINE",
+     "query": "empty theater seats",
+     "en": "By day seven, the total stayed below ₹30 crore, showing no further rise.",
+     "ml": "എഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെയായി, വളർച്ചയില്ല."
+    },
+    {
+     "title": "WHAT THIS MEANS",
+     "accent": "MEANS",
+     "query": "teenagers watching phone",
+     "en": "For us teens, it means the buzz is shifting to other releases or waiting for the film on streaming platforms.",
+     "ml": "ഇത് ഞങ്ങള്ക്ക് അർത്ഥമാക്കുന്നത്, ശ്രദ്ധ മറ്റ് സിനിമകളിലേക്കോ, അല്ലെങ്കിൽ സ്റ്റ്രീമിംഗ് ആപ്പുകളിൽ കാത്തിരിക്കാനോ മാറുന്നു."
+    },
+    {
+     "title": "COMING TO STREAMING",
+     "accent": "STREAMING",
+     "query": "streaming icons",
+     "en": "Soon it might hit OTT services, where you can watch it on your iPhone or TV.",
+     "ml": "വേഗത്തിൽ ഇത് OTT-ലേക്ക് വരും, നിങ്ങളുടെ iPhone അല്ലെങ്കിൽ TV-യിൽ കാണാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "56ccfe515962",
   "created": "2026-12-10T17:06:30+05:30",
   "category": "kerala",
@@ -1846,314 +2134,6 @@
      "query": "teenagers watching",
      "en": "So you can mark your calendar and follow live updates for the biggest Bollywood splash.",
      "ml": "അതിനാൽ നിങ്ങൾക്ക് കലണ്ടറിൽ അടയാളം വെക്കാം, ലൈവ് അപ്ഡേറ്റുകൾ പിന്തുടർന്ന് ഏറ്റവും വലിയ ബോളിവുഡ് ചിത്രം കാണാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "f6cf62f55cf9",
-  "created": "2026-12-04T11:34:27+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/rbi-mpc-50-bps-interest-rate-hike-impact-home-loan-emis-rs-30-lakh-rs-50-lakh-rs-1-crore-calculation-for-borrowers-money-11796360308391.html",
-  "headline": "RBI 50 ബേസ്‌പോയിന്റ് Repo Rate ഉയർത്തി, ഹോം ലോൺ EMI വർധിക്കും",
-  "hook": "പുതിയ നിരക്ക് വർധനവോടെ നിങ്ങളുടെ ഹോം ലോൺ EMI ഉയരാൻ സാധ്യത.",
-  "what": "4 ഡിസംബർ RBI Repo Rate‑നെ 50 ബേസ്‌പോയിന്റ് വർധിപ്പിച്ചു; ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ ഉയർച്ച. ഇതു ₹30 ലക്ഷം, ₹50 ലക്ഷം, ₹1 കോടി വരെ ലോൺ എടുത്തവരുടെ EMI‑കളെ ഉയർത്തുകയോ, തിരിച്ചടവ് കാലാവധി നീട്ടുകയോ ചെയ്യും.",
-  "why": "യുവ വായ്പക്കാർ ബജറ്റ് പരിശോധിച്ച്, ഉയർന്ന പേയ്മെന്റുകൾ കൈകാര്യം ചെയ്യാൻ റീഫൈനാൻസ് പോലുള്ള മാർഗങ്ങൾ പരിഗണിക്കണം.",
-  "tags": [
-   "RBI",
-   "ഹോംലോൺ",
-   "EMI",
-   "റേറ്റ്‌ഹൈക്ക്",
-   "ഫിനാൻസ്"
-  ],
-  "say": "പുതിയ നിരക്ക് വർധനവോടെ നിങ്ങളുടെ ഹോം ലോൺ EMI ഉയരാൻ സാധ്യത. 4 ഡിസംബർ RBI Repo Rate‑നെ 50 ബേസ്‌പോയിന്റ് വർധിപ്പിച്ചു. ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ ഉയർച്ച. ഇതു ₹30 ലക്ഷം, ₹50 ലക്ഷം, ₹1 കോടി വരെ ലോൺ എടുത്തവരുടെ EMI‑കളെ ഉയർത്തും, അല്ലെങ്കിൽ തിരിച്ചടവ് കാലാവധി നീട്ടാൻ അവസരം നൽകും. യുവ വായ്പക്കാർ ബജറ്റ് പരിശോധിച്ച്, ഉയർന്ന പേയ്മെന്റുകൾ കൈകാര്യം ചെയ്യാൻ റീഫൈനാൻസ് പോലുള്ള മാർഗങ്ങൾ പരിഗണിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "RBI",
-   "home loan",
-   "EMI",
-   "rate hike",
-   "finance"
-  ],
-  "beats": {
-   "cover": "YOUR HOME LOAN WILL SPIKE!",
-   "cover_accent": "SPIKE",
-   "beats": [
-    {
-     "title": "EMI SURPRISE?",
-     "accent": "SURPRISE",
-     "query": "young couple home loan",
-     "en": "Your monthly housing cost could jump after the latest rate hike.",
-     "ml": "നിങ്ങളുടെ മാസത്തെ ഹൗസ് ചെലവ്, RBIയുടെ പുതിയ റേറ്റ് ഹെയ്ക്ക്‌ ശേഷം ഉയരാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "RBI building",
-     "en": "On Dec 4, the RBI raised the repo rate by 50 basis points, its second hike since October.",
-     "ml": "ഡിസംബർ 4-ന്, RBI 50 ബേസ് പോയിന്റ്‌ കൊണ്ട് റെപ്പോ റേറ്റ്‌ ഉയർത്തി, ഒക്ടോബർ മുതൽ രണ്ടാമത്തെ വർദ്ധനവാണ്."
-    },
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "WHAT",
-     "query": "graph interest rate",
-     "en": "The repo rate is the benchmark banks use to price loans, so a rise means higher borrowing costs.",
-     "ml": "റെപ്പോ റേറ്റ്‌ ബാങ്കുകൾക്ക് വായ്പയുടെ വില നിശ്ചയിക്കാൻ ഉപയോഗിക്കുന്ന ബെഞ്ച്മാർക്ക്, അതിനാൽ ഉയർന്നാൽ വായ്പ ചെലവ് കൂടും."
-    },
-    {
-     "title": "EMI IMPACT",
-     "accent": "IMPACT",
-     "query": "calculator EMIs",
-     "en": "For a ₹30 lakh, ₹50 lakh or ₹1 crore home loan, EMIs will increase, or banks may extend the tenure.",
-     "ml": "₹30 ലക്ഷം, ₹50 ലക്ഷം അല്ലെങ്കിൽ ₹1 കോടി ഹോം ലോൺ എടുക്കുന്നവരുടെ EMI ഉയരും, അല്ലെങ്കിൽ കടം കാലാവധി നീട്ടാം."
-    },
-    {
-     "title": "WHAT TO DO?",
-     "accent": "DO",
-     "query": "student budgeting app",
-     "en": "Young borrowers should review their budgets and consider refinancing to keep payments manageable.",
-     "ml": "യുവ വായ്പക്കാരെ അവരുടെ ബജറ്റ് പരിശോധിച്ച്, റിഫൈനാൻസ് ചെയ്യാൻ പരിഗണിക്കാൻ പറയാം, അതോടെ പേയ്മെന്റുകൾ നിയന്ത്രിക്കാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenager smartphone",
-     "en": "Because a higher EMI can bite into your savings, travel plans, or even your next iPhone.",
-     "ml": "EMI കൂടിയാൽ നിങ്ങളുടെ സേവിംഗ്സ്, ട്രാവൽ പ്ലാൻ, അല്ലെങ്കിൽ അടുത്ത iPhone വാങ്ങാൻ ഉള്ള ശേഷി കുറയും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "752f237e91e9",
-  "created": "2026-12-03T18:03:04+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
-  "headline": "അമിത് ഷാ: ബി.ജെ.പി. എസ്.സി, എസ്.ടി. സീറ്റുകൾ കുറയ്ക്കില്ല",
-  "hook": "രാജ്യസഭയിൽ ബി.ജെ.പി. എസ്.സി, എസ്.ടി. സീറ്റുകൾ സുരക്ഷിതമാണെന്ന് ഉറപ്പ്",
-  "what": "സംവिधानമാറ്റ ബില്ലും വനിതാ ക്വോട്ടാ ബില്ലുകളും ചർച്ചയിലായിരുന്നു. അതിനിടയിൽ അമിത് ഷാ പറഞ്ഞു, രാജ്യസഭയിൽ ബി.ജെ.പി. ഹോഴ്സ്‑ട്രേഡിംഗ് ചെയ്യില്ലെന്ന്. എംപികളേ വനിതാ ക്വോട്ടാ ഹൃദയപൂർവ്വം പിന്തുണയ്ക്കുന്നു, എസ്.സി, എസ്.ടി. സീറ്റുകൾ കുറയ്ക്കില്ലെന്ന് ഉറപ്പ് നൽകി.",
-  "why": "ഇത് പിന്നോക്ക വിഭാഗങ്ങളുടെയും വനിതാ ക്വോട്ടാ പരിഷ്കാരങ്ങളുടെയും പ്രതിനിധിത്വത്തെ ബാധിക്കുന്നു. യുവവോട്ടർമാർക്കും പ്രവർത്തകർക്കും ഇത് ശ്രദ്ധിക്കേണ്ട വിഷയമാണ്. ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ ഇതിന്റെ സ്വാധീനം അറിയുക.",
-  "tags": [
-   "rajyasabha",
-   "womenquota",
-   "scst",
-   "politics",
-   "india"
-  ],
-  "say": "രാജ്യസഭയിൽ ബി.ജെ.പി. എസ്.സി, എസ്.ടി. സീറ്റുകൾ സുരക്ഷിതമാണെന്ന് ഉറപ്പ്. സംവिधानമാറ്റ ബില്ലും വനിതാ ക്വോട്ടാ ബില്ലുകളും ചർച്ചയിലായിരുന്നു. അതിനിടയിൽ അമിത് ഷാ പറഞ്ഞു, രാജ്യസഭയിൽ ബി.ജെ.പി. ഹോഴ്സ്‑ട്രേഡിംഗ് ചെയ്യില്ലെന്ന്. എംപികളേ വനിതാ ക്വോട്ടാ ഹൃദയപൂർവ്വം പിന്തുണയ്ക്കുന്നു, എസ്.സി, എസ്.ടി. സീറ്റുകൾ കുറയ്ക്കില്ലെന്ന് ഉറപ്പ് നൽകി. ഇത് പിന്നോക്ക വിഭാഗങ്ങളുടെയും വനിതാ ക്വോട്ടാ പരിഷ്കാരങ്ങളുടെയും പ്രതിനിധിത്വത്തെ ബാധിക്കുന്നു. യുവവോട്ടർമാർക്കും പ്രവർത്തകർക്കും ഇത് ശ്രദ്ധിക്കേണ്ട വിഷയമാണ്. ഭാവി തിരഞ്ഞെടുപ്പുകളിൽ ഇതിന്റെ സ്വാധീനം അറിയുക.",
-  "ok": true,
-  "tags_en": [
-   "politics",
-   "womenquota",
-   "SCST",
-   "India",
-   "RajyaSabha"
-  ],
-  "beats": {
-   "cover": "BJP'S SURPRISING PROMISE TO SC/ST",
-   "cover_accent": "PROMISE",
-   "beats": [
-    {
-     "title": "NO SEAT CUTS?",
-     "accent": "SEAT",
-     "query": "parliament debate",
-     "en": "Did the BJP just promise no cuts to SC/ST seats in the new quota bill?",
-     "ml": "BJP SC/ST സീറ്റുകൾ കുറയ്ക്കില്ലെന്ന് വാഗ്ദാനം ചെയ്തോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Amit Shah speaking",
-     "en": "But actually, Amit Shah told the Rajya Sabha the party isn’t doing any horse‑trading.",
-     "ml": "പക്ഷേ, അമിത് ഷാ രാജ്യസഭയിൽ പറഞ്ഞത്, പാർട്ടി ഹോഴ്സ്‑ട്രേഡിംഗ് ഒന്നും ചെയ്യില്ലെന്ന്."
-    },
-    {
-     "title": "DEBATE CONTEXT",
-     "accent": "DEBATE",
-     "query": "constitution amendment bill",
-     "en": "The comment came during the debate on the Constitution Amendment Bill and related women‑quota proposals.",
-     "ml": "ഈ അഭിപ്രായം ഭരണഘടനാ ഭേദഗതി ബിൽ, സ്ത്രീ ക്വോട്ടാ പ്രമേയങ്ങൾ എന്നിവയുടെ ചർച്ചയിൽ പറഞ്ഞതാണ്."
-    },
-    {
-     "title": "MP SUPPORT",
-     "accent": "MP",
-     "query": "parliamentarians voting",
-     "en": "Shah said MPs backed the women‑quota measures sincerely, not for political bargaining.",
-     "ml": "ഷാ പറഞ്ഞു, എംപികൾ സ്ത്രീ ക്വോട്ടാ നടപടികളെ സത്യസന്ധമായി പിന്തുണച്ചുവെന്ന്, രാഷ്ട്രീയ ചതിയല്ലെന്ന്."
-    },
-    {
-     "title": "NO SC/ST REDUCTION",
-     "accent": "SC/ST",
-     "query": "reserved seats",
-     "en": "He promised there will be no reduction of seats reserved for Scheduled Castes or Scheduled Tribes.",
-     "ml": "അദ്ദേഹം ഉറപ്പു നൽകി, ഷെഡ്യൂൾഡ് കാസും ഷെഡ്യൂൾഡ് ട്രൈബ്സും വേണ്ടി സീറ്റ് കുറയില്ലെന്ന്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For young voters, this means the representation of marginalized groups stays intact while women‑quota reforms move forward.",
-     "ml": "യുവ വോട്ടർമാർക്ക്, ഇത് അർത്ഥമാക്കുന്നത്, പിന്നോക്ക വിഭാഗങ്ങളുടെ പ്രതിനിധിത്വം നിലനിർത്തപ്പെടുകയും, സ്ത്രീ ക്വോട്ടാ പരിഷ്കാരങ്ങൾ മുന്നേറുകയും ചെയ്യുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6ca5d0bf09d0",
-  "created": "2026-12-03T18:03:13+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricket World",
-  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVW9hT3lObUNEMFVoQUh2NWR3OWNRQUtHNmFiMlBhTTBXTEk0c0ZDVGdlWnA5MEQyYVpIMFlNd3NYeEQyam1nZ24tLXM5ZTJxMGJkSE5PR2ltaDJ6T3dsU2ZQLXBfb0l6WnNsVG1tWXIwR0RoWVFRZG55RUZnaHNMa0tyZ1NjSDlFT1gtRXJmWk8tQkM4dWtsMDVqVDJyOFJDb1B3UnNEWQ?oc=5",
-  "headline": "Scorchers‑ന് സൂപർ‑ഓവർ ജയം, WBBL ഫൈനലിൽ സ്ഥാനം ഉറപ്പിച്ചു",
-  "hook": "പർത്ത് Scorchers‑യുടെ ത്രില്ലിംഗ് വിജയം ചാമ്പ്യൻഷിപ്പ്‌മേളയിലേക്ക് നയിച്ചു.",
-  "what": "വുമൻസ് ബിഗ് ബാഷ് ലീഗ് (WBBL) ചാലഞ്ചറിൽ, Perth Scorchers Brisbane Heat‑നെ സൂപർ‑ഓവർ വഴി തോൽപ്പിച്ചു. ഈ വിജയത്തോടെ Scorchers ഫൈനലിൽ പ്രവേശിച്ചു.",
-  "why": "സ്ത്രീകളുടെ ക്രിക്കറ്റ്‌യുടെ ജനപ്രീതി വർദ്ധിക്കുന്നതിന്റെ അടയാളം ഇത്. യുവാക്കൾക്ക് കളി പിന്തുടരാനും കളിക്കാനും പ്രോത്സാഹനം നൽകും. അടുത്ത ഫൈനൽ മാച്ച് കാണാൻ തയ്യാറാവുക.",
-  "tags": [
-   "WBBL",
-   "സ്ത്രീക്രിക്കറ്റ്",
-   "Scorchers",
-   "Heat",
-   "കായികം"
-  ],
-  "say": "പർത്ത് Scorchers‑യുടെ ത്രില്ലിംഗ് വിജയം ചാമ്പ്യൻഷിപ്പ്‌മേളയിലേക്ക് നയിച്ചു. വുമൻസ് ബിഗ് ബാഷ് ലീഗ് ചാലഞ്ചറിൽ, Perth Scorchers Brisbane Heat‑നെ സൂപർ‑ഓവർ വഴി തോൽപ്പിച്ചു. ഈ വിജയത്തോടെ Scorchers ഫൈനലിൽ പ്രവേശിച്ചു. ഇത് സ്ത്രീകളുടെ ക്രിക്കറ്റ്‌യുടെ ജനപ്രീതി വർദ്ധിക്കുന്നതിന്റെ അടയാളം. യുവാക്കൾക്ക് കളി പിന്തുടരാനും കളിക്കാനും പ്രോത്സാഹനം നൽകും. അടുത്ത ഫൈനൽ മാച്ച് കാണാൻ തയ്യാറാവൂ.",
-  "ok": true,
-  "tags_en": [
-   "WBBL",
-   "womencricket",
-   "Scorchers",
-   "Heat",
-   "sports"
-  ],
-  "beats": {
-   "cover": "PERTH SCORCHERS CLINCH WBBL FINAL",
-   "cover_accent": "CLINCH",
-   "beats": [
-    {
-     "title": "A NAIL-BITING FINISH",
-     "accent": "FINISH",
-     "query": "nail biting finish",
-     "en": "A nail-biting finish sends Perth into the championship showdown.",
-     "ml": "ഒരു nail-biting finish ആണ്. അത് പെർത്തിനെ championship showdown-ലേക്ക് അയയ്ക്കുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "super over decider",
-     "en": "But actually, the Scorchers won in a super-over decider.",
-     "ml": "പക്ഷേ, ശരിയല്ല. അത് super-over ഡെകിഡറായിരുന്നു."
-    },
-    {
-     "title": "PERTH vs BRISBANE",
-     "accent": "BRISBANE",
-     "query": "scorchers vs heat",
-     "en": "Perth Scorchers faced Brisbane Heat in the Women's Big Bash League Challenger.",
-     "ml": "Perth Scorchers ബിൽഹിൻ ഹീറ്റിനെ എതിരെയായി WBBL Challenger-യിൽ കളിച്ചു."
-    },
-    {
-     "title": "SUPER-OVER DECIDER",
-     "accent": "DECIDER",
-     "query": "super over bowl",
-     "en": "Perth Scorchers edged out Brisbane Heat in a super-over decider.",
-     "ml": "Perth Scorchers ബിൽഹിൻ ഹീറ്റിനെ super-over ഡെകിഡറിൽ എതിരായി നേരിട്ടു."
-    },
-    {
-     "title": "SCORCHERS IN FINAL",
-     "accent": "FINAL",
-     "query": "wbb final",
-     "en": "The victory propels the Scorchers into the tournament's final.",
-     "ml": "വിജയം പെർത്ത് സ്കോർച്ചേഴ്സിനെ ടൂർണമെന്റിന്റെ അവസാനത്തിലേക്ക് അയയ്ക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "women cricket excitement",
-     "en": "The result highlights the rising excitement of women's cricket, inspiring young fans to follow or play the sport. Keep an eye on the upcoming final for more action.",
-     "ml": "ഈ ഫലം വുമൺസ് ക്രിക്കറ്റിന്റെ rising excitement-യെ കാണിക്കുന്നു, ഇളയ ഫാനുകളെ ക്രിക്കറ്റ് പിന്തുടർന്ന് കളിക്കാൻ സ്പർധിപ്പിക്കുന്നു. അടുത്ത അവസാനത്തിന് കാതൽ വയ്ക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3a66238593aa",
-  "created": "2026-12-03T18:09:10+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLWRHZHFRNWpsbVBlbGxLS3hxblNHbEhpMUpaSDB4SFNyUjVHdW1RMFdEcEkxY3JhTUJQRDFCZG1KdnB6RHc0dW1QRGFhNWRFdElTdjE0S0xLOTR3Y0lGQnVacjJpUlJZbVUwakZiWHFmRDV6eHBaRDVKaXVGYWNLWEdmOUJDMHVGUXNjSlo3c0pqQWdzbldVM29EZk1HUDEyUjd5eEhVTzF0ejh2MzIwbjlSMlN4WGQzSnlLNDNIeEhXNzFIOUx6emZhVG1LTHFobGEyTzNLekFPZ2ZLWjJCUXV2Y3ZCeDFVTzdOc2ZfTWZpd1l6cXNYLTRNTUZOTkFvOGfSAYcCQVVfeXFMTlRtTXNzQmQ3QllnOVduR0pydkZEaUEwNUhfeVlzMGxuUjZtaENZd1dlY3NtdF9fXzgxcG5DUEtkZ05EaFNsbG9teVJkRmt0Yk5tc0RHN0NqMDIyT0ZMSEdvREhBSTNOby1ZNzBRUHBlMUo2a2N3XzU3dDRVcDFzOEFmS2cwRHRfWktWWENuSmVlTEtlRDYxeHJvSGNPallhSC10Z18wQTBKWDZWekplQ1lGLTdQZlg5dG0xUkRpMTNRZUhpZFZEYXR6UHRKdkF1WEY0ZmhKWVQxbjVLbi1VRkVuYnYyUjZvOGw5MXJ1UkxyTHZJSlgzSkRycUkxSGc3bllJLUJLanM?oc=5",
-  "headline": "സല്മാന്റെ 'മാതൃഭൂമി' പ്രീ‑സെയിലില്‍ 2.35 കോടി",
-  "hook": "റിലീസ് മുമ്പേ തന്നെ ലക്ഷക്കണക്കിന് ടിക്കറ്റ് ബുക്ക് ചെയ്തു.",
-  "what": "സല്മാൻ ഖാൻ നയിക്കുന്ന വരൾച്ചാ ഡ്രാമിന്റെ പ്രീ‑സെയിലിൽ 2.35 കോടി രൂപ നേടി, ഏകദേശം 3.61 ലക്ഷം സീറ്റുകൾ വിറ്റു, മൊത്തം 7.75 കോടി രൂപയുടെ വരുമാനം നേടി. സികന്ദർ, ടൈഗർ 3 എന്നിവയേക്കാൾ ബുക്കിംഗ് കുറവാണ്.",
-  "why": "യുവജനങ്ങളിൽ വലിയ ആവേശം കാണിച്ചെങ്കിലും, മുമ്പത്തെ ഹിറ്റുകളേക്കാൾ ബുക്കിംഗ് കുറവാണ്. റിലീസ് തീയതിയും ടിക്കറ്റ് ലഭ്യതയും ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "മാതൃഭൂമി",
-   "സല്മാൻ ഖാൻ",
-   "ബോളിവുഡ്",
-   "ബോക്സ്‌ഓഫീസ്",
-   "പ്രീസെയിൽ"
-  ],
-  "say": "മാതൃഭൂമി റിലീസ് മുമ്പേ തന്നെ ലക്ഷക്കണക്കിന് ടിക്കറ്റ് ബുക്ക് ചെയ്തു! സല്മാൻ ഖാൻ നയിക്കുന്ന വരൾച്ചാ ഡ്രാമിന്റെ പ്രീ‑സെയിലിൽ 2.35 കോടി രൂപ നേടി. ഏകദേശം 3.61 ലക്ഷം സീറ്റുകൾ വിറ്റു, മൊത്തം വരുമാനം 7.75 കോടി രൂപ. സികന്ദർ, ടൈഗർ 3 എന്നിവയേക്കാൾ ബുക്കിംഗ് കുറവാണ്. യുവജനങ്ങളിൽ വലിയ ആവേശം കാണിച്ചെങ്കിലും, മുൻ ഹിറ്റുകളേക്കാൾ ബുക്കിംഗ് കുറവാണ്. റിലീസ് തീയതിയും ടിക്കറ്റ് ലഭ്യതയും ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Maatrubhumi",
-   "SalmanKhan",
-   "Bollywood",
-   "BoxOffice",
-   "PreSales"
-  ],
-  "beats": {
-   "cover": "SALMAN'S WAR DRAMA: TICKETS FLYING?",
-   "cover_accent": "TICKETS",
-   "beats": [
-    {
-     "title": "MILLIONS BOOKED?",
-     "accent": "MILLIONS",
-     "query": "movie theater crowd",
-     "en": "Did you know millions of tickets are already sold for Salman Khan’s new film?",
-     "ml": "Salman Khan‑ന്റെ പുതിയ സിനിമയ്ക്ക്, ഇതിനകം മില്യൺ ടിക്കറ്റുകൾ ബുക്ക്‌ ചെയ്തു!"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "ticket sales chart",
-     "en": "But the numbers tell a different story.",
-     "ml": "പക്ഷേ, യഥാർത്ഥം numbers‑ൽ മറ്റൊരു കഥയുണ്ട്."
-    },
-    {
-     "title": "PRE‑SALES REVEALED",
-     "accent": "PRE‑SALES",
-     "query": "cash register cinema",
-     "en": "The movie has earned Rs 2.35 crore from advance sales, covering about 3.61 lakh seats.",
-     "ml": "അഡ്വാൻസ് സെയിൽസ്‌ മുതൽ Rs 2.35 ക്രോൺ, ഏകദേശം 3.61 ലക്ഷം സീറ്റുകൾ."
-    },
-    {
-     "title": "TOTAL GROSS",
-     "accent": "GROSS",
-     "query": "cinema gross numbers",
-     "en": "Overall pre‑sales reach Rs 7.75 crore.",
-     "ml": "മൊത്തം പ്രീ‑സെയിൽസ്‌ Rs 7.75 ക്രോൺ വരെ എത്തി."
-    },
-    {
-     "title": "LOWER THAN BEFORE",
-     "accent": "LOWER",
-     "query": "comparison chart movies",
-     "en": "That’s still lower than his recent blockbusters Sikandar and Tiger 3.",
-     "ml": "ഇത് Sikandar, Tiger 3‑നെക്കാൾ കുറവാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching movie",
-     "en": "For us teens, it means watch the release date, grab tickets early, and see if the hype lives up.",
-     "ml": "ഇത് നമ്മൾക്ക് എന്ത് അർത്ഥം? റിലീസ് തീയതി ശ്രദ്ധിക്കുക, ടിക്കറ്റ്‌ മുൻകൂട്ടി ബുക്ക്‌ ചെയ്യുക."
     }
    ],
    "ml_ok": true
