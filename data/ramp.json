@@ -2,14 +2,14 @@
  "day": "2026-12-10",
  "counts": {
   "en": {
-   "youtube": 1,
+   "youtube": 2,
    "instagram": 2,
-   "facebook": 5
+   "facebook": 7
   },
   "ml": {
-   "youtube": 1,
-   "instagram": 5,
-   "facebook": 6
+   "youtube": 2,
+   "instagram": 7,
+   "facebook": 8
   }
  },
  "pause": {
@@ -18,8 +18,8 @@
  },
  "blocked_today": false,
  "last_yt": {
-  "en": 1796903251.0024734,
-  "ml": 1796903398.8082578
+  "en": 1796938006.5237687,
+  "ml": 1796938096.3779547
  },
  "cap": 75
 }
