@@ -1,5 +1,375 @@
 [
  {
+  "id": "56ccfe515962",
+  "created": "2026-12-10T17:06:30+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/womans-body-parts-found-perumbavoor-rubber-plantation-oz7v373q",
+  "headline": "Unidentified woman's body parts found in Perumbavoor rubber plantation",
+  "hook": "A grisly find in a rubber field raises murder fears",
+  "what": "Police recovered several body parts of an unknown woman from a rubber plantation in Perumbavoor, Ernakulam. A separate foot was also located in a nearby house yard. Investigators are treating the case as a possible murder.",
+  "why": "The incident highlights safety concerns in the region and underscores the need for vigilance. Stay alert and report any suspicious activity to authorities.",
+  "tags": [
+   "Perumbavoor",
+   "Kerala",
+   "Police",
+   "Investigation",
+   "Crime"
+  ],
+  "beats": {
+   "cover": "MURDER IN RUBBER FIELD?",
+   "cover_accent": "MURDER",
+   "beats": [
+    {
+     "title": "GRISLY DISCOVERY?",
+     "accent": "GRISLY",
+     "query": "rubber plantation night",
+     "en": "A rubber field in Perumbavoor turned into a crime scene when police found body parts.",
+     "ml": "Perumbavoor‑ലെ ഒരു റബർ ഫീൽഡിൽ പോലീസ് ശരീരഭാഗങ്ങൾ കണ്ടെത്തി, അതൊരു ക്രൈം സീനായി മാറി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "police evidence bag",
+     "en": "But actually, it wasn't an accident – the fragments belonged to an unidentified woman.",
+     "ml": "എന്നാൽ, ഇത് ഒരു അപകടമല്ല – ഈ ഭാഗങ്ങൾ ഒരു തിരിച്ചറിയാൻ കഴിയാത്ത സ്ത്രീയുടെതായിരുന്നു."
+    },
+    {
+     "title": "BODY PARTS FOUND",
+     "accent": "BODY",
+     "query": "hand dismembered",
+     "en": "Investigators recovered several dismembered parts, including a hand, from the plantation.",
+     "ml": "പോലീസ് പ്ലാന്റേഷനിൽ നിന്ന് ഒരു കൈ ഉൾപ്പെടെ പല വിച്ഛേദിത ഭാഗങ്ങളും കണ്ടെത്തി."
+    },
+    {
+     "title": "FOOT IN YARD",
+     "accent": "FOOT",
+     "query": "foot in yard",
+     "en": "A separate foot was later discovered in the yard of a nearby house.",
+     "ml": "അടുത്തുള്ള വീട്ടിന്റെ യാർഡിൽ മറ്റൊരു കാൽ കണ്ടെത്തി."
+    },
+    {
+     "title": "STAY ALERT",
+     "accent": "ALERT",
+     "query": "teenagers safety",
+     "en": "This chilling case warns us to stay vigilant and report anything suspicious to the authorities.",
+     "ml": "ഇത് നമ്മെ ജാഗ്രതയോടെ ഇരിക്കാൻ, സംശയകരമായ കാര്യങ്ങൾ പോലീസ്‌ക്ക് റിപ്പോർട്ട് ചെയ്യാൻ ഓർമ്മപ്പെടുത്തുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "c2fb18053e39",
+  "created": "2026-12-10T17:06:37+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Moneycontrol.com",
+  "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWxjNUh1ZlZxMWN6REowQVRKQWJwOWFqbENwTjcwYk5IaGlWS0JhNmhrVGdFNVNkcEstV2VvajFnMDRDWlFDVTdKaURoZXRqM0pJQ3l3c194eTZaeTF6QUFQTzloRlNwamd2OFRDcG9CdGlYTm9vUkwwVVVHZU9OaUtNdTN0b2ZuaF9VOG5Ta1E5X2lOckpCU0VKZzVwamZoOU9yRm1qSVZDM1ZoZDAzVDZOVUU3aUpMM2tPREtheGNrSXc2VzZibHM0bnlYMmtTSGZCRmg5UWF3eGJ50gHiAUFVX3lxTE9HdUY0X2YtUk1aVDVnMnBOXzl5eUpyUWxjZ3dTZWpWN3A3ekE5dXljNjFLelNadmcyNXFlb0V6dWU3ZGtHS0IwWk5kemRPT0ZsUFlCVzljeEx4YWpnTm1BMlcyUndTdE5FNTZCc1ZlTGVmWnJGem83WTVpTkFJNXV0X1ozNl9FZnB2WFBmUjYwNUdpMURjMVBvVEg5bExoOXN4aGpldGtldU1IQXVSODFOcTdfZ1FhMnlKbHBTSEFidElueVo0bFd6dV8ydG5NMEVUQXQxWTZzNk1tZWI4U05SZ2c?oc=5",
+  "headline": "New Movies and Shows Drop on Netflix, Prime Video Friday",
+  "hook": "Your weekend binge list just got bigger.",
+  "what": "A batch of movies and series are set to launch on major OTT platforms this Friday. Netflix, Prime Video and other services will add new titles to their libraries.",
+  "why": "These releases give teens fresh content to stream during holidays. Check the platforms on Friday to catch the latest shows.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "OTT",
+   "BingeWatch",
+   "FridayRelease"
+  ],
+  "beats": {
+   "cover": "NEW FRIDAY STREAMS!",
+   "cover_accent": "STREAMS",
+   "beats": [
+    {
+     "title": "WEEKEND BINGE?",
+     "accent": "BINGE",
+     "query": "teen streaming",
+     "en": "Your weekend binge list just got bigger.",
+     "ml": "Ningalude weekend binge list innale valare valarnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "calendar friday",
+     "en": "But actually, this Friday a fresh batch of movies and series lands on Netflix and Prime Video.",
+     "ml": "Pakshe, innathe Friday-ilekku Netflix um Prime Video um puthiya movies um series um varunnu."
+    },
+    {
+     "title": "NETFLIX DROP",
+     "accent": "NETFLIX",
+     "query": "netflix logo",
+     "en": "Netflix adds several new titles to its library.",
+     "ml": "Netflix puthiya titles-um library-il add cheyyunnu."
+    },
+    {
+     "title": "PRIME VIDEO",
+     "accent": "PRIME",
+     "query": "prime video logo",
+     "en": "Prime Video also rolls out its own set of fresh shows.",
+     "ml": "Prime Video avarude fresh shows-um launch cheyyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching",
+     "en": "That means more binge‑worthy content for you during the holidays.",
+     "ml": "Ithinu karanam, holidays-il ningalude binge‑worthy content kooduthal aavum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "89ec77aa1c3b",
+  "created": "2026-12-10T17:06:53+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/opinion/ahead-of-modis-canada-visit-how-the-west-should-read-india-12444881#publisher=newsstand",
+  "headline": "India's Strategic Independence Offers New Opportunities for Canada",
+  "hook": "Can India and Canada build a stronger bond through mutual trust?",
+  "what": "As Prime Minister Modi prepares for his Canada visit, discussions focus on India's independent strategic approach. A long-term partnership depends on consistent policies and respecting each nation's autonomy.",
+  "why": "Understanding how global shifts affect international relations helps you stay ahead of geopolitical trends.",
+  "tags": [
+   "India Canada",
+   "Global News",
+   "Diplomacy",
+   "Geopolitics"
+  ],
+  "beats": {
+   "cover": "CAN INDIA LEAD?",
+   "cover_accent": "INDIA",
+   "beats": [
+    {
+     "title": "NEW GLOBAL PLAYER",
+     "accent": "GLOBAL",
+     "query": "world map animation",
+     "en": "Can India and Canada build a stronger bond through mutual trust? As Prime Minister Modi prepares for his Canada visit, discussions are underway.",
+     "ml": "India, Canada bond aanayirikkukayaam? Prime Minister Modi Canada visit inu aadaraavashyamulla charchakal nadakkunnathu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "handshake diplomacy",
+     "en": "But actually, a long-term partnership depends on consistent policies and respecting each nation's autonomy.",
+     "ml": "Pakshe, oru daivaathmaaka samvidhaayam consistent policies um, desha swaathanthryam oru pole respect cheyyuka um ekadesham."
+    },
+    {
+     "title": "STRATEGIC APPROACH",
+     "accent": "STRATEGIC",
+     "query": "strategy boardroom",
+     "en": "India's independent strategic approach is key to this partnership.",
+     "ml": "India yude swaathanthra yudhaabhyaasam aanenno, ithu partnership nu ormaappetta."
+    },
+    {
+     "title": "MUTUAL TRUST",
+     "accent": "MUTUAL",
+     "query": "friends shaking hands",
+     "en": "Mutual trust is essential for a stronger bond between the two nations.",
+     "ml": "Rendu deshaangalum idaykkiya orma, mutual trust aanenno aavashyam."
+    },
+    {
+     "title": "GLOBAL SHIFTS",
+     "accent": "GLOBAL",
+     "query": "global connections",
+     "en": "Understanding global shifts helps you stay ahead of geopolitical trends.",
+     "ml": "Global shifts oru pole manassilaakki, geopolitical trends inu munne ninnu poyi."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing",
+     "en": "So, why does this matter to you? It helps you stay informed about the world and its changing dynamics.",
+     "ml": "Ithu ennikk engane? Ningal world inu, athile changing dynamics inu arinjittu, manassilaakku."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "301ea5136c3f",
+  "created": "2026-12-10T17:07:42+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/mahadev-betting-app-case-ed-arrests-noida-based-former-film-producer/article71798866.ece",
+  "headline": "Film Producer Arrested",
+  "hook": "A former film producer is in trouble with the law",
+  "what": "A Noida-based former film producer has been arrested by the ED in connection with the Mahadev betting app case. He was produced before a special court and remanded to custody. The custody will last till December 15",
+  "why": "This case is important as it shows the consequences of illegal activities. Young Indians should be aware of the laws and regulations surrounding such activities",
+  "tags": [
+   "betting app",
+   "ED arrest",
+   "film producer"
+  ],
+  "beats": {
+   "cover": "FILM PRODUCER IN TROUBLE",
+   "cover_accent": "TROUBLE",
+   "beats": [
+    {
+     "title": "FILM PRODUCER ARRESTED",
+     "accent": "ARRESTED",
+     "query": "police handcuffing",
+     "en": "A former film producer is in trouble with the law. He was arrested by the ED in connection with the Mahadev betting app case.",
+     "ml": "Oru munna pallikkaranayile nirmathaavu police charithramil, ED Mahadev betting app vazhakku samibandhamayittu arrest cheythittundu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "courtroom scene",
+     "en": "But actually, this arrest is part of a larger case involving the Mahadev betting app. He was produced before a special court and remanded to custody.",
+     "ml": "Pinne, Mahadev betting app samibandhamayulla kocchu kazhuvil, ivaroppam special courtil munnillicha custodylekku remand cheythittundu."
+    },
+    {
+     "title": "WHAT HAPPENS NEXT",
+     "accent": "NEXT",
+     "query": "calendar flip",
+     "en": "The custody will last till December 15. This means he will be in custody for some time before the next steps are taken.",
+     "ml": "Custody December 15 vareyum, athu pole oru kalam custodyil irikkum, pinne adhikam steps edukkumbol."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing",
+     "en": "This case is important as it shows the consequences of illegal activities. Young Indians should be aware of the laws and regulations surrounding such activities.",
+     "ml": "Itha kazhuvu mahatyamulla, ilegal pravrithiyude parinamam kanikunnu, young Indians ilegal pravrithiyude charithram, niyamavum, niyanthranaavum, arinjittullaavashyam."
+    },
+    {
+     "title": "BE AWARE",
+     "accent": "AWARE",
+     "query": "UPI warning screen",
+     "en": "So, be aware of the laws and regulations, and make informed choices. It's crucial for your future.",
+     "ml": "Angane, niyamavum, niyanthranaavum, arinjittu, viswasikunna valaranjittulla choices edukku, ningga future pole crucuvalaanu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "e14e6d18f793",
+  "created": "2026-12-10T17:08:26+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMHVlTWo0RXg3Y185aUJYQktya05CTHY5MDYzSEFYMUJEckdxcHdLakV1Snl2VjFtbHhBMm44ZXU5NmtSYXFLUXNKMDNlVWFIck96UWhvemJhOC1KaVhkYVByYjc5czc2ZTBvcmpFUHYtZ1JmUEktb3E5b0J0a0pydkZjZ0d4X2dpT1VncExyeURsdDVrTHFjUk52bWVaTFN1c3FPc3ozaXVlelUxeHdSZEhKTDV0X1lxSGlqS29xc3o4ZFI0cE5sSzhNLU5nMHVJVXNBNWU1M0lfOHRyTG5PQTV1cDU3ZzdvYWNxRE9PMFo?oc=5",
+  "headline": "Wayanad Project Delayed",
+  "hook": "Big project in Wayanad faces deadline miss",
+  "what": "The Wayanad township project is running behind schedule. The project will not meet its deadline. An extension is being sought to complete the work.",
+  "why": "This delay may impact the development of the area. It's important for young Indians to stay updated on such projects that can shape their future.",
+  "tags": [
+   "Wayanad",
+   "township",
+   "project",
+   "delay",
+   "extension"
+  ],
+  "beats": {
+   "cover": "WAYANAD PROJECT DELAYED",
+   "cover_accent": "DELAYED",
+   "beats": [
+    {
+     "title": "BIG PROJECT",
+     "accent": "PROJECT",
+     "query": "aerial Wayanad",
+     "en": "A big project in Wayanad is facing a deadline miss. What's going on?",
+     "ml": "Wayanad-il ethiya project, deadline ayi nilkkunnu. Enthukondirikkunnu?"
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "construction site",
+     "en": "But actually, the Wayanad township project is running behind schedule.",
+     "ml": "Pakshe, Wayanad township project schedule-in pinne nilkkunnu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "calendar pages turning",
+     "en": "The project will not meet its deadline, and an extension is being sought.",
+     "ml": "Project deadline-inekkaalum, extension ikkaan vaangunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students looking at map",
+     "en": "This delay may impact the development of the area.",
+     "ml": "Idi nilkkunna delay, area-yude vikaasathine prabhavam thakkuka."
+    },
+    {
+     "title": "STAY UPDATED",
+     "accent": "UPDATED",
+     "query": "iPhone news feed",
+     "en": "It's essential for young Indians to stay updated on such projects that can shape their future.",
+     "ml": "Ithu pole ullae projects, nammale ullae bhavishyathine akaruthi, ennu nammukk avashyam ariyunnu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "993f5a34bf70",
+  "created": "2026-12-10T17:08:57+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Beebom Gadgets",
+  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5",
+  "headline": "BGMI Air Now Available",
+  "hook": "Get ready to play BGMI Air on your Android and iOS devices",
+  "what": "BGMI Air has been launched in India for Android and iOS devices. The new version has a smaller download size. It also supports cross-play between devices.",
+  "why": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms. They can now download and play the game on their devices.",
+  "tags": [
+   "BGMI",
+   "Gaming",
+   "Tech",
+   "India",
+   "Launch"
+  ],
+  "beats": {
+   "cover": "PLAY BGMI AIR NOW",
+   "cover_accent": "NOW",
+   "beats": [
+    {
+     "title": "NEW GAME ALERT",
+     "accent": "GAME",
+     "query": "gaming console",
+     "en": "Get ready to play BGMI Air on your Android and iOS devices. The wait is over!",
+     "ml": "BGMI Air Android, iOS devices-il play cheyyan pattanam. Wait over aayi."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "smartphone comparison",
+     "en": "But actually, BGMI Air has a smaller download size, making it easier to install.",
+     "ml": "Pakshe, BGMI Air download size cheriya aayi, install cheyyan easy aayi."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "gaming friends online",
+     "en": "The new version supports cross-play between devices, so you can play with friends across different platforms.",
+     "ml": "New version cross-play support undu, different platforms-il ullaa friends-od play cheyyan pattanam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students playing game",
+     "en": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms.",
+     "ml": "Young Indian gamers-ne BGMI cross-platform play cheyyan ishtappedulla launch aayi, avare matter to aavum."
+    },
+    {
+     "title": "GET READY",
+     "accent": "READY",
+     "query": "app store download",
+     "en": "They can now download and play the game on their devices.",
+     "ml": "Avare ippol download cheythu, devices-il play cheyyan pattanam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "c8c21c37c0f8",
   "created": "2026-12-07T17:45:53+05:30",
   "category": "entertainment",
@@ -2155,391 +2525,6 @@
      "query": "teenagers watching movie",
      "en": "For us teens, it means watch the release date, grab tickets early, and see if the hype lives up.",
      "ml": "ഇത് നമ്മൾക്ക് എന്ത് അർത്ഥം? റിലീസ് തീയതി ശ്രദ്ധിക്കുക, ടിക്കറ്റ്‌ മുൻകൂട്ടി ബുക്ക്‌ ചെയ്യുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "68703ecde977",
-  "created": "2026-12-03T18:09:19+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/kalady-university-vc-protest-row-kerala-hc-restores-suspension-of-16-students-i7yhhl03",
-  "headline": "Kerala Court Reinstates Suspension of 16 Kalady University Students",
-  "hook": "Your campus rights could shift after this court ruling.",
-  "what": "The Kerala High Court overturned an earlier order and restored the suspension of 16 students at Kalady Sanskrit University. It also directed that disciplinary action be completed within a month.",
-  "why": "The decision shows how legal steps can impact student protests, urging young people to stay aware of campus rules and legal options.",
-  "tags": [
-   "Kerala",
-   "StudentRights",
-   "CourtNews",
-   "Campus"
-  ],
-  "beats": {
-   "cover": "COURT REINSTATES SUSPENSION",
-   "cover_accent": "COURT",
-   "beats": [
-    {
-     "title": "CAN CAMPUS RIGHTS?",
-     "accent": "CAMPUS",
-     "query": "college protest crowd",
-     "en": "What if a single court ruling could change your campus freedoms overnight?",
-     "ml": "ഒരു കോടതിയുടെ വിധി നിങ്ങളുടെ ക്യാമ്പസ് സ്വാതന്ത്ര്യങ്ങൾ ഒരു രാത്രി തന്നെ മാറ്റി വെക്കാമെന്ന് ചിന്തിച്ചോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court gavel",
-     "en": "But actually, the Kerala High Court reinstated the suspension of 16 Kalady Sanskrit University students.",
-     "ml": "പക്ഷെ, കേരള ഹൈക്കോടതി 16 കലാദി സംസ്കൃത സർവകലാശാല വിദ്യാർത്ഥികളുടെ സസ്പെൻഷൻ വീണ്ടും നടപ്പിലാക്കി."
-    },
-    {
-     "title": "COURT REVERSES ORDER",
-     "accent": "REVERSES",
-     "query": "court documents",
-     "en": "Earlier, a lower court had lifted their suspension, letting them back on campus.",
-     "ml": "മുമ്പ്, ഒരു താഴ്ന്ന കോടതിയായിരുന്നു അവരുടെ സസ്പെൻഷൻ ഒഴിവാക്കി, ക്യാമ്പസിലേക്ക് മടങ്ങാൻ അനുവദിച്ചത്."
-    },
-    {
-     "title": "NEW DEADLINE SET",
-     "accent": "DEADLINE",
-     "query": "calendar deadline",
-     "en": "Now the High Court ordered the university to finish disciplinary action within a month.",
-     "ml": "ഇപ്പോൾ ഹൈക്കോടതി സർവകലാശാലക്ക് ഒരു മാസം ഉള്ളിൽ ശാസന നടപടികൾ പൂർത്തിയാക്കാൻ നിർദ്ദേശിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students protest",
-     "en": "This shows how quickly legal moves can affect student protests and your rights.",
-     "ml": "ഇത് കാണിക്കുന്നു, നിയമ നടപടികൾ എത്ര വേഗത്തിൽ വിദ്യാർത്ഥി പ്രക്ഷോഭങ്ങളെയും നിങ്ങളുടെ അവകാശങ്ങളെയും ബാധിക്കാം."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "young people phone",
-     "en": "Stay aware of campus rules and legal options – your future could depend on it.",
-     "ml": "ക്യാമ്പസ് നിയമങ്ങളും നിയമ മാർഗങ്ങളും അറിയാൻ ശ്രദ്ധിക്കുക – നിങ്ങളുടെ ഭാവി അതിലേയ്ക്ക് ബന്ധപ്പെട്ടു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "ab342a3b767b",
-  "created": "2026-12-03T08:06:57+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/4-tigers-found-dead-in-wildlife-sanctuary-near-nagpur-probe-on-101796262863230.html",
-  "headline": "Four tigers found dead in Nagpur sanctuary, investigation starts",
-  "hook": "A sudden loss of big cats raises alarm for wildlife fans.",
-  "what": "Four tigers were discovered dead in a sanctuary close to Nagpur. Early findings hint that an adult male may have died during a territorial clash, while further tests will look into the other deaths.",
-  "why": "Knowing the cause helps protect remaining tigers and guides conservation actions; young people can stay informed or support wildlife groups.",
-  "tags": [
-   "tigers",
-   "wildlife",
-   "conservation",
-   "Nagpur",
-   "sanctuary"
-  ],
-  "beats": {
-   "cover": "TIGERS VANISH FROM NAGPUR?",
-   "cover_accent": "TIGERS",
-   "beats": [
-    {
-     "title": "WHY TIGERS GONE?",
-     "accent": "TIGERS",
-     "query": "tiger forest",
-     "en": "Four majestic tigers were found dead in a sanctuary near Nagpur. How could this happen?",
-     "ml": "Nagpur-ലെ സങ്കേതത്തില്‍ നാല് വലിയ കടുവകള്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. ഇതെങ്ങനെ സംഭവിച്ചു?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "forest clash",
-     "en": "But actually, early clues point to a territorial fight, not poaching.",
-     "ml": "പക്ഷേ, ആദ്യം കണ്ടെത്തിയ സൂചനകള്‍ പറയുന്നത്, ഇത് വേട്ടയാടലല്ല, പ്രദേശം പിടിച്ചെടുക്കാനുള്ള പോരാട്ടം ആയിരിക്കാം."
-    },
-    {
-     "title": "DISCOVERY DETAILS",
-     "accent": "DISCOVERY",
-     "query": "sanctuary patrol",
-     "en": "Rangers spotted the bodies during a routine patrol and called wildlife officials.",
-     "ml": "റേഞ്ചറുകള്‍ പതിവ് പരിശോധനയില്‍ ശരീരങ്ങള്‍ കണ്ടു, ഉടന്‍ വന്യജീവി ഉദ്യോഗസ്ഥരെ വിളിച്ചു."
-    },
-    {
-     "title": "MIGHTY MALE FALL",
-     "accent": "MALE",
-     "query": "tiger fight",
-     "en": "Forensic signs suggest an adult male may have died fighting another tiger over territory.",
-     "ml": "ഫോറന്‍സിക് പരിശോധനയില്‍ ഒരു പ്രായപൂർത്തിയായ ആണ്‍ കടുവ, പ്രദേശംക്കായി മറ്റൊരു കടുവയുമായി പോരാട്ടത്തില്‍ മരിച്ചതായി കാണുന്നു."
-    },
-    {
-     "title": "INVESTIGATION STARTS",
-     "accent": "INVESTIGATION",
-     "query": "lab testing",
-     "en": "Scientists will now run DNA and toxin tests to confirm the cause of each death.",
-     "ml": "ശാസ്ത്രജ്ഞര്‍ DNA, വിഷം പരിശോധനകള്‍ നടത്തി, ഓരോ മരണം എന്തുകൊണ്ടാണെന്ന് കണ്ടെത്തും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young activists",
-     "en": "Understanding the cause helps protect the remaining tigers and lets us all act to save them.",
-     "ml": "കാരണം അറിയുന്നത് ശേഷിക്കുന്ന കടുവകളെ സംരക്ഷിക്കാന്‍ സഹായിക്കും, ഞങ്ങള്‍ എല്ലാവരും അവരെ രക്ഷിക്കാന്‍ പ്രവര്‍ത്തിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "332556dc7703",
-  "created": "2026-12-03T08:07:06+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/no-congress-mp-buckled-under-pressure-rahul-gandhi-101796239531302.html",
-  "headline": "Gandhi says Congress MPs stayed firm amid defections",
-  "hook": "Party sticks together even as some lawmakers switch sides",
-  "what": "Rahul Gandhi said none of the Congress legislators gave in to pressure. He noted that the party remained united despite a few members defecting and voting across party lines, which disrupted the voting process.",
-  "why": "Understanding these internal shifts helps young voters stay informed before upcoming elections.",
-  "tags": [
-   "politics",
-   "Congress",
-   "election",
-   "youth",
-   "India"
-  ],
-  "beats": {
-   "cover": "CONGRESS STAYS TOGETHER?",
-   "cover_accent": "TOGETHER",
-   "beats": [
-    {
-     "title": "CONGRESS UNBROKEN?",
-     "accent": "UNBROKEN",
-     "query": "parliament interior",
-     "en": "Did you hear that Congress stayed solid even as some lawmakers switched sides?",
-     "ml": "Congress പാർട്ടി ചില MPമാർ പാർട്ടി മാറ്റിയിട്ടും, അതേ സമയം ഉറപ്പായി നിൽക്കുന്നതെന്ന് നിങ്ങൾ കേട്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politician shaking",
-     "en": "But actually, a handful of MPs did defect and even voted against their party.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ ചില MPമാർ പാർട്ടി വിട്ടു, അവരുടെ പാർട്ടി നിലപാടിനെതിരെ വോട്ട് ചെയ്തു."
-    },
-    {
-     "title": "PRESSURE RESISTED",
-     "accent": "PRESSURE",
-     "query": "students studying",
-     "en": "Rahul Gandhi said none of the Congress legislators gave in to any pressure.",
-     "ml": "Rahul Gandhi പറഞ്ഞത്, Congressയുടെ ഏത് നിയമനിർമ്മാതാവും സമ്മർദ്ദം ഏറ്റുവാങ്ങിയില്ല."
-    },
-    {
-     "title": "VOTING DISRUPTED",
-     "accent": "DISRUPTED",
-     "query": "parliament voting",
-     "en": "These cross‑party votes caused chaos in the voting process.",
-     "ml": "ഈ ക്രോസ്‑പാർട്ടി വോട്ടുകൾ വോട്ടിംഗ് പ്രക്രിയയെ കലക്കമായി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "Understanding these shifts helps you make smarter choices in the upcoming elections.",
-     "ml": "ഇത്തരത്തിലുള്ള മാറ്റങ്ങൾ അറിയുന്നത്, വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പുകളിൽ നിങ്ങൾക്ക് ബുദ്ധിമാനായ തീരുമാനങ്ങൾ എടുക്കാൻ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "18f426e0ffdd",
-  "created": "2026-12-03T08:15:10+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
-  "headline": "Quant MF sees silver rise, expects metal price bottom by Q4 2026",
-  "hook": "Silver could be the next big bet for young investors.",
-  "what": "Quant Mutual Fund’s December 2026 outlook highlights silver as its top pick for November. The fund expects precious metal prices to hit a low point in the fourth quarter of 2026 and signals potential gains in Indian stocks.",
-  "why": "If metal prices turn around, early exposure could boost returns, so teens interested in investing might consider tracking silver and Indian equity trends.",
-  "tags": [
-   "silver",
-   "investing",
-   "younginvestors",
-   "IndiaStocks",
-   "marketoutlook"
-  ],
-  "beats": {
-   "cover": "SILVER SURGE 2026?",
-   "cover_accent": "SILVER",
-   "beats": [
-    {
-     "title": "SILVER'S BIG BET?",
-     "accent": "SILVER",
-     "query": "shiny silver bars",
-     "en": "Could silver be the next big bet for young investors?",
-     "ml": "Silver, youngsters-innu next big bet aakumo?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "financial chart downturn",
-     "en": "But actually, Quant Mutual Fund sees metal prices hitting their lowest point by the fourth quarter of 2026.",
-     "ml": "Pakshe, Quant Mutual Fund-ine prakaram, precious metal prices 2026-ile Q4-ile lowest point-ilekku varum."
-    },
-    {
-     "title": "WHY SILVER?",
-     "accent": "WHY",
-     "query": "silver coins closeup",
-     "en": "The fund picks silver as its top pick for November, expecting a sharp rise after the dip.",
-     "ml": "Fund November-ile top pick aayi silver-ine select cheythu, dip kazhinju sharp rise varum enn predict cheyyunnu."
-    },
-    {
-     "title": "STOCK BOOST?",
-     "accent": "STOCK",
-     "query": "Indian stock market rise",
-     "en": "Alongside, Quant signals potential gains in Indian equities, linking metal recovery to stock market upside.",
-     "ml": "Athupole, Quant Indian equities-ile potential gains-um signal cheyyunnu, metal recovery-um stock market-um linked aayi."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenager using phone finance app",
-     "en": "For teens, early exposure to silver and Indian stocks could boost future returns, so start tracking the trends now.",
-     "ml": "Teenagers-ine kaaryam, silver-um Indian stocks-um early exposure cheythal future returns boost aavum, ippo trends track cheyyuka."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "d0db8a19baf4",
-  "created": "2026-12-03T08:15:19+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Times of India",
-  "source_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQamlCN0NYRGVqNm9GU3JibTQzaVVDUEF3dW5PaEJkMmxrQ2VQQ2t1c3djM182R0Y4blc1VjV0QmxZN2Q0NnhDeDI0aVUwRDZGWXJ3TVEzYktxdDBVYXR0eVZveVlJODI0OGVaRHdMNVBNN1lwOThERWJIU3gzT0JsZ1E1cW1MeFd6MWs4NWhvVGhoOU5hTkxTUVp0M1Z4aGdqQlh0Y29fZVJud09kSXhabTVkQ0cyVl9IbUtuMHIzYlI4S0RRNUZfTDAxZ3dQS2E1TnE4TExwNFo0cXJybGstUWlPejlNZmJiTGVtUE80emFSYTJ5N2lTRmJESW9GQTE1QTNXaU04N1VKV1F6YlJDWk1JVzV1eWQ1eVh6akUtQkZ6aFQwc2kwVmJwSGdqQTJiWjRuS21FTWdpcVd3cl9ySXJIdDNGVTRXR2xwUFowaDY0UzdtaU9BUW1RZW_SAeICQVVfeXFMUEp1TDU2NmpQc3VKckZFbG93UVBhUnRGSzY4N1JOejJMYVgzbmZjRFdXSllVRWszY2xGSGhNOVBsMmhETXEtTDF0aXZMMGVUVUdrUnlfeEdXaWFUSlgyeUd5eWFrd0pwQjdsWEtpWEdVOExNWlpFQy1veVdEeUNiWW0tdEcxUmFLdlh2Z2xNaFJzcG1acWJQaDVTWk5iMzhTM3RPbF8yLWE2TkJKdFBHdjFlNkFEb2FHaGtQajZRSlJVSWN6SW1LQlVQUlBBM240RkJiWmZPNWQ0Q3Z4M1Q2MDlrOFZ4ckJ2NmM5a1g3RWE2RFZJWWFNSHNYd0VSTF9xSzdaRjNoa0poZnI5UWFfZFcwWXg4X29fXzFVMkVPZWhBOFQwbm9vMW1XMTZfaG03SWh6SUZJZEtUMGRWOVowNXZfc0xUOUFsV0NpVnY4bWd3Mm5WQnFVbGdTM09QckJoTF9B?oc=5",
-  "headline": "Dulquer’s ‘Aakasamlo Oka Tara’ beats ‘I’m Game’ 15‑fold",
-  "hook": "The Telugu hit is pulling massive crowds, far outpacing its rival.",
-  "what": "The film ‘Aakasamlo Oka Tara’, starring Dulquer Salmaan, logged its 13th day at the box office. Its earnings are reported to be more than fifteen times those of the movie ‘I’m Game’.",
-  "why": "The strong performance shows the growing appetite for regional cinema among youth, and it may influence what movies they choose to watch.",
-  "tags": [
-   "Dulquer",
-   "TeluguCinema",
-   "BoxOffice",
-   "AakasamloOkaTara"
-  ],
-  "beats": {
-   "cover": "DULQUER'S TELUGU BLOCKBUSTER",
-   "cover_accent": "BLOCKBUSTER",
-   "beats": [
-    {
-     "title": "WHAT'S THE BUZZ?",
-     "accent": "BUZZ",
-     "query": "movie theater crowd",
-     "en": "Did you hear that Dulquer’s new Telugu film is smashing records?",
-     "ml": "നിങ്ങൾ കേട്ടോ, ദുൾക്കറിന്റെ പുതിയ ടെലുങ്ക് ചിത്രം റെക്കോർഡുകൾ തകർത്തു എന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "box office numbers",
-     "en": "But actually, it’s not just hype – the numbers prove it.",
-     "ml": "പക്ഷേ, ഇത് വെറും ആവേശമല്ല – സംഖ്യകൾ തന്നെ തെളിയിക്കുന്നു."
-    },
-    {
-     "title": "13TH DAY SUCCESS",
-     "accent": "SUCCESS",
-     "query": "movie poster dulquer",
-     "en": "On its 13th day, ‘Aakasamlo Oka Tara’ is still pulling massive crowds.",
-     "ml": "13-ാം ദിവസം, ‘ആകാശത്തിൽ ഒരു താരം’ ഇപ്പോഴും വലിയ ജനക്കൂട്ടം ആകർഷിക്കുന്നു."
-    },
-    {
-     "title": "15‑FOLD EDGE",
-     "accent": "EDGE",
-     "query": "comparison chart",
-     "en": "Its earnings are more than fifteen times those of the rival ‘I’m Game’.",
-     "ml": "‘I’m Game’ എന്ന ചിത്രത്തെക്കാൾ അതിന്റെ വരുമാനം 15 മടങ്ങ് കൂടുതലാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young audience cinema",
-     "en": "That shows Indian teens are hungry for regional stories, shaping what hits the screens next.",
-     "ml": "ഇത് കാണിക്കുന്നത് ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രദേശിക കഥകളിൽ വലിയ താൽപ്പര്യമുണ്ടെന്ന്, അടുത്തകാലത്തെ സിനിമകളെ സ്വാധീനിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "c009efe6401f",
-  "created": "2026-12-02T17:19:02+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/delimitation-bill-dmk-mp-kanimozhis-delhi-residence-defaced-traitor-written-on-gate-12406867#publisher=newsstand",
-  "headline": "Kanimozhi’s Delhi home vandalised with “Traitor” tag",
-  "hook": "A political figure’s house was graffitied, sparking tension.",
-  "what": "DMK MP Kanimozhi’s residence in Delhi was defaced, with the word “Traitor” painted on the gate. The incident follows the DMK’s exit from the INDIA bloc after Congress ended their long‑standing alliance.",
-  "why": "It shows rising political friction that may influence youth activism and campus debates. Stay informed and discuss peacefully.",
-  "tags": [
-   "politics",
-   "Delhi",
-   "DMK",
-   "vandalism",
-   "youth"
-  ],
-  "beats": {
-   "cover": "TRAITOR TAG ON POLITICIAN'S GATE",
-   "cover_accent": "TRAITOR",
-   "beats": [
-    {
-     "title": "TRAITOR TAG?",
-     "accent": "TRAITOR",
-     "query": "graffiti gate",
-     "en": "What if a politician’s home suddenly gets painted with the word ‘Traitor’?",
-     "ml": "ഒരു രാഷ്ട്രീയക്കാരന്റെ വീട്ടില്‍ ‘Traitor’ എന്ന വാക്ക് വരച്ചാൽ എന്താകും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Delhi house",
-     "en": "It happened in Delhi, where DMK MP Kanimozhi’s residence was defaced with that exact tag.",
-     "ml": "ഇത് ഡെലിയിൽ, DMK MP Kanimozhi‑യുടെ വീട്ടിൽ തന്നെ, ആ വാക്ക് എഴുതിയതായിരുന്നു."
-    },
-    {
-     "title": "ALLIANCE BREAK",
-     "accent": "BREAK",
-     "query": "political handshake",
-     "en": "The vandalism came right after the DMK left the INDIA bloc, following Congress ending their decades‑long alliance.",
-     "ml": "കോൺഗ്രസ് അവരുടെ ദീർഘകാല കൂട്ടുകെട്ട് അവസാനിപ്പിച്ചതിനുശേഷം, DMK ഇന്ത്യാ ബ്ലോക്കിൽ നിന്ന് പുറപ്പെട്ടതിനു ഉടൻ തന്നെ."
-    },
-    {
-     "title": "RISING TENSION",
-     "accent": "TENSION",
-     "query": "students protest",
-     "en": "Such incidents fuel growing political tension across the capital and the states.",
-     "ml": "ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ തലസ്ഥാനത്തും സംസ്ഥാനങ്ങളിലുമുള്ള രാഷ്ട്രീയ തീവ്രത വർധിപ്പിക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "youth debate",
-     "en": "For Indian teens, this is a cue to stay informed, discuss responsibly, and shape the future of our democracy.",
-     "ml": "ഇന്ത്യൻ യുവാക്കൾക്ക്, ഇത് വിവരങ്ങൾ അറിയാനും, ശാന്തമായി ചർച്ച ചെയ്യാനും, നമ്മുടെ ജനാധിപത്യം രൂപപ്പെടുത്താനും ഒരു അവസരമാണ്."
-    },
-    {
-     "title": "GET INVOLVED",
-     "accent": "INVOLVED",
-     "query": "social media chat",
-     "en": "Join school debates, follow reliable news, and use your voice on platforms like Instagram or UPI‑based polls.",
-     "ml": "സ്കൂൾ ചർച്ചകളിൽ ചേരൂ, വിശ്വസനീയമായ വാർത്തകൾ പിന്തുടരൂ, Instagram, UPI‑പോൾസ് പോലുള്ള പ്ലാറ്റ്ഫോംമുകളിൽ നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുക."
     }
    ],
    "ml_ok": true

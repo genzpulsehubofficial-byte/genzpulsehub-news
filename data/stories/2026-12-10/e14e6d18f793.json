@@ -1,0 +1,88 @@
+{
+ "id": "e14e6d18f793",
+ "created": "2026-12-10T17:08:26+05:30",
+ "category": "headlines",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMHVlTWo0RXg3Y185aUJYQktya05CTHY5MDYzSEFYMUJEckdxcHdLakV1Snl2VjFtbHhBMm44ZXU5NmtSYXFLUXNKMDNlVWFIck96UWhvemJhOC1KaVhkYVByYjc5czc2ZTBvcmpFUHYtZ1JmUEktb3E5b0J0a0pydkZjZ0d4X2dpT1VncExyeURsdDVrTHFjUk52bWVaTFN1c3FPc3ozaXVlelUxeHdSZEhKTDV0X1lxSGlqS29xc3o4ZFI0cE5sSzhNLU5nMHVJVXNBNWU1M0lfOHRyTG5PQTV1cDU3ZzdvYWNxRE9PMFo?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Wayanad Project Delayed",
+  "hook": "Big project in Wayanad faces deadline miss",
+  "what": "The Wayanad township project is running behind schedule. The project will not meet its deadline. An extension is being sought to complete the work.",
+  "why": "This delay may impact the development of the area. It's important for young Indians to stay updated on such projects that can shape their future.",
+  "tags": [
+   "Wayanad",
+   "township",
+   "project",
+   "delay",
+   "extension"
+  ]
+ },
+ "ml": {
+  "headline": "വയനാട് പ്രോജക്ട് താമസിക്കും",
+  "hook": "വയനാട്ടിലെ വലിയ പ്രോജക്ടിന് ഡെഡ്ലൈൻ കടക്കും",
+  "what": "വയനാട് ടൗൺഷിപ്പ് പ്രോജക്ട് ഷെഡ്യൂൾ പാലിക്കില്ല. പ്രോജക്ട് ഡെഡ്ലൈൻ പൂര്ത്തിയാകില്ല. ജോലി പൂർത്തിയാക്കാൻ 3 മാസത്തെ എക്സ്റ്റൻഷൻ ആവശ്യപ്പെടുന്നു.",
+  "why": "ഈ താമസം പ്രദേശത്തിന്റെ വികസനത്തെ ബാധിക്കും. അവരുടെ ഭാവി രൂപപ്പെടുത്തുന്ന തരത്തിലുള്ള പ്രോജക്റ്റുകളെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അപ്ഡേറ്റ് ആയിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "വയനാട്",
+   "ടൗൺഷിപ്പ്",
+   "പ്രോജക്ട്",
+   "താമസം",
+   "എക്സ്റ്റൻഷൻ"
+  ],
+  "say": "വയനാട്ടിലെ വലിയ പ്രോജക്ട് ഡെഡ്ലൈൻ കടക്കും. വയനാട് ടൗൺഷിപ്പ് പ്രോജക്ട് ഷെഡ്യൂൾ പാലിക്കില്ല. ജോലി പൂർത്തിയാക്കാൻ 3 മാസത്തെ എക്സ്റ്റൻഷൻ ആവശ്യപ്പെടുന്നു. ഇത് പ്രദേശത്തിന്റെ വികസനത്തെ ബാധിക്കും. യുവ ഇന്ത്യക്കാർക്ക്, അവരുടെ ഭാവി രൂപപ്പെടുത്തുന്ന പ്രോജക്റ്റുകളെക്കുറിച്ച് അപ്ഡേറ്റ് ആയിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Wayanad",
+   "township",
+   "project",
+   "delay",
+   "extension"
+  ]
+ },
+ "beats": {
+  "cover": "WAYANAD PROJECT DELAYED",
+  "cover_accent": "DELAYED",
+  "beats": [
+   {
+    "title": "BIG PROJECT",
+    "accent": "PROJECT",
+    "query": "aerial Wayanad",
+    "en": "A big project in Wayanad is facing a deadline miss. What's going on?",
+    "ml": "Wayanad-il ethiya project, deadline ayi nilkkunnu. Enthukondirikkunnu?"
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "construction site",
+    "en": "But actually, the Wayanad township project is running behind schedule.",
+    "ml": "Pakshe, Wayanad township project schedule-in pinne nilkkunnu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "calendar pages turning",
+    "en": "The project will not meet its deadline, and an extension is being sought.",
+    "ml": "Project deadline-inekkaalum, extension ikkaan vaangunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students looking at map",
+    "en": "This delay may impact the development of the area.",
+    "ml": "Idi nilkkunna delay, area-yude vikaasathine prabhavam thakkuka."
+   },
+   {
+    "title": "STAY UPDATED",
+    "accent": "UPDATED",
+    "query": "iPhone news feed",
+    "en": "It's essential for young Indians to stay updated on such projects that can shape their future.",
+    "ml": "Ithu pole ullae projects, nammale ullae bhavishyathine akaruthi, ennu nammukk avashyam ariyunnu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

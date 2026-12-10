@@ -1,0 +1,88 @@
+{
+ "id": "c2fb18053e39",
+ "created": "2026-12-10T17:06:37+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Moneycontrol.com",
+ "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWxjNUh1ZlZxMWN6REowQVRKQWJwOWFqbENwTjcwYk5IaGlWS0JhNmhrVGdFNVNkcEstV2VvajFnMDRDWlFDVTdKaURoZXRqM0pJQ3l3c194eTZaeTF6QUFQTzloRlNwamd2OFRDcG9CdGlYTm9vUkwwVVVHZU9OaUtNdTN0b2ZuaF9VOG5Ta1E5X2lOckpCU0VKZzVwamZoOU9yRm1qSVZDM1ZoZDAzVDZOVUU3aUpMM2tPREtheGNrSXc2VzZibHM0bnlYMmtTSGZCRmg5UWF3eGJ50gHiAUFVX3lxTE9HdUY0X2YtUk1aVDVnMnBOXzl5eUpyUWxjZ3dTZWpWN3A3ekE5dXljNjFLelNadmcyNXFlb0V6dWU3ZGtHS0IwWk5kemRPT0ZsUFlCVzljeEx4YWpnTm1BMlcyUndTdE5FNTZCc1ZlTGVmWnJGem83WTVpTkFJNXV0X1ozNl9FZnB2WFBmUjYwNUdpMURjMVBvVEg5bExoOXN4aGpldGtldU1IQXVSODFOcTdfZ1FhMnlKbHBTSEFidElueVo0bFd6dV8ydG5NMEVUQXQxWTZzNk1tZWI4U05SZ2c?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "New Movies and Shows Drop on Netflix, Prime Video Friday",
+  "hook": "Your weekend binge list just got bigger.",
+  "what": "A batch of movies and series are set to launch on major OTT platforms this Friday. Netflix, Prime Video and other services will add new titles to their libraries.",
+  "why": "These releases give teens fresh content to stream during holidays. Check the platforms on Friday to catch the latest shows.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "OTT",
+   "BingeWatch",
+   "FridayRelease"
+  ]
+ },
+ "ml": {
+  "headline": "Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും വെള്ളിയാഴ്ച",
+  "hook": "വീക്ക്എന്‍ഡ് ബിംജി പ്ലാൻ ഇനി കൂടുതൽ നിറവേറുന്നു!",
+  "what": "വെള്ളിയാഴ്ച Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും ലോഞ്ച് ചെയ്യും. നിരവധി സിനിമകളും സീരീസുകളും OTT പ്ലാറ്റ്ഫോമുകളിൽ ചേർക്കപ്പെടും.",
+  "why": "ഇത് യുവാക്കൾക്ക് പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കാൻ ഒരു നല്ല അവസരമാണ്. വെള്ളിയാഴ്ച പ്ലാറ്റ്ഫോം തുറന്ന് പുതിയ റിലീസുകൾ പരിശോധിക്കൂ.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "OTT",
+   "ബിംജി",
+   "വെള്ളിയാഴ്ച"
+  ],
+  "say": "വീക്ക്എന്‍ഡ് ബിംജി പ്ലാൻ ഇനി കൂടുതൽ നിറവേറുന്നു! വെള്ളിയാഴ്ച Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും ലോഞ്ച് ചെയ്യും. നിരവധി സിനിമകളും സീരീസുകളും OTT പ്ലാറ്റ്ഫോമുകളിൽ ചേർക്കപ്പെടും. യുവാക്കൾക്ക് പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കാൻ ഇത് ഒരു നല്ല അവസരമാണ്. വെള്ളിയാഴ്ച പ്ലാറ്റ്ഫോം തുറന്ന് പുതിയ റിലീസുകൾ പരിശോധിക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "Netflix",
+   "PrimeVideo",
+   "OTT",
+   "BingeWatch",
+   "FridayRelease"
+  ]
+ },
+ "beats": {
+  "cover": "NEW FRIDAY STREAMS!",
+  "cover_accent": "STREAMS",
+  "beats": [
+   {
+    "title": "WEEKEND BINGE?",
+    "accent": "BINGE",
+    "query": "teen streaming",
+    "en": "Your weekend binge list just got bigger.",
+    "ml": "Ningalude weekend binge list innale valare valarnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "calendar friday",
+    "en": "But actually, this Friday a fresh batch of movies and series lands on Netflix and Prime Video.",
+    "ml": "Pakshe, innathe Friday-ilekku Netflix um Prime Video um puthiya movies um series um varunnu."
+   },
+   {
+    "title": "NETFLIX DROP",
+    "accent": "NETFLIX",
+    "query": "netflix logo",
+    "en": "Netflix adds several new titles to its library.",
+    "ml": "Netflix puthiya titles-um library-il add cheyyunnu."
+   },
+   {
+    "title": "PRIME VIDEO",
+    "accent": "PRIME",
+    "query": "prime video logo",
+    "en": "Prime Video also rolls out its own set of fresh shows.",
+    "ml": "Prime Video avarude fresh shows-um launch cheyyunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching",
+    "en": "That means more binge‑worthy content for you during the holidays.",
+    "ml": "Ithinu karanam, holidays-il ningalude binge‑worthy content kooduthal aavum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

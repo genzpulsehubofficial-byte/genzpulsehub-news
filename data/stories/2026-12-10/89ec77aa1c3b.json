@@ -1,0 +1,92 @@
+{
+ "id": "89ec77aa1c3b",
+ "created": "2026-12-10T17:06:53+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/opinion/ahead-of-modis-canada-visit-how-the-west-should-read-india-12444881#publisher=newsstand",
+ "source_count": 2,
+ "provider": "openrouter",
+ "en": {
+  "headline": "India's Strategic Independence Offers New Opportunities for Canada",
+  "hook": "Can India and Canada build a stronger bond through mutual trust?",
+  "what": "As Prime Minister Modi prepares for his Canada visit, discussions focus on India's independent strategic approach. A long-term partnership depends on consistent policies and respecting each nation's autonomy.",
+  "why": "Understanding how global shifts affect international relations helps you stay ahead of geopolitical trends.",
+  "tags": [
+   "India Canada",
+   "Global News",
+   "Diplomacy",
+   "Geopolitics"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യയുടെ തന്ത്രപരമായ സ്വതന്ത്ര നിലപാട് കാനഡയ്ക്ക് പുതിയ അവസരങ്ങൾ നൽകുന്നു",
+  "hook": "പരസ്പര വിശ്വാസത്തിലൂടെ ഇന്ത്യയ്ക്കും കാനഡയ്ക്കും ശക്തമായ ബന്ധം കെട്ടിപ്പടുക്കാൻ കഴിയുമോ?",
+  "what": "പ്രധാനമന്ത്രി മോദിയുടെ കാനഡ സന്ദർശനത്തിന് മുന്നോടിയായി ഇന്ത്യയുടെ തന്ത്രപരമായ നിലപാടുകളെക്കുറിച്ച് ചർച്ചകൾ നടക്കുന്നു. സ്ഥിരതയുള്ള നയങ്ങളും പരസ്പര സ്വാതന്ത്ര്യവും ദീർഘകാല പങ്കാളിത്തത്തിന് അത്യാവശ്യമാണ്.",
+  "why": "ആഗോള മാറ്റങ്ങൾ അന്താരാഷ്ട്ര ബന്ധങ്ങളെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് മനസ്സിലാക്കുന്നത് പുതിയ ട്രെൻഡുകൾ അറിയാൻ സഹായിക്കും.",
+  "tags": [
+   "India Canada",
+   "Global News",
+   "Diplomacy",
+   "Geopolitics"
+  ],
+  "say": "പരസ്പര വിശ്വാസം ഉണ്ടെങ്കിൽ ഇന്ത്യക്കും കാനഡക്കും ശക്തമായ ബന്ധം കെട്ടിപ്പടുക്കാൻ സാധിക്കുമോ? പ്രധാനമന്ത്രി മോഡി കാനഡയിലേക്ക് പോകാൻ തയ്യാറെടുക്കുമ്പോൾ, ഇന്ത്യയുടെ തന്ത്രപരമായ നിലപാടുകളെക്കുറിച്ച് ചർച്ചകൾ നടക്കുന്നു. സ്ഥിരതയുള്ള നയങ്ങളും പരസ്പര സ്വാതന്ത്ര്യവും ദീർഘകാല പങ്കാളിത്തത്തിന് അത്യാവശ്യമാണ്. ആഗോള മാറ്റങ്ങൾ അന്താരാഷ്ട്ര ബന്ധങ്ങളെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് മനസ്സിലാക്കുന്നത്, പുതിയ ട്രെൻഡുകൾ അറിയാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "India Canada",
+   "Global News",
+   "Diplomacy",
+   "Geopolitics"
+  ]
+ },
+ "beats": {
+  "cover": "CAN INDIA LEAD?",
+  "cover_accent": "INDIA",
+  "beats": [
+   {
+    "title": "NEW GLOBAL PLAYER",
+    "accent": "GLOBAL",
+    "query": "world map animation",
+    "en": "Can India and Canada build a stronger bond through mutual trust? As Prime Minister Modi prepares for his Canada visit, discussions are underway.",
+    "ml": "India, Canada bond aanayirikkukayaam? Prime Minister Modi Canada visit inu aadaraavashyamulla charchakal nadakkunnathu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "handshake diplomacy",
+    "en": "But actually, a long-term partnership depends on consistent policies and respecting each nation's autonomy.",
+    "ml": "Pakshe, oru daivaathmaaka samvidhaayam consistent policies um, desha swaathanthryam oru pole respect cheyyuka um ekadesham."
+   },
+   {
+    "title": "STRATEGIC APPROACH",
+    "accent": "STRATEGIC",
+    "query": "strategy boardroom",
+    "en": "India's independent strategic approach is key to this partnership.",
+    "ml": "India yude swaathanthra yudhaabhyaasam aanenno, ithu partnership nu ormaappetta."
+   },
+   {
+    "title": "MUTUAL TRUST",
+    "accent": "MUTUAL",
+    "query": "friends shaking hands",
+    "en": "Mutual trust is essential for a stronger bond between the two nations.",
+    "ml": "Rendu deshaangalum idaykkiya orma, mutual trust aanenno aavashyam."
+   },
+   {
+    "title": "GLOBAL SHIFTS",
+    "accent": "GLOBAL",
+    "query": "global connections",
+    "en": "Understanding global shifts helps you stay ahead of geopolitical trends.",
+    "ml": "Global shifts oru pole manassilaakki, geopolitical trends inu munne ninnu poyi."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing",
+    "en": "So, why does this matter to you? It helps you stay informed about the world and its changing dynamics.",
+    "ml": "Ithu ennikk engane? Ningal world inu, athile changing dynamics inu arinjittu, manassilaakku."
+   }
+  ],
+  "ml_ok": false
+ }
+}

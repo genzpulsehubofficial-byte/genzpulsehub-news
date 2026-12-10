@@ -1,0 +1,88 @@
+{
+ "id": "993f5a34bf70",
+ "created": "2026-12-10T17:08:57+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "Beebom Gadgets",
+ "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "BGMI Air Now Available",
+  "hook": "Get ready to play BGMI Air on your Android and iOS devices",
+  "what": "BGMI Air has been launched in India for Android and iOS devices. The new version has a smaller download size. It also supports cross-play between devices.",
+  "why": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms. They can now download and play the game on their devices.",
+  "tags": [
+   "BGMI",
+   "Gaming",
+   "Tech",
+   "India",
+   "Launch"
+  ]
+ },
+ "ml": {
+  "headline": "BGMI Air ഇപ്പോൾ ലഭ്യമായി",
+  "hook": "നിങ്ങളുടെ ആൻഡ്രോയ്ഡ്, iOS ഉപകരണങ്ങളിൽ BGMI Air കളിക്കാൻ തയ്യാറെടുക്കുക",
+  "what": "BGMI Air ഇന്ത്യയിൽ ആൻഡ്രോയ്ഡ്, iOS ഉപകരണങ്ങൾക്കായി ലഭ്യമാക്കി. പുതിയ പതിപ്പിന് ചെറിയ ഡൗൺലോഡ് വലിപ്പമുണ്ട്. ക്രോസ്-പ്ലേ പിന്തുണയും ഇതിനുണ്ട്.",
+  "why": "വ്യത്യസ്ത പ്ലാറ്റ്ഫോമുകളിലായി ബന്ധുക്കളുമായി BGMI കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ലോഞ്ച് പ്രധാനപ്പെട്ടതാണ്. അവർക്ക് ഇപ്പോൾ ഗെയിം ഡൗൺലോഡ് ചെയ്ത് ഉപകരണങ്ങളിൽ കളിക്കാം.",
+  "tags": [
+   "BGMI",
+   "ഗെയ്മിംഗ്",
+   "ടെക്ക്",
+   "ഇന്ത്യ",
+   "ലോഞ്ച്"
+  ],
+  "say": "BGMI Air ഇപ്പോൾ ലഭ്യമായി. നിങ്ങളുടെ ആൻഡ്രോയ്ഡ്, iOS ഉപകരണങ്ങളിൽ ഡൗൺലോഡ് ചെയ്ത് കളിക്കാം. ചെറിയ ഡൗൺലോഡ് വലിപ്പവും, ക്രോസ്-പ്ലേ പിന്തുണയും ഇതിനുണ്ട്. ബന്ധുക്കളുമായി BGMI കളിക്കാൻ ആഗ്രഹിക്കുന്നവർക്ക് ഇത് പ്രധാനപ്പെട്ടതാണ്. ഇപ്പോൾ ഗെയിം ഡൗൺലോഡ് ചെയ്ത് കളിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "BGMI",
+   "Gaming",
+   "Tech",
+   "India",
+   "Launch"
+  ]
+ },
+ "beats": {
+  "cover": "PLAY BGMI AIR NOW",
+  "cover_accent": "NOW",
+  "beats": [
+   {
+    "title": "NEW GAME ALERT",
+    "accent": "GAME",
+    "query": "gaming console",
+    "en": "Get ready to play BGMI Air on your Android and iOS devices. The wait is over!",
+    "ml": "BGMI Air Android, iOS devices-il play cheyyan pattanam. Wait over aayi."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "smartphone comparison",
+    "en": "But actually, BGMI Air has a smaller download size, making it easier to install.",
+    "ml": "Pakshe, BGMI Air download size cheriya aayi, install cheyyan easy aayi."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "gaming friends online",
+    "en": "The new version supports cross-play between devices, so you can play with friends across different platforms.",
+    "ml": "New version cross-play support undu, different platforms-il ullaa friends-od play cheyyan pattanam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students playing game",
+    "en": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms.",
+    "ml": "Young Indian gamers-ne BGMI cross-platform play cheyyan ishtappedulla launch aayi, avare matter to aavum."
+   },
+   {
+    "title": "GET READY",
+    "accent": "READY",
+    "query": "app store download",
+    "en": "They can now download and play the game on their devices.",
+    "ml": "Avare ippol download cheythu, devices-il play cheyyan pattanam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "301ea5136c3f",
+ "created": "2026-12-10T17:07:42+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/chhattisgarh/mahadev-betting-app-case-ed-arrests-noida-based-former-film-producer/article71798866.ece",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Film Producer Arrested",
+  "hook": "A former film producer is in trouble with the law",
+  "what": "A Noida-based former film producer has been arrested by the ED in connection with the Mahadev betting app case. He was produced before a special court and remanded to custody. The custody will last till December 15",
+  "why": "This case is important as it shows the consequences of illegal activities. Young Indians should be aware of the laws and regulations surrounding such activities",
+  "tags": [
+   "betting app",
+   "ED arrest",
+   "film producer"
+  ]
+ },
+ "ml": {
+  "headline": "സിനിമാ നിർമ്മാതാവിനെ അറസ്റ്റ് ചെയ്തു",
+  "hook": "ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ നിയമപ്രശ്നങ്ങളിൽ ഏർപ്പെടുത്തി",
+  "what": "മഹാദേവ് ബെറ്റിംഗ് ആപ്പ് കേസിലെ ബന്ധം പുലർത്തുന്ന നോയ്ഡയിലെ ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ എഡി അറസ്റ്റ് ചെയ്തു. ഒരു പ്രത്യേക കോടതിയെ മുമ്പാകെ അവതരിപ്പിച്ചു, 15 ഡിസംബർ വരെ ഏജൻസിയുടെ കസ്റ്റഡിയിലേക്ക് അയച്ചു",
+  "why": "നിയമവിരുദ്ധമായ പ്രവർത്തനങ്ങളുടെ പരിണതഫലങ്ങളെ കുറിച്ച് ഈ കേസ് കാണിക്കുന്നു. ഇത്തരം പ്രവർത്തനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമങ്ങളും നിയന്ത്രണങ്ങളും കുറിച്ച് യുവ ഇന്ത്യക്കാർ ബോധവാന്മാരായിരിക്കണം",
+  "tags": [
+   "ബെറ്റിംഗ് ആപ്പ്",
+   "എഡി അറസ്റ്റ്",
+   "സിനിമാ നിർമ്മാതാവ്"
+  ],
+  "say": "ഒരു പുതിയ കേസ് റിപ്പോർട്ട് ചെയ്യപ്പെട്ടു. ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ എഡി അറസ്റ്റ് ചെയ്തു, മഹാദേവ് ബെറ്റിംഗ് ആപ്പ് കേസിലെ ബന്ധം പുലർത്തുന്നു. ഇയാൾ 15 ഡിസംബർ വരെ ഏജൻസിയുടെ കസ്റ്റഡിയിലാണ്. നിയമവിരുദ്ധമായ പ്രവർത്തനങ്ങളുടെ പരിണതഫലങ്ങളെ കുറിച്ച് ഈ കേസ് കാണിക്കുന്നു. യുവ ഇന്ത്യക്കാർക്ക് ഇത്തരം പ്രവർത്തനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമങ്ങളും നിയന്ത്രണങ്ങളും കുറിച്ച് ബോധവാന്മാരായിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "betting app",
+   "ED arrest",
+   "film producer"
+  ]
+ },
+ "beats": {
+  "cover": "FILM PRODUCER IN TROUBLE",
+  "cover_accent": "TROUBLE",
+  "beats": [
+   {
+    "title": "FILM PRODUCER ARRESTED",
+    "accent": "ARRESTED",
+    "query": "police handcuffing",
+    "en": "A former film producer is in trouble with the law. He was arrested by the ED in connection with the Mahadev betting app case.",
+    "ml": "Oru munna pallikkaranayile nirmathaavu police charithramil, ED Mahadev betting app vazhakku samibandhamayittu arrest cheythittundu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "courtroom scene",
+    "en": "But actually, this arrest is part of a larger case involving the Mahadev betting app. He was produced before a special court and remanded to custody.",
+    "ml": "Pinne, Mahadev betting app samibandhamayulla kocchu kazhuvil, ivaroppam special courtil munnillicha custodylekku remand cheythittundu."
+   },
+   {
+    "title": "WHAT HAPPENS NEXT",
+    "accent": "NEXT",
+    "query": "calendar flip",
+    "en": "The custody will last till December 15. This means he will be in custody for some time before the next steps are taken.",
+    "ml": "Custody December 15 vareyum, athu pole oru kalam custodyil irikkum, pinne adhikam steps edukkumbol."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing",
+    "en": "This case is important as it shows the consequences of illegal activities. Young Indians should be aware of the laws and regulations surrounding such activities.",
+    "ml": "Itha kazhuvu mahatyamulla, ilegal pravrithiyude parinamam kanikunnu, young Indians ilegal pravrithiyude charithram, niyamavum, niyanthranaavum, arinjittullaavashyam."
+   },
+   {
+    "title": "BE AWARE",
+    "accent": "AWARE",
+    "query": "UPI warning screen",
+    "en": "So, be aware of the laws and regulations, and make informed choices. It's crucial for your future.",
+    "ml": "Angane, niyamavum, niyanthranaavum, arinjittu, viswasikunna valaranjittulla choices edukku, ningga future pole crucuvalaanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

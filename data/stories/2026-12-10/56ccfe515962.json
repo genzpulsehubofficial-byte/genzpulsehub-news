@@ -1,0 +1,88 @@
+{
+ "id": "56ccfe515962",
+ "created": "2026-12-10T17:06:30+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/womans-body-parts-found-perumbavoor-rubber-plantation-oz7v373q",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Unidentified woman's body parts found in Perumbavoor rubber plantation",
+  "hook": "A grisly find in a rubber field raises murder fears",
+  "what": "Police recovered several body parts of an unknown woman from a rubber plantation in Perumbavoor, Ernakulam. A separate foot was also located in a nearby house yard. Investigators are treating the case as a possible murder.",
+  "why": "The incident highlights safety concerns in the region and underscores the need for vigilance. Stay alert and report any suspicious activity to authorities.",
+  "tags": [
+   "Perumbavoor",
+   "Kerala",
+   "Police",
+   "Investigation",
+   "Crime"
+  ]
+ },
+ "ml": {
+  "headline": "പെരുമ്പാവൂരിലെ റബർ പ്ലാന്റേഷനിൽ തിരിച്ചറിവില്ലാത്ത സ്ത്രീയുടെ ശരീരഭാഗങ്ങൾ കണ്ടെത്തി",
+  "hook": "റബർ ഫീൽഡിൽ കണ്ടെത്തിയ ഭീകര സംഭവത്തെ പോലീസ് കൊലപാതകമായി പരിശോധിക്കുന്നു",
+  "what": "എറണാകുളം ജില്ലയിലെ പെരുമ്പാവൂരിലെ റബർ പ്ലാന്റേഷനിൽ തിരിച്ചറിവില്ലാത്ത ഒരു സ്ത്രീയുടെ പല ശരീരഭാഗങ്ങളും കണ്ടെത്തി. ഒരു കാലു സമീപത്തെ വീട്ടിന്റെ വളിയിൽ കണ്ടെത്തി. പോലീസ് ഇതിനെ കൊലപാതകമായി സംശയിച്ച് അന്വേഷണം ആരംഭിച്ചു.",
+  "why": "ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ പ്രദേശത്തെ സുരക്ഷാ ആശങ്കകൾ ഉയർത്തുന്നു, അതിനാൽ ശ്രദ്ധ പുലർത്തി സംശയകരമായ കാര്യങ്ങൾ പോലീസ്‌ക്ക് റിപ്പോർട്ട് ചെയ്യണം.",
+  "tags": [
+   "പെരുമ്പാവൂർ",
+   "കേരളം",
+   "പോലീസ്",
+   "അന്വേഷണം",
+   "കുറ്റം"
+  ],
+  "say": "പെരുമ്പാവൂരിലെ റബർ ഫീൽഡിൽ ഭീകര കണ്ടെത്തൽ! എറണാകുളം ജില്ലയിലെ റബർ പ്ലാന്റേഷനിൽ തിരിച്ചറിവില്ലാത്ത ഒരു സ്ത്രീയുടെ പല ശരീരഭാഗങ്ങളും കണ്ടെത്തി. ഒരു കാലു വീട്ടിന്റെ വളിയിൽ കണ്ടെത്തി. പോലീസ് ഇതിനെ കൊലപാതകമായി സംശയിച്ച് അന്വേഷണം തുടങ്ങി. ഇത്തരത്തിലുള്ള സംഭവങ്ങൾ പ്രദേശത്തെ സുരക്ഷാ ആശങ്കകൾ വർദ്ധിപ്പിക്കുന്നു. അതിനാൽ സംശയകരമായ കാര്യങ്ങൾ ഉടൻ പോലീസ്‌ക്ക് റിപ്പോർട്ട് ചെയ്യണം.",
+  "ok": true,
+  "tags_en": [
+   "Perumbavoor",
+   "Kerala",
+   "Police",
+   "Investigation",
+   "Crime"
+  ]
+ },
+ "beats": {
+  "cover": "MURDER IN RUBBER FIELD?",
+  "cover_accent": "MURDER",
+  "beats": [
+   {
+    "title": "GRISLY DISCOVERY?",
+    "accent": "GRISLY",
+    "query": "rubber plantation night",
+    "en": "A rubber field in Perumbavoor turned into a crime scene when police found body parts.",
+    "ml": "Perumbavoor‑ലെ ഒരു റബർ ഫീൽഡിൽ പോലീസ് ശരീരഭാഗങ്ങൾ കണ്ടെത്തി, അതൊരു ക്രൈം സീനായി മാറി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "police evidence bag",
+    "en": "But actually, it wasn't an accident – the fragments belonged to an unidentified woman.",
+    "ml": "എന്നാൽ, ഇത് ഒരു അപകടമല്ല – ഈ ഭാഗങ്ങൾ ഒരു തിരിച്ചറിയാൻ കഴിയാത്ത സ്ത്രീയുടെതായിരുന്നു."
+   },
+   {
+    "title": "BODY PARTS FOUND",
+    "accent": "BODY",
+    "query": "hand dismembered",
+    "en": "Investigators recovered several dismembered parts, including a hand, from the plantation.",
+    "ml": "പോലീസ് പ്ലാന്റേഷനിൽ നിന്ന് ഒരു കൈ ഉൾപ്പെടെ പല വിച്ഛേദിത ഭാഗങ്ങളും കണ്ടെത്തി."
+   },
+   {
+    "title": "FOOT IN YARD",
+    "accent": "FOOT",
+    "query": "foot in yard",
+    "en": "A separate foot was later discovered in the yard of a nearby house.",
+    "ml": "അടുത്തുള്ള വീട്ടിന്റെ യാർഡിൽ മറ്റൊരു കാൽ കണ്ടെത്തി."
+   },
+   {
+    "title": "STAY ALERT",
+    "accent": "ALERT",
+    "query": "teenagers safety",
+    "en": "This chilling case warns us to stay vigilant and report anything suspicious to the authorities.",
+    "ml": "ഇത് നമ്മെ ജാഗ്രതയോടെ ഇരിക്കാൻ, സംശയകരമായ കാര്യങ്ങൾ പോലീസ്‌ക്ക് റിപ്പോർട്ട് ചെയ്യാൻ ഓർമ്മപ്പെടുത്തുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}
