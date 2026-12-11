@@ -1205,6 +1205,24 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1116624131425863"
+  },
+  "112277a490ca": {
+   "at": "2026-12-11 19:05",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1866331444706927"
+  },
+  "9a7b93a1c395": {
+   "at": "2026-12-11 19:05",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2347830809350782"
+  },
+  "521d206c3984": {
+   "at": "2026-12-11 19:06",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2138619753297708"
   }
  },
  "ml": {
@@ -2617,6 +2635,24 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17995656722861715",
    "facebook": "fb:1237200992151383"
+  },
+  "112277a490ca": {
+   "at": "2026-12-11 19:07",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:40591020293875675"
+  },
+  "9a7b93a1c395": {
+   "at": "2026-12-11 19:08",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:29341972118763762"
+  },
+  "521d206c3984": {
+   "at": "2026-12-11 19:08",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2038936773449209"
   }
  }
 }
