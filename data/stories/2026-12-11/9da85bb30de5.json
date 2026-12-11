@@ -1,0 +1,85 @@
+{
+ "id": "9da85bb30de5",
+ "created": "2026-12-11T23:45:25+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricbuzz",
+ "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUtUNjloVmhPUmVOQkFZeUl6VEJfdTFaYkNaemZpYjQ2c2ZZNXE5WEZ5NEVnSkxxbWtTdkV2aFc1dlFGa3dnZ3R5eEs5bHlzWDVTUXdzSlMzN0Q4UFNfVFJfZnRVYldmLTY1bGRQTV9MU1QtMjA1OVFQOGoweWpDU0c4el9HN1NRT2Q3WFp1a0FmSHFEcWJTbklfVUVBREctQW95SF9XMA?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "India Faces Question Ahead",
+  "hook": "Young player seeks game time in upcoming series",
+  "what": "The Indian team is set to face Sri Lanka in a series. A young player has expressed his desire for game time. He has been preparing and seeking guidance from experienced players.",
+  "why": "This series is important for young Indian players to gain experience and prove themselves. They should be prepared to seize opportunities and learn from their seniors.",
+  "tags": [
+   "India",
+   "SriLanka",
+   "ODI",
+   "series"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യയ്ക്ക് മുന്നിലുള്ള ചോദ്യം",
+  "hook": "യുവ ക്രിക്കറ്റ് താരം വരാനിരിക്കുന്ന പരമ്പരയിൽ കളിക്കാൻ ആഗ്രഹിക്കുന്നു",
+  "what": "ശ്രീലങ്കയ്‌ക്കെതിരായ പരമ്പരയിൽ ഇന്ത്യൻ ടീം മുന്നേറും. ഒരു യുവ കളിക്കാരൻ കളി സമയത്തിനായി ആഗ്രഹം പ്രകടിപ്പിച്ചു. അദ്ദേഹം അനുഭവജന്യരായ കളിക്കാരുടെ മാർഗ്ഗനിർദ്ദേശം തേടിയിരിക്കുന്നു.",
+  "why": "യുവ ഇന്ത്യൻ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്. അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കുന്നതിനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കുന്നതിനും തയ്യാറായിരിക്കണം.",
+  "tags": [
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "ODI",
+   "പരമ്പര"
+  ],
+  "say": "ഇപ്പോൾ ഒരു പുതിയ cricket പരമ്പര വരാൻ പോകുന്നു. ശ്രീലങ്കയ്‌ക്കെതിരായിട്ടാണ് ഇന്ത്യൻ ടീം കളിക്കാൻ പോകുന്നത്. ഒരു യുവ കളിക്കാരൻ കളി സമയത്തിനായി ആഗ്രഹം പ്രകടിപ്പിച്ചു. അദ്ദേഹം അനുഭവജന്യരായ കളിക്കാരുടെ മാർഗ്ഗനിർദ്ദേശം തേടിയിരിക്കുന്നു. യുവ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്. അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കുന്നതിനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കുന്നതിനും തയ്യാറായിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "SriLanka",
+   "ODI",
+   "series"
+  ]
+ },
+ "beats": {
+  "cover": "YOUNG PLAYER SEEKING GAME TIME",
+  "cover_accent": "GAME",
+  "beats": [
+   {
+    "title": "BIG QUESTION",
+    "accent": "BIG",
+    "query": "cricket stadium",
+    "en": "Will the young player get a chance to play in the upcoming series? The Indian team is set to face Sri Lanka.",
+    "ml": "ഈ യുവ കളിക്കാരന് അവസരം ലഭിക്കുമോ? ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഏറ്റുമുട്ടും."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "young cricketer training",
+    "en": "But actually, the young player has been preparing and seeking guidance from experienced players.",
+    "ml": "പക്ഷേ യാഥാർത്ഥ്യം, യുവ കളിക്കാരന് പരിശീലനം നടത്തുകയും അനുഭവജ്ഞരുടെ മാർഗനിർദേശം തേടുകയും ചെയ്യുന്നു."
+   },
+   {
+    "title": "THE SERIES",
+    "accent": "SERIES",
+    "query": "cricket series news",
+    "en": "The Indian team is set to face Sri Lanka in a series, which is a great opportunity for young players.",
+    "ml": "ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഒരു പരമ്പരയിൽ ഏറ്റുമുട്ടും, ഇത് യുവ കളിക്കാർക്ക് ഒരു മികച്ച അവസരമാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young players discussing",
+    "en": "This series is important for young Indian players to gain experience and prove themselves.",
+    "ml": "ഇന്ത്യൻ യുവ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്."
+   },
+   {
+    "title": "NEXT STEP",
+    "accent": "STEP",
+    "query": "cricket player in action",
+    "en": "They should be prepared to seize opportunities and learn from their seniors.",
+    "ml": "അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കാനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കാനും തയ്യാറായിരിക്കണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

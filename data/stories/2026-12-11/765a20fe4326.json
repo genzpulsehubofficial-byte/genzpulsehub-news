@@ -1,0 +1,89 @@
+{
+ "id": "765a20fe4326",
+ "created": "2026-12-11T23:43:19+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Sacnilk",
+ "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHU5SHBjektWWnJEQnI2dFpBNFVDc0VwOTRKajRZNm84VGg2NTk2andTSlZiangtTmh4a1F4M05TWUJla0gtVW9oOEQyX3AwM1FBMFpZb1dVaVdLYUNhNndVTFRjQTBzOFpsN0NTU3BvV0taZXNsUkw1YS1pSmptMzROWVc0WDJm?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Idupu Kayitham Earns 53 Lakhs",
+  "hook": "New movie Idupu Kayitham hits the box office",
+  "what": "Idupu Kayitham has earned a significant amount on its first day. The movie features Priyadarshi and Naga Durga in key roles. It has received attention for its marriage drama storyline.",
+  "why": "The film's performance is notable for young Indians interested in Telugu cinema. They can look forward to watching the movie if they enjoy relatable drama stories.",
+  "tags": [
+   "Idupu Kayitham",
+   "Telugu movie",
+   "box office"
+  ]
+ },
+ "ml": {
+  "headline": "Idupu Kayitham 53 ലക്ഷം സമ്പാദിച്ചു",
+  "hook": "പുതിയ സിനിമ ഇടുപ്പ് കയിതം ബോക്സ് ഓഫീസിൽ എത്തി",
+  "what": "ഇടുപ്പ് കയിതം ആദ്യ ദിവസം തന്നെ 53 ലക്ഷം സമ്പാദിച്ചു. ചിത്രത്തിൽ പ്രിയദർശി, നാഗ ദുർഗ എന്നിവരുടെ പ്രധാന വേഷങ്ങളുണ്ട്. വിവാഹ നാടക കഥാപാത്രങ്ങളാൽ ശ്രദ്ധ നേടി.",
+  "why": "തെലുങ്ക് സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ചിത്രത്തിന്റെ പരിധി ശ്രദ്ധേയമാണ്. അവർക്ക് ഇഷ്ടമുള്ള നാടക കഥകൾ കാണാൻ സിനിമ കാണാം.",
+  "tags": [
+   "Idupu Kayitham",
+   "തെലുങ്ക് സിനിമ",
+   "ബോക്സ് ഓഫീസ്"
+  ],
+  "say": "ഇടുപ്പ് കയിതം എന്ന സിനിമ ബോക്സ് ഓഫീസിൽ എത്തി. ആദ്യ ദിവസം തന്നെ 53 ലക്ഷം സമ്പാദിച്ചു. പ്രിയദർശി, നാഗ ദുർഗ എന്നിവരുടെ പ്രധാന വേഷങ്ങളുണ്ട്. വിവാഹ നാടക കഥാപാത്രങ്ങളാൽ ശ്രദ്ധ നേടി. തെലുങ്ക് സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഇഷ്ടമുള്ള നാടക കഥകൾ കാണാൻ സിനിമ കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "Idupu Kayitham",
+   "Telugu movie",
+   "box office"
+  ]
+ },
+ "beats": {
+  "cover": "BOX OFFICE HIT",
+  "cover_accent": "HIT",
+  "beats": [
+   {
+    "title": "NEW MOVIE RELEASE",
+    "accent": "MOVIE",
+    "query": "movie poster",
+    "en": "A new movie, Idupu Kayitham, has hit the box office. It features Priyadarshi and Naga Durga in key roles.",
+    "ml": "Oru puthiya cinema, Idupu Kayitham, box officeil vannu. Priyadarshi, Naga Durga ennale pradhana veshangal ille."
+   },
+   {
+    "title": "BIG EARNINGS",
+    "accent": "EARNINGS",
+    "query": "money counter",
+    "en": "The movie has earned a significant amount on its first day, 53 lakhs to be exact.",
+    "ml": "Cinma 53 lakhs vendi avasanam kazhikkunnu, adhwaanam dina l prabhatham."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "surprised face",
+    "en": "But what's actually interesting is its marriage drama storyline.",
+    "ml": "Pakshe, shinimayude marriage drama kathapathram aavashyam oru interest ukkam."
+   },
+   {
+    "title": "WHAT IS IT ABOUT",
+    "accent": "ABOUT",
+    "query": "romantic couple",
+    "en": "The movie's storyline has received attention for its relatable drama.",
+    "ml": "Cinmayude katha pathram oru relatable drama aanennu shradhikkukkunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing",
+    "en": "This is notable for young Indians interested in Telugu cinema, who can look forward to watching the movie.",
+    "ml": "Ithu Telugu cinimayil interest ullavarkku pradhanam aanu, avarkku cinimayile kotha parayunnu."
+   },
+   {
+    "title": "WATCH OUT",
+    "accent": "OUT",
+    "query": "movie tickets",
+    "en": "So, if you enjoy relatable drama stories, you can watch out for this movie.",
+    "ml": "Ningalkku relatable drama kathakal ishtamaanennl, ningal cinimayile kanikkukkoo."
+   }
+  ],
+  "ml_ok": false
+ }
+}

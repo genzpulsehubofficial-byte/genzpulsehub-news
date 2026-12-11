@@ -1,0 +1,85 @@
+{
+ "id": "112277a490ca",
+ "created": "2026-12-11T23:42:33+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Bar and Bench",
+ "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODA5cUdua3dlQWJQelpNall3dzlXcFFmR3Q5aWl3ZkpyREowR1JOQVJyT1B5NkVfcUY1dms1SnhsekYyMHFkUFlhUG42QWJCWnFXUTlzZGY0MThMOExSVFQwdWlfWkdlRmhWc1BiZk5HTmRSTzVFb18xdEdTX0d0eGZHdUh1T2dTRHhCUmdXdC1SS3FteUhHVUl2ZHN3aGVsWDZWQ3dldXRhZ1V6WkhadXRUaFctQUx2NFJUZUtuRFh5Y20tTDNwRnFIczF1WFJWRk9XNnYxYzN4NWhldkHSAesBQVVfeXFMUENQREd1SG1mZUZtVncxd0hsdFZ2OVZrUU5KVnFlXzRvcnUyTU85SXF0SWozV3c5QU1uWkk2b0hLNmw1dGswS1BvVlhWb1k3NWdaeXMyamFNQW1Gb2NNQlkzOGZHSnlTUUdKcEdQSm1Dd2llV0FtMmZGSWNNdFY4WnYtUXNUMUNFaV9fb3VGZEVVR0FqSE9UQjJFMTUxbHJqQ3RnYVdpV1d5ci1pVWVHY2J6WFRocnFtUDhOYzF4ODBUWkJodkZLQ2JoZDR4UDRBWXBiR2M5UUszRXRlbW8yZDFVR0w2OW9CcC1kZw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Rani Mukerji asks Bombay HC to tighten social media ID checks",
+  "hook": "Actress challenges platforms over fake accounts using her name",
+  "what": "Rani Mukerji filed a petition in the Bombay High Court seeking protection of her personality rights. The court questioned why social media platforms allow users to register without strict identity verification, raising concerns about misuse of her identity.",
+  "why": "It shows the importance of safe online spaces and proper ID checks, especially for young users who share and consume content. Being aware can help avoid spreading false or harmful material.",
+  "tags": [
+   "RaniMukerji",
+   "personalityrights",
+   "socialmedia",
+   "BombayHC"
+  ]
+ },
+ "ml": {
+  "headline": "സോഷ്യൽ മീഡിയയിൽ ഐഡി പരിശോധന കർശനമാക്കണം; ബോംബേ ഹൈക്കോടതിയെ സമീപിച്ചു റാണി മുഖർജി",
+  "hook": "തന്റെ പേരിൽ വ്യാജ അക്കൗണ്ടുകൾ ഉണ്ടാക്കുന്ന സോഷ്യൽ മീഡിയ പ്ലാറ്റ്‌ഫോമുകൾക്കെതിരെ റാണി മുഖർജി രംഗത്ത്.",
+  "what": "വ്യക്തിത്വ അവകാശങ്ങൾ (Personality Rights) സംരക്ഷിക്കണമെന്ന് ആവശ്യപ്പെട്ട് റാണി മുഖർജി ബോംബേ ഹൈക്കോടതിയിൽ ഹർജി നൽകി. കൃത്യമായ ID പരിശോധനയില്ലാതെ സോഷ്യൽ മീഡിയ സൈറ്റുകൾ ആളുകളെ രജിസ്റ്റർ ചെയ്യാൻ അനുവദിക്കുന്നതിനെതിരെ അവർ കോടതിയിൽ ചോദ്യം ചെയ്തു. തന്റെ ഐഡന്റിറ്റി ദുരുപയോഗം ചെയ്യപ്പെടുമെന്ന ആശങ്കയാണ് നടിയെ പ്രേരിപ്പിച്ചത്.",
+  "why": "ഓൺലൈൻ ലോകത്ത് സുരക്ഷിതമായിരിക്കാൻ കൃത്യമായ ID പരിശോധന എത്രത്തോളം അത്യാവശ്യമാണെന്ന് ഈ സംഭവം കാണിക്കുന്നു. തെറ്റായ വിവരങ്ങൾ പ്രചരിക്കുന്നത് തടയാൻ എല്ലാവരും ജാഗ്രത പാലിക്കണം.",
+  "tags": [
+   "RaniMukerji",
+   "personalityrights",
+   "socialmedia",
+   "BombayHC"
+  ],
+  "say": "സോഷ്യൽ മീഡിയയിൽ വ്യാജ അക്കൗണ്ടുകൾ ഉണ്ടാക്കി തട്ടിപ്പ് നടത്തുന്നത് നിർത്തണം. ഇതിനായി റാണി മുഖർജി ബോംബേ ഹൈക്കോടതിയെ സമീപിച്ചു. കൃത്യമായ ID പരിശോധനയില്ലാതെ ആരെയും സോഷ്യൽ മീഡിയയിൽ രജിസ്റ്റർ ചെയ്യാൻ അനുവദിക്കരുത് എന്നാണ് അവരുടെ ആവശ്യം. തന്റെ പേരും ചിത്രവും മറ്റൊരാൾ ദുരുപയോഗം ചെയ്യുമെന്ന പേടിയാണ് ഇതിന് കാരണം. ഓൺലൈൻ ലോകത്ത് സുരക്ഷിതമായിരിക്കാൻ ശരിയായ ID പരിശോധന അത്യാവശ്യമാണെന്ന് ഈ സംഭവം നമ്മളെ ഓർമ്മിപ്പിക്കുന്നു. ഫേക്ക് ന്യൂസ് പടരാതിരിക്കാൻ നമ്മളും ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "RaniMukerji",
+   "personalityrights",
+   "socialmedia",
+   "BombayHC"
+  ]
+ },
+ "beats": {
+  "cover": "FAKE ACCOUNTS ALERT",
+  "cover_accent": "ALERT",
+  "beats": [
+   {
+    "title": "FAKE ACCOUNTS RISE",
+    "accent": "RISE",
+    "query": "social media login",
+    "en": "Did you know that fake accounts are on the rise on social media platforms? Rani Mukerji recently filed a petition in the Bombay High Court to stop them.",
+    "ml": "Fake accounts social media platform-il ethra perum aanennu thonnunnu, Rani Mukerji Bombay High Court-il petition file cheythu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "courtroom drama",
+    "en": "But actually, the court is questioning why social media platforms allow users to register without strict identity verification.",
+    "ml": "Pakshe, court social media platform-ukal user-kr register akkan strict identity verification illathe anu chodiyaanu."
+   },
+   {
+    "title": "WHAT IS HAPPENING",
+    "accent": "HAPPENING",
+    "query": "aerial coastline",
+    "en": "Rani Mukerji is seeking protection of her personality rights, as fake accounts using her name are being created.",
+    "ml": "Rani Mukerji aara personality rights protect cheyyan saadhichu, aare peru usich fake accounts create cheyyunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students exam hall",
+    "en": "This shows the importance of safe online spaces and proper ID checks, especially for young users who share and consume content.",
+    "ml": "Young users share cheyyunna, consume cheyyunna content-il safe online spaces, proper ID checks ethra avashyam aanennu ithu kaanichu."
+   },
+   {
+    "title": "BE AWARE",
+    "accent": "AWARE",
+    "query": "iPhone screen",
+    "en": "Being aware can help avoid spreading false or harmful material, so be cautious when using social media.",
+    "ml": "False, harmful material spread cheyyatha, social media use cheyyumbol cautious aakkam, aware aakkam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

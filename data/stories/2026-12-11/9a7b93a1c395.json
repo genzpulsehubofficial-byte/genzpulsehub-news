@@ -1,0 +1,95 @@
+{
+ "id": "9a7b93a1c395",
+ "created": "2026-12-11T23:42:14+05:30",
+ "category": "money",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/kg-basin-gas-migration-case-sc-informed-ril-govt-dispute-settled-amicably/article71803091.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Reliance to clear ₹16,371 cr KG gas dispute by 2027",
+  "hook": "Big cash settlement could affect fuel prices and jobs.",
+  "what": "Reliance Industries has agreed to pay the government ₹16,371 crore to resolve the KG Basin gas dispute. The payment will be made in two parts, one in December 2026 and the other in April 2027.",
+  "why": "The settlement may influence energy costs and the company's investment plans, impacting job prospects and fuel prices for youth. Keep an eye on any changes in gas pricing or employment opportunities in the sector.",
+  "tags": [
+   "Reliance",
+   "KG Basin",
+   "gas settlement",
+   "energy",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "Reliance ₹16,371 ക്രോഡിന് KG ബേസിന്‍ ഗ്യാസ് തർക്കം 2027‑ഓടെ തീർക്കും",
+  "hook": "വലിയ പണം അടയ്ക്കുന്നത് ഇന്ധന വിലയും ജോലി അവസരങ്ങളും ബാധിക്കും.",
+  "what": "Reliance Industries സർക്കാർക്ക് KG ബേസിന്‍ ഗ്യാസ് തർക്കം തീർക്കാൻ ₹16,371 ക്രോഡ് അടയ്ക്കാൻ സമ്മതിച്ചു. ഈ തുക ഡിസംബർ 2026‑നും ഏപ്രിൽ 2027‑നും ഇടയിൽ രണ്ട് തവണ നൽകും.",
+  "why": "ഇത് ഊർജ്ജ ചെലവിലും കമ്പനി നിക്ഷേപ പദ്ധതികളിലും സ്വാധീനം ചെലുത്തും, അതിനാൽ യുവജനങ്ങളുടെ ഇന്ധന വിലയും ജോലി അവസരങ്ങളും മാറാം. ഇന്ധന വിലയും തൊഴിൽ അവസരങ്ങളിലെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "Reliance",
+   "KG Basin",
+   "ഗ്യാസ്",
+   "ഊർജ്ജം",
+   "ഇന്ത്യ"
+  ],
+  "say": "വലിയ പണം അടയ്ക്കുന്നത് ഇന്ധന വിലയും ജോലി അവസരങ്ങളും ബാധിക്കും. Reliance Industries സർക്കാർക്ക് KG ബേസിന്‍ ഗ്യാസ് തർക്കം തീർക്കാൻ ₹16,371 ക്രോഡ് അടയ്ക്കാൻ സമ്മതിച്ചു. ഈ തുക ഡിസംബർ 2026‑നും ഏപ്രിൽ 2027‑നും ഇടയിൽ രണ്ട് തവണ നൽകും. ഇതു ഊർജ്ജ ചെലവിലും കമ്പനി നിക്ഷേപ പദ്ധതികളിലും സ്വാധീനം ചെലുത്തും. അതിനാൽ യുവജനങ്ങളുടെ ഇന്ധന വിലയും ജോലി അവസരങ്ങളും മാറാം. ഇന്ധന വിലയും തൊഴിൽ അവസരങ്ങളിലെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Reliance",
+   "KG Basin",
+   "gas settlement",
+   "energy",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "RELIANCE'S ₹16K CR SETTLEMENT",
+  "cover_accent": "SETTLEMENT",
+  "beats": [
+   {
+    "title": "GAS BILL SHOCK?",
+    "accent": "SHOCK",
+    "query": "city gas station",
+    "en": "What if a single settlement could change the price you pay for fuel?",
+    "ml": "ഒരു സിംഗിൾ സെറ്റിൽമെന്റ് നിങ്ങളുടെ ഫ്യൂവൽ വിലയെ മാറ്റി വെക്കുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "government building",
+    "en": "Reliance Industries has agreed to pay the government ₹16,371 crore to end the KG Basin gas dispute.",
+    "ml": "റിലയൻസ് ഇൻഡസ്ട്രീസ് സർക്കാർക്ക് 16,371 കോടി രൂപ നൽകി കെജെ ബേസിൻ ഗ്യാസ് വിവാദം തീർക്കാൻ സമ്മതിച്ചു."
+   },
+   {
+    "title": "PAYMENT SPLIT",
+    "accent": "SPLIT",
+    "query": "calendar pages",
+    "en": "The money will be paid in two chunks – the first in December 2026, the second in April 2027.",
+    "ml": "പണം രണ്ട് ഭാഗങ്ങളായി അടയ്ക്കും – ആദ്യത് ഡിസംബർ 2026, രണ്ടാമത് ഏപ്രിൽ 2027."
+   },
+   {
+    "title": "ENERGY PRICES",
+    "accent": "ENERGY",
+    "query": "fuel pump",
+    "en": "Such a huge payout could push up gas prices, which eventually affect petrol and diesel costs for everyone.",
+    "ml": "ഇത്ര വലിയ പെയ്മെന്റ് ഗ്യാസ് വില ഉയർത്താം, അതിലൂടെ പെട്രോൾ, ഡീസൽ വിലയും ഉയരും."
+   },
+   {
+    "title": "JOB FUTURE",
+    "accent": "JOB",
+    "query": "young professionals",
+    "en": "It also shapes Reliance’s investment plans, influencing new jobs in the energy sector for Indian youth.",
+    "ml": "ഇത് റിലയൻസിന്റെ നിക്ഷേപ പദ്ധതികളെ സ്വാധീനിച്ച്, ഊർജ്ജ മേഖലയിൽ യുവജനങ്ങൾക്ക് പുതിയ ജോലികൾ സൃഷ്ടിക്കും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers smartphone",
+    "en": "Keep an eye on gas pricing and hiring trends – they could affect your pocket and career choices.",
+    "ml": "ഗ്യാസ് വിലയും ഹയർിംഗ് ട്രെൻഡുകളും ശ്രദ്ധിക്കുക – നിങ്ങളുടെ പക്കറ്റിനും കരിയർ തിരഞ്ഞെടുപ്പിനും ഇതിന്റെ സ്വാധീനം ഉണ്ടാകും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

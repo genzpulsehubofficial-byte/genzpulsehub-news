@@ -1,0 +1,82 @@
+{
+ "id": "bcdad37149fd",
+ "created": "2026-12-11T23:44:15+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "Livemint",
+ "source_url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Air Force Vet Wins Pension Case",
+  "hook": "A 48-year-old rank dispute finally resolved for retired sergeant",
+  "what": "A retired Air Force sergeant was incorrectly designated as a junior rank until near retirement. The Armed Forces Tribunal has now resolved the issue. The sergeant will receive a higher pension due to the corrected rank.",
+  "why": "The resolution of this case matters to young Indians who may consider a career in the armed forces, as it shows that disputes can be addressed. It's essential for them to be aware of their rights and ranks.",
+  "tags": [
+   "AirForce",
+   "pension",
+   "career"
+  ]
+ },
+ "ml": {
+  "headline": "എയർ ഫോഴ്സ് വെറ്ററൻ പെൻഷൻ കേസ് വിജയിച്ചു",
+  "hook": "48 വർഷം പഴക്കമുള്ള റാങ്ക് വിവാദം പരിഹരിച്ചു",
+  "what": "1963 ജനുവരിയിൽ എഞ്ചിൻ ഫിറ്റർ ആയി ചേർന്ന ഒരു വിരമിച്ച എയർ ഫോഴ്സ് സർജൻറിന് വരെ റിട്ടയർമെന്റിന് 6 മാസം മുമ്പ് വരെ ഒരു ജൂനിയർ റാങ്കായി പരിഗണിക്കപ്പെട്ടിരുന്നു. ഇപ്പോൾ ആർമി ഫോഴ്സ് ട്രിബ്യൂണൽ ഈ കേസ് പരിഹരിച്ചിരിക്കുന്നു. ശരിയാക്കിയ റാങ്ക് കാരണം സർജൻറിന് ഉയർന്ന പെൻഷൻ ലഭിക്കും.",
+  "why": "ആർമി ഫോഴ്സിൽ ജോലി ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ കേസ് പ്രധാനമാണ്, തർക്കങ്ങൾ പരിഹരിക്കാനുള്ള മാർഗങ്ങൾ ഇത് കാണിക്കുന്നു. അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിയുന്നത് അവരെ സഹായിക്കും.",
+  "tags": [
+   "എയർഫോഴ്സ്",
+   "പെൻഷൻ",
+   "ജോലി"
+  ],
+  "say": "ഒരു പുതിയ വാർത്ത. 48 വർഷം പഴക്കമുള്ള ഒരു റാങ്ക് വിവാദം പരിഹരിച്ചു. എയർ ഫോഴ്സിൽ ജോലി ചെയ്തിരുന്ന ഒരു സർജൻറിന്റെ കേസ് ആയിരുന്നു ഇത്. 1963 ജനുവരിയിൽ എഞ്ചിൻ ഫിറ്റർ ആയി അദ്ദേഹം ചേർന്നു. പക്ഷേ, റിട്ടയർമെന്റിന് 6 മാസം മുമ്പ് വരെ അദ്ദേഹത്തെ ഒരു ജൂനിയർ റാങ്കായി പരിഗണിച്ചിരുന്നു. ഇപ്പോൾ ആർമി ഫോഴ്സ് ട്രിബ്യൂണൽ ഈ കേസ് പരിഹരിച്ചു. സർജൻറിന് ഇപ്പോൾ ഉയർന്ന പെൻഷൻ ലഭിക്കും. ആർമി ഫോഴ്സിൽ ജോലി ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ കേസ് പ്രധാനമാണ്. തർക്കങ്ങൾ പരിഹരിക്കാനുള്ള മാർഗങ്ങൾ ഇത് കാണിക്കുന്നു. അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിയുന്നത് അവരെ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AirForce",
+   "pension",
+   "career"
+  ]
+ },
+ "beats": {
+  "cover": "JUSTICE AFTER 48 YEARS",
+  "cover_accent": "JUSTICE",
+  "beats": [
+   {
+    "title": "RANK DISPUTE",
+    "accent": "DISPUTE",
+    "query": "military rank insignia",
+    "en": "A 48-year-old rank dispute has finally been resolved for a retired Air Force sergeant. The sergeant was incorrectly designated as a junior rank until near retirement.",
+    "ml": "48 വര്‍ഷത്തെ റാങ്ക് തർക്കം ഒരു റിട്ടയേഡ് എയര്‍ ഫോഴ്സ് സാര്‍ജന്റിന്റെ കാര്യത്തില്‍ പരിഹരിച്ചു. റിട്ടയർമെന്റിന് അടുത്ത് വരെ അദ്ദേഹത്തെ ഒരു ജൂനിയര്‍ റാങ്കായി തെറ്റായി പരിഗണിച്ചു."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "courtroom proceedings",
+    "en": "But actually, the Armed Forces Tribunal has now resolved the issue, correcting the sergeant's rank.",
+    "ml": "പക്ഷേ യഥാര്‍ത്ഥത്തില്‍, ആര്‍മി ഫോഴ്സസ് ട്രിബ്യൂണല്‍ ഇപ്പോഴത്തെ പ്രശ്നം പരിഹരിച്ചു, സാര്‍ജന്റിന്റെ റാങ്ക് തിരുത്തി."
+   },
+   {
+    "title": "NEW PENSION",
+    "accent": "PENSION",
+    "query": "retirement pension papers",
+    "en": "The sergeant will now receive a higher pension due to the corrected rank.",
+    "ml": "തിരുത്തിയ റാങ്ക് കാരണം സാര്‍ജന്റിന് ഇപ്പോള്‍ ഉയര്‍ന്ന വിരമിക്കല്‍ പെന്‍ഷന്‍ ലഭിക്കും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in uniform",
+    "en": "The resolution of this case matters to young Indians who may consider a career in the armed forces.",
+    "ml": "ആര്‍മിയില്‍ ഒരു ജോലി കരസ്ഥമാക്കാന്‍ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യാക്കാരെ ഈ കേസിന്റെ പരിഹാരം സംബന്ധിക്കുന്നു."
+   },
+   {
+    "title": "KNOW YOUR RIGHTS",
+    "accent": "RIGHTS",
+    "query": "UPI payment on iPhone",
+    "en": "It's essential for them to be aware of their rights and ranks, and to know how to address any disputes that may arise.",
+    "ml": "അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിഞ്ഞിരിക്കേണ്ടത് അവര്‍ക്ക് പ്രധാനമാണ്, ഉയര്‍ന്നുവരുന്ന തർക്കങ്ങള്‍ എങ്ങനെ പരിഹരിക്കാം എന്ന് അറിയാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

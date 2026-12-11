@@ -1,0 +1,85 @@
+{
+ "id": "521d206c3984",
+ "created": "2026-12-11T23:42:05+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/bengal-finance-minister-expresses-disappointment-over-cancellation-of-oxford-historians-kolkata-lectures-101797008539561.html",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Oxford historian's Kolkata talks called off, finance minister upset",
+  "hook": "A promised series of history talks just got scrapped.",
+  "what": "Lectures scheduled by an Oxford historian in Kolkata were cancelled. Bengal’s finance minister expressed disappointment, saying he had assured organizers there was no threat to the events.",
+  "why": "The cancellation affects students and history enthusiasts looking for learning opportunities. Keep an eye on future cultural events for updates.",
+  "tags": [
+   "Kolkata",
+   "History",
+   "Events",
+   "Education"
+  ]
+ },
+ "ml": {
+  "headline": "ഓക്സ്ഫോർഡ് ചരിത്രകാരന്റെ കൊല്ലം ലെക്ചറുകൾ റദ്ദായി, ധനമന്ത്രി നിരാശ",
+  "hook": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി.",
+  "what": "ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു.",
+  "why": "ഇത് വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "കൊല്കത്ത",
+   "ചരിത്രം",
+   "ഇവെന്റ്",
+   "വിദ്യാഭ്യാസം"
+  ],
+  "say": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി. ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു. ഇതോടെ വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും വലിയ നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Kolkata",
+   "History",
+   "Events",
+   "Education"
+  ]
+ },
+ "beats": {
+  "cover": "HISTORY LECTURES CANCELLED?",
+  "cover_accent": "CANCELLED",
+  "beats": [
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "WHAT",
+    "query": "Oxford historian Kolkata",
+    "en": "An Oxford historian was set to give a series of talks in Kolkata, but they’ve been called off.",
+    "ml": "Oxford historian Kolkata-ൽ ഒരു സീരീസ് talks നൽകാൻ പോകുകയായിരുന്നു, പക്ഷേ അവ റദ്ദായി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "empty lecture hall",
+    "en": "The cancellation wasn’t due to security threats – the finance minister had even assured organizers there was none.",
+    "ml": "റദ്ദാക്കലിന് സുരക്ഷാ ഭീഷണി കാരണമായിരുന്നില്ല – ധനമന്ത്രി തന്നെ സംഘാടകരോട് ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി."
+   },
+   {
+    "title": "WHO SAID WHAT?",
+    "accent": "WHO",
+    "query": "finance minister speaking",
+    "en": "Bengal’s finance minister publicly expressed his disappointment over the decision.",
+    "ml": "ബംഗാളിന്റെ ധനമന്ത്രി ഈ തീരുമാനത്തിൽ നിരാശ പ്രകടിപ്പിച്ചു."
+   },
+   {
+    "title": "STUDENTS IMPACTED",
+    "accent": "STUDENTS",
+    "query": "students listening lecture",
+    "en": "Students and history buffs now miss a rare chance to hear an Oxford expert live.",
+    "ml": "വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും ഒരു Oxford വിദഗ്ധനെ നേരിട്ട് കേൾക്കാനുള്ള അപൂർവ്വ അവസരം നഷ്ടപ്പെട്ടു."
+   },
+   {
+    "title": "WHAT'S NEXT?",
+    "accent": "NEXT",
+    "query": "future cultural event",
+    "en": "Keep an eye on upcoming cultural events – more talks might be rescheduled soon.",
+    "ml": "അടുത്തിടെ നടക്കുന്ന സാംസ്കാരിക ഇവന്റുകൾ ശ്രദ്ധിക്കുക – talks വീണ്ടും ഷെഡ്യൂൾ ചെയ്യപ്പെടാൻ സാധ്യത."
+   }
+  ],
+  "ml_ok": true
+ }
+}

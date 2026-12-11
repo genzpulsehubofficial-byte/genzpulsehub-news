@@ -1,5 +1,334 @@
 [
  {
+  "id": "521d206c3984",
+  "created": "2026-12-11T23:42:05+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bengal-finance-minister-expresses-disappointment-over-cancellation-of-oxford-historians-kolkata-lectures-101797008539561.html",
+  "headline": "ഓക്സ്ഫോർഡ് ചരിത്രകാരന്റെ കൊല്ലം ലെക്ചറുകൾ റദ്ദായി, ധനമന്ത്രി നിരാശ",
+  "hook": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി.",
+  "what": "ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു.",
+  "why": "ഇത് വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "കൊല്കത്ത",
+   "ചരിത്രം",
+   "ഇവെന്റ്",
+   "വിദ്യാഭ്യാസം"
+  ],
+  "say": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി. ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു. ഇതോടെ വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും വലിയ നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Kolkata",
+   "History",
+   "Events",
+   "Education"
+  ],
+  "beats": {
+   "cover": "HISTORY LECTURES CANCELLED?",
+   "cover_accent": "CANCELLED",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "Oxford historian Kolkata",
+     "en": "An Oxford historian was set to give a series of talks in Kolkata, but they’ve been called off.",
+     "ml": "Oxford historian Kolkata-ൽ ഒരു സീരീസ് talks നൽകാൻ പോകുകയായിരുന്നു, പക്ഷേ അവ റദ്ദായി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "empty lecture hall",
+     "en": "The cancellation wasn’t due to security threats – the finance minister had even assured organizers there was none.",
+     "ml": "റദ്ദാക്കലിന് സുരക്ഷാ ഭീഷണി കാരണമായിരുന്നില്ല – ധനമന്ത്രി തന്നെ സംഘാടകരോട് ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി."
+    },
+    {
+     "title": "WHO SAID WHAT?",
+     "accent": "WHO",
+     "query": "finance minister speaking",
+     "en": "Bengal’s finance minister publicly expressed his disappointment over the decision.",
+     "ml": "ബംഗാളിന്റെ ധനമന്ത്രി ഈ തീരുമാനത്തിൽ നിരാശ പ്രകടിപ്പിച്ചു."
+    },
+    {
+     "title": "STUDENTS IMPACTED",
+     "accent": "STUDENTS",
+     "query": "students listening lecture",
+     "en": "Students and history buffs now miss a rare chance to hear an Oxford expert live.",
+     "ml": "വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും ഒരു Oxford വിദഗ്ധനെ നേരിട്ട് കേൾക്കാനുള്ള അപൂർവ്വ അവസരം നഷ്ടപ്പെട്ടു."
+    },
+    {
+     "title": "WHAT'S NEXT?",
+     "accent": "NEXT",
+     "query": "future cultural event",
+     "en": "Keep an eye on upcoming cultural events – more talks might be rescheduled soon.",
+     "ml": "അടുത്തിടെ നടക്കുന്ന സാംസ്കാരിക ഇവന്റുകൾ ശ്രദ്ധിക്കുക – talks വീണ്ടും ഷെഡ്യൂൾ ചെയ്യപ്പെടാൻ സാധ്യത."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9a7b93a1c395",
+  "created": "2026-12-11T23:42:14+05:30",
+  "category": "money",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kg-basin-gas-migration-case-sc-informed-ril-govt-dispute-settled-amicably/article71803091.ece",
+  "headline": "Reliance ₹16,371 ക്രോഡിന് KG ബേസിന്‍ ഗ്യാസ് തർക്കം 2027‑ഓടെ തീർക്കും",
+  "hook": "വലിയ പണം അടയ്ക്കുന്നത് ഇന്ധന വിലയും ജോലി അവസരങ്ങളും ബാധിക്കും.",
+  "what": "Reliance Industries സർക്കാർക്ക് KG ബേസിന്‍ ഗ്യാസ് തർക്കം തീർക്കാൻ ₹16,371 ക്രോഡ് അടയ്ക്കാൻ സമ്മതിച്ചു. ഈ തുക ഡിസംബർ 2026‑നും ഏപ്രിൽ 2027‑നും ഇടയിൽ രണ്ട് തവണ നൽകും.",
+  "why": "ഇത് ഊർജ്ജ ചെലവിലും കമ്പനി നിക്ഷേപ പദ്ധതികളിലും സ്വാധീനം ചെലുത്തും, അതിനാൽ യുവജനങ്ങളുടെ ഇന്ധന വിലയും ജോലി അവസരങ്ങളും മാറാം. ഇന്ധന വിലയും തൊഴിൽ അവസരങ്ങളിലെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "Reliance",
+   "KG Basin",
+   "ഗ്യാസ്",
+   "ഊർജ്ജം",
+   "ഇന്ത്യ"
+  ],
+  "say": "വലിയ പണം അടയ്ക്കുന്നത് ഇന്ധന വിലയും ജോലി അവസരങ്ങളും ബാധിക്കും. Reliance Industries സർക്കാർക്ക് KG ബേസിന്‍ ഗ്യാസ് തർക്കം തീർക്കാൻ ₹16,371 ക്രോഡ് അടയ്ക്കാൻ സമ്മതിച്ചു. ഈ തുക ഡിസംബർ 2026‑നും ഏപ്രിൽ 2027‑നും ഇടയിൽ രണ്ട് തവണ നൽകും. ഇതു ഊർജ്ജ ചെലവിലും കമ്പനി നിക്ഷേപ പദ്ധതികളിലും സ്വാധീനം ചെലുത്തും. അതിനാൽ യുവജനങ്ങളുടെ ഇന്ധന വിലയും ജോലി അവസരങ്ങളും മാറാം. ഇന്ധന വിലയും തൊഴിൽ അവസരങ്ങളിലെ മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Reliance",
+   "KG Basin",
+   "gas settlement",
+   "energy",
+   "India"
+  ],
+  "beats": {
+   "cover": "RELIANCE'S ₹16K CR SETTLEMENT",
+   "cover_accent": "SETTLEMENT",
+   "beats": [
+    {
+     "title": "GAS BILL SHOCK?",
+     "accent": "SHOCK",
+     "query": "city gas station",
+     "en": "What if a single settlement could change the price you pay for fuel?",
+     "ml": "ഒരു സിംഗിൾ സെറ്റിൽമെന്റ് നിങ്ങളുടെ ഫ്യൂവൽ വിലയെ മാറ്റി വെക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government building",
+     "en": "Reliance Industries has agreed to pay the government ₹16,371 crore to end the KG Basin gas dispute.",
+     "ml": "റിലയൻസ് ഇൻഡസ്ട്രീസ് സർക്കാർക്ക് 16,371 കോടി രൂപ നൽകി കെജെ ബേസിൻ ഗ്യാസ് വിവാദം തീർക്കാൻ സമ്മതിച്ചു."
+    },
+    {
+     "title": "PAYMENT SPLIT",
+     "accent": "SPLIT",
+     "query": "calendar pages",
+     "en": "The money will be paid in two chunks – the first in December 2026, the second in April 2027.",
+     "ml": "പണം രണ്ട് ഭാഗങ്ങളായി അടയ്ക്കും – ആദ്യത് ഡിസംബർ 2026, രണ്ടാമത് ഏപ്രിൽ 2027."
+    },
+    {
+     "title": "ENERGY PRICES",
+     "accent": "ENERGY",
+     "query": "fuel pump",
+     "en": "Such a huge payout could push up gas prices, which eventually affect petrol and diesel costs for everyone.",
+     "ml": "ഇത്ര വലിയ പെയ്മെന്റ് ഗ്യാസ് വില ഉയർത്താം, അതിലൂടെ പെട്രോൾ, ഡീസൽ വിലയും ഉയരും."
+    },
+    {
+     "title": "JOB FUTURE",
+     "accent": "JOB",
+     "query": "young professionals",
+     "en": "It also shapes Reliance’s investment plans, influencing new jobs in the energy sector for Indian youth.",
+     "ml": "ഇത് റിലയൻസിന്റെ നിക്ഷേപ പദ്ധതികളെ സ്വാധീനിച്ച്, ഊർജ്ജ മേഖലയിൽ യുവജനങ്ങൾക്ക് പുതിയ ജോലികൾ സൃഷ്ടിക്കും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers smartphone",
+     "en": "Keep an eye on gas pricing and hiring trends – they could affect your pocket and career choices.",
+     "ml": "ഗ്യാസ് വിലയും ഹയർിംഗ് ട്രെൻഡുകളും ശ്രദ്ധിക്കുക – നിങ്ങളുടെ പക്കറ്റിനും കരിയർ തിരഞ്ഞെടുപ്പിനും ഇതിന്റെ സ്വാധീനം ഉണ്ടാകും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "112277a490ca",
+  "created": "2026-12-11T23:42:33+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Bar and Bench",
+  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODA5cUdua3dlQWJQelpNall3dzlXcFFmR3Q5aWl3ZkpyREowR1JOQVJyT1B5NkVfcUY1dms1SnhsekYyMHFkUFlhUG42QWJCWnFXUTlzZGY0MThMOExSVFQwdWlfWkdlRmhWc1BiZk5HTmRSTzVFb18xdEdTX0d0eGZHdUh1T2dTRHhCUmdXdC1SS3FteUhHVUl2ZHN3aGVsWDZWQ3dldXRhZ1V6WkhadXRUaFctQUx2NFJUZUtuRFh5Y20tTDNwRnFIczF1WFJWRk9XNnYxYzN4NWhldkHSAesBQVVfeXFMUENQREd1SG1mZUZtVncxd0hsdFZ2OVZrUU5KVnFlXzRvcnUyTU85SXF0SWozV3c5QU1uWkk2b0hLNmw1dGswS1BvVlhWb1k3NWdaeXMyamFNQW1Gb2NNQlkzOGZHSnlTUUdKcEdQSm1Dd2llV0FtMmZGSWNNdFY4WnYtUXNUMUNFaV9fb3VGZEVVR0FqSE9UQjJFMTUxbHJqQ3RnYVdpV1d5ci1pVWVHY2J6WFRocnFtUDhOYzF4ODBUWkJodkZLQ2JoZDR4UDRBWXBiR2M5UUszRXRlbW8yZDFVR0w2OW9CcC1kZw?oc=5",
+  "headline": "സോഷ്യൽ മീഡിയയിൽ ഐഡി പരിശോധന കർശനമാക്കണം; ബോംബേ ഹൈക്കോടതിയെ സമീപിച്ചു റാണി മുഖർജി",
+  "hook": "തന്റെ പേരിൽ വ്യാജ അക്കൗണ്ടുകൾ ഉണ്ടാക്കുന്ന സോഷ്യൽ മീഡിയ പ്ലാറ്റ്‌ഫോമുകൾക്കെതിരെ റാണി മുഖർജി രംഗത്ത്.",
+  "what": "വ്യക്തിത്വ അവകാശങ്ങൾ (Personality Rights) സംരക്ഷിക്കണമെന്ന് ആവശ്യപ്പെട്ട് റാണി മുഖർജി ബോംബേ ഹൈക്കോടതിയിൽ ഹർജി നൽകി. കൃത്യമായ ID പരിശോധനയില്ലാതെ സോഷ്യൽ മീഡിയ സൈറ്റുകൾ ആളുകളെ രജിസ്റ്റർ ചെയ്യാൻ അനുവദിക്കുന്നതിനെതിരെ അവർ കോടതിയിൽ ചോദ്യം ചെയ്തു. തന്റെ ഐഡന്റിറ്റി ദുരുപയോഗം ചെയ്യപ്പെടുമെന്ന ആശങ്കയാണ് നടിയെ പ്രേരിപ്പിച്ചത്.",
+  "why": "ഓൺലൈൻ ലോകത്ത് സുരക്ഷിതമായിരിക്കാൻ കൃത്യമായ ID പരിശോധന എത്രത്തോളം അത്യാവശ്യമാണെന്ന് ഈ സംഭവം കാണിക്കുന്നു. തെറ്റായ വിവരങ്ങൾ പ്രചരിക്കുന്നത് തടയാൻ എല്ലാവരും ജാഗ്രത പാലിക്കണം.",
+  "tags": [
+   "RaniMukerji",
+   "personalityrights",
+   "socialmedia",
+   "BombayHC"
+  ],
+  "say": "സോഷ്യൽ മീഡിയയിൽ വ്യാജ അക്കൗണ്ടുകൾ ഉണ്ടാക്കി തട്ടിപ്പ് നടത്തുന്നത് നിർത്തണം. ഇതിനായി റാണി മുഖർജി ബോംബേ ഹൈക്കോടതിയെ സമീപിച്ചു. കൃത്യമായ ID പരിശോധനയില്ലാതെ ആരെയും സോഷ്യൽ മീഡിയയിൽ രജിസ്റ്റർ ചെയ്യാൻ അനുവദിക്കരുത് എന്നാണ് അവരുടെ ആവശ്യം. തന്റെ പേരും ചിത്രവും മറ്റൊരാൾ ദുരുപയോഗം ചെയ്യുമെന്ന പേടിയാണ് ഇതിന് കാരണം. ഓൺലൈൻ ലോകത്ത് സുരക്ഷിതമായിരിക്കാൻ ശരിയായ ID പരിശോധന അത്യാവശ്യമാണെന്ന് ഈ സംഭവം നമ്മളെ ഓർമ്മിപ്പിക്കുന്നു. ഫേക്ക് ന്യൂസ് പടരാതിരിക്കാൻ നമ്മളും ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "RaniMukerji",
+   "personalityrights",
+   "socialmedia",
+   "BombayHC"
+  ]
+ },
+ {
+  "id": "765a20fe4326",
+  "created": "2026-12-11T23:43:19+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHU5SHBjektWWnJEQnI2dFpBNFVDc0VwOTRKajRZNm84VGg2NTk2andTSlZiangtTmh4a1F4M05TWUJla0gtVW9oOEQyX3AwM1FBMFpZb1dVaVdLYUNhNndVTFRjQTBzOFpsN0NTU3BvV0taZXNsUkw1YS1pSmptMzROWVc0WDJm?oc=5",
+  "headline": "Idupu Kayitham 53 ലക്ഷം സമ്പാദിച്ചു",
+  "hook": "പുതിയ സിനിമ ഇടുപ്പ് കയിതം ബോക്സ് ഓഫീസിൽ എത്തി",
+  "what": "ഇടുപ്പ് കയിതം ആദ്യ ദിവസം തന്നെ 53 ലക്ഷം സമ്പാദിച്ചു. ചിത്രത്തിൽ പ്രിയദർശി, നാഗ ദുർഗ എന്നിവരുടെ പ്രധാന വേഷങ്ങളുണ്ട്. വിവാഹ നാടക കഥാപാത്രങ്ങളാൽ ശ്രദ്ധ നേടി.",
+  "why": "തെലുങ്ക് സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ചിത്രത്തിന്റെ പരിധി ശ്രദ്ധേയമാണ്. അവർക്ക് ഇഷ്ടമുള്ള നാടക കഥകൾ കാണാൻ സിനിമ കാണാം.",
+  "tags": [
+   "Idupu Kayitham",
+   "തെലുങ്ക് സിനിമ",
+   "ബോക്സ് ഓഫീസ്"
+  ],
+  "say": "ഇടുപ്പ് കയിതം എന്ന സിനിമ ബോക്സ് ഓഫീസിൽ എത്തി. ആദ്യ ദിവസം തന്നെ 53 ലക്ഷം സമ്പാദിച്ചു. പ്രിയദർശി, നാഗ ദുർഗ എന്നിവരുടെ പ്രധാന വേഷങ്ങളുണ്ട്. വിവാഹ നാടക കഥാപാത്രങ്ങളാൽ ശ്രദ്ധ നേടി. തെലുങ്ക് സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഇഷ്ടമുള്ള നാടക കഥകൾ കാണാൻ സിനിമ കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "Idupu Kayitham",
+   "Telugu movie",
+   "box office"
+  ]
+ },
+ {
+  "id": "bcdad37149fd",
+  "created": "2026-12-11T23:44:15+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
+  "headline": "എയർ ഫോഴ്സ് വെറ്ററൻ പെൻഷൻ കേസ് വിജയിച്ചു",
+  "hook": "48 വർഷം പഴക്കമുള്ള റാങ്ക് വിവാദം പരിഹരിച്ചു",
+  "what": "1963 ജനുവരിയിൽ എഞ്ചിൻ ഫിറ്റർ ആയി ചേർന്ന ഒരു വിരമിച്ച എയർ ഫോഴ്സ് സർജൻറിന് വരെ റിട്ടയർമെന്റിന് 6 മാസം മുമ്പ് വരെ ഒരു ജൂനിയർ റാങ്കായി പരിഗണിക്കപ്പെട്ടിരുന്നു. ഇപ്പോൾ ആർമി ഫോഴ്സ് ട്രിബ്യൂണൽ ഈ കേസ് പരിഹരിച്ചിരിക്കുന്നു. ശരിയാക്കിയ റാങ്ക് കാരണം സർജൻറിന് ഉയർന്ന പെൻഷൻ ലഭിക്കും.",
+  "why": "ആർമി ഫോഴ്സിൽ ജോലി ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ കേസ് പ്രധാനമാണ്, തർക്കങ്ങൾ പരിഹരിക്കാനുള്ള മാർഗങ്ങൾ ഇത് കാണിക്കുന്നു. അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിയുന്നത് അവരെ സഹായിക്കും.",
+  "tags": [
+   "എയർഫോഴ്സ്",
+   "പെൻഷൻ",
+   "ജോലി"
+  ],
+  "say": "ഒരു പുതിയ വാർത്ത. 48 വർഷം പഴക്കമുള്ള ഒരു റാങ്ക് വിവാദം പരിഹരിച്ചു. എയർ ഫോഴ്സിൽ ജോലി ചെയ്തിരുന്ന ഒരു സർജൻറിന്റെ കേസ് ആയിരുന്നു ഇത്. 1963 ജനുവരിയിൽ എഞ്ചിൻ ഫിറ്റർ ആയി അദ്ദേഹം ചേർന്നു. പക്ഷേ, റിട്ടയർമെന്റിന് 6 മാസം മുമ്പ് വരെ അദ്ദേഹത്തെ ഒരു ജൂനിയർ റാങ്കായി പരിഗണിച്ചിരുന്നു. ഇപ്പോൾ ആർമി ഫോഴ്സ് ട്രിബ്യൂണൽ ഈ കേസ് പരിഹരിച്ചു. സർജൻറിന് ഇപ്പോൾ ഉയർന്ന പെൻഷൻ ലഭിക്കും. ആർമി ഫോഴ്സിൽ ജോലി ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ കേസ് പ്രധാനമാണ്. തർക്കങ്ങൾ പരിഹരിക്കാനുള്ള മാർഗങ്ങൾ ഇത് കാണിക്കുന്നു. അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിയുന്നത് അവരെ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "AirForce",
+   "pension",
+   "career"
+  ],
+  "beats": {
+   "cover": "JUSTICE AFTER 48 YEARS",
+   "cover_accent": "JUSTICE",
+   "beats": [
+    {
+     "title": "RANK DISPUTE",
+     "accent": "DISPUTE",
+     "query": "military rank insignia",
+     "en": "A 48-year-old rank dispute has finally been resolved for a retired Air Force sergeant. The sergeant was incorrectly designated as a junior rank until near retirement.",
+     "ml": "48 വര്‍ഷത്തെ റാങ്ക് തർക്കം ഒരു റിട്ടയേഡ് എയര്‍ ഫോഴ്സ് സാര്‍ജന്റിന്റെ കാര്യത്തില്‍ പരിഹരിച്ചു. റിട്ടയർമെന്റിന് അടുത്ത് വരെ അദ്ദേഹത്തെ ഒരു ജൂനിയര്‍ റാങ്കായി തെറ്റായി പരിഗണിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "courtroom proceedings",
+     "en": "But actually, the Armed Forces Tribunal has now resolved the issue, correcting the sergeant's rank.",
+     "ml": "പക്ഷേ യഥാര്‍ത്ഥത്തില്‍, ആര്‍മി ഫോഴ്സസ് ട്രിബ്യൂണല്‍ ഇപ്പോഴത്തെ പ്രശ്നം പരിഹരിച്ചു, സാര്‍ജന്റിന്റെ റാങ്ക് തിരുത്തി."
+    },
+    {
+     "title": "NEW PENSION",
+     "accent": "PENSION",
+     "query": "retirement pension papers",
+     "en": "The sergeant will now receive a higher pension due to the corrected rank.",
+     "ml": "തിരുത്തിയ റാങ്ക് കാരണം സാര്‍ജന്റിന് ഇപ്പോള്‍ ഉയര്‍ന്ന വിരമിക്കല്‍ പെന്‍ഷന്‍ ലഭിക്കും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in uniform",
+     "en": "The resolution of this case matters to young Indians who may consider a career in the armed forces.",
+     "ml": "ആര്‍മിയില്‍ ഒരു ജോലി കരസ്ഥമാക്കാന്‍ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യാക്കാരെ ഈ കേസിന്റെ പരിഹാരം സംബന്ധിക്കുന്നു."
+    },
+    {
+     "title": "KNOW YOUR RIGHTS",
+     "accent": "RIGHTS",
+     "query": "UPI payment on iPhone",
+     "en": "It's essential for them to be aware of their rights and ranks, and to know how to address any disputes that may arise.",
+     "ml": "അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിഞ്ഞിരിക്കേണ്ടത് അവര്‍ക്ക് പ്രധാനമാണ്, ഉയര്‍ന്നുവരുന്ന തർക്കങ്ങള്‍ എങ്ങനെ പരിഹരിക്കാം എന്ന് അറിയാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9da85bb30de5",
+  "created": "2026-12-11T23:45:25+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUtUNjloVmhPUmVOQkFZeUl6VEJfdTFaYkNaemZpYjQ2c2ZZNXE5WEZ5NEVnSkxxbWtTdkV2aFc1dlFGa3dnZ3R5eEs5bHlzWDVTUXdzSlMzN0Q4UFNfVFJfZnRVYldmLTY1bGRQTV9MU1QtMjA1OVFQOGoweWpDU0c4el9HN1NRT2Q3WFp1a0FmSHFEcWJTbklfVUVBREctQW95SF9XMA?oc=5",
+  "headline": "ഇന്ത്യയ്ക്ക് മുന്നിലുള്ള ചോദ്യം",
+  "hook": "യുവ ക്രിക്കറ്റ് താരം വരാനിരിക്കുന്ന പരമ്പരയിൽ കളിക്കാൻ ആഗ്രഹിക്കുന്നു",
+  "what": "ശ്രീലങ്കയ്‌ക്കെതിരായ പരമ്പരയിൽ ഇന്ത്യൻ ടീം മുന്നേറും. ഒരു യുവ കളിക്കാരൻ കളി സമയത്തിനായി ആഗ്രഹം പ്രകടിപ്പിച്ചു. അദ്ദേഹം അനുഭവജന്യരായ കളിക്കാരുടെ മാർഗ്ഗനിർദ്ദേശം തേടിയിരിക്കുന്നു.",
+  "why": "യുവ ഇന്ത്യൻ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്. അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കുന്നതിനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കുന്നതിനും തയ്യാറായിരിക്കണം.",
+  "tags": [
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "ODI",
+   "പരമ്പര"
+  ],
+  "say": "ഇപ്പോൾ ഒരു പുതിയ cricket പരമ്പര വരാൻ പോകുന്നു. ശ്രീലങ്കയ്‌ക്കെതിരായിട്ടാണ് ഇന്ത്യൻ ടീം കളിക്കാൻ പോകുന്നത്. ഒരു യുവ കളിക്കാരൻ കളി സമയത്തിനായി ആഗ്രഹം പ്രകടിപ്പിച്ചു. അദ്ദേഹം അനുഭവജന്യരായ കളിക്കാരുടെ മാർഗ്ഗനിർദ്ദേശം തേടിയിരിക്കുന്നു. യുവ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്. അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കുന്നതിനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കുന്നതിനും തയ്യാറായിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "SriLanka",
+   "ODI",
+   "series"
+  ],
+  "beats": {
+   "cover": "YOUNG PLAYER SEEKING GAME TIME",
+   "cover_accent": "GAME",
+   "beats": [
+    {
+     "title": "BIG QUESTION",
+     "accent": "BIG",
+     "query": "cricket stadium",
+     "en": "Will the young player get a chance to play in the upcoming series? The Indian team is set to face Sri Lanka.",
+     "ml": "ഈ യുവ കളിക്കാരന് അവസരം ലഭിക്കുമോ? ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഏറ്റുമുട്ടും."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "young cricketer training",
+     "en": "But actually, the young player has been preparing and seeking guidance from experienced players.",
+     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, യുവ കളിക്കാരന് പരിശീലനം നടത്തുകയും അനുഭവജ്ഞരുടെ മാർഗനിർദേശം തേടുകയും ചെയ്യുന്നു."
+    },
+    {
+     "title": "THE SERIES",
+     "accent": "SERIES",
+     "query": "cricket series news",
+     "en": "The Indian team is set to face Sri Lanka in a series, which is a great opportunity for young players.",
+     "ml": "ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഒരു പരമ്പരയിൽ ഏറ്റുമുട്ടും, ഇത് യുവ കളിക്കാർക്ക് ഒരു മികച്ച അവസരമാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young players discussing",
+     "en": "This series is important for young Indian players to gain experience and prove themselves.",
+     "ml": "ഇന്ത്യൻ യുവ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്."
+    },
+    {
+     "title": "NEXT STEP",
+     "accent": "STEP",
+     "query": "cricket player in action",
+     "en": "They should be prepared to seize opportunities and learn from their seniors.",
+     "ml": "അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കാനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കാനും തയ്യാറായിരിക്കണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "44106c7a5c03",
   "created": "2026-12-11T02:44:42+05:30",
   "category": "headlines",
@@ -1744,396 +2073,6 @@
      "query": "upcoming matches",
      "en": "Stay tuned for the next season’s battles and maybe see you in the arena.",
      "ml": "അടുത്ത സീസൺ മത്സരങ്ങൾ കാത്തിരിക്കൂ, നിങ്ങളും അരീനയിൽ കാണാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6be30f710974",
-  "created": "2026-12-04T12:36:55+05:30",
-  "category": "money",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
-  "headline": "RBI MPC 7.9% വളർച്ച, 6%‑ക്ക് മുകളിലുള്ള വിലവളര്‍പ്പ്",
-  "hook": "വളരെ വേഗത്തില്‍ വളരുന്ന ഇന്ത്യ, പക്ഷേ വിലകള്‍ കൂടി ഉയരുന്നു.",
-  "what": "മൂന്ന് ദിവസത്തെ ചർച്ചകള്‍ക്ക് ശേഷം RBIയുടെ Monetary Policy Committee പുതിയ നയമെടുത്തു. രാജ്യത്തിന്റെ GDP വര്‍ഷംതോറും 7.9% വളര്‍ന്നു, റീട്ടെയില്‍ ഇന്‍ഫ്ലേഷന്‍ 6% പരിധിക്ക് മുകളിലാണ്.",
-  "why": "വളര്‍ച്ച പുതിയ ജോലി സൃഷ്ടിക്കാം, പക്ഷേ ഉയർന്ന വിലകള്‍ ദിനംപ്രതി ചെലവുകള്‍ ബാധിക്കും. പലിശ നിരക്കില്‍ മാറ്റം വരുമോ എന്ന് ശ്രദ്ധിക്കുക, അത് ലോണ്‍ അല്ലെങ്കില്‍ ഡെപ്പോസിറ്റ്‌കളെ ബാധിക്കും.",
-  "tags": [
-   "അര്‍ത്ഥവ്യവസ്ഥ",
-   "ഇന്‍ഫ്ലേഷന്‍",
-   "RBI",
-   "വളര്‍ച്ച",
-   "യുവാക്കള്‍"
-  ],
-  "say": "വളരെ വേഗത്തില്‍ വളരുന്ന ഇന്ത്യ, പക്ഷേ വിലകള്‍ കൂടി ഉയരുന്നു. മൂന്ന് ദിവസത്തെ ചർച്ചകള്‍ക്ക് ശേഷം RBIയുടെ Monetary Policy Committee പുതിയ നയമെടുത്തു. രാജ്യത്തിന്റെ GDP ഈ വര്‍ഷം 7.9% വളര്‍ന്നു, റീട്ടെയില്‍ ഇന്‍ഫ്ലേഷന്‍ 6% പരിധിക്ക് മുകളിലാണ്. വളര്‍ച്ച പുതിയ ജോലി സൃഷ്ടിക്കാം, പക്ഷേ ഉയർന്ന വിലകള്‍ ദിനംപ്രതി ചെലവുകള്‍ ബാധിക്കും. പലിശ നിരക്കില്‍ മാറ്റം വരുമോ എന്ന് ശ്രദ്ധിക്കുക, അത് ലോണ്‍ അല്ലെങ്കില്‍ ഡെപ്പോസിറ്റ്‌കളെ ബാധിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "economy",
-   "inflation",
-   "RBI",
-   "growth",
-   "youth"
-  ]
- },
- {
-  "id": "ee514d2efb8f",
-  "created": "2026-12-04T12:43:12+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kerala/no-security-threat-to-sabarimala-ahead-of-dec-6-babri-masjid-demolition-anniversary-says-keralam-adgp/article71776061.ece",
-  "headline": "കേരളം ED: സബറിമലയിൽ ഡിസംബർ 6‑ന് സുരക്ഷാ ഭീഷണി ഇല്ല",
-  "hook": "ED‑യുടെ പി. വിജയൻ പറഞ്ഞു, ഡിസംബർ 6‑ന് സബറിമലയിൽ ബാബി മസ്ജിദ് നശിപ്പിക്കൽ സംബന്ധിച്ച് സുരക്ഷാ ഭീഷണി ഇല്ല.",
-  "what": "ED‑യുടെ പി. വിജയൻ, പോലീസ് ബുദ്ധിമുറിവ് വിഭാഗം തകർച്ച ശ്രമങ്ങളോ രഹസ്യപരമായ പ്രവർത്തനങ്ങളോ ഉണ്ടാകാൻ സാധ്യതയുള്ള സാഹചര്യങ്ങൾ കൃത്യമായി നിരീക്ഷിക്കുന്നു. സബറിമലയിൽ ഇതുമായി ബന്ധപ്പെട്ട ഏതെങ്കിലും വിവരം ഇതുവരെ ലഭിച്ചിട്ടില്ല. ഇത് ബാബി മസ്ജിദ് നശിപ്പിക്കൽ സംബന്ധിച്ച് ഡിസംബർ 6‑ന് പറഞ്ഞതാണ്.",
-  "why": "ഇത് യുവാക്കൾക്ക് സബറിമലയിൽ ഡിസംബർ 6‑ന് സുരക്ഷാ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പുനൽകുന്നു. പോലീസ് ബുദ്ധിമുറിവ് വിഭാഗം സംഭവങ്ങൾ നിരന്തരം നിരീക്ഷിക്കുന്നു.",
-  "tags": [
-   "സബറിമല",
-   "കേരളം",
-   "സുരക്ഷാ",
-   "ഡിസംബർ6",
-   "ബാബി മസ്ജിദ്"
-  ],
-  "say": "ED‑യുടെ പി. വിജയൻ പറഞ്ഞു, ഡിസംബർ ആറാം തീയതി സബറിമലയിൽ ബാബി മസ്ജിദ് നശിപ്പിക്കൽ സംബന്ധിച്ച് സുരക്ഷാ ഭീഷണി ഇല്ല. പോലീസ് ബുദ്ധിമുറിവ് വിഭാഗം തകർച്ച ശ്രമങ്ങളോ രഹസ്യ പ്രവർത്തനങ്ങളോ ഉണ്ടാകാൻ സാധ്യതയുള്ള സാഹചര്യങ്ങൾ കൃത്യമായി നോക്കിക്കൊണ്ടിരിക്കുന്നു. ഇതുവരെ സബറിമലയിൽ ഇതുമായി ബന്ധപ്പെട്ട ഏതെങ്കിലും വിവരം ലഭിച്ചിട്ടില്ല. അതിനാൽ യുവാക്കളേ, ഡിസംബർ ആറാം തീയതി സബറിമലയിൽ സുരക്ഷാ പ്രശ്നം ഇല്ലെന്ന് ഉറപ്പാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Sabarimala",
-   "Kerala",
-   "Security",
-   "Dec6",
-   "BabriMasjid"
-  ],
-  "beats": {
-   "cover": "NO THREAT AT SABARIMALA?",
-   "cover_accent": "THREAT",
-   "beats": [
-    {
-     "title": "SABARIMALA RISK?",
-     "accent": "RISK",
-     "query": "temple crowd",
-     "en": "Is the holy Sabarimala temple under threat this December?",
-     "ml": "December-ൽ സബരിമലാ ക്ഷേത്രം അപകടത്തിൽ ആണോ?"
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "police briefing",
-     "en": "But actually, the Keralam ADGP says there's no security threat.",
-     "ml": "പക്ഷേ, കേരളം ADGP പറയുന്നു, സുരക്ഷാ ഭീഷണി ഇല്ലെന്ന്."
-    },
-    {
-     "title": "INTELLIGENCE MONITORING",
-     "accent": "INTELLIGENCE",
-     "query": "intelligence monitoring",
-     "en": "The police intelligence unit is keeping a close watch for any sabotage or conspiracy.",
-     "ml": "പോലീസ് ഇന്റലിജൻസ് യൂണിറ്റ് സാബോട്ടേജ് അല്ലെങ്കിൽ കൺവോല്യൂഷൻ സാധ്യതകൾക്കായി അടുത്തു നിരീക്ഷിക്കുന്നു."
-    },
-    {
-     "title": "DEC 6 ANNIVERSARY",
-     "accent": "DEC",
-     "query": "Babri demolition",
-     "en": "This reassurance comes ahead of the Dec 6 anniversary of the Babri Masjid demolition.",
-     "ml": "ഇത് ബാബ്രി മസ്ജിദ് തകർത്തത്‌യുടെ ഡിസംബർ 6 വാർഷികം മുൻപാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young travelers",
-     "en": "For you, it means you can plan your pilgrimage without fear of unexpected trouble.",
-     "ml": "നിങ്ങൾക്ക് ഇതിന്റെ അർത്ഥം, അപ്രതീക്ഷിത പ്രശ്നങ്ങൾ ഇല്ലാതെ യാത്ര പ്ലാൻ ചെയ്യാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "68890ac824a2",
-  "created": "2026-12-04T12:43:21+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-govt-open-talks-kalady-sanskrit-varsity-student-suspension-ptisdqs4cjz",
-  "headline": "കേരള സർക്കാർ 16 കലാഢി സംസ്കൃത വിദ്യാർത്ഥികളുടെ സസ്പെന്‍ഷന്‍ ചർച്ച ചെയ്യാൻ തയ്യാറാണ്",
-  "hook": "നിങ്ങളുടെ പഠന ഭാവി ഈ ചർച്ചയിൽ ആശ്രയിച്ചിരിക്കാം.",
-  "what": "കലാഢി സംസ്കൃത സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളെ സസ്പെന്‍ഷന്‍ ചെയ്തിട്ടുണ്ട്. ഉയർന്ന വിദ്യാഭ്യാസ മന്ത്രിയായ ജോൺ, അവരുടെ അക്കാദമിക് ഭാവി സംരക്ഷിക്കാൻ സർക്കാർ ചർച്ചകൾക്ക് തുറന്നിരിക്കുമെന്ന് പറഞ്ഞു.",
-  "why": "വിദ്യാർത്ഥികളുടെ സസ്പെന്‍ഷന്‍ പഠനത്തെ ബാധിക്കാം, അതിനാൽ നയങ്ങളിലെ മാറ്റങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്. ഇത്തരമൊരു സാഹചര്യത്തിൽ സ്വയം അറിയുക.",
-  "tags": [
-   "കേരളം",
-   "വിദ്യാഭ്യാസം",
-   "വിദ്യാർത്ഥി അവകാശം",
-   "കലാഢി"
-  ],
-  "say": "നിങ്ങളുടെ പഠന ഭാവി ഈ ചർച്ചയിൽ ആശ്രയിച്ചിരിക്കാം. കലാഢി സംസ്കൃത സർവകലാശാലയിലെ 16 വിദ്യാർത്ഥികളെ സസ്പെന്‍ഷന്‍ ചെയ്തിട്ടുണ്ട്. ഉയർന്ന വിദ്യാഭ്യാസ മന്ത്രിയായ ജോൺ, അവരുടെ അക്കാദമിക് ഭാവി സംരക്ഷിക്കാൻ സർക്കാർ ചർച്ചകൾക്ക് തുറന്നിരിക്കുമെന്ന് പറഞ്ഞു. സസ്പെന്‍ഷന്‍ അവരുടെ പഠനത്തെ ബാധിക്കാം, അതിനാൽ നയങ്ങളിലെ മാറ്റങ്ങൾ അറിയുന്നത് പ്രധാനമാണ്. ഇത്തരമൊരു സാഹചര്യത്തിൽ സ്വയം അറിയുക.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "Education",
-   "StudentRights",
-   "Kalady"
-  ],
-  "beats": {
-   "cover": "YOUR DEGREE HANGS IN BALANCE",
-   "cover_accent": "DEGREE",
-   "beats": [
-    {
-     "title": "COLLEGE FUTURE AT STAKE?",
-     "accent": "FUTURE",
-     "query": "college campus",
-     "en": "What if your college future could be decided in a single meeting?",
-     "ml": "നിങ്ങളുടെ കോളേജ് ഭാവി ഒരു മീറ്റിംഗിൽ തീരുമാനിക്കപ്പെടുമെന്നു ചിന്തിച്ചോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "government building",
-     "en": "Sixteen students from Kalady Sanskrit University have already been suspended.",
-     "ml": "കാളഡി സംസ്കൃത സർവകലാശാലയിലെ പതിനാറു വിദ്യാർത്ഥികളെ സർക്കാർ സസ്പെൻഡ് ചെയ്തിട്ടുണ്ട്."
-    },
-    {
-     "title": "MINISTER STEPS IN",
-     "accent": "MINISTER",
-     "query": "minister speaking",
-     "en": "Kerala's Higher Education Minister says the government is ready to negotiate to protect their studies.",
-     "ml": "കേരളത്തിന്റെ ഹൈയർ എഡ്യൂക്കേഷൻ മിനിസ്ട്രി വിദ്യാർത്ഥികളുടെ പഠനം സംരക്ഷിക്കാൻ ചർച്ച ചെയ്യാൻ തയ്യാറാണെന്ന് പറഞ്ഞു."
-    },
-    {
-     "title": "WHAT'S AT RISK",
-     "accent": "RISK",
-     "query": "students studying",
-     "en": "Suspensions can halt academic progress and delay degrees.",
-     "ml": "സസ്പെൻഷൻകൾ അക്കാദമിക് പുരോഗതിയെ നിർത്തി, ഡിഗ്രി പൂർത്തിയാക്കാൻ വൈകിപ്പിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young people phone",
-     "en": "Stay updated—any policy change could affect you or your friends right now.",
-     "ml": "അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക—നയത്തിൽ മാറ്റം വന്നാൽ നിങ്ങളുടെ അല്ലെങ്കിൽ സുഹൃത്തുക്കളുടെ പഠനത്തിൽ നേരിട്ട് ബാധിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "41719f4804e0",
-  "created": "2026-12-04T11:25:21+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/fbi-arrests-indian-gangster-major-singh-in-california/article71775886.ece",
-  "headline": "FBI-യാൽ കാലിഫോർണിയയിൽ ഇന്ത്യൻ ഗാംഗ്സ്റ്റർ മേജർ സിംഗ് പിടികൂടി",
-  "hook": "പഞ്ചാബിൽ നിന്നുള്ള അപരാധ ബോസ് അമേരിക്കൻ നിലയിൽ പിടിയിലായി.",
-  "what": "FBI പ്രകാരം, മേജർ സിംഗ്, ജഗ്ഗു ഭഗവന്‍പുരിയാ ഗാംഗുമായി ബന്ധപ്പെട്ടവൻ, കാലിഫോർണിയയിൽ അറസ്റ്റുചെയ്യപ്പെട്ടു. ഈ ഗാംഗ് പഞ്ചാബിൽ ആരംഭിച്ച് അമേരിക്കയും മറ്റ് രാജ്യങ്ങളും ഉൾപ്പെടെ പ്രവർത്തിച്ച ഒരു അന്താരാഷ്ട്ര അപരാധ സംഘടനയാണ്.",
-  "why": "ഇത് അന്തർദേശീയ നിയമം ക്രിമിനൽ നെറ്റ്‌വർക്കുകൾക്കെതിരെ പ്രവർത്തിക്കുന്നതിന്റെ ഉദാഹരണമാണ്, അനിയമ പ്രവർത്തനങ്ങളിൽ നിന്ന് ദൂരം പാലിക്കാൻ യുവാക്കൾക്ക് മുന്നറിയിപ്പ്.",
-  "tags": [
-   "FBI",
-   "gangster",
-   "California",
-   "Punjab",
-   "crime"
-  ],
-  "say": "പഞ്ചാബിൽ നിന്നുള്ള അപരാധ ബോസ്, അമേരിക്കൻ നിലയിൽ പിടിയിലായി. FBI പറയുന്നു, മേജർ സിംഗ്, ജഗ്ഗു ഭഗവന്‍പുരിയാ ഗാംഗുമായി ബന്ധപ്പെട്ടവൻ, കാലിഫോർണിയയിൽ അറസ്റ്റു ചെയ്തു. ഈ ഗാംഗ് പഞ്ചാബിൽ തുടങ്ങിയാണ്, അമേരിക്കയും മറ്റ് രാജ്യങ്ങളും ഉൾപ്പെടെ പ്രവർത്തിച്ച ഒരു അന്താരാഷ്ട്ര അപരാധ സംഘമാണ്. ഇത് അന്തർദേശീയ നിയമം ക്രിമിനൽ നെറ്റ്‌വർക്കുകൾക്കെതിരെ പ്രവർത്തിക്കുന്നതിന്റെ ഉദാഹരണമാണ്. അനിയമ പ്രവർത്തനങ്ങളിൽ നിന്ന് ദൂരം പാലിക്കാൻ യുവാക്കൾക്ക് ഇത് ഒരു മുന്നറിയിപ്പ്.",
-  "ok": true,
-  "tags_en": [
-   "FBI",
-   "gangster",
-   "California",
-   "Punjab",
-   "crime"
-  ],
-  "beats": {
-   "cover": "INDIAN GANGSTER CAUGHT IN USA",
-   "cover_accent": "CAUGHT",
-   "beats": [
-    {
-     "title": "MAJOR GANGSTER CAUGHT?",
-     "accent": "GANGSTER",
-     "query": "handcuffed man",
-     "en": "Did you know a Punjab‑born crime boss was nabbed on U.S. soil?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, പഞ്ചാബിൽ നിന്നുള്ള ക്രൈം ബോസ് അമേരിക്കയിൽ പിടിക്കപ്പെട്ടു?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "map Punjab California",
-     "en": "He isn’t a movie villain – he’s real, and his name is Major Singh.",
-     "ml": "അവൻ സിനിമാ കഥാപാത്രം അല്ല, യഥാർത്ഥം, അദ്ദേഹത്തിന്റെ പേര് മേജർ സിംഗ്."
-    },
-    {
-     "title": "FBI ANNOUNCES ARREST",
-     "accent": "FBI",
-     "query": "FBI press conference",
-     "en": "The FBI confirmed Major Singh’s arrest in California, linking him to the Jaggu Bhagwanpuria gang.",
-     "ml": "FBI പ്രഖ്യാപിച്ചു, മേജർ സിംഗ് കാലിഫോർണിയയിൽ അറസ്റ്റുചെയ്യപ്പെട്ടു, ജഗ്ഗു ഭാഗwanpuria ഗാംഗുമായി ബന്ധമുണ്ട്."
-    },
-    {
-     "title": "TRANSNATIONAL GANG",
-     "accent": "TRANSNATIONAL",
-     "query": "global crime network",
-     "en": "The gang started in Punjab and now operates across the U.S. and other countries.",
-     "ml": "ഈ ഗാംഗ് പഞ്ചാബിൽ ആരംഭിച്ചു, ഇപ്പോൾ യു.എസ്.യും മറ്റു രാജ്യങ്ങളിലുമാണ് പ്രവർത്തിക്കുന്നത്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "It shows global police are cracking down on cross‑border crime, so stay away from illegal groups.",
-     "ml": "ഇത് കാണിക്കുന്നു, അന്തർദേശീയ പോലീസ് ക്രോസ്‑ബോർഡർ കുറ്റകൃത്യങ്ങളെ ലക്ഷ്യമിടുന്നു, അതിനാൽ ഗാംഗ് പ്രവർത്തനങ്ങളിൽ നിന്ന് അകന്ന് ഇരിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6cb51e58303b",
-  "created": "2026-12-04T11:25:30+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/sex-china-trump-sherlock-jensen-huang-grilled-at-senate-hearing-12415080#publisher=newsstand",
-  "headline": "NVIDIAയുടെ ബോസ് ജെൻസൻ ഹുവാങ് ട്രംപ് രണ്ട് തവണ വിളിച്ചതെന്ന് പറഞ്ഞു",
-  "hook": "ടെക് ലോകത്തും രാഷ്ട്രീയത്തിലും അപ്രതീക്ഷിത കോളുകൾ!",
-  "what": "ഒരു സെനറ്റ് ഹിയറിംഗിൽ NVIDIAയുടെ CEO ജെൻസൻ ഹുവാങ് പരിഹാസം നേരിട്ടു. അദ്ദേഹം ട്രംപ് അദ്ദേഹത്തെ രണ്ട് തവണ വിളിച്ചതായി, സ്ഥാനമൊഴിഞ്ഞതിനു ശേഷം വെളിപ്പെടുത്തി.",
-  "why": "ടെക് നേതാക്കളും രാഷ്ട്രീയവുമുള്ള ബന്ധം കാണിക്കുന്നു; യുവാക്കൾക്ക് ഈ രംഗം ശ്രദ്ധിക്കേണ്ടതുണ്ട്.",
-  "tags": [
-   "NVIDIA",
-   "JensenHuang",
-   "Trump",
-   "Senate",
-   "Tech"
-  ],
-  "say": "ടെക് ലോകത്തും രാഷ്ട്രീയത്തിലും അപ്രതീക്ഷിത കോളുകൾ! ഒരു സെനറ്റ് ഹിയറിംഗിൽ NVIDIAയുടെ CEO Jensen Huang പരിഹാസം നേരിട്ടു. അദ്ദേഹം പറഞ്ഞു, Trump രണ്ട് തവണ അദ്ദേഹത്തെ വിളിച്ചതായി. അത് അദ്ദേഹം സ്ഥാനമൊഴിഞ്ഞതിനു ശേഷം വെളിപ്പെടുത്തി. ഇതു കാണിക്കുന്നു, ടെക് നേതാക്കളും രാഷ്ട്രീയവുമുള്ള ബന്ധം. യുവാക്കൾക്ക് ഈ രംഗം ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "NVIDIA",
-   "JensenHuang",
-   "Trump",
-   "SenateHearing",
-   "TechNews"
-  ],
-  "beats": {
-   "cover": "WHEN TRUMP CALLS TECH",
-   "cover_accent": "TRUMP",
-   "beats": [
-    {
-     "title": "SURPRISE CALL?",
-     "accent": "CALL",
-     "query": "phone ringing",
-     "en": "Did you know the head of NVIDIA got a surprise call from a former US president?",
-     "ml": "നിങ്ങൾ അറിയാമോ NVIDIAയുടെ ബോസ് ഒരു മുൻ അമേരിക്കൻ പ്രസിഡന്റിൽ നിന്ന് അപ്രതീക്ഷിത കോളു കിട്ടിയെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "senate hearing",
-     "en": "But actually, it happened right after Jensen Huang stepped down from a Senate hearing where he was mocked.",
-     "ml": "പക്ഷേ, ഇത് നടന്നത് Jensen Huang Senate hearing‑ൽ നിന്ന് stepped down ചെയ്ത ശേഷം, അവിടെ അവനെ ചിരിയിലാക്കുമ്പോൾ തന്നെ."
-    },
-    {
-     "title": "TRUMP CALLS TWICE",
-     "accent": "TRUMP",
-     "query": "phone call",
-     "en": "Huang says Trump called him not once, but twice, right after the hearing.",
-     "ml": "Huang പറയുന്നു, Trump അവനെ ഒരു തവണ മാത്രം അല്ല, രണ്ട് തവണയും, hearing‑ക്ക് ശേഷം വിളിച്ചു."
-    },
-    {
-     "title": "WHY THE DRAMA?",
-     "accent": "DRAMA",
-     "query": "tech politics",
-     "en": "Why does a tech CEO get tangled in politics? Because AI chips drive global power.",
-     "ml": "ടെക് CEO‑ക്ക് രാഷ്ട്രീയത്തിൽ കുടുങ്ങാൻ എന്തുകൊണ്ട്? AI ചിപ്പുകൾ ലോക ശക്തി നിർണ്ണയിക്കുന്നതിനാൽ."
-    },
-    {
-     "title": "WHAT IT MEANS",
-     "accent": "MEANS",
-     "query": "teen smartphone",
-     "en": "For Indian teens, it’s a reminder that the gadgets you love are also political tools.",
-     "ml": "ഇന്ത്യൻ യുവാക്കളെക്കായി, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള ഗാഡ്ജറ്റുകൾ രാഷ്ട്രീയ ഉപകരണങ്ങളുമാണ് എന്ന് ഓർമ്മപ്പെടുത്തലാണ് ഇത്."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "student thinking",
-     "en": "Stay curious, question the tech‑politics crossover, and shape the future yourself.",
-     "ml": "ആകാംക്ഷയോടെ ഇരിക്കുക, ടെക്‑രാഷ്ട്രീയ ബന്ധം ചോദ്യം ചെയ്യുക, ഭാവി നിങ്ങൾ തന്നെ രൂപപ്പെടുത്തൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "aa37a98e1d47",
-  "created": "2026-12-04T11:34:16+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVVoOURGRnRualpfcURObThKNDhfTmhYYXJJUXJYVlI1RlVmZlp0c04yWjVrVXN6NGlyMDQyOGpTT3N2dGI3LVZJR2lRaHNPX0FBVTdQLUNxWWJYNDcxc0gxOXBCdkV0akM1bHl6dDVyZWZqVkhmaWxoRC1nQmhOV0JNcDZseFdONmx2NjZJY2ZmZFgtWVAtc2RxV1puOEJoOExvdno1Q2l1V2xnQi1FV0l2WmllN1BPQ0FObzlVTG85M3FwUXFOLWlhRGthMXN10gHXAUFVX3lxTFBuQ01TczdsUHIxWWliYTc2SmhUSExoMU9yR09IX295MTUxVlRxWEtwbmdSWU1fM2Y0VTlZdVljaWwwSWt6a2JmbzFBU3c0T0ZFb2YyU0FyX3Y0UDNmREhlVVdycXpmZ1NyOEo0bGk2R29qV092OTFZdmhNd1gwYkw4bS1HMGZQaW1iVkdnUEJfUjhIZUVVWWUtTG4xU3g5RUtMdk94bVA1dlhWWGFoWFZSY01FNUJaUUZCRV9mbE9kMkRfblpCVE0tQkVSek5heWdJdk1FQlNn?oc=5",
-  "headline": "മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി; അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല",
-  "hook": "അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല, മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി",
-  "what": "മാതൃഭൂമി മനസ്സിലാക്കലും പുറത്തിറക്കൽ വിവരങ്ങളും ഉണ്ട്. അപൂർവ ലഖിയയുടെ ചലച്ചിത്രത്തിലെ സൈനിക എതിരാളികളെക്കുറിച്ച് അവൾ അറിയുന്നില്ല എന്ന് പറഞ്ഞു. ആദ്യ പ്രതികരണങ്ങൾ സല്മൻ ഖാനെക്കുറിച്ച്, സല്മൻ ഖാൻ ഫെബ്രുവരി 4 പുറത്തിറക്കൽ ഉറപ്പാക്കി, മന്ദഗതി പ്രചാരണങ്ങൾ അവഗണിക്കുന്നു.",
-  "why": "ഇത് പ്രാധാന്യമുള്ളത് കാരണം ചലച്ചിത്രത്തിന് ഉറപ്പായ പുറത്തിറക്കൽ തീയതിയുണ്ട്, ആദ്യ പ്രതികരണങ്ങൾ പ്രസിദ്ധപ്പെടുത്തപ്പെടുന്നു. ഇന്ത്യയിലെ യുവ നിരീക്ഷകർ പുറത്തിറക്കലുകളെക്കുറിച്ച് തറപ്പ് വിവരങ്ങൾ പിന്തുടരുമെന്ന് പ്രതീക്ഷിക്കുന്നു.",
-  "tags": [
-   "മാതൃഭൂമി",
-   "സല്മൻ ഖാൻ",
-   "അപൂർവ ലഖിയ",
-   "ചലച്ചിത്രം",
-   "ഇന്ററന്റം"
-  ],
-  "say": "അപൂർവ ലഖിയയ്ക്ക് സൈനിക എതിരാളികളെക്കുറിച്ച് അറിയില്ല, പക്ഷേ മാതൃഭൂമി പുറത്തിറക്കൽ ഉറപ്പായി. മാതൃഭൂമി ചലച്ചിത്രത്തിന്റെ റിലീസ് വിവരങ്ങൾ പുറപ്പെടുവിച്ചു. അപൂർവ ലഖിയയുടെ സിനിമയിൽ സൈനിക എതിരാളികളെപ്പറ്റി അവൾ അറിയുന്നില്ലെന്ന് പറഞ്ഞിട്ടുണ്ട്. ആദ്യ പ്രതികരണങ്ങൾ സല്മൻ ഖാനെക്കുറിച്ചാണ്, ഫെബ്രുവരി 4 റിലീസ് ഉറപ്പായി, മന്ദഗതി പ്രചാരണങ്ങൾ അവഗണിക്കുന്നു. ഇത് പ്രധാനമാണ്, കാരണം സിനിമയുടെ റിലീസ് തീയതി ഉറപ്പാണ്, ആദ്യ പ്രതികരണങ്ങൾ പുറത്തുവരുന്നു. ഇന്ത്യയിലെ യുവ നിരീക്ഷകർ ഈ വിവരങ്ങൾ ശ്രദ്ധിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "maatrubhumi",
-   "salman khan",
-   "apoorva lakhia",
-   "movierelease",
-   "entertainment"
-  ],
-  "beats": {
-   "cover": "MAATRUBHUMI RELEASE CONFIRMED!",
-   "cover_accent": "RELEASE",
-   "beats": [
-    {
-     "title": "MUST WATCH?",
-     "accent": "WATCH",
-     "query": "movie poster",
-     "en": "Is the new Salman Khan film finally hitting screens?",
-     "ml": "പുതിയ സൽമാൻ ഖാൻ ചിത്രം സ്ക്രീനിൽ വരുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "director interview",
-     "en": "But actually, the director says he knows nothing about any defence issues.",
-     "ml": "എന്നാൽ, ഡയറക്ടർ പറയുന്നു, പ്രതിരോധ പ്രശ്നങ്ങളെക്കുറിച്ച് അവന്‍ ഒന്നും അറിയില്ല."
-    },
-    {
-     "title": "DEFENCE OBJECTIONS?",
-     "accent": "DEFENCE",
-     "query": "military protest",
-     "en": "Reports claimed defence objections, yet Apoorva Lakhia says he’s clueless.",
-     "ml": "പ്രതിരോധവിരുദ്ധ اعتراضകൾ റിപ്പോർട്ട് ചെയ്തു, പക്ഷേ അപൂർവ ലഖിയ പറയുന്നു, അവന്‍ ഒന്നും അറിയില്ല."
-    },
-    {
-     "title": "SALMAN PRAISE",
-     "accent": "SALMAN",
-     "query": "fans cheering",
-     "en": "Early reactions are buzzing, fans love Salman’s performance.",
-     "ml": "ആദ്യ പ്രതികരണങ്ങൾ ചൂടേറിയിട്ടുണ്ട്, ഫാൻമാർ സൽമാന്റെ പ്രകടനം ഇഷ്ടപ്പെട്ടു."
-    },
-    {
-     "title": "DEC 4 RELEASE",
-     "accent": "DEC",
-     "query": "calendar date",
-     "en": "Salman himself confirmed the release on December 4 and shut down delay rumors.",
-     "ml": "സൽമാൻ തന്നെ ഡിസംബർ 4 റിലീസ് ഉറപ്പിച്ചു, വൈകി എന്ന റൂംറുകൾ തള്ളിക്കളഞ്ഞു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching",
-     "en": "So you can mark your calendar and follow live updates for the biggest Bollywood splash.",
-     "ml": "അതിനാൽ നിങ്ങൾക്ക് കലണ്ടറിൽ അടയാളം വെക്കാം, ലൈവ് അപ്ഡേറ്റുകൾ പിന്തുടർന്ന് ഏറ്റവും വലിയ ബോളിവുഡ് ചിത്രം കാണാം."
     }
    ],
    "ml_ok": true
