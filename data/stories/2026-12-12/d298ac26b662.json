@@ -1,0 +1,85 @@
+{
+ "id": "d298ac26b662",
+ "created": "2026-12-12T16:31:10+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/pinarayi-vijayan-criticises-udf-kk-muhammed-event-ptikjzibkkr",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "Pinarayi Vijayan Questions Congress Over Hosting Archaeologist K K Muhammed",
+  "hook": "A political debate has sparked in Kerala over an event featuring an archaeologist.",
+  "what": "CPI(M) leader Pinarayi Vijayan has criticized the Congress party for hosting an event with archaeologist K K Muhammed. He questioned the party's secular stance regarding the Babri Masjid issue.",
+  "why": "It shows how key political leaders in Kerala continue to debate secularism and past controversies.",
+  "tags": [
+   "KeralaPolitics",
+   "PinarayiVijayan",
+   "Congress",
+   "BabriMasjid"
+  ]
+ },
+ "ml": {
+  "headline": "കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ചതിൽ കോൺഗ്രസിനെ വിമർശിച്ച് പിണറായി വിജയൻ",
+  "hook": "കോൺഗ്രസിന്റെ മതേതര നിലപാടിനെ ചോദ്യം ചെയ്ത് പിണറായി വിജയൻ രംഗത്ത്.",
+  "what": "പുരാവസ്തു ഗവേഷകൻ കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ച് പരിപാടി സംഘടിപ്പിച്ചതിൽ കോൺഗ്രസിനെ CPI(M) നേതാവ് പിണറായി വിജയൻ വിമർശിച്ചു. ബാബറി മസ്ജിദ് വിഷയത്തിലെ പാർട്ടിയുടെ മതേതര നിലപാടിനെയും അദ്ദേഹം ചോദ്യം ചെയ്തു.",
+  "why": "കേരളത്തിലെ രാഷ്ട്രീയ പാർട്ടികൾക്കിടയിൽ നടക്കുന്ന പ്രധാന ചർച്ചകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
+  "tags": [
+   "കേരളരാഷ്ട്രീയം",
+   "പിണറായിവിജയൻ",
+   "കോൺഗ്രസ്",
+   "ബാബറിമസ്ജിദ്"
+  ],
+  "say": "കോൺഗ്രസിന്റെ മതേതര നിലപാടിനെ ചോദ്യം ചെയ്ത്, പിണറായി വിജയൻ രംഗത്ത് എത്തിയിരിക്കുകയാണ്. പുരാവസ്തു ഗവേഷകൻ കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ച് ഒരു പരിപാടി നടത്തിയതിനാണ്, CPI(M) നേതാവ് പിണറായി വിജയൻ കോൺഗ്രസിനെ വിമർശിച്ചത്. ബാബറി മസ്ജിദ് വിഷയത്തിൽ കോൺഗ്രസിന്റെ നിലപാട് എന്താണെന്ന് അദ്ദേഹം ചോദിച്ചു. കേരളത്തിലെ പ്രധാന രാഷ്ട്രീയ ചർച്ചകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ, ഈ വാർത്ത നിങ്ങളെ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "KeralaPolitics",
+   "PinarayiVijayan",
+   "Congress",
+   "BabriMasjid"
+  ]
+ },
+ "beats": {
+  "cover": "KERALA'S NEW SECULARISM DEBATE",
+  "cover_accent": "SECULARISM",
+  "beats": [
+   {
+    "title": "ARCHAEOLOGY SPARKING POLITICS?",
+    "accent": "POLITICS",
+    "query": "ancient ruins excavation",
+    "en": "Can an archaeology event spark a heated political debate in Kerala? That is exactly what just unfolded.",
+    "ml": "ഒരു ആർക്കിയോളജി ഇവന്റ് കേരളത്തിൽ വലിയൊരു രാഷ്ട്രീയ വിവാദത്തിന് കാരണമാകുമോ? അതാണ് ഇപ്പോൾ സംഭവിച്ചിരിക്കുന്നത്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "political press conference",
+    "en": "The issue began after the Congress party hosted an event featuring archaeologist K K Muhammed.",
+    "ml": "പ്രമുഖ ആർക്കിയോളജിസ്റ്റ് K K Muhammed പങ്കെടുത്ത ഒരു പരിപാടി Congress പാർട്ടി സംഘടിപ്പിച്ചതോടെയാണ് പ്രശ്നങ്ങൾ തുടങ്ങിയത്."
+   },
+   {
+    "title": "PINARAYI QUESTIONS CONGRESS",
+    "accent": "QUESTIONS",
+    "query": "politician speaking microphone",
+    "en": "According to reports, CPI(M) leader Pinarayi Vijayan strongly criticized the Congress for hosting him.",
+    "ml": "അദ്ദേഹത്തെ ക്ഷണിച്ചതിൽ Congress പാർട്ടിയെ CPI(M) നേതാവ് Pinarayi Vijayan പരസ്യമായി വിമർശിച്ചു."
+   },
+   {
+    "title": "SECULAR STANCE QUESTIONED",
+    "accent": "SECULAR",
+    "query": "historical mosque architecture",
+    "en": "He specifically questioned the Congress party's secular stance regarding the Babri Masjid issue.",
+    "ml": "Babri Masjid വിഷയവുമായി ബന്ധപ്പെടുത്തി, Congress പാർട്ടിയുടെ മതേതര നിലപാടിനെത്തന്നെ അദ്ദേഹം ചോദ്യം ചെയ്തു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "voters crowd debate",
+    "en": "This incident shows how top leaders in Kerala continue to actively debate secularism and past controversies.",
+    "ml": "മതേതരത്വത്തെക്കുറിച്ചും പഴയ വിവാദങ്ങളെക്കുറിച്ചും കേരളത്തിലെ രാഷ്ട്രീയ നേതാക്കൾ ഇപ്പോഴും വലിയ ചർച്ചകൾ നടത്തുന്നു എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

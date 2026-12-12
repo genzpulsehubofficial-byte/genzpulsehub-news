@@ -1,5 +1,185 @@
 [
  {
+  "id": "d6873e34cdeb",
+  "created": "2026-12-12T16:28:20+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1RuazIxWkJxZXJfM2kyekM4ZlpPTjhXY2ZldlhnUVJzN0R4Ml96UWpSTkhKMEtTNkVKM3R6RnRUSHloaXA5ZHhnQnBsbEFaRG9rSklDcnNSRWx3R0ZwMG1XYVl6Q0VHSnMwYVpHN05sMGExMWVCVDVycFNyUk1TV1Vldw?oc=5",
+  "headline": "Dune: Part Three Advance Bookings Open As First Reviews Drop",
+  "hook": "Ticket counters are officially open for Denis Villeneuve's sci-fi finale.",
+  "what": "Advance ticket sales for 'Dune: Part Three' have now gone live. Early reviews have also landed, with critics highlighting massive action spectacles alongside performances from Timothée Chalamet and Zendaya.",
+  "why": "Movie fans tracking the conclusion of the sci-fi trilogy can now reserve their theater seats early.",
+  "tags": [
+   "DunePartThree",
+   "TimotheeChalamet",
+   "Zendaya",
+   "Entertainment"
+  ],
+  "beats": {
+   "cover": "DUNE 3 TICKETS ARE LIVE",
+   "cover_accent": "LIVE",
+   "beats": [
+    {
+     "title": "THE FINAL BATTLE?",
+     "accent": "BATTLE",
+     "query": "desert sand dunes",
+     "en": "Ready to head back to the desert planet one last time?",
+     "ml": "മരുഭൂമിയുടെ ആ ലോകത്തേക്ക് അവസാനമായി ഒരു യാത്രയ്ക്ക് നിങ്ങൾ റെഡിയാണോ?"
+    },
+    {
+     "title": "THE FINALE ARRIVES",
+     "accent": "FINALE",
+     "query": "cinematic movie screen",
+     "en": "Denis Villeneuve's epic sci-fi finale, Dune: Part Three, has officially hit the headlines.",
+     "ml": "Denis Villeneuve ഒരുക്കുന്ന വമ്പൻ sci-fi finale, Dune: Part Three ഇതാ എത്തിക്കഴിഞ്ഞു."
+    },
+    {
+     "title": "BOOKINGS ARE LIVE",
+     "accent": "BOOKINGS",
+     "query": "smartphone booking app",
+     "en": "Advance ticket sales for the film have now officially gone live worldwide.",
+     "ml": "ചിത്രത്തിന്റെ advance ticket ബുക്കിങ് ഇപ്പോൾ ഔദ്യോഗികമായി തുടങ്ങിയിരിക്കുകയാണ്."
+    },
+    {
+     "title": "FIRST REVIEWS DROP",
+     "accent": "REVIEWS",
+     "query": "movie theater audience",
+     "en": "Early reviews are out, praising massive action spectacles alongside performances from Timothée Chalamet and Zendaya.",
+     "ml": "ആദ്യ reviews ഇപ്പോൾ പുറത്തുവന്നു. Timothée Chalamet, Zendaya എന്നിവരുടെ പ്രകടനങ്ങളും വമ്പൻ action രംഗങ്ങളും ഗംഭീരമാണെന്നാണ് critics പറയുന്നത്."
+    },
+    {
+     "title": "GRAB YOUR SEATS",
+     "accent": "SEATS",
+     "query": "empty cinema seats",
+     "en": "If you are tracking the conclusion of this sci-fi trilogy, you can now reserve your theater seats early.",
+     "ml": "ഈ sci-fi trilogy-യുടെ ക്ലൈമാക്സ് കാണാൻ കാത്തിരിക്കുന്ന fans-ന് തിയേറ്റർ സീറ്റുകൾ ഇപ്പോൾ തന്നെ ബുക്ക് ചെയ്യാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d298ac26b662",
+  "created": "2026-12-12T16:31:10+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/pinarayi-vijayan-criticises-udf-kk-muhammed-event-ptikjzibkkr",
+  "headline": "Pinarayi Vijayan Questions Congress Over Hosting Archaeologist K K Muhammed",
+  "hook": "A political debate has sparked in Kerala over an event featuring an archaeologist.",
+  "what": "CPI(M) leader Pinarayi Vijayan has criticized the Congress party for hosting an event with archaeologist K K Muhammed. He questioned the party's secular stance regarding the Babri Masjid issue.",
+  "why": "It shows how key political leaders in Kerala continue to debate secularism and past controversies.",
+  "tags": [
+   "KeralaPolitics",
+   "PinarayiVijayan",
+   "Congress",
+   "BabriMasjid"
+  ],
+  "beats": {
+   "cover": "KERALA'S NEW SECULARISM DEBATE",
+   "cover_accent": "SECULARISM",
+   "beats": [
+    {
+     "title": "ARCHAEOLOGY SPARKING POLITICS?",
+     "accent": "POLITICS",
+     "query": "ancient ruins excavation",
+     "en": "Can an archaeology event spark a heated political debate in Kerala? That is exactly what just unfolded.",
+     "ml": "ഒരു ആർക്കിയോളജി ഇവന്റ് കേരളത്തിൽ വലിയൊരു രാഷ്ട്രീയ വിവാദത്തിന് കാരണമാകുമോ? അതാണ് ഇപ്പോൾ സംഭവിച്ചിരിക്കുന്നത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "political press conference",
+     "en": "The issue began after the Congress party hosted an event featuring archaeologist K K Muhammed.",
+     "ml": "പ്രമുഖ ആർക്കിയോളജിസ്റ്റ് K K Muhammed പങ്കെടുത്ത ഒരു പരിപാടി Congress പാർട്ടി സംഘടിപ്പിച്ചതോടെയാണ് പ്രശ്നങ്ങൾ തുടങ്ങിയത്."
+    },
+    {
+     "title": "PINARAYI QUESTIONS CONGRESS",
+     "accent": "QUESTIONS",
+     "query": "politician speaking microphone",
+     "en": "According to reports, CPI(M) leader Pinarayi Vijayan strongly criticized the Congress for hosting him.",
+     "ml": "അദ്ദേഹത്തെ ക്ഷണിച്ചതിൽ Congress പാർട്ടിയെ CPI(M) നേതാവ് Pinarayi Vijayan പരസ്യമായി വിമർശിച്ചു."
+    },
+    {
+     "title": "SECULAR STANCE QUESTIONED",
+     "accent": "SECULAR",
+     "query": "historical mosque architecture",
+     "en": "He specifically questioned the Congress party's secular stance regarding the Babri Masjid issue.",
+     "ml": "Babri Masjid വിഷയവുമായി ബന്ധപ്പെടുത്തി, Congress പാർട്ടിയുടെ മതേതര നിലപാടിനെത്തന്നെ അദ്ദേഹം ചോദ്യം ചെയ്തു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "voters crowd debate",
+     "en": "This incident shows how top leaders in Kerala continue to actively debate secularism and past controversies.",
+     "ml": "മതേതരത്വത്തെക്കുറിച്ചും പഴയ വിവാദങ്ങളെക്കുറിച്ചും കേരളത്തിലെ രാഷ്ട്രീയ നേതാക്കൾ ഇപ്പോഴും വലിയ ചർച്ചകൾ നടത്തുന്നു എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "5463ed7c4649",
+  "created": "2026-12-12T16:31:47+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnVxOGVfTWFGcWcyVm5xVk9NanNDN0hndzZBZWduekpDU0ZZUF9VVGRTOVhVSk80S2lLdGtyVDBjbHJ0UGhKZjNSQjUtTExBZGFfcGRaNEE0NVRYczRQVjViS2ZGenlwa1ZjLWZDazhiVno4SGx6VEpEMXJXNDBDb0pYUHl6QXpWTnFJY3Z6dkYtazlpXzl0LXVFRzI3WEVFYWhsRGlxZERaZw?oc=5",
+  "headline": "Aloshi lights up Kozhikode Beach with a lively performance",
+  "hook": "A beach concert turned into a musical night for locals",
+  "what": "Singer Aloshi performed at Kozhikode Beach, delivering a set that captivated the crowd. The audience responded enthusiastically throughout the show.",
+  "why": "Live music events like this showcase local talent and offer a fun, free outing for teens. Keep an eye on upcoming beach concerts for fresh entertainment.",
+  "tags": [
+   "Aloshi",
+   "KozhikodeBeach",
+   "LiveMusic",
+   "Concert"
+  ],
+  "beats": {
+   "cover": "BEACH VIBES: ALOSI LIVE",
+   "cover_accent": "VIBES",
+   "beats": [
+    {
+     "title": "BEACH CONCERT MAGIC",
+     "accent": "MAGIC",
+     "query": "Kozhikode beach night",
+     "en": "Ever wondered what a sunset concert on Kozhikode Beach looks like?",
+     "ml": "Kozhikode beach-ലെ സന്ധ്യാസമയത്തിൽ ഒരു കോൺസേർട്ട് എങ്ങനെയിരിക്കും എന്ന് നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "singer on stage",
+     "en": "But actually, it was singer Aloshi who turned the sand into a stage.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ഗായകൻ Aloshi മണലിനെ സ്റ്റേജാക്കി മാറ്റി."
+    },
+    {
+     "title": "ALOSI'S PERFORMANCE",
+     "accent": "ALOSI",
+     "query": "singer performing live",
+     "en": "He delivered a lively set that kept the waves humming along.",
+     "ml": "അവൻ ഒരു ഊർജ്ജസ്വലമായ സജ്ജം അവതരിപ്പിച്ചു, തിരകൾ പോലും താളം പിടിച്ചു."
+    },
+    {
+     "title": "CROWD GOES WILD",
+     "accent": "WILD",
+     "query": "crowd cheering beach",
+     "en": "The crowd cheered, danced, and sang along the whole night.",
+     "ml": "പ്രേക്ഷകർ മുഴുവൻ രാത്രി ചീറി, നൃത്തം ചെയ്തു, ഗാനംപാടി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers enjoying concert",
+     "en": "Free beach concerts showcase local talent and give teens a fun, safe hangout.",
+     "ml": "ഇത്തരമൊരു സൗജന്യ ബീച്ച് കോൺസേർട്ട് പ്രാദേശിക പ്രതിഭയെ പ്രദർശിപ്പിക്കുകയും, ടെൻസുകൾക്ക് സുരക്ഷിതവും രസകരവുമായ ഇടം നൽകുകയും ചെയ്യുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "521d206c3984",
   "created": "2026-12-11T23:42:05+05:30",
   "category": "headlines",
@@ -2305,196 +2485,6 @@
      "query": "young voters",
      "en": "For Indian teens, the shift may affect jobs, education and UPI services in Punjab.",
      "ml": "ഇത് യുവജനങ്ങളുടെ ജോലി, വിദ്യാഭ്യാസം, UPI സേവനങ്ങൾ എന്നിവയെ ബാധിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "0b58c93a8274",
-  "created": "2026-12-04T14:17:11+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The News Mill",
-  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVRoT1c4U0kzVG1VUmFYS2VKZ0RrZEJCUjJqZ3FPNTY4eWVjQTVOeHlXaEF0TDlxNEM1aHRZVTU0NEVvN1lDMngzdTVhdlVsbHY1dTR6YzdndUttWW1lUklMMXRBR0Rvb0s5cTJoaUZCdkxuQWswUjg1NWwyMWYyd252VEl2MWZ3eG90QXV0MUF6SHQxODZr?oc=5",
-  "headline": "Aaryan Saini clinches BGMI Solo Legends Season 2 title",
-  "hook": "The solo battleground just got a new champion.",
-  "what": "Aaryan Saini emerged victorious in the second season of BGMI Solo Legends, scoring 43 points to secure the top spot. The tournament concluded with his win.",
-  "why": "His triumph showcases the growing esports scene in India and can motivate teens to improve their gaming skills.",
-  "tags": [
-   "BGMI",
-   "gaming",
-   "esports",
-   "season2",
-   "champion"
-  ],
-  "beats": {
-   "cover": "BGMI'S NEW SOLO KING",
-   "cover_accent": "SOLO",
-   "beats": [
-    {
-     "title": "NEW CHAMPION?",
-     "accent": "CHAMPION",
-     "query": "gaming tournament",
-     "en": "The solo battleground just got a new champion.",
-     "ml": "Solo battleground-ൽ ഒരു പുതിയ ചാമ്പ്യൻ വന്നിട്ടുണ്ടു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "player victory",
-     "en": "Aaryan Saini took the Solo Legends Season 2 crown with 43 points.",
-     "ml": "Aaryan Saini 43 പോയിന്റ് നേടി Solo Legends Season 2-ന്റെ ക്രൗൺ പിടിച്ചു."
-    },
-    {
-     "title": "POINTS MATTER",
-     "accent": "POINTS",
-     "query": "scoreboard numbers",
-     "en": "He outscored all rivals, finishing at the top of the leaderboard.",
-     "ml": "അവൻ എല്ലാ എതിരാളികളെയും മറികടന്ന്, ലീഡർബോർഡിന്റെ മുകളിൽ എത്തിയു."
-    },
-    {
-     "title": "ESPORTS RISE",
-     "accent": "ESPORTS",
-     "query": "esports arena",
-     "en": "His win highlights how fast esports is growing across India.",
-     "ml": "ഇത് ഇന്ത്യയിൽ esports എത്ര വേഗത്തിൽ വളരുന്നുവെന്ന് കാണിക്കുന്നു."
-    },
-    {
-     "title": "YOUR TURN?",
-     "accent": "TURN",
-     "query": "teen gamer",
-     "en": "If you love BGMI, this shows you can aim for the top too.",
-     "ml": "നീ BGMI ഇഷ്ടപ്പെടുന്നുവെങ്കിൽ, നീയും മുകളിൽ എത്താൻ ശ്രമിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "32865868a1b1",
-  "created": "2026-12-04T14:17:20+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/explosion-at-guruvayur-flat-two-dead-three-injured-eonmmdw2",
-  "headline": "Gas cylinder blast kills two, injures three in Guruvayur flat",
-  "hook": "A sudden explosion at a Guruvayur apartment left families grieving.",
-  "what": "A gas cylinder exploded around midday at the Suryamadhavam building in Guruvayur. The blast killed two people and wounded three others. It also damaged several apartments and caused the lift to fall.",
-  "why": "Such incidents highlight the need for proper handling of gas cylinders, especially in shared housing. Teens should ensure safety checks and report any leaks promptly.",
-  "tags": [
-   "Guruvayur",
-   "gasblast",
-   "safety",
-   "news",
-   "India"
-  ],
-  "beats": {
-   "cover": "GURUVAYUR FLAT BLAST: WHAT REALLY HAPPENED?",
-   "cover_accent": "BLAST",
-   "beats": [
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "WHAT",
-     "query": "apartment explosion",
-     "en": "A sudden blast ripped through a Guruvayur flat, leaving families in shock.",
-     "ml": "Guruvayur‑ലെ ഒരു ഫ്ലാറ്റിൽ അപ്രതീക്ഷിതമായി പൊട്ടിത്തെറിച്ചു, കുടുംബങ്ങൾ ഞെട്ടി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "gas cylinder",
-     "en": "It wasn't a bomb – a gas cylinder in the Suryamadhavam building blew up.",
-     "ml": "ബോംബ് അല്ല, സൂര്യമാധവം കെട്ടിടത്തിലെ ഗ്യാസ് സിലിണ്ടർ പൊട്ടിയതാണ്."
-    },
-    {
-     "title": "THE BLOWUP",
-     "accent": "BLOWUP",
-     "query": "lift falling",
-     "en": "The explosion killed two, injured three, shattered walls and even sent the lift crashing down.",
-     "ml": "പോക്കിൽ രണ്ട് പേർ മരിച്ചു, മൂന്ന് പേർക്ക് പരിക്ക്, മതിലുകൾ പൊട്ടിയതും ലിഫ്റ്റ് വീണതും."
-    },
-    {
-     "title": "SAFETY CHECKS",
-     "accent": "SAFETY",
-     "query": "gas safety",
-     "en": "Improper handling of cylinders in shared flats is the main risk – regular checks can stop tragedies.",
-     "ml": "പങ്കിടം ഫ്ലാറ്റുകളിൽ സിലിണ്ടറുകൾ ശരിയായി കൈകാര്യം ചെയ്യാത്തതാണു അപകടം, പതിവായി പരിശോധനകൾ നടത്തണം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen safety",
-     "en": "For teens, spotting leaks and reporting them can protect your home and friends.",
-     "ml": "നീ ഒരു ടെൻ, ലീക്ക് കണ്ടാൽ ഉടൻ റിപ്പോർട്ട് ചെയ്യൂ, വീട്ടും സുഹൃത്തുക്കളും സുരക്ഷിതമാകും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d82480d8dccc",
-  "created": "2026-12-04T12:36:43+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "ANI News",
-  "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakZmM2o0czFXa1V4dmlrM0poSU1QQVEwWmRFbUI5eWlyTkRLRWhyNUdfZ1RJX1RwanNfZXJSanVlWlBFZW1rc3ZEVTVXRjFBU04ybUh5TC1JWklpb2xPa1ZtV29RNTRWM2VGdUZKYS1hdXFXNFdwNElkVnptT2FVS2ZDbm0wZEFENUVMZ2VTR0VPazAzdldBQUQ1MUVlMDIwckltY1B3RnlxYU10TkszanlR?oc=5",
-  "headline": "Aaryan Saini wins BGMI Solo Legends Season 2",
-  "hook": "The solo showdown just got a new king.",
-  "what": "Aaryan Saini was crowned the champion of the BGMI Solo Legends Season 2 tournament. The victory was announced by the organizers.",
-  "why": "BGMI remains a top game among Indian teens, and the win highlights the competitive scene they can follow or join. Keep an eye on upcoming matches for more excitement.",
-  "tags": [
-   "BGMI",
-   "gaming",
-   "solo",
-   "champion",
-   "tournament"
-  ],
-  "beats": {
-   "cover": "NEW BGMI CHAMPION REVEALED",
-   "cover_accent": "CHAMPION",
-   "beats": [
-    {
-     "title": "NEW KING?",
-     "accent": "KING",
-     "query": "gaming arena",
-     "en": "The solo showdown just got a new king.",
-     "ml": "Solo showdown‑ൽ പുതിയ രാജാവ് വന്നിരിക്കുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "player portrait",
-     "en": "Aaryan Saini clinched the BGMI Solo Legends Season 2 crown.",
-     "ml": "Aaryan Saini BGMI Solo Legends Season 2 ചാമ്പ്യൻ ആയി."
-    },
-    {
-     "title": "THE TOURNAMENT",
-     "accent": "TOURNAMENT",
-     "query": "e‑sports stage",
-     "en": "The event pitted the nation’s best solo players against each other.",
-     "ml": "ഇവിടെ ഇന്ത്യയിലെ മികച്ച സോളോ പ്ലെയർമാർ തമ്മിൽ മത്സരം ചെയ്തു."
-    },
-    {
-     "title": "THE VICTORY",
-     "accent": "VICTORY",
-     "query": "winner trophy",
-     "en": "After intense rounds, Aaryan emerged on top, lifting the trophy.",
-     "ml": "തീവ്രമായ റൗണ്ടുകൾക്ക് ശേഷം, Aaryan വിജയിച്ചു, ട്രോഫി ഉയർത്തി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen gamers",
-     "en": "BGMI is still a top game for Indian teens, and his win shows the path to go pro.",
-     "ml": "BGMI ഇപ്പോഴും ഇന്ത്യൻ ടെൻസിനുള്ള ടോപ്പ് ഗെയിം ആണ്, ഈ വിജയം പ്രൊഫഷണൽ ആകാൻ വഴികാട്ടി."
-    },
-    {
-     "title": "LOOK AHEAD",
-     "accent": "AHEAD",
-     "query": "upcoming matches",
-     "en": "Stay tuned for the next season’s battles and maybe see you in the arena.",
-     "ml": "അടുത്ത സീസൺ മത്സരങ്ങൾ കാത്തിരിക്കൂ, നിങ്ങളും അരീനയിൽ കാണാം."
     }
    ],
    "ml_ok": true

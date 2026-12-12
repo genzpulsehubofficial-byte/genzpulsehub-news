@@ -1,0 +1,85 @@
+{
+ "id": "d6873e34cdeb",
+ "created": "2026-12-12T16:28:20+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Sacnilk",
+ "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1RuazIxWkJxZXJfM2kyekM4ZlpPTjhXY2ZldlhnUVJzN0R4Ml96UWpSTkhKMEtTNkVKM3R6RnRUSHloaXA5ZHhnQnBsbEFaRG9rSklDcnNSRWx3R0ZwMG1XYVl6Q0VHSnMwYVpHN05sMGExMWVCVDVycFNyUk1TV1Vldw?oc=5",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "Dune: Part Three Advance Bookings Open As First Reviews Drop",
+  "hook": "Ticket counters are officially open for Denis Villeneuve's sci-fi finale.",
+  "what": "Advance ticket sales for 'Dune: Part Three' have now gone live. Early reviews have also landed, with critics highlighting massive action spectacles alongside performances from Timothée Chalamet and Zendaya.",
+  "why": "Movie fans tracking the conclusion of the sci-fi trilogy can now reserve their theater seats early.",
+  "tags": [
+   "DunePartThree",
+   "TimotheeChalamet",
+   "Zendaya",
+   "Entertainment"
+  ]
+ },
+ "ml": {
+  "headline": "ഡ്യൂൺ: പാർട്ട് ത്രീ അഡ്വാൻസ് ബുക്കിങ് തുടങ്ങി; ആദ്യ റിവ്യൂകളും എത്തി",
+  "hook": "ബിഗ് സ്ക്രീൻ വിസ്മയം കാണാൻ കാത്തിരിക്കുന്നവർക്കായി ടിക്കറ്റ് ബുക്കിങ് തുടങ്ങി.",
+  "what": "'ഡ്യൂൺ: പാർട്ട് ത്രീ' സിനിമയുടെ അഡ്വാൻസ് ടിക്കറ്റ് ബുക്കിങ് ആരംഭിച്ചു. തിമോത്തി ഷാലമേ, സെൻഡയ എന്നിവരുടെ അഭിനയത്തെയും വമ്പൻ വിഷ്വലുകളെയും പരാമർശിച്ചുള്ള ആദ്യ നിരൂപണങ്ങളും പുറത്തുവന്നു.",
+  "why": "തിയേറ്ററിൽ ചിത്രം കാണാൻ ആഗ്രഹിക്കുന്ന സിനിമാപ്രേമികൾക്ക് ഇപ്പോൾത്തന്നെ സീറ്റുകൾ മുൻകൂട്ടി ഉറപ്പാക്കാം.",
+  "tags": [
+   "DunePartThree",
+   "സിനിമ",
+   "ഹോളിവുഡ്",
+   "എന്റർടൈൻമെന്റ്"
+  ],
+  "say": "ബിഗ് സ്ക്രീൻ വിസ്മയം കാണാൻ കാത്തിരിക്കുന്നവർക്കായി, ഇതാ ടിക്കറ്റ് booking തുടങ്ങി. Dune: Part Three സിനിമയുടെ advance ticket booking ആരംഭിച്ചു. Timothée Chalamet, Zendaya എന്നിവരുടെ അഭിനയത്തെയും, വമ്പൻ visuals-നെയും പരാമർശിച്ചുള്ള ആദ്യ reviews പുറത്തുവന്നു കഴിഞ്ഞു. Theater-ൽ ചിത്രം കാണാൻ ആഗ്രഹിക്കുന്ന സിനിമ പ്രേമികൾക്ക്, ഇപ്പോൾത്തന്നെ സീറ്റുകൾ ഉറപ്പാക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "DunePartThree",
+   "TimotheeChalamet",
+   "Zendaya",
+   "Entertainment"
+  ]
+ },
+ "beats": {
+  "cover": "DUNE 3 TICKETS ARE LIVE",
+  "cover_accent": "LIVE",
+  "beats": [
+   {
+    "title": "THE FINAL BATTLE?",
+    "accent": "BATTLE",
+    "query": "desert sand dunes",
+    "en": "Ready to head back to the desert planet one last time?",
+    "ml": "മരുഭൂമിയുടെ ആ ലോകത്തേക്ക് അവസാനമായി ഒരു യാത്രയ്ക്ക് നിങ്ങൾ റെഡിയാണോ?"
+   },
+   {
+    "title": "THE FINALE ARRIVES",
+    "accent": "FINALE",
+    "query": "cinematic movie screen",
+    "en": "Denis Villeneuve's epic sci-fi finale, Dune: Part Three, has officially hit the headlines.",
+    "ml": "Denis Villeneuve ഒരുക്കുന്ന വമ്പൻ sci-fi finale, Dune: Part Three ഇതാ എത്തിക്കഴിഞ്ഞു."
+   },
+   {
+    "title": "BOOKINGS ARE LIVE",
+    "accent": "BOOKINGS",
+    "query": "smartphone booking app",
+    "en": "Advance ticket sales for the film have now officially gone live worldwide.",
+    "ml": "ചിത്രത്തിന്റെ advance ticket ബുക്കിങ് ഇപ്പോൾ ഔദ്യോഗികമായി തുടങ്ങിയിരിക്കുകയാണ്."
+   },
+   {
+    "title": "FIRST REVIEWS DROP",
+    "accent": "REVIEWS",
+    "query": "movie theater audience",
+    "en": "Early reviews are out, praising massive action spectacles alongside performances from Timothée Chalamet and Zendaya.",
+    "ml": "ആദ്യ reviews ഇപ്പോൾ പുറത്തുവന്നു. Timothée Chalamet, Zendaya എന്നിവരുടെ പ്രകടനങ്ങളും വമ്പൻ action രംഗങ്ങളും ഗംഭീരമാണെന്നാണ് critics പറയുന്നത്."
+   },
+   {
+    "title": "GRAB YOUR SEATS",
+    "accent": "SEATS",
+    "query": "empty cinema seats",
+    "en": "If you are tracking the conclusion of this sci-fi trilogy, you can now reserve your theater seats early.",
+    "ml": "ഈ sci-fi trilogy-യുടെ ക്ലൈമാക്സ് കാണാൻ കാത്തിരിക്കുന്ന fans-ന് തിയേറ്റർ സീറ്റുകൾ ഇപ്പോൾ തന്നെ ബുക്ക് ചെയ്യാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "5463ed7c4649",
+ "created": "2026-12-12T16:31:47+05:30",
+ "category": "entertainment",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnVxOGVfTWFGcWcyVm5xVk9NanNDN0hndzZBZWduekpDU0ZZUF9VVGRTOVhVSk80S2lLdGtyVDBjbHJ0UGhKZjNSQjUtTExBZGFfcGRaNEE0NVRYczRQVjViS2ZGenlwa1ZjLWZDazhiVno4SGx6VEpEMXJXNDBDb0pYUHl6QXpWTnFJY3Z6dkYtazlpXzl0LXVFRzI3WEVFYWhsRGlxZERaZw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Aloshi lights up Kozhikode Beach with a lively performance",
+  "hook": "A beach concert turned into a musical night for locals",
+  "what": "Singer Aloshi performed at Kozhikode Beach, delivering a set that captivated the crowd. The audience responded enthusiastically throughout the show.",
+  "why": "Live music events like this showcase local talent and offer a fun, free outing for teens. Keep an eye on upcoming beach concerts for fresh entertainment.",
+  "tags": [
+   "Aloshi",
+   "KozhikodeBeach",
+   "LiveMusic",
+   "Concert"
+  ]
+ },
+ "ml": {
+  "headline": "അലോശി കൊഴിക്കോഡ് ബീച്ചിൽ സംഗീതം ചൊരിഞ്ഞു",
+  "hook": "ബീച്ചിൽ നടന്ന സംഗീത കച്ചേരി യുവാക്കൾക്ക് പുതിയ ആവേശം നൽകി",
+  "what": "ഗായകൻ അലോശി കൊഴിക്കോഡ് ബീച്ചിൽ പ്രകടനം നടത്തി, പ്രേക്ഷകർ അതിൽ ആകർഷിതരായി. സംഗീതം മുഴുവൻ രാത്രി പ്രേക്ഷകർ ആവേശത്തോടെ അനുഭവിച്ചു.",
+  "why": "ഇത്തരമൊരു ലൈവ് കോൺസർട്ട് യുവാക്കൾക്ക് സൗജന്യ വിനോദം നൽകുന്നു. അടുത്തുള്ള ഇവന്റുകൾ ശ്രദ്ധിക്കൂ.",
+  "tags": [
+   "Aloshi",
+   "KozhikodeBeach",
+   "LiveMusic",
+   "Concert"
+  ],
+  "say": "കൊഴിക്കോഡ് ബീച്ചിൽ സംഗീതം ചൊരിഞ്ഞു, യുവാക്കൾക്ക് പുതിയ ആവേശം! ഗായകൻ അലോശി ബീച്ചിൽ പ്രകടനം നൽകി. പ്രേക്ഷകർ അതിൽ ആകർഷിതരായി. സംഗീതം മുഴുവൻ രാത്രി ആവേശം നിറഞ്ഞു. ഇത്തരമൊരു ലൈവ് കോൺസർട്ട് സൗജന്യ വിനോദം നൽകുന്നു. അടുത്തുള്ള ഇവന്റുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Aloshi",
+   "KozhikodeBeach",
+   "LiveMusic",
+   "Concert"
+  ]
+ },
+ "beats": {
+  "cover": "BEACH VIBES: ALOSI LIVE",
+  "cover_accent": "VIBES",
+  "beats": [
+   {
+    "title": "BEACH CONCERT MAGIC",
+    "accent": "MAGIC",
+    "query": "Kozhikode beach night",
+    "en": "Ever wondered what a sunset concert on Kozhikode Beach looks like?",
+    "ml": "Kozhikode beach-ലെ സന്ധ്യാസമയത്തിൽ ഒരു കോൺസേർട്ട് എങ്ങനെയിരിക്കും എന്ന് നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "singer on stage",
+    "en": "But actually, it was singer Aloshi who turned the sand into a stage.",
+    "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ഗായകൻ Aloshi മണലിനെ സ്റ്റേജാക്കി മാറ്റി."
+   },
+   {
+    "title": "ALOSI'S PERFORMANCE",
+    "accent": "ALOSI",
+    "query": "singer performing live",
+    "en": "He delivered a lively set that kept the waves humming along.",
+    "ml": "അവൻ ഒരു ഊർജ്ജസ്വലമായ സജ്ജം അവതരിപ്പിച്ചു, തിരകൾ പോലും താളം പിടിച്ചു."
+   },
+   {
+    "title": "CROWD GOES WILD",
+    "accent": "WILD",
+    "query": "crowd cheering beach",
+    "en": "The crowd cheered, danced, and sang along the whole night.",
+    "ml": "പ്രേക്ഷകർ മുഴുവൻ രാത്രി ചീറി, നൃത്തം ചെയ്തു, ഗാനംപാടി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers enjoying concert",
+    "en": "Free beach concerts showcase local talent and give teens a fun, safe hangout.",
+    "ml": "ഇത്തരമൊരു സൗജന്യ ബീച്ച് കോൺസേർട്ട് പ്രാദേശിക പ്രതിഭയെ പ്രദർശിപ്പിക്കുകയും, ടെൻസുകൾക്ക് സുരക്ഷിതവും രസകരവുമായ ഇടം നൽകുകയും ചെയ്യുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}
