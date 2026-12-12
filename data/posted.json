@@ -1265,6 +1265,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18103365206654756",
    "facebook": "fb:1656229509578935"
+  },
+  "4ebfdd93c6f4": {
+   "at": "2026-12-12 20:47",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18092123552319795",
+   "facebook": "fb:1163783246446660"
+  },
+  "5c7d6df599c4": {
+   "at": "2026-12-12 20:48",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18079747025480483",
+   "facebook": "fb:29322682397386701"
   }
  },
  "ml": {
@@ -2743,6 +2755,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18131916922907328",
    "facebook": "fb:2078934609467825"
+  },
+  "4ebfdd93c6f4": {
+   "at": "2026-12-12 20:48",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1506851911372463"
+  },
+  "5c7d6df599c4": {
+   "at": "2026-12-12 20:49",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18471571384137730",
+   "facebook": "fb:1180716207660301"
   }
  }
 }
