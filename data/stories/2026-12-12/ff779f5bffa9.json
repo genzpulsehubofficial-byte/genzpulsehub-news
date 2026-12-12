@@ -1,0 +1,88 @@
+{
+ "id": "ff779f5bffa9",
+ "created": "2026-12-12T17:31:36+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWpOaGhFdnhocWU1aUh2OUVCVWVUcHotWVk3d2hGeW8tNFNRdkY4bk05NVhxNElFeEU2c04temdCSzNuMWVWTk9GbzV3ZXFIZFloSHM4Qk8xYXlvUURRUE1qQnlVT3VpdWcyc2ZvZnpfVHpfenVHRVQ5WU1QSjFJdFpFN0M5eWNNbEdvTXZkanlrSzhGTFlKUEJwcTA4V2U4YTB0Znd4T0FoSUxlMWJuV3NORjN1MlY4eE96Q09SRl91SlYwOVZYMndMZ1hYd9IB0wFBVV95cUxQT1dEandVM0FDa2RDd1ZBYllhOVVUNFpGXy1GUmZhbFBldjZpQ3FvQkR2amRvNWVPTDdyNVJjaEg3QXE4dEx5LU4yY1RKWFVDQnRvUnMwTVlsUkZXcUxzTUk2QmFibk1lUnEzTmhJWV9NM0ltMXpRdmFOdlFKQnhBVm5TMUxzTE00VWRJcDYyLWZNUmEybTZxTUtxanlYdHhLMms4WUQxNTRBeGxJQjlBQWFlYVc0Vnh6WmN6QThRUTI3aks1Z0JOSVNHSzFBOUxNYW13?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Dia Mirza rejects religious label amid firecracker controversy",
+  "hook": "She says her faith isn’t the issue, clean air is.",
+  "what": "Actress Dia Mirza faced online trolling after a video about firecracker pollution in Mumbai. She clarified she is not Muslim and denied sending a letter to the BMC.",
+  "why": "Young people see how social media can mislabel activism; focus on environmental issues, not religion.",
+  "tags": [
+   "DiaMirza",
+   "firecrackers",
+   "cleanair",
+   "activism",
+   "socialmedia"
+  ]
+ },
+ "ml": {
+  "headline": "ഡിയാ മിർസാ, ഫയർക്രാക്കർ വിവാദത്തിൽ മത ലേബൽ നിരാകരിക്കുന്നു",
+  "hook": "അവൾ പറയുന്നു, വിശ്വാസം പ്രശ്നമല്ല, ശുദ്ധവായു പ്രധാനമാണ്.",
+  "what": "മുംബൈയിലെ ഫയർക്രാക്കർ മലിനീകരണത്തെക്കുറിച്ച് ഒരു വീഡിയോയ്ക്ക് ശേഷം ഡിയാ മിർസാ സോഷ്യൽ മീഡിയയിൽ ട്രോൾ ചെയ്യപ്പെട്ടു. അവൾ താൻ മുസ്ലിം അല്ലെന്ന്, ബി.എം.സി.യിലേക്ക് കത്ത് അയച്ചിട്ടില്ലെന്ന് വ്യക്തമാക്കിയിട്ടുണ്ട്.",
+  "why": "ഇത് യുവാക്കൾക്ക് സോഷ്യൽ മീഡിയയിൽ ലേബലിംഗ് എളുപ്പം നടക്കുന്നതും, പരിസ്ഥിതി പ്രശ്നങ്ങളിലേയ്ക്ക് ശ്രദ്ധ കേന്ദ്രീകരിക്കേണ്ടതുമാണ് കാണിക്കുന്നത്.",
+  "tags": [
+   "DiaMirza",
+   "firecrackers",
+   "cleanair",
+   "activism",
+   "socialmedia"
+  ],
+  "say": "ഡിയാ മിർസാ പറയുന്നു, വിശ്വാസം പ്രശ്നമല്ല, ശുദ്ധവായു പ്രധാനമാണ്. മുംബൈയിലെ ഫയർക്രാക്കർ മലിനീകരണത്തെക്കുറിച്ച് ഒരു വീഡിയോയുണ്ടായി. അതിനു ശേഷം അവളെ സോഷ്യൽ മീഡിയയിൽ ട്രോൾ ചെയ്തു. അവൾ താൻ മുസ്ലിം അല്ല, ബി.എം.സി.യിലേക്ക് കത്ത് അയച്ചിട്ടില്ലെന്ന് വ്യക്തമാക്കിയിട്ടുണ്ട്. ഇതു കാണിക്കുന്നു, സോഷ്യൽ മീഡിയയിൽ ലേബലിംഗ് എളുപ്പം നടക്കുന്നു, പക്ഷേ നമ്മൾ പരിസ്ഥിതി പ്രശ്നങ്ങളിലേയ്ക്ക് ശ്രദ്ധ നൽകണം.",
+  "ok": true,
+  "tags_en": [
+   "DiaMirza",
+   "firecrackers",
+   "cleanair",
+   "activism",
+   "socialmedia"
+  ]
+ },
+ "beats": {
+  "cover": "FIRECRACKER FURY OR FAITH?",
+  "cover_accent": "FAITH",
+  "beats": [
+   {
+    "title": "FIRECRACKER FURY?",
+    "accent": "FIRECRACKER",
+    "query": "Mumbai fireworks pollution",
+    "en": "Why did a video about fireworks spark a massive online debate?",
+    "ml": "എന്തുകൊണ്ട് ഒരു ഫയർക്രാക്കർ വീഡിയോ അത്ര വലിയ ഓൺലൈൻ ചർച്ചക്ക് കാരണമായി?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Dia Mirza interview",
+    "en": "But actually, the actress isn’t talking about religion at all.",
+    "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഡിയ മിർസാ മതത്തെക്കുറിച്ച് ഒന്നും പറയുന്നില്ല."
+   },
+   {
+    "title": "MISLABELLED ACTIVISM",
+    "accent": "MISLABELLED",
+    "query": "social media trolling",
+    "en": "She was wrongly labeled Muslim and accused of sending a letter to the BMC.",
+    "ml": "അവളെ തെറ്റായി മുസ്ലിം എന്ന് ലേബൽ ചെയ്തു, ബി.എം.സി‑ക്ക് ഒരു കത്ത് അയച്ചുവെന്ന് ആരോപിച്ചു."
+   },
+   {
+    "title": "ENVIRONMENT FIRST",
+    "accent": "ENVIRONMENT",
+    "query": "air pollution Mumbai",
+    "en": "Dia clarified that her concern is clean air, not faith.",
+    "ml": "ഡിയയുടെ വ്യക്തമായത്, അവൾക്ക് പ്രശ്നം ശുദ്ധവായുവാണ്, മതമല്ല."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers social media",
+    "en": "For us, it shows how quickly activism can be twisted, and why we must keep the focus on the planet.",
+    "ml": "ഇത് നമ്മെ കാണിക്കുന്നു, ആക്ടിവിസം എത്ര വേഗം തെറ്റിദ്ധരിപ്പിക്കപ്പെടാം, അതിനാൽ ശ്രദ്ധ ഭൂമിയിലേയ്ക്കു തന്നെ വേണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

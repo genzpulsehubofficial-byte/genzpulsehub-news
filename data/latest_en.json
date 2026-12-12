@@ -1,5 +1,194 @@
 [
  {
+  "id": "6f51de6ae5f8",
+  "created": "2026-12-12T17:31:27+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/had-abdul-ghaffar-khan-in-mind-rajendra-gautam-issues-fresh-apology-on-jinnah-remark/article71807601.ece",
+  "headline": "Gautam apologizes again, cites Abdul Ghaffar Khan over Jinnah comment",
+  "hook": "The Delhi minister clarifies his stance on a controversial historical figure.",
+  "what": "Delhi minister Rajendra Pal Gautam posted a new video apologising for his earlier remark about Muhammad Ali Jinnah. He said the comment was inspired by the legacy of Abdul Ghaffar Khan. He also stated that his party never supported the politics of Partition.",
+  "why": "Knowing how politicians address historic sensitivities helps young Indians stay informed about current debates. Keep an eye on official party statements for context.",
+  "tags": [
+   "politics",
+   "history",
+   "apology",
+   "India",
+   "youth"
+  ],
+  "beats": {
+   "cover": "DELHI MINISTER'S NEW APOLOGY",
+   "cover_accent": "APOLOGY",
+   "beats": [
+    {
+     "title": "WHAT DID HE SAY?",
+     "accent": "WHAT",
+     "query": "minister speech",
+     "en": "Delhi’s Rajendra Pal Gautam sparked debate with a remark about Muhammad Ali Jinnah.",
+     "ml": "Delhi‑ലെ Rajendra Pal Gautam Jinnah‑നെ കുറിച്ച് ഒരു അഭിപ്രായം പറഞ്ഞ് ചർച്ച സൃഷ്ടിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised reaction",
+     "en": "But actually, he later posted a video apologising for that comment.",
+     "ml": "പക്ഷേ, പിന്നീട് അദ്ദേഹം ആ അഭിപ്രായത്തിന് ക്ഷമാപണം ചെയ്യുന്ന ഒരു വീഡിയോ പോസ്റ്റ് ചെയ്തു."
+    },
+    {
+     "title": "APOLOGY VIDEO",
+     "accent": "APOLOGY",
+     "query": "video apology",
+     "en": "In the clip, Gautam says the remark was a mistake and asks for forgiveness.",
+     "ml": "വീഡിയോയിൽ Gautam ആ അഭിപ്രായം ഒരു പിഴവാണെന്ന്, ക്ഷമ ചോദിക്കുന്നു."
+    },
+    {
+     "title": "ABDUl'S LEGACY?",
+     "accent": "LEGACY",
+     "query": "Abdul portrait",
+     "en": "He claims the comment was inspired by the legacy of Abdul Ghaffar Khan, the ‘Frontier Gandhi’.",
+     "ml": "അദ്ദേഹം ആ അഭിപ്രായം ‘Frontier Gandhi’ എന്ന് അറിയപ്പെടുന്ന Abdul Ghaffar Khan‑ന്റെ പൈതൃകത്തിൽ നിന്നാണ് വന്നതെന്ന് പറയുന്നു."
+    },
+    {
+     "title": "PARTY'S STANCE",
+     "accent": "STANCE",
+     "query": "party rally",
+     "en": "Gautam also reminded that his party never supported the politics of Partition.",
+     "ml": "Gautam തന്റെ പാർട്ടി Partition‑ന്റെ രാഷ്ട്രീയത്തെ ഒരിക്കലും പിന്തുണച്ചിട്ടില്ലെന്ന് കൂടി ചൂണ്ടിക്കാട്ടി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students listening",
+     "en": "Understanding how leaders handle historic sensitivities keeps us informed about today’s political debates.",
+     "ml": "ചരിത്രത്തെക്കുറിച്ചുള്ള സംവേദനങ്ങൾ നേതാക്കൾ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു എന്ന് അറിയുന്നത്, ഇന്നത്തെ രാഷ്ട്രീയ ചർച്ചകളിൽ നമ്മെ അറിയിച്ചിരിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ff779f5bffa9",
+  "created": "2026-12-12T17:31:36+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWpOaGhFdnhocWU1aUh2OUVCVWVUcHotWVk3d2hGeW8tNFNRdkY4bk05NVhxNElFeEU2c04temdCSzNuMWVWTk9GbzV3ZXFIZFloSHM4Qk8xYXlvUURRUE1qQnlVT3VpdWcyc2ZvZnpfVHpfenVHRVQ5WU1QSjFJdFpFN0M5eWNNbEdvTXZkanlrSzhGTFlKUEJwcTA4V2U4YTB0Znd4T0FoSUxlMWJuV3NORjN1MlY4eE96Q09SRl91SlYwOVZYMndMZ1hYd9IB0wFBVV95cUxQT1dEandVM0FDa2RDd1ZBYllhOVVUNFpGXy1GUmZhbFBldjZpQ3FvQkR2amRvNWVPTDdyNVJjaEg3QXE4dEx5LU4yY1RKWFVDQnRvUnMwTVlsUkZXcUxzTUk2QmFibk1lUnEzTmhJWV9NM0ltMXpRdmFOdlFKQnhBVm5TMUxzTE00VWRJcDYyLWZNUmEybTZxTUtxanlYdHhLMms4WUQxNTRBeGxJQjlBQWFlYVc0Vnh6WmN6QThRUTI3aks1Z0JOSVNHSzFBOUxNYW13?oc=5",
+  "headline": "Dia Mirza rejects religious label amid firecracker controversy",
+  "hook": "She says her faith isn’t the issue, clean air is.",
+  "what": "Actress Dia Mirza faced online trolling after a video about firecracker pollution in Mumbai. She clarified she is not Muslim and denied sending a letter to the BMC.",
+  "why": "Young people see how social media can mislabel activism; focus on environmental issues, not religion.",
+  "tags": [
+   "DiaMirza",
+   "firecrackers",
+   "cleanair",
+   "activism",
+   "socialmedia"
+  ],
+  "beats": {
+   "cover": "FIRECRACKER FURY OR FAITH?",
+   "cover_accent": "FAITH",
+   "beats": [
+    {
+     "title": "FIRECRACKER FURY?",
+     "accent": "FIRECRACKER",
+     "query": "Mumbai fireworks pollution",
+     "en": "Why did a video about fireworks spark a massive online debate?",
+     "ml": "എന്തുകൊണ്ട് ഒരു ഫയർക്രാക്കർ വീഡിയോ അത്ര വലിയ ഓൺലൈൻ ചർച്ചക്ക് കാരണമായി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Dia Mirza interview",
+     "en": "But actually, the actress isn’t talking about religion at all.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഡിയ മിർസാ മതത്തെക്കുറിച്ച് ഒന്നും പറയുന്നില്ല."
+    },
+    {
+     "title": "MISLABELLED ACTIVISM",
+     "accent": "MISLABELLED",
+     "query": "social media trolling",
+     "en": "She was wrongly labeled Muslim and accused of sending a letter to the BMC.",
+     "ml": "അവളെ തെറ്റായി മുസ്ലിം എന്ന് ലേബൽ ചെയ്തു, ബി.എം.സി‑ക്ക് ഒരു കത്ത് അയച്ചുവെന്ന് ആരോപിച്ചു."
+    },
+    {
+     "title": "ENVIRONMENT FIRST",
+     "accent": "ENVIRONMENT",
+     "query": "air pollution Mumbai",
+     "en": "Dia clarified that her concern is clean air, not faith.",
+     "ml": "ഡിയയുടെ വ്യക്തമായത്, അവൾക്ക് പ്രശ്നം ശുദ്ധവായുവാണ്, മതമല്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers social media",
+     "en": "For us, it shows how quickly activism can be twisted, and why we must keep the focus on the planet.",
+     "ml": "ഇത് നമ്മെ കാണിക്കുന്നു, ആക്ടിവിസം എത്ര വേഗം തെറ്റിദ്ധരിപ്പിക്കപ്പെടാം, അതിനാൽ ശ്രദ്ധ ഭൂമിയിലേയ്ക്കു തന്നെ വേണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "4ad8abbb1a14",
+  "created": "2026-12-12T17:41:52+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "NDTV Profit",
+  "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcFpEeC1Ca0pvZ1hsNlNrcFlyVXlDZ2wyVVFGWlRPYzdxMzRlSGoyU1RUb0NDV0FyMEEycjdHSGFGWm1qRlYza0ZkbGdYRWtnRm1oNWpuQWlmYXVkejNKV3BfbXpVb2NyTmcxSWlwZ1lJU0JYanlpanZ6c3oxRUxjS2J6RWc3NlkyeGdCckRvNF9vTnJkTlI5bFV3WXl2UzhreDdENG5uUkZZcktUa1hlLW1sd25Va25uUVJ5NjJueGpuSlBtRTFqNTNBbjV6QktTV0VQb1lpNmNyMUVfWmpUSW9qSW5ER0ktNlN4ZkZSOFItQmIxVEI5WHJlcFE0LVdlVXRXbQ?oc=5",
+  "headline": "Mayan pulls 12% rise, hits Rs1.63 cr in 9 days",
+  "hook": "The thriller’s earnings just jumped—see why it’s buzzing.",
+  "what": "The Malayalam film Mayan – Beyond The Shadows, starring Jayasurya, recorded a 12.4% increase in its box‑office collection on day nine. The total gross reached Rs 1.63 crore.",
+  "why": "The rise shows strong audience interest, indicating the movie might be worth watching in theatres.",
+  "tags": [
+   "Mayan",
+   "BoxOffice",
+   "Jayasurya",
+   "MalayalamCinema"
+  ],
+  "beats": {
+   "cover": "MAYAN'S 12% BOX‑OFFICE SURGE",
+   "cover_accent": "SURGE",
+   "beats": [
+    {
+     "title": "MAYAN'S SURPRISE?",
+     "accent": "SURPRISE",
+     "query": "movie theater crowd",
+     "en": "Did you know a Malayalam thriller just jumped 12% in just nine days?",
+     "ml": "നിങ്ങൾക്കറിയാമോ, ഒരു മലയാളം ത്രില്ലർ ഒമ്പത് ദിവസത്തിൽ 12% വരെ ഉയർന്നുവെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "box office numbers",
+     "en": "But actually, it's not a glitch – the film’s collection hit Rs 1.63 crore.",
+     "ml": "പക്ഷേ, ഇത് ഒരു പിഴവ് അല്ല – സിനിമയുടെ മൊത്തം വരുമാനം 1.63 കോടി രൂപയിലേക്ക് എത്തി."
+    },
+    {
+     "title": "BOX‑OFFICE BOOST",
+     "accent": "BOOST",
+     "query": "graph rising line",
+     "en": "On day nine, the earnings rose by 12.4%, a rare jump for a regional release.",
+     "ml": "ഒമ്പതാം ദിവസം, വരുമാനം 12.4% ഉയർന്നു, പ്രദേശിക റിലീസുകളിൽ ഇത് അപൂർവം."
+    },
+    {
+     "title": "JAYASURYA'S MAGNETISM",
+     "accent": "MAGNETISM",
+     "query": "actor Jayasurya on set",
+     "en": "Fans are flocking because Jayasurya’s performance pulls them into the shadows.",
+     "ml": "ജയസൂര്യയുടെ പ്രകടനം ആളുകളെ ആകർഷിക്കുന്നു, അതുകൊണ്ട് അവർ ഷാഡോവിലേക്ക് വരുന്നു."
+    },
+    {
+     "title": "WHY WATCH?",
+     "accent": "WATCH",
+     "query": "audience cheering cinema",
+     "en": "That buzz means the movie is a must‑see in theatres right now.",
+     "ml": "അതിനാൽ, ഈ ചലച്ചിത്രം ഇപ്പോൾ തിയേറ്ററുകളിൽ കാണേണ്ടതാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d6873e34cdeb",
   "created": "2026-12-12T16:28:20+05:30",
   "category": "entertainment",
@@ -2302,189 +2491,6 @@
      "query": "checking mobile phone",
      "en": "If you are tracking this weekend's releases, you can check audience and critic reception before heading to theatres.",
      "ml": "ഈ weekend റിലീസുകൾ ട്രാക്ക് ചെയ്യുന്നവരാണെങ്കിൽ, തിയേറ്ററിലേക്ക് പോകുന്നതിന് മുൻപ് പ്രേക്ഷകരുടെയും critics-ന്റെയും പ്രതികരണങ്ങൾ അറിയാൻ ഇത് സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "2e70ccd8e5bf",
-  "created": "2026-12-05T15:19:57+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Chess.com",
-  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83T251c3dMcm5HRnc1c2pvY0dmbE0zT0JNbXdXdXNhNzhVRTV4c0U3Qk1SbmxXVWMtUTh3YmU1cTRIOVVpMEhMMDJZWGM1ZktFWFc4TmJzMm96UkdBelRET1I2TllIUml6QlhkdGM1MFZuVWljV2JhTWd4UVNxQQ?oc=5",
-  "headline": "Gukesh Battles Sindarov To Intense Draw In World Championship Game 9",
-  "hook": "Game 9 of the World Chess Championship just ended in total chaos on the board.",
-  "what": "India's Gukesh went all-out against Sindarov in Game 9 of the FIDE World Championship match, ending in a dramatic 41-move draw. Sindarov missed an opportunity to establish a three-point lead but remains in control overall. Gukesh now faces a tough road ahead as he aims for a comeback.",
-  "why": "Chess fans tracking Indian talent on the global stage can watch Gukesh fight to stay in contention. Every remaining round will be crucial for his comeback hopes.",
-  "tags": [
-   "chess",
-   "gukesh",
-   "sindarov",
-   "sports",
-   "worldchampionship"
-  ],
-  "beats": {
-   "cover": "GUKESH'S DRAMATIC DRAW!",
-   "cover_accent": "DRAMATIC",
-   "beats": [
-    {
-     "title": "TOTAL CHAOS?",
-     "accent": "CHAOS",
-     "query": "chess board closeup",
-     "en": "Game 9 of the World Chess Championship erupted in total chaos on the board.",
-     "ml": "World Chess Championship-ലെ ഗെയിം 9-ൽ ബോർഡിൽ മുഴുവൻ കലക്കമുണ്ടായി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "young chess player focused",
-     "en": "But actually, it was India’s teenage prodigy Gukesh who went all‑out.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഇന്ത്യയുടെ യുവ ചതുരംഗ പ്രതിഭ ഗുകേഷ്‌ മുഴുവൻ ശ്രമിച്ചു."
-    },
-    {
-     "title": "INTENSE BATTLE",
-     "accent": "BATTLE",
-     "query": "chess pieces moving",
-     "en": "He fought Sindarov for 41 moves, ending in a dramatic draw.",
-     "ml": "അവൻ സിന്ദാരോവിനോട് 41 നീക്കങ്ങൾ വരെ പോരാടി, അതിശയകരമായ ഡ്രോയിൽ അവസാനിച്ചു."
-    },
-    {
-     "title": "MISSED LEAD",
-     "accent": "MISSED",
-     "query": "chess player disappointed",
-     "en": "Sindarov missed a chance to grab a three‑point lead, keeping the match tight.",
-     "ml": "സിന്ദാരോവ് മൂന്ന് പോയിന്റ് ലീഡ് നേടാനുള്ള അവസരം നഷ്ടപ്പെടുത്തി, മത്സരം അടുത്തതാക്കി."
-    },
-    {
-     "title": "COMEBACK TIME",
-     "accent": "COMEBACK",
-     "query": "teenager hopeful",
-     "en": "Now Gukesh must rally in the remaining rounds to keep India’s hopes alive.",
-     "ml": "ഇപ്പോൾ ഗുകേഷ്‌ ശേഷിക്കുന്ന റൗണ്ടുകളിൽ തിരികെ വരാൻ ശ്രമിക്കണം, ഇന്ത്യയുടെ പ്രതീക്ഷകൾ നിലനിർത്താൻ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "673e53d22687",
-  "created": "2026-12-04T14:10:33+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Moneycontrol.com",
-  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYzM1dG94YlZLZ21RM2s4RkdBM1EyZkZfTkZnanRDUTFUR28tb19DbUYxaUJlWUVjcHlhYVhUR056RmlSTTZMYXgweHg2SnpFNnVHeC05Ymt2Vl9xV1NBaFQtZGNfVFBzbTByMEk4dmwwRzBYbFpzWnRQaG9sRjdBUklmV1NQQWVsLW5wcU9HSXZPd21vZGxMdmM1dm54d3p3QkppTl9iOGhocGhyZjNDaHY2UVpjMmVnWmhiclEtQ3R5QVc5VllwMHVQa0J3SlF1VVBvX0JfSm5zUdIB3wFBVV95cUxOQXhzYjBwUjVNSUlNMFNFX1RCNmFhWE16UUxnQUtVTEVaTGhqRVViZmdBcnRjV3pCQ19HZy1aWmw1ZUxtcjVnN29PS2FzOFRBa0twWWZiWjJ0Tm5aWjZrbWx0TktYZDdRMGE5ZXJxLVlCYmlRalBKQXgxQUxzeUwwRlRzY3ptY1ZodGhGOWNhWUZxb2xPLVdJREphbFR0QjhOX1F4ZnFfMEl0aFZGTTlsNXdiV0haVGxSR3lfNEVlWl9fbTdWSHJENmF1MWtVZHBTTDhGRzRQNmtzTEtlMGR3?oc=5",
-  "headline": "New Films and Series Drop on Netflix, Prime Video This Friday",
-  "hook": "Your weekend binge list just got bigger.",
-  "what": "A batch of fresh titles lands on major streaming platforms on Friday, including the sequel Mookuthi Amman 2, the film Scene, Imtiaz Ali’s O Saathi Re, and the fifth season of Panchayat. Harry Potter and the Philosopher’s Stone also joins the lineup, along with several other movies across Netflix, JioHotstar and Prime Video.",
-  "why": "These releases give Gen Z more options for entertainment and can be streamed instantly, so plan your watchlist and enjoy the new content.",
-  "tags": [
-   "Netflix",
-   "PrimeVideo",
-   "newreleases",
-   "binge",
-   "GenZ"
-  ],
-  "beats": {
-   "cover": "YOUR WEEKEND JUST GOT BIGGER",
-   "cover_accent": "WEEKEND",
-   "beats": [
-    {
-     "title": "BIGGER BINGE?",
-     "accent": "BIGGER",
-     "query": "teenagers watching tv",
-     "en": "Your weekend binge list just got bigger.",
-     "ml": "നിങ്ങളുടെ വാരാന്ത്യ ബിംജ് ലിസ്റ്റ് ഇനി വലുതായി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised teen",
-     "en": "But actually, a whole batch of fresh titles drops this Friday.",
-     "ml": "പക്ഷെ, ഈ വെള്ളിയാഴ്ച ഒരു പുതിയ ടൈറ്റിലുകളുടെ കൂട്ടം ഇറങ്ങുന്നു."
-    },
-    {
-     "title": "NEW RELEASES",
-     "accent": "RELEASES",
-     "query": "movie posters collage",
-     "en": "We’ve got Mookuthi Amman 2, the thriller Scene, Imtiaz Ali’s O Saathi Re, and Panchayat season 5.",
-     "ml": "മൂകുത്തി അമ്മ 2, ത്രില്ലർ സീന്‍, ഇംതിയാസ് അലി‌യുടെ O Saathi Re, പഞ്ചായത് സീസൺ 5 എന്നിവ വരുന്നു."
-    },
-    {
-     "title": "ALL PLATFORMS",
-     "accent": "PLATFORMS",
-     "query": "streaming app icons",
-     "en": "They’ll land on Netflix, Prime Video, JioHotstar and even the classic Harry Potter – Philosopher’s Stone joins Netflix.",
-     "ml": "ഇവ Netflix, Prime Video, JioHotstar എന്നിവയിൽ ലഭിക്കും, കൂടാതെ ഹാരി പോട്ടർ – ഫിലോസഫേഴ്സ് സ്റ്റോൺ Netflix‑ലും ചേർക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen with phone",
-     "en": "Gen Z gets more options to stream instantly, so plan your watchlist and enjoy the new content.",
-     "ml": "Gen Z‑ക്ക് കൂടുതൽ ഓപ്ഷനുകൾ, ഉടൻ സ്റ്റ്രീം ചെയ്യാം, അതിനാൽ നിങ്ങളുടെ വാച്ച്ലിസ്റ്റ് പ്ലാൻ ചെയ്ത് പുതിയ കണ്ടെന്റ് ആസ്വദിക്കൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "9d8b1624d3e1",
-  "created": "2026-12-04T14:10:42+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
-  "headline": "Ex-Punjab CM Amarinder Singh quits BJP, returns to Congress",
-  "hook": "He won’t contest the 2027 polls but will still back his party.",
-  "what": "Former Punjab chief minister Captain Amarinder Singh announced he has left the BJP and rejoined the Congress party. He said he will not run in the 2027 state elections and will work to help the party win.",
-  "why": "His shift could alter Punjab’s political balance ahead of the 2027 polls, influencing policies that affect young people. Keep an eye on state politics for future impact.",
-  "tags": [
-   "Punjab",
-   "Politics",
-   "Amarinder",
-   "Elections",
-   "Congress"
-  ],
-  "beats": {
-   "cover": "EX-PUNJAB CM SWITCHES SIDES",
-   "cover_accent": "SWITCHES",
-   "beats": [
-    {
-     "title": "PUNJAB'S SHOCK MOVE?",
-     "accent": "SHOCK",
-     "query": "Punjab rally",
-     "en": "What if a former chief minister suddenly flips parties just before the next election?",
-     "ml": "ഒരു മുൻ പ്രധാനമന്ത്രി അടുത്ത തെരഞ്ഞെടുപ്പിന് മുമ്പ് പാർട്ടി മാറിയാൽ എന്താകും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politician switching",
-     "en": "Captain Amarinder Singh left the BJP and rejoined the Congress.",
-     "ml": "ക്യാപ്റ്റൻ അമരിന്ദർ സിംഗ് ബി.ജെ.പി. വിട്ടു കോൺഗ്രസ്‌ക്ക് തിരിച്ചു ചേരുന്നു."
-    },
-    {
-     "title": "WHY THE SWITCH?",
-     "accent": "SWITCH",
-     "query": "party meeting",
-     "en": "He says he won’t contest the 2027 polls but will work behind the scenes for Congress.",
-     "ml": "അവൻ 2027 തെരഞ്ഞെടുപ്പിൽ മത്സരിക്കില്ല, പക്ഷേ കോൺഗ്രസ്‌ക്ക് പിന്നിൽ നിന്ന് സഹായിക്കും."
-    },
-    {
-     "title": "BALANCE SHIFT?",
-     "accent": "SHIFT",
-     "query": "Punjab voters",
-     "en": "His move could tilt Punjab’s political balance ahead of the 2027 elections.",
-     "ml": "ഇത് 2027 തെരഞ്ഞെടുപ്പിന് മുൻപ് പഞ്ചാബിലെ രാഷ്ട്രീയ ബാലൻസ് മാറ്റാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters",
-     "en": "For Indian teens, the shift may affect jobs, education and UPI services in Punjab.",
-     "ml": "ഇത് യുവജനങ്ങളുടെ ജോലി, വിദ്യാഭ്യാസം, UPI സേവനങ്ങൾ എന്നിവയെ ബാധിക്കാം."
     }
    ],
    "ml_ok": true

@@ -1,0 +1,95 @@
+{
+ "id": "6f51de6ae5f8",
+ "created": "2026-12-12T17:31:27+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/had-abdul-ghaffar-khan-in-mind-rajendra-gautam-issues-fresh-apology-on-jinnah-remark/article71807601.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Gautam apologizes again, cites Abdul Ghaffar Khan over Jinnah comment",
+  "hook": "The Delhi minister clarifies his stance on a controversial historical figure.",
+  "what": "Delhi minister Rajendra Pal Gautam posted a new video apologising for his earlier remark about Muhammad Ali Jinnah. He said the comment was inspired by the legacy of Abdul Ghaffar Khan. He also stated that his party never supported the politics of Partition.",
+  "why": "Knowing how politicians address historic sensitivities helps young Indians stay informed about current debates. Keep an eye on official party statements for context.",
+  "tags": [
+   "politics",
+   "history",
+   "apology",
+   "India",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "ഗൗതം വീണ്ടും ക്ഷമാപണം, അബ്ദുൾ ഗഫാർ ഖാൻ ഉദ്ധരിച്ച് ജിന്നാ അഭിപ്രായം",
+  "hook": "ഡെലിയുടെ മന്ത്രിയുടെ ചരിത്രപരമായ വിവാദത്തെക്കുറിച്ചുള്ള പുതിയ വിശദീകരണം.",
+  "what": "ഡെലിയുടെ മന്ത്രിയായ രാജേന്ദ്ര പാല്ഗൗതം തന്റെ ജിന്നാ കുറിച്ചുള്ള മുൻകൂട്ടി പറഞ്ഞ അഭിപ്രായത്തിന് പുതിയ വീഡിയോയിൽ ക്ഷമാപണം ചെയ്തു. തന്റെ അഭിപ്രായം അബ്ദുൾ ഗഫാർ ഖാന്റെ സ്മരണയിൽ നിന്നാണെന്ന് അദ്ദേഹം പറഞ്ഞു. കൂടാതെ, തന്റെ പാർട്ടി വിഭജനത്തെ പിന്തുണച്ചിട്ടില്ലെന്ന് ഉറപ്പിച്ചു.",
+  "why": "ഇത്തരത്തിലുള്ള പ്രസ്താവനകൾ ഇന്ത്യയുടെ ചരിത്രവും രാഷ്ട്രീയവും യുവാക്കൾക്ക് മനസ്സിലാക്കാൻ സഹായിക്കും. അതിനാൽ, ബന്ധപ്പെട്ട പാർട്ടി നിലപാടുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "രാഷ്ട്രീയം",
+   "ചരിത്രം",
+   "ക്ഷമാപണം",
+   "യുവാക്കൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "ഡെലിയുടെ മന്ത്രിയുടെ ചരിത്രപരമായ വിവാദത്തെക്കുറിച്ച് പുതിയ വിശദീകരണം. മന്ത്രിയായ രാജേന്ദ്ര പാല്ഗൗതം ജിന്നാ കുറിച്ചുള്ള മുൻകൂട്ടി പറഞ്ഞ അഭിപ്രായത്തിന് വീഡിയോയിൽ ക്ഷമാപണം ചെയ്തു. അത് അബ്ദുൾ ഗഫാർ ഖാന്റെ സ്മരണയിൽ നിന്നാണെന്ന് അദ്ദേഹം പറഞ്ഞു. കൂടാതെ, തന്റെ പാർട്ടി വിഭജനത്തെ പിന്തുണച്ചിട്ടില്ലെന്ന് ഉറപ്പിച്ചു. ഇത്തരത്തിലുള്ള പ്രസ്താവനകൾ ഇന്ത്യയുടെ ചരിത്രവും രാഷ്ട്രീയവും യുവാക്കൾക്ക് മനസ്സിലാക്കാൻ സഹായിക്കും. അതിനാൽ, ബന്ധപ്പെട്ട പാർട്ടി നിലപാടുകൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "history",
+   "apology",
+   "India",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "DELHI MINISTER'S NEW APOLOGY",
+  "cover_accent": "APOLOGY",
+  "beats": [
+   {
+    "title": "WHAT DID HE SAY?",
+    "accent": "WHAT",
+    "query": "minister speech",
+    "en": "Delhi’s Rajendra Pal Gautam sparked debate with a remark about Muhammad Ali Jinnah.",
+    "ml": "Delhi‑ലെ Rajendra Pal Gautam Jinnah‑നെ കുറിച്ച് ഒരു അഭിപ്രായം പറഞ്ഞ് ചർച്ച സൃഷ്ടിച്ചു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "surprised reaction",
+    "en": "But actually, he later posted a video apologising for that comment.",
+    "ml": "പക്ഷേ, പിന്നീട് അദ്ദേഹം ആ അഭിപ്രായത്തിന് ക്ഷമാപണം ചെയ്യുന്ന ഒരു വീഡിയോ പോസ്റ്റ് ചെയ്തു."
+   },
+   {
+    "title": "APOLOGY VIDEO",
+    "accent": "APOLOGY",
+    "query": "video apology",
+    "en": "In the clip, Gautam says the remark was a mistake and asks for forgiveness.",
+    "ml": "വീഡിയോയിൽ Gautam ആ അഭിപ്രായം ഒരു പിഴവാണെന്ന്, ക്ഷമ ചോദിക്കുന്നു."
+   },
+   {
+    "title": "ABDUl'S LEGACY?",
+    "accent": "LEGACY",
+    "query": "Abdul portrait",
+    "en": "He claims the comment was inspired by the legacy of Abdul Ghaffar Khan, the ‘Frontier Gandhi’.",
+    "ml": "അദ്ദേഹം ആ അഭിപ്രായം ‘Frontier Gandhi’ എന്ന് അറിയപ്പെടുന്ന Abdul Ghaffar Khan‑ന്റെ പൈതൃകത്തിൽ നിന്നാണ് വന്നതെന്ന് പറയുന്നു."
+   },
+   {
+    "title": "PARTY'S STANCE",
+    "accent": "STANCE",
+    "query": "party rally",
+    "en": "Gautam also reminded that his party never supported the politics of Partition.",
+    "ml": "Gautam തന്റെ പാർട്ടി Partition‑ന്റെ രാഷ്ട്രീയത്തെ ഒരിക്കലും പിന്തുണച്ചിട്ടില്ലെന്ന് കൂടി ചൂണ്ടിക്കാട്ടി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students listening",
+    "en": "Understanding how leaders handle historic sensitivities keeps us informed about today’s political debates.",
+    "ml": "ചരിത്രത്തെക്കുറിച്ചുള്ള സംവേദനങ്ങൾ നേതാക്കൾ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു എന്ന് അറിയുന്നത്, ഇന്നത്തെ രാഷ്ട്രീയ ചർച്ചകളിൽ നമ്മെ അറിയിച്ചിരിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

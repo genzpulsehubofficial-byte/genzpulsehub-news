@@ -1,0 +1,85 @@
+{
+ "id": "4ad8abbb1a14",
+ "created": "2026-12-12T17:41:52+05:30",
+ "category": "entertainment",
+ "region": "kl",
+ "breaking": false,
+ "source": "NDTV Profit",
+ "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcFpEeC1Ca0pvZ1hsNlNrcFlyVXlDZ2wyVVFGWlRPYzdxMzRlSGoyU1RUb0NDV0FyMEEycjdHSGFGWm1qRlYza0ZkbGdYRWtnRm1oNWpuQWlmYXVkejNKV3BfbXpVb2NyTmcxSWlwZ1lJU0JYanlpanZ6c3oxRUxjS2J6RWc3NlkyeGdCckRvNF9vTnJkTlI5bFV3WXl2UzhreDdENG5uUkZZcktUa1hlLW1sd25Va25uUVJ5NjJueGpuSlBtRTFqNTNBbjV6QktTV0VQb1lpNmNyMUVfWmpUSW9qSW5ER0ktNlN4ZkZSOFItQmIxVEI5WHJlcFE0LVdlVXRXbQ?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Mayan pulls 12% rise, hits Rs1.63 cr in 9 days",
+  "hook": "The thriller’s earnings just jumped—see why it’s buzzing.",
+  "what": "The Malayalam film Mayan – Beyond The Shadows, starring Jayasurya, recorded a 12.4% increase in its box‑office collection on day nine. The total gross reached Rs 1.63 crore.",
+  "why": "The rise shows strong audience interest, indicating the movie might be worth watching in theatres.",
+  "tags": [
+   "Mayan",
+   "BoxOffice",
+   "Jayasurya",
+   "MalayalamCinema"
+  ]
+ },
+ "ml": {
+  "headline": "Mayan 12% വളർച്ച, 9 ദിവസത്തില്‍ 1.63 കോടി",
+  "hook": "ത്രില്ലറിന്റെ വരുമാനം ഉയർന്നു—ഇത് എന്തുകൊണ്ട് ചർച്ചയിലാണെന്ന് നോക്കൂ.",
+  "what": "മലയാളം ചിത്രം Mayan – Beyond The Shadows, ജയസൂര്യയുടെ നായകനായി, ഒമ്പതാം ദിവസം 12.4% ബോക്സ് ഓഫീസ് വർധനവ് രേഖപ്പെടുത്തി. ആകെ വരുമാനം 1.63 കോടി രൂപയായി.",
+  "why": "ഇത് പ്രേക്ഷകർ സിനിമയോട് താല്പര്യം കാണിക്കുന്നതിന്റെ സൂചനയാണ്, അതിനാൽ നിങ്ങൾക്കും സിനിമ കാണാൻ സമയം കണ്ടെത്താം.",
+  "tags": [
+   "Mayan",
+   "ബോക്സ്‌ഓഫീസ്",
+   "ജയസൂര്യ",
+   "മലയാളചലച്ചിത്രം"
+  ],
+  "say": "ത്രില്ലറിന്റെ വരുമാനം ഉയർന്നു. ഇതെന്തുകൊണ്ട് ചർച്ചയിലാണെന്ന് നോക്കാം. മലയാളം ചിത്രം Mayan – Beyond The Shadows, ജയസൂര്യയുടെ നായകനായി, ഒമ്പതാം ദിവസം 12.4% ബോക്സ് ഓഫീസ് വർധനവ് നേടി. ആകെ വരുമാനം 1.63 കോടി രൂപ. ഇത് പ്രേക്ഷകർ സിനിമയോട് താല്പര്യം കാണിക്കുന്നതിന്റെ അടയാളയാണ്. അതിനാൽ നിങ്ങൾക്കും സമയം കണ്ടെത്തി സിനിമ കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "Mayan",
+   "BoxOffice",
+   "Jayasurya",
+   "MalayalamCinema"
+  ]
+ },
+ "beats": {
+  "cover": "MAYAN'S 12% BOX‑OFFICE SURGE",
+  "cover_accent": "SURGE",
+  "beats": [
+   {
+    "title": "MAYAN'S SURPRISE?",
+    "accent": "SURPRISE",
+    "query": "movie theater crowd",
+    "en": "Did you know a Malayalam thriller just jumped 12% in just nine days?",
+    "ml": "നിങ്ങൾക്കറിയാമോ, ഒരു മലയാളം ത്രില്ലർ ഒമ്പത് ദിവസത്തിൽ 12% വരെ ഉയർന്നുവെന്ന്?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "box office numbers",
+    "en": "But actually, it's not a glitch – the film’s collection hit Rs 1.63 crore.",
+    "ml": "പക്ഷേ, ഇത് ഒരു പിഴവ് അല്ല – സിനിമയുടെ മൊത്തം വരുമാനം 1.63 കോടി രൂപയിലേക്ക് എത്തി."
+   },
+   {
+    "title": "BOX‑OFFICE BOOST",
+    "accent": "BOOST",
+    "query": "graph rising line",
+    "en": "On day nine, the earnings rose by 12.4%, a rare jump for a regional release.",
+    "ml": "ഒമ്പതാം ദിവസം, വരുമാനം 12.4% ഉയർന്നു, പ്രദേശിക റിലീസുകളിൽ ഇത് അപൂർവം."
+   },
+   {
+    "title": "JAYASURYA'S MAGNETISM",
+    "accent": "MAGNETISM",
+    "query": "actor Jayasurya on set",
+    "en": "Fans are flocking because Jayasurya’s performance pulls them into the shadows.",
+    "ml": "ജയസൂര്യയുടെ പ്രകടനം ആളുകളെ ആകർഷിക്കുന്നു, അതുകൊണ്ട് അവർ ഷാഡോവിലേക്ക് വരുന്നു."
+   },
+   {
+    "title": "WHY WATCH?",
+    "accent": "WATCH",
+    "query": "audience cheering cinema",
+    "en": "That buzz means the movie is a must‑see in theatres right now.",
+    "ml": "അതിനാൽ, ഈ ചലച്ചിത്രം ഇപ്പോൾ തിയേറ്ററുകളിൽ കാണേണ്ടതാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}
