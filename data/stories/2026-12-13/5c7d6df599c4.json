@@ -1,0 +1,85 @@
+{
+ "id": "5c7d6df599c4",
+ "created": "2026-12-13T00:57:40+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/bsf-foils-infiltration-bid-by-suspected-terrorists-along-j-ks-samba-border-101797096607095.html",
+ "source_count": 3,
+ "provider": "gemini",
+ "en": {
+  "headline": "BSF Foils Infiltration Attempt Along Border In Jammu And Kashmir",
+  "hook": "Security forces quickly took action after spotting suspicious movement near the border.",
+  "what": "The Border Security Force foiled an infiltration bid by suspected terrorists along the border in Jammu and Kashmir. Troops detected movement in the Ghagwal area of Samba district. Upon noticing the activity, security personnel opened fire.",
+  "why": "Keeping track of border updates helps citizens stay informed about national security and ongoing defense operations.",
+  "tags": [
+   "BSF",
+   "JammuAndKashmir",
+   "NationalSecurity",
+   "IndiaNews"
+  ]
+ },
+ "ml": {
+  "headline": "ജമ്മു കശ്മീരിൽ ഭീകരരുടെ നുഴഞ്ഞുകയറ്റ ശ്രമം BSF തകർത്തു",
+  "hook": "അതിർത്തിയിൽ സംശയാസ്പദമായ നീക്കം കണ്ടതോടെ BSF വെടിയുതിർത്തു.",
+  "what": "ജമ്മു കശ്മീരിലെ സാംബ ജില്ലയിൽ അതിർത്തി വഴി നുഴഞ്ഞുകയറാനുള്ള ശ്രമം BSF പരാജയപ്പെടുത്തി. ഘഗ്‌വാൾ മേഖലയിൽ ചിലരുടെ നീക്കം ശ്രദ്ധയിൽപ്പെട്ടതോടെയാണ് സൈന്യം ഇടപെട്ടതും വെടിയുതിർത്തതും.",
+  "why": "രാജ്യസുരക്ഷയുമായി ബന്ധപ്പെട്ട പ്രധാന വിവരങ്ങൾ കൃത്യമായി മനസ്സിലാക്കാൻ ഇത്തരം വാർത്തകൾ സഹായിക്കും.",
+  "tags": [
+   "ബിഎസ്എഫ്",
+   "ജമ്മുകശ്മീർ",
+   "അതിർത്തിസുരക്ഷ",
+   "ദേശീയവാർത്ത"
+  ],
+  "say": "അതിർത്തിയിൽ സംശയാസ്പദമായ നീക്കം കണ്ടതോടെ, BSF വെടിയുതിർത്തു. ജമ്മു കശ്മീരിലെ സാംബ ജില്ലയിലാണ് സംഭവം നടന്നത്. അതിർത്തി വഴി ഉള്ളിലേക്ക് കടക്കാൻ നോക്കിയ ഭീകരരുടെ ശ്രമം BSF വിജയകരമായി തകർത്തു. ഘഗ്‌വാൾ മേഖലയിൽ ചിലരുടെ സംശയാസ്പദമായ നീക്കം ശ്രദ്ധയിൽപ്പെട്ടയുടൻ തന്നെ, സേന വെടിയുതിർക്കുകയായിരുന്നു. രാജ്യത്തിന്റെ സുരക്ഷയെക്കുറിച്ചുള്ള പ്രധാന വിവരങ്ങൾ അറിയാൻ, ഇത്തരം കാര്യങ്ങൾ നമ്മൾ തീർച്ചയായും മനസ്സിലാക്കിയിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "BSF",
+   "JammuAndKashmir",
+   "NationalSecurity",
+   "IndiaNews"
+  ]
+ },
+ "beats": {
+  "cover": "BORDER INTRUSION STOPPED!",
+  "cover_accent": "STOPPED",
+  "beats": [
+   {
+    "title": "MYSTERIOUS MOVEMENT?",
+    "accent": "MYSTERIOUS",
+    "query": "border patrol",
+    "en": "A sudden, unexplained movement was spotted near the India‑Pakistan border in Jammu and Kashmir.",
+    "ml": "Jammu‑Kashmir‑ലെ ഇന്ത്യ‑പാകിസ്താൻ അതിർത്തിയിൽ ഒരു അപ്രതീക്ഷിത ചലനം കണ്ടു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "soldiers on watch",
+    "en": "It wasn’t wildlife – it was a group of suspected terrorists trying to slip across.",
+    "ml": "അത് മൃഗങ്ങൾ അല്ല, അതിർത്തി കടക്കാൻ ശ്രമിച്ച സംശയിത ഭീകരർ ആയിരുന്നു."
+   },
+   {
+    "title": "DETECTED FAST",
+    "accent": "FAST",
+    "query": "radar detection",
+    "en": "BSF troops in Ghagwal, Samba district, spotted the movement and raised the alarm.",
+    "ml": "Samba ജില്ലയിലെ ഘഗ്വാൽ‑ൽ BSF സൈന്യം ആ ചലനം കണ്ടു, അലാറം ഉയർത്തി."
+   },
+   {
+    "title": "OPENED FIRE",
+    "accent": "FIRE",
+    "query": "soldiers firing",
+    "en": "Within seconds, they opened fire, stopping the infiltration attempt.",
+    "ml": "കുറച്ച് നിമിഷങ്ങൾക്കുള്ളിൽ അവർ തീയിൽ ചുമത്തി, ചോരൽ ശ്രമം നിർത്തി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "national security",
+    "en": "Every such alert keeps our borders safe and reminds us why national security is everyone's concern.",
+    "ml": "ഇത്തരമൊരു ജാഗ്രത നമ്മുടെ അതിർത്തി സുരക്ഷിതമാക്കുന്നു, രാജ്യ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

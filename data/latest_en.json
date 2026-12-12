@@ -1,5 +1,254 @@
 [
  {
+  "id": "5c7d6df599c4",
+  "created": "2026-12-13T00:57:40+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/bsf-foils-infiltration-bid-by-suspected-terrorists-along-j-ks-samba-border-101797096607095.html",
+  "headline": "BSF Foils Infiltration Attempt Along Border In Jammu And Kashmir",
+  "hook": "Security forces quickly took action after spotting suspicious movement near the border.",
+  "what": "The Border Security Force foiled an infiltration bid by suspected terrorists along the border in Jammu and Kashmir. Troops detected movement in the Ghagwal area of Samba district. Upon noticing the activity, security personnel opened fire.",
+  "why": "Keeping track of border updates helps citizens stay informed about national security and ongoing defense operations.",
+  "tags": [
+   "BSF",
+   "JammuAndKashmir",
+   "NationalSecurity",
+   "IndiaNews"
+  ],
+  "beats": {
+   "cover": "BORDER INTRUSION STOPPED!",
+   "cover_accent": "STOPPED",
+   "beats": [
+    {
+     "title": "MYSTERIOUS MOVEMENT?",
+     "accent": "MYSTERIOUS",
+     "query": "border patrol",
+     "en": "A sudden, unexplained movement was spotted near the India‑Pakistan border in Jammu and Kashmir.",
+     "ml": "Jammu‑Kashmir‑ലെ ഇന്ത്യ‑പാകിസ്താൻ അതിർത്തിയിൽ ഒരു അപ്രതീക്ഷിത ചലനം കണ്ടു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "soldiers on watch",
+     "en": "It wasn’t wildlife – it was a group of suspected terrorists trying to slip across.",
+     "ml": "അത് മൃഗങ്ങൾ അല്ല, അതിർത്തി കടക്കാൻ ശ്രമിച്ച സംശയിത ഭീകരർ ആയിരുന്നു."
+    },
+    {
+     "title": "DETECTED FAST",
+     "accent": "FAST",
+     "query": "radar detection",
+     "en": "BSF troops in Ghagwal, Samba district, spotted the movement and raised the alarm.",
+     "ml": "Samba ജില്ലയിലെ ഘഗ്വാൽ‑ൽ BSF സൈന്യം ആ ചലനം കണ്ടു, അലാറം ഉയർത്തി."
+    },
+    {
+     "title": "OPENED FIRE",
+     "accent": "FIRE",
+     "query": "soldiers firing",
+     "en": "Within seconds, they opened fire, stopping the infiltration attempt.",
+     "ml": "കുറച്ച് നിമിഷങ്ങൾക്കുള്ളിൽ അവർ തീയിൽ ചുമത്തി, ചോരൽ ശ്രമം നിർത്തി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "national security",
+     "en": "Every such alert keeps our borders safe and reminds us why national security is everyone's concern.",
+     "ml": "ഇത്തരമൊരു ജാഗ്രത നമ്മുടെ അതിർത്തി സുരക്ഷിതമാക്കുന്നു, രാജ്യ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "4ebfdd93c6f4",
+  "created": "2026-12-13T00:58:20+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTjdjQVpYMVhXa3FEVUUxN0NiUFgzcmFKR2NYMFpUY1oxWHZmUUdLT3h1aEVndGlTd3lhLW13STJ1LU1lM0E0MFNmWG4wb2EzQnZCdEZlQXZ5R2JrZDBETXRMdF9YNFA5aXRfZ3FZaGhwNGNrdDYyM2R2ZkM1U0FGWWFoMzRxXzAxbWZWRVMyUVl3MUVJdjVwdmRqMU52SW9KNjVwZmVoU1k2bnVJUUZ6Q19CNTU3cm5DUFdMcTFoeWdTWDlfMkVoZnRZU3RnSV9uNTBvQVR5dl9ZYjB1aFBxelJ3NnRYclZwOVo3a1VPUmlJUTBOQmp2MUV4cmlKbm0yZ3ZKdE1rbGU2ZGY4SXpWaXF3Z0ZxalNKUHhNVC1NVW9lN21CUU5VcDVXNlU0RnpuYnYxQXo5TFBpSmc2aUd4WWI4WmZYUmxpTXNZZXdEYzJVX3Q2UHREaQ?oc=5",
+  "headline": "Angelina Jolie Rocks a Maang Teeka at Red Carpet Event",
+  "hook": "Hollywood superstar Angelina Jolie just served pure desi glam on the red carpet!",
+  "what": "Angelina Jolie turned heads at an event by rocking a traditional Indian maang teeka. She paired the sparkling hair accessory with a flowy, kaftan-style outfit.",
+  "why": "Seeing global stars experiment with traditional Indian jewelry shows how desi aesthetics are making waves on international red carpets.",
+  "tags": [
+   "AngelinaJolie",
+   "DesiFashion",
+   "MaangTeeka",
+   "RedCarpet"
+  ],
+  "beats": {
+   "cover": "HOLLYWOOD'S DESI MOMENT?",
+   "cover_accent": "DESI",
+   "beats": [
+    {
+     "title": "DESI GLAM?",
+     "accent": "DESI",
+     "query": "red carpet glamour",
+     "en": "Did you know a Hollywood icon just wore a traditional Indian maang teeka on the red carpet?",
+     "ml": "നിങ്ങൾക്കറിയാമോ, ഒരു ഹോളിവുഡ് ഐക്കൺ റെഡ് കാർപ്പറ്റിൽ പരമ്പരാഗത ഇന്ത്യൻ മാങ്ങ ടീക്കാ ധരിച്ചിട്ടുണ്ടെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "angelina jolie maang teeka",
+     "en": "But actually, it was Angelina Jolie who chose the sparkling maang teeka for her look.",
+     "ml": "പക്ഷേ, അത് ആംഗലീന ജോളി തന്നെയാണ് മാങ്ങ ടീക്കാ തിരഞ്ഞെടുക്കിയത്."
+    },
+    {
+     "title": "WHAT SHE WORE",
+     "accent": "WORE",
+     "query": "kaftan outfit runway",
+     "en": "She paired the teeka with a flowy, kaftan‑style dress that draped elegantly.",
+     "ml": "അവൾ അതിനെ ഫ്ലോയ്, കഫ്താൻ‑സ്റ്റൈൽ ഡ്രസ്സുമായി ചേർത്തു, അതിന്റെ ഡ്രാപ്പ് അതിസുന്ദരമായിരുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "global fashion influence",
+     "en": "Seeing a global star embrace Indian jewelry shows that desi aesthetics are going mainstream worldwide.",
+     "ml": "ഗ്ലോബൽ സ്റ്റാർ ഇന്ത്യൻ ജ്വല്ലറി സ്വീകരിക്കുന്നത്, ദെസി എസ്തറ്റിക്സ് ലോകമെമ്പാടും ട്രെൻഡായി മാറുന്നുവെന്നു കാണിക്കുന്നു."
+    },
+    {
+     "title": "YOUR STYLE TIP",
+     "accent": "STYLE",
+     "query": "teen fashion accessories",
+     "en": "So next time you style a party outfit, add a bold accessory like a maang teeka for that extra wow factor.",
+     "ml": "അതിനാൽ, നിങ്ങളുടെ അടുത്ത പാർട്ടി ലുക്കിൽ ഒരു മാങ്ങ ടീക്കാ പോലുള്ള ധൈര്യമായ ആക്‌സസറി ചേർത്ത്, എല്ലാവരുടെയും ശ്രദ്ധ പിടിച്ചുപറ്റൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7d063d70ee36",
+  "created": "2026-12-13T00:58:30+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSERXa1Fpd2RkSWMwY05aeFIyVVh3OUN3OURfUHVuTEZHREJXV2YzdUpkS0hEcHdOUDdUVnl5MnZ2VHFCTWFwWlVycUxfaTBMRVpIQjh0Vzk1VlhENHZSVkctSWhvRUJpVEt0TjlIaENRdjI4S3g2dDQ2ME1ORmN0anh0bnV6THFu?oc=5",
+  "headline": "Idupu Kayitham sees steady Day‑2 earnings, mixed reviews",
+  "hook": "Telugu teens, the new marriage drama is drawing attention",
+  "what": "The Telugu film Idupu Kayitham reported its box‑office takings for the second day. Critics highlighted strong performances by Priyadarshi and Naga Durga, while some felt the story offered little new. The lead actor thanked the audience for their support.",
+  "why": "Young viewers can gauge current trends in regional cinema and decide if the film’s themes resonate with them. Checking reviews before watching can help pick movies that match personal taste.",
+  "tags": [
+   "IdupuKayitham",
+   "TeluguCinema",
+   "BoxOffice",
+   "MovieReviews",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "IS THIS TELUGU DRAMA A HIT?",
+   "cover_accent": "DRAMA",
+   "beats": [
+    {
+     "title": "NEW DRAMA ALERT?",
+     "accent": "DRAMA",
+     "query": "teens watching movie",
+     "en": "Telugu teens, a fresh marriage drama is buzzing online.",
+     "ml": "Telugu teenmar, oru puthiya vivaham drama online‑um buzz aayi."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "box office numbers",
+     "en": "But actually, its day‑two earnings are just steady, not explosive.",
+     "ml": "Pakshe, nischayam, day‑2 earnings steady aayi, explosion alla."
+    },
+    {
+     "title": "MIXED REVIEWS",
+     "accent": "MIXED",
+     "query": "movie critics panel",
+     "en": "Critics praised Priyadarshi and Naga Durga’s performances.",
+     "ml": "Critics Priyadarshi‑um Naga Durga‑um performance ne praise cheythu."
+    },
+    {
+     "title": "STORY GAP",
+     "accent": "STORY",
+     "query": "script pages",
+     "en": "Yet some felt the story didn’t bring anything new.",
+     "ml": "Paksha, chila reviewers story‑il puthiya vishayam illa enn paranju."
+    },
+    {
+     "title": "THANK YOU",
+     "accent": "THANK",
+     "query": "actor on stage",
+     "en": "The lead actor thanked fans for their support.",
+     "ml": "Lead actor fans‑ine supportinu thanks cheythu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers choosing movies",
+     "en": "So you can decide if this trend fits your taste before you hit the theater.",
+     "ml": "Pinne, ningalude taste‑inu suit aakumo enn decide cheyyan, cinema‑il pokunnathinu munpe."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "97dbe5d486aa",
+  "created": "2026-12-13T01:05:57+05:30",
+  "category": "trending",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delhi-records-warmest-december-morning-in-15-years-for-2nd-day-straight-12454910#publisher=newsstand",
+  "headline": "Delhi's second straight warmest December morning in 15 years",
+  "hook": "Delhi's warmest December morning in 15 years has arrived again",
+  "what": "Delhi recorded its warmest December morning in 15 years. This was the second consecutive day. The IMD forecast mostly clear skies on Sunday.",
+  "why": "For young Indians in Delhi, this warm December morning record is the key update. Sunday's skies are forecast to be mostly clear.",
+  "tags": [
+   "Delhi",
+   "December",
+   "Weather",
+   "IMD",
+   "ClearSkies"
+  ],
+  "beats": {
+   "cover": "DELHI'S WINTER HEAT SPIKE",
+   "cover_accent": "HEAT",
+   "beats": [
+    {
+     "title": "WARMEST DEC MORNINGS?",
+     "accent": "WARMEST",
+     "query": "Delhi sunrise winter",
+     "en": "Did you know Delhi just hit its warmest December morning in 15 years?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, ഡെലിയിൽ 15 വർഷം കൊണ്ട് ഏറ്റവും ചൂടുള്ള ഡിസംബർ രാവിലെ വന്നതെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "temperature graph winter",
+     "en": "And it didn’t happen just once – it happened two days in a row.",
+     "ml": "ഇത് ഒരു ദിവസം മാത്രം അല്ല, രണ്ടുദിവസം തുടർച്ചയായി സംഭവിച്ചു."
+    },
+    {
+     "title": "WHAT'S HAPPENING?",
+     "accent": "WHAT'S",
+     "query": "weather radar Delhi",
+     "en": "The India Meteorological Department recorded the highest temperature for a December morning, breaking the 15‑year record.",
+     "ml": "ഇന്ത്യാ കാലാവസ്ഥ വകുപ്പ് ഡിസംബർ രാവിലത്തെ ഏറ്റവും ഉയർന്ന താപനില രേഖപ്പെടുത്തി, 15 വർഷത്തെ റെക്കോർഡ് തകർത്തു."
+    },
+    {
+     "title": "SKIES TODAY?",
+     "accent": "SKIES",
+     "query": "clear sky Delhi",
+     "en": "Good news – the forecast says mostly clear skies for Sunday.",
+     "ml": "നല്ല വാർത്ത – ഞായറാഴ്ചയ്ക്ക് പ്രധാനമായും തുറന്ന ആകാശം പ്രതീക്ഷിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers Delhi park",
+     "en": "For Delhi teens, a warm, clear morning means you can ditch the heavy jacket and enjoy the day.",
+     "ml": "ഡെലിയുടെ ടെൻമാർക്ക്, ചൂടുള്ള തുറന്ന രാവിലെ ജാക്കറ്റ് ഒഴിവാക്കി ദിനം ആസ്വദിക്കാൻ കഴിയും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "6f51de6ae5f8",
   "created": "2026-12-12T17:31:27+05:30",
   "category": "headlines",
@@ -2253,247 +2502,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "2980119bdce7",
-  "created": "2026-12-06T23:48:26+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/car-plunges-into-gujarat-canal-4-cops-killed-ex-armyman-swims-to-safety-12426308#publisher=newsstand",
-  "headline": "Car Falls Into Canal",
-  "hook": "Tragic accident claims lives of cops in Gujarat",
-  "what": "A car plunged into a canal in Gujarat, resulting in the deaths of four police officers. Two bystanders were also injured in the incident. An ex-armyman managed to swim to safety.",
-  "why": "This incident highlights the importance of road safety and being prepared for emergencies. It's a reminder for young Indians to be cautious while traveling.",
-  "tags": [
-   "Gujarat",
-   "car accident",
-   "road safety",
-   "tragedy"
-  ],
-  "beats": {
-   "cover": "COPS DIE IN CANAL",
-   "cover_accent": "COPS",
-   "beats": [
-    {
-     "title": "TRAGIC ACCIDENT",
-     "accent": "TRAGIC",
-     "query": "car accident footage",
-     "en": "A tragic accident in Gujarat has claimed the lives of four police officers. A car fell into a canal, resulting in their deaths.",
-     "ml": "Gujarat ile ethiyoru tragic accident, 4 police udyogastharkku jeevitham harichu. Car canal ile veezhumbrannu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial canal footage",
-     "en": "But actually, this incident wasn't just a simple accident. It involved a car plunging into a canal, putting many lives at risk.",
-     "ml": "Pakshe, ithu oru sadharanamaya accident alla, car canal ile veezhumbrannu, aanayum polulla jeevitham risk ilakkum."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "emergency response team",
-     "en": "Two bystanders were injured in the incident, while an ex-armyman managed to swim to safety. This incident raises questions about emergency preparedness.",
-     "ml": "2 bystanders kayambeejeduthu, ex-armyman oru albhuthamaya sthitiyil nirapadhichu, ethu oru prashnamundakki vazhthu, emergency ayaadhanam ennu."
-    },
-    {
-     "title": "ROAD SAFETY",
-     "accent": "SAFETY",
-     "query": "road safety awareness",
-     "en": "This incident highlights the importance of road safety and being prepared for emergencies. It's a crucial reminder for all of us.",
-     "ml": "Ithu road safety, emergency ayaadhanam enna vishesham undakki vazhthu, nammalokke oru prashnamundakki vazhthu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians traveling",
-     "en": "So, why does this matter to you? As a young Indian, it's essential to be cautious while traveling and to prioritize road safety.",
-     "ml": "Ningalode virodham, ennu ithu nammalokke ennu vishesham undakki vazhthu? Nammal young Indians aayirunnu, travelingl kayum, road safety oru pradhanam undakki vazhthu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "9344afe3543a",
-  "created": "2026-12-05T15:17:43+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODc0Mno2Q19IM0hMelQxNDZENlh2ZVJmYUtvYk1HbURLa1B6LTZrSXZVSXQxa2llend1SUtCNjRCajBwdG5HbjNDSzRBemhXc3RqLWJqX1hrRHRfTGpWMzFrZUM2VlZBUWRkXzlJSlhmMkt4UHZYUkRTc0t6ekNPaUk3NXlSVWZIb2RGcUVhS3g5OWtoVzB5YUxiSmlVSUYwVFNoTTdTczZiRndmbmtsT2Jjc2RDUUw2RWNoZEhFWnhaTkFuZzVF0gHMAUFVX3lxTE1uanlyYWxsSnVpVlpaNW1JenF0Q2NhMF9xeVhJVWpQTy0zMldSLXhwRUJHWm9HdG5VQndHN1V1VWpZTFlnQkZpZjc0SlNzZG04Zl8weWdrRXNLb2dTZHA3TE9ZWXFYRm40T3ZzaVR2VXhqSld2TnNxX09zZnpadkxqX2d2N3hRRzUtUVBCeDFtQmFPUmYtaHhlV0E4ZDFwaTMtU1VyUjVUZ2g0VDJ5ck0zVkxxUHRSd3J3Zm1uQzBDelp5MU85c2RlZzBndA?oc=5",
-  "headline": "Sabarimala Board Expands Booking Slots to Cut Crowds",
-  "hook": "More slots mean less waiting for pilgrims.",
-  "what": "The Sabarimala temple authority announced it will add more online and on‑spot reservation slots. The move aims to reduce the heavy rush during pilgrimages.",
-  "why": "Less crowding can make the visit safer and smoother for young travelers planning a trip.",
-  "tags": [
-   "Sabarimala",
-   "pilgrimage",
-   "booking",
-   "travel",
-   "India"
-  ],
-  "beats": {
-   "cover": "EASIER SABARIMALA VISITS AHEAD",
-   "cover_accent": "SABARIMALA",
-   "beats": [
-    {
-     "title": "ENDLESS WAITING LINES?",
-     "accent": "WAITING",
-     "query": "crowded temple line",
-     "en": "Planning a visit to Sabarimala and worried about those exhausting, never-ending queues?",
-     "ml": "ശബരിമലയിലേക്ക് പോകാൻ പ്ലാൻ ചെയ്യുമ്പോൾ ആ നീണ്ട ക്യൂ ഓർത്ത് പേടിയാണോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "smartphone booking app",
-     "en": "But actually, the wait is about to get much shorter for pilgrims.",
-     "ml": "എന്നാൽ ഇനി തീർത്ഥാടകർക്ക് അത്രയധികം കാത്തുനിൽക്കേണ്ടി വരില്ല."
-    },
-    {
-     "title": "MORE BOOKING SLOTS",
-     "accent": "SLOTS",
-     "query": "online calendar booking",
-     "en": "The Sabarimala temple authority announced it is expanding online reservation slots.",
-     "ml": "ശബരിമല ക്ഷേത്ര അതോറിറ്റി കൂടുതൽ online reservation slots കൊണ്ടുവരുമെന്ന് പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "BEATING THE RUSH",
-     "accent": "RUSH",
-     "query": "pilgrims walking pathway",
-     "en": "They are also adding more on-spot slots to manage the heavy rush during pilgrimages.",
-     "ml": "തീർത്ഥാടന സമയത്തെ വൻ തിരക്ക് കുറയ്ക്കാൻ on-spot slots കൂടി അധികമായി നൽകുന്നുണ്ട്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young travelers smiling",
-     "en": "Less crowding means the trip will be much safer and smoother for young travelers.",
-     "ml": "തിരക്ക് കുറയുന്നത് യാത്ര പ്ലാൻ ചെയ്യുന്ന ചെറുപ്പക്കാർക്ക് സന്ദർശനം കൂടുതൽ safe ആക്കും, smooth ആക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "9a4566e99954",
-  "created": "2026-12-05T15:18:10+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/sabarimala-officials-barred-from-posting-wildlife-videos-ptix90kkwnh",
-  "headline": "Sabarimala Officials Banned From Posting Wildlife Videos on Social Media",
-  "hook": "Thinking of filming reels on the Sabarimala route? Big camera rules just dropped.",
-  "what": "The Travancore Devaswom Board has ordered officials not to film or post videos of wildlife found along the forest trekking path. In addition, using mobile phones for photography has been banned at Sannidhanam.",
-  "why": "If you or your family are visiting the temple, be aware that phone photography is restricted and forest rules are strictly enforced.",
-  "tags": [
-   "sabarimala",
-   "keralanews",
-   "wildlife",
-   "socialmediaban"
-  ],
-  "beats": {
-   "cover": "NO MORE SABARIMALA REELS?",
-   "cover_accent": "REELS",
-   "beats": [
-    {
-     "title": "REELS AT SABARIMALA?",
-     "accent": "SABARIMALA",
-     "query": "forest trekking path",
-     "en": "Thinking of filming reels on the Sabarimala route? You need to hear this first.",
-     "ml": "ശബരിമല യാത്രയിൽ അടിപൊളി reels എടുക്കാൻ പ്ലാൻ ഉണ്ടോ? എങ്കിൽ ഇതൊന്ന് കേൾക്കണം."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "smartphone recording ban",
-     "en": "Big new camera rules have just dropped for everyone heading to the temple.",
-     "ml": "കാരണം, ശബരിമല പാതയിൽ ഇപ്പോൾ കർശനമായ പുതിയ ക്യാമറ നിയമങ്ങൾ വന്നിരിക്കുകയാണ്."
-    },
-    {
-     "title": "WILDLIFE VIDEO BAN",
-     "accent": "BAN",
-     "query": "forest wild animals",
-     "en": "The Travancore Devaswom Board has ordered officials not to film or post videos of wildlife found along the trekking path.",
-     "ml": "കാട്ടുപാതയിലെ വന്യമൃഗങ്ങളുടെ വീഡിയോ എടുക്കാനോ social media-യിൽ പോസ്റ്റ് ചെയ്യാനോ പാടില്ലെന്ന് Travancore Devaswom Board ഉദ്യോഗസ്ഥർക്ക് നിർദ്ദേശം നൽകി കഴിഞ്ഞു."
-    },
-    {
-     "title": "NO PHONES AT SANNIDHANAM",
-     "accent": "PHONES",
-     "query": "temple crowd security",
-     "en": "In addition, using mobile phones for photography has been completely banned at Sannidhanam.",
-     "ml": "ഇതിനുപുറമേ, സന്നിധാനത്ത് mobile phones ഉപയോഗിച്ചുള്ള ഫോട്ടോഗ്രഫിക്കും പൂർണ്ണ വിലക്കുണ്ട്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "pilgrims walking forest",
-     "en": "If you or your family are visiting the temple, be aware that phone photography is restricted and forest rules are strictly enforced.",
-     "ml": "നിങ്ങളോ കുടുംബമോ അങ്ങോട്ട് പോകുന്നുണ്ടെങ്കിൽ, ഫോൺ ഫോട്ടോഗ്രഫി നിയന്ത്രണങ്ങളും ഫോറസ്റ്റ് നിയമങ്ങളും കർശനമായി പാലിക്കാൻ ഓർക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "28fbf5d5ea1a",
-  "created": "2026-12-05T15:19:31+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE9MX3VoOFd2TjJwQjlKRDRoU1Fka0NkOXlZSlRGaG9qbXAwVXNNbS1UUkdENzY2NjZ6c3lSNmJ2aG42WXFxWUpLZHFISEVRVGY4b3VJVW4tSWpUTWlPUzVsRE5JZ2dNbzB2NTZMQjgzM0RUbEFKRXdHdGFqZmwyZlllNmV5QjA?oc=5",
-  "headline": "Nithiin's New Film Alias Rukmini Sees Slow Box Office Start",
-  "hook": "Curious about how Nithiin's new relationship drama is doing in theatres?",
-  "what": "Actor Nithiin's new Telugu release Alias Rukmini has witnessed a slow opening at the box office. The movie marks the Telugu debut of actor Aafiya Sayed, who stepped away from corporate life to act. Initial critical reviews have highlighted strong performances despite calling it an uneven relationship drama.",
-  "why": "Movie buffs tracking this weekend's new cinema releases can check audience and critic reception before heading to theatres.",
-  "tags": [
-   "AliasRukmini",
-   "Nithiin",
-   "BoxOffice",
-   "TeluguMovies"
-  ],
-  "beats": {
-   "cover": "ALIAS RUKMINI SLOW START",
-   "cover_accent": "RUKMINI",
-   "beats": [
-    {
-     "title": "BIG CINEMA RELEASE?",
-     "accent": "RELEASE",
-     "query": "cinema theatre crowd",
-     "en": "Wondering how actor Nithiin's brand-new relationship drama is actually performing in theatres?",
-     "ml": "നടൻ Nithiin-ന്റെ പുതിയ relationship drama തിയേറ്ററുകളിൽ എങ്ങനെ പോകുന്നു എന്ന് ആലോചിക്കുകയാണോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "empty cinema seats",
-     "en": "But actually, his new Telugu film Alias Rukmini has witnessed a slow opening at the box office.",
-     "ml": "എന്നാൽ അദ്ദേഹത്തിന്റെ പുതിയ Telugu റിലീസായ Alias Rukmini ബോക്സ് ഓഫീസിൽ വളരെ slow ആയ ഒരു തുടക്കമാണ് കണ്ടത്."
-    },
-    {
-     "title": "FROM CORPORATE LIFE",
-     "accent": "CORPORATE",
-     "query": "corporate office worker",
-     "en": "This movie marks the Telugu debut of actor Aafiya Sayed, who stepped away from corporate life to act.",
-     "ml": "corporate ജോലി ഉപേക്ഷിച്ച് അഭിനയത്തിലേക്ക് വന്ന Aafiya Sayed-ന്റെ ആദ്യ Telugu ചിത്രം കൂടിയാണിത്."
-    },
-    {
-     "title": "THE REVIEWS ARE IN",
-     "accent": "REVIEWS",
-     "query": "film critic review",
-     "en": "Initial critical reviews called it an uneven relationship drama, even though they highlighted strong performances.",
-     "ml": "ചിത്രം ഒരു uneven relationship drama ആണെന്നാണ് ആദ്യ റിവ്യൂകൾ പറയുന്നത്. എങ്കിലും താരങ്ങളുടെ മികച്ച performances അവർ എടുത്തുപറയുന്നുണ്ട്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "checking mobile phone",
-     "en": "If you are tracking this weekend's releases, you can check audience and critic reception before heading to theatres.",
-     "ml": "ഈ weekend റിലീസുകൾ ട്രാക്ക് ചെയ്യുന്നവരാണെങ്കിൽ, തിയേറ്ററിലേക്ക് പോകുന്നതിന് മുൻപ് പ്രേക്ഷകരുടെയും critics-ന്റെയും പ്രതികരണങ്ങൾ അറിയാൻ ഇത് സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]
