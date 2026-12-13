@@ -1,5 +1,328 @@
 [
  {
+  "id": "4147265f26b0",
+  "created": "2026-12-14T00:55:48+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY19qWjRvYmd1WXRPMnNnejd1Y1NrS19qNjVVbHJjd2dvaUdWU1B6U2t1bF9xaDV1R1hWS2tua3ZEdDhvdk9tSUNFX1NVZjdPbjVUbG5kczVuVXZVMHRUSm5GMGVDMmxJckNrZnFGcUREVzNJR2ZzNkswaVJpRHN5RFNmYmlvT3N3?oc=5",
+  "headline": "Idupu Kayitham sees near ₹10 cr worldwide by Day 3",
+  "hook": "Box office spikes as the film draws teen buzz.",
+  "what": "The Telugu drama ‘Idupu Kayitham’ recorded a sharp rise on its second day, with a 97.3% increase, pushing its global earnings close to ₹10 crore. By the third day the collection continued to climb.",
+  "why": "Strong box‑office numbers signal growing interest among young audiences; fans can catch the movie in theatres before slots fill up.",
+  "tags": [
+   "IdupuKayitham",
+   "BoxOffice",
+   "TeluguCinema",
+   "TeenMovies",
+   "India"
+  ],
+  "beats": {
+   "cover": "TEEN DRAMA HITS ₹10 CR",
+   "cover_accent": "DRAMA",
+   "beats": [
+    {
+     "title": "CAN IT REACH?",
+     "accent": "REACH",
+     "query": "teen cinema crowd",
+     "en": "Can a Telugu teen drama really pull in almost ₹10 crore worldwide in just three days?",
+     "ml": "oru Telugu teen drama nūru crore rupees worldwide moonu divasilāye kittān sādhyamāṇo?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "box office graph",
+     "en": "But actually, the numbers jumped 97.3 % on day two, catapulting the film toward that milestone.",
+     "ml": "pakshe, nīṅṅaḷ kāṇunna rekhakaḷ day two il 97.3 % uṇṭāyi, cinemāyi aa milestone nekkāyi veḷuthiyirikkunnu."
+    },
+    {
+     "title": "DAY ONE START",
+     "accent": "START",
+     "query": "movie premiere crowd",
+     "en": "Day one opened modestly, laying the groundwork in theatres across India and overseas.",
+     "ml": "Day one modest āyi thurannu, India um abroad‑um cinema hallukalil bhūmika set cheythu."
+    },
+    {
+     "title": "DAY TWO SURGE",
+     "accent": "SURGE",
+     "query": "audience reaction social media",
+     "en": "Teen fans flooded social media, driving a 97.3 % surge in ticket sales on the second day.",
+     "ml": "teen fans social media‑il flood cheythu, day two il ticket sales 97.3 % surge kāṇiccu."
+    },
+    {
+     "title": "DAY THREE CLIMB",
+     "accent": "CLIMB",
+     "query": "box office numbers rising",
+     "en": "By day three, the worldwide total nudged close to ₹10 crore, keeping the buzz alive.",
+     "ml": "day three vare worldwide total ₹10 crore nekkāyi varunnu, buzz alive āyi."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young audience cinema",
+     "en": "That means more seats are filling fast—grab your tickets now before the show sells out.",
+     "ml": "athukondu, seats veḷi veḷi fill āyi varunnu—ippo ticket book cheyyuka, show sell out āka munpu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "0c19a4d647c6",
+  "created": "2026-12-14T00:56:59+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/done-in-just-9-months-ex-envoy-on-why-india-canada-trade-deal-is-historic-12459201#publisher=newsstand",
+  "headline": "India-Canada Trade Deal Finalized in 9 Months",
+  "hook": "A historic pact could unlock 34 vital minerals for India.",
+  "what": "Former diplomat Vikas Swarup said the agreement, sealed in just nine months, is historic. Canada holds 34 critical minerals that India needs.",
+  "why": "Access to these minerals can boost India's tech and green energy sectors, so youngsters should watch for new opportunities.",
+  "tags": [
+   "IndiaCanada",
+   "trade",
+   "criticalminerals",
+   "youth",
+   "opportunity"
+  ],
+  "beats": {
+   "cover": "CANADA MINERALS UNLOCKED",
+   "cover_accent": "MINERALS",
+   "beats": [
+    {
+     "title": "WHAT'S THE DEAL?",
+     "accent": "DEAL",
+     "query": "handshake agreement",
+     "en": "A trade pact between India and Canada was sealed in just nine months.",
+     "ml": "India-Canada ഇടപാട് വെറും ഒന്‍പത് മാസത്തില്‍ ഒപ്പിട്ടു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "clock fast",
+     "en": "But actually, it’s not just any deal – it opens access to 34 critical minerals that India desperately needs.",
+     "ml": "പക്ഷേ, ഇത് സാധാരണ കരാറല്ല – ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 പ്രധാന ഖനിജങ്ങളിലേക്ക് പ്രവേശനം തുറക്കുന്നു."
+    },
+    {
+     "title": "34 VITAL MINERALS",
+     "accent": "VITAL",
+     "query": "mineral mine",
+     "en": "Canada holds 34 minerals essential for tech, batteries and green energy, from lithium to rare earths.",
+     "ml": "കാനഡില്‍ ലിഥിയം, റെര്‍ എര്‍ത്ത് തുടങ്ങിയ 34 പ്രധാന ഖനിജങ്ങള്‍ ഉണ്ട്, ടെക്, ബാറ്ററി, ഗ്രീന്‍ എനര്‍ജി എന്നിവയ്ക്ക് അനിവാര്യമായവ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young tech",
+     "en": "These resources can power India’s smartphones, electric cars and renewable projects, creating jobs for the next generation.",
+     "ml": "ഈ ഖനിജങ്ങള്‍ ഇന്ത്യയുടെ സ്മാര്‍ട്ട്‌ഫോണ്‍, ഇ‑കാര്‍, പുതുക്കാവുന്ന ഊര്‍ജ്ജം എന്നിവയ്ക്ക് ഊര്‍ജം നല്‍കും, പുതിയ തലമുറയ്ക്ക് ജോലികള്‍ സൃഷ്ടിക്കും."
+    },
+    {
+     "title": "YOUR FUTURE",
+     "accent": "FUTURE",
+     "query": "students career",
+     "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
+     "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "8d59920e7607",
+  "created": "2026-12-14T00:57:15+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-coal-mine-explosion-workers-trapped-updates/article71811647.ece",
+  "headline": "Explosion at Asansol coal mine kills two, traps others",
+  "hook": "A sudden blast left workers fighting for life in West Bengal.",
+  "what": "An explosion hit a coal mine near Asansol, West Bengal. Two miners died and several others are believed to be trapped. Rescue and relief teams are on site, but the exact number of trapped workers is still unknown.",
+  "why": "The incident underscores safety risks in mining jobs, urging young people to check workplace safety standards. Keep an eye on official updates.",
+  "tags": [
+   "Asansol",
+   "coalMine",
+   "explosion",
+   "rescue",
+   "WestBengal"
+  ],
+  "beats": {
+   "cover": "COAL MINE BLAST SHOCKS WEST BENGAL",
+   "cover_accent": "BLAST",
+   "beats": [
+    {
+     "title": "DEADLY BLAST?",
+     "accent": "BLAST",
+     "query": "coal mine explosion",
+     "en": "A sudden blast ripped through a coal mine near Asansol, West Bengal.",
+     "ml": "Asansol‑ലെ ഒരു കോൾ മൈനിൽ അപ്രതീക്ഷിതമായി ഒരു പൊട്ടിത്തെറിക്കൽ സംഭവിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "rescue workers",
+     "en": "But actually, two miners were killed and many more are still missing.",
+     "ml": "പക്ഷേ, രണ്ട് ഖനിക്കാർ മരിച്ചുവെന്ന് കണ്ടെത്തി, മറ്റ് ചിലർ ഇപ്പോഴും കുടുങ്ങിയിരിക്കാം."
+    },
+    {
+     "title": "RESCUE EFFORTS",
+     "accent": "RESCUE",
+     "query": "rescue team helicopter",
+     "en": "Rescue teams, including state police and the National Disaster Response Force, are on site searching for survivors.",
+     "ml": "സംസ്ഥാന പോലീസ്, നാഷണൽ ഡിസാസ്റ്റർ റെസ്പോൺസ് ഫോഴ്സ് എന്നിവരുടെ രക്ഷാ സംഘം സ്ഥലത്ത് എത്തി ജീവൻ രക്ഷിക്കാൻ തിരയുന്നു."
+    },
+    {
+     "title": "UNKNOWN NUMBERS",
+     "accent": "UNKNOWN",
+     "query": "workers trapped",
+     "en": "The exact number of trapped workers hasn't been confirmed yet.",
+     "ml": "എത്ര പേർ കുടുങ്ങിയിരിക്കുകയാണ് എന്ന് ഇപ്പോഴും സ്ഥിരീകരിച്ചിട്ടില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young workers safety",
+     "en": "This tragedy highlights the safety risks in mining jobs, so you should always check a workplace’s safety standards.",
+     "ml": "ഇത് ഖനന ജോലികളിലെ സുരക്ഷാ അപകടങ്ങളെ കാണിക്കുന്നു, അതിനാൽ ജോലി തിരഞ്ഞെടുക്കുമ്പോൾ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പരിശോധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "4f2a500d425c",
+  "created": "2026-12-14T00:57:47+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa2QyeEFBLXBsenRZck52QlFyRnVKSzJmMmJ5d0o1MjlzRnpqbjJwRjNJZmJNWC1oRWdyemR5MjQ0VHFwLWF0bUplZm9GYUM5cEVwTmZfSmpTb2hPcHUyOUxMUUZ3R1dIWERUZ0NLaTdYS0VNeEk4R1NRQkF2eWdMRjVmcmF1UWwtV0E4Z1Jkd2NSYjM3VE8zSDdlenFucWR6aUNENDN2ai1xbl9vSWVfTGRLcFA5OWc5MTR1TDh6ZUdxcEkyeWhQV1dJcHlha0xMWDNxVktWa2F6ekdoYm9JbjhGS1BPWjFYc0HSAfIBQVVfeXFMT0FaVzk2YUhOb3BTUTVqNWlvbGE4b3R2bmoxMGFQRlFxUXdpbk1fTzVkQmRUYWxEZ29qZEkxQW5NRXBvZWQxQzNtcEhFaXFPcmw4dTN0MTZWSFVsMU92aGhCRDhRR3N0M1h2R0REZGJWelVZZXhjaDlKWFVGT0o4N1NvRmVTYi1iOWo5TVlET0tldDJFSUhZOE1DVktCNng4WTNUYXFJM3JBekM1RUdlNnBEYVdxUnlzeGRoRXNOa2lxaWxBUGhsa0pLRDhzRGNRTDB0LW1mQkhFLTJkWVRsRXlaaFV0RDVWMUx1b1BHSTZlTkE?oc=5",
+  "headline": "Disha Patany addresses bizarre 'lesbian with no ribs' rumor on Koffee",
+  "hook": "The actress laughs off a wild rumor that went viral.",
+  "what": "In her first appearance on Karan Johar’s talk show, Disha Patani was asked about a claim that she is a lesbian and has no ribs. She called the rumor absurd and dismissed it. The episode also featured Tara Sutaria and Aditya Roy Kapur, with the host teasing Kapur about his dating life.",
+  "why": "It shows how public figures respond to baseless gossip, reminding young viewers to question sensational claims before sharing. Stay critical of unverified stories online.",
+  "tags": [
+   "entertainment",
+   "Bollywood",
+   "rumors",
+   "KoffeeWithKaran"
+  ],
+  "beats": {
+   "cover": "WILD RUMORS EXPOSED",
+   "cover_accent": "WILD",
+   "beats": [
+    {
+     "title": "WILD RUMOR SPREADS",
+     "accent": "WILD",
+     "query": "social media trending",
+     "en": "A bizarre rumor went viral about Disha Patani, claiming she's a lesbian and has no ribs. The actress was asked about it on Karan Johar's talk show.",
+     "ml": "Disha Pataniye kurichu vannathu oru asharya rumour, athu viral aayirunnu. Karan Joharude talk showil athu kurichu choidichu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Disha Patani laughing",
+     "en": "But actually, Disha Patani laughed off the rumor, calling it absurd and dismissing it.",
+     "ml": "Pakshe, Disha Patani athu rumourine hasyapichu, absurd ennu parayunnu, athu vishwasikkanilla."
+    },
+    {
+     "title": "HOW IT STARTED",
+     "accent": "STARTED",
+     "query": "Karan Johar talk show",
+     "en": "The rumor was discussed on Karan Johar's talk show, where Disha Patani appeared along with Tara Sutaria and Aditya Roy Kapur.",
+     "ml": "Rumour Karan Joharude talk showil silsaayirunnu, Disha Pataniye Tara Sutaria, Aditya Roy Kapurude koode aayirunnu."
+    },
+    {
+     "title": "WHAT WE LEARN",
+     "accent": "LEARN",
+     "query": "students discussing news",
+     "en": "This incident shows how public figures respond to baseless gossip, reminding us to question sensational claims before sharing.",
+     "ml": "Itha avasanam public figures baseless gossipine ethra respond cheyyunnu, unverified stories onlineine kurichu share cheyyathu munpe ningalku remind cheyyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "person using iPhone",
+     "en": "So, it's crucial to stay critical of unverified stories online and not spread false information.",
+     "ml": "Angane, onlineile unverified storiesine kurichu, false information spread cheyyathu munpe ningalku critical aayi irikkuka."
+    },
+    {
+     "title": "STAY ALERT",
+     "accent": "ALERT",
+     "query": "warning sign online",
+     "en": "Let's be responsible and verify information before sharing it on social media.",
+     "ml": "Ningalku responsible aayi, social mediaile share cheyyunna munpe information verify cheyyanam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "a53e858f3d34",
+  "created": "2026-12-14T00:58:32+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+  "headline": "DC Group Cracks Megaspeed",
+  "hook": "A small DC team makes a big impact on chip smuggling",
+  "what": "A 60-person group in DC helped crack open Megaspeed, revealing a larger issue. The group's leader runs it like a startup. The chip-smuggling problem is bigger than expected.",
+  "why": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
+  "tags": [
+   "chip smuggling",
+   "Megaspeed",
+   "tech news"
+  ],
+  "beats": {
+   "cover": "CHIP SMUGGLING EXPOSED",
+   "cover_accent": "EXPOSED",
+   "beats": [
+    {
+     "title": "BIG IMPACT",
+     "accent": "IMPACT",
+     "query": "small team office",
+     "en": "A small team of 60 people in DC made a big impact on chip smuggling. They helped crack open Megaspeed, a major player in the game.",
+     "ml": "DC il 60 per ponnumanulla oru team, chip smuggling il valiya impact tharanju. Megaspeed enna perum playerine crack cheythu."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "chip smuggling news",
+     "en": "But actually, the chip-smuggling problem is bigger than expected. It's a larger issue that needs attention.",
+     "ml": "Pakshe, chip smuggling problem valiya than expected aanu. Valiya issue aanu, attention venam."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "chip smuggling process",
+     "en": "The group's leader runs it like a startup, which helped them crack open Megaspeed. They worked efficiently to reveal the truth.",
+     "ml": "Team leader startup pole ayi run cheyyunnu, Megaspeed crack cheythu. Truth reveal cheyyan efficient aanu work cheythu."
+    },
+    {
+     "title": "THE DISCOVERY",
+     "accent": "DISCOVERY",
+     "query": "chip smuggling evidence",
+     "en": "The discovery of Megaspeed's involvement in chip smuggling is a significant one. It shows the extent of the problem.",
+     "ml": "Megaspeed chip smuggling il involvement discover cheythathu valiya aanu. Problem ente extent kanikunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians concerned",
+     "en": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
+     "ml": "Young Indians ine discover valiya aanu. Problem ente extent, implications ente aware aavaranam."
+    },
+    {
+     "title": "STAY AWARE",
+     "accent": "AWARE",
+     "query": "students using iPhone",
+     "en": "So, stay aware of the issue and its implications. Be informed and take necessary actions.",
+     "ml": "Aa, issue ente aware aavu. Informed aavu, necessary actions edukku."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "bc77986b6da8",
   "created": "2026-12-13T21:18:49+05:30",
   "category": "entertainment",
@@ -2114,310 +2437,6 @@
      "query": "UPI warning screen",
      "en": "So, be aware of the laws and regulations, and make informed choices. It's crucial for your future.",
      "ml": "Angane, niyamavum, niyanthranaavum, arinjittu, viswasikunna valaranjittulla choices edukku, ningga future pole crucuvalaanu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "e14e6d18f793",
-  "created": "2026-12-10T17:08:26+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMHVlTWo0RXg3Y185aUJYQktya05CTHY5MDYzSEFYMUJEckdxcHdLakV1Snl2VjFtbHhBMm44ZXU5NmtSYXFLUXNKMDNlVWFIck96UWhvemJhOC1KaVhkYVByYjc5czc2ZTBvcmpFUHYtZ1JmUEktb3E5b0J0a0pydkZjZ0d4X2dpT1VncExyeURsdDVrTHFjUk52bWVaTFN1c3FPc3ozaXVlelUxeHdSZEhKTDV0X1lxSGlqS29xc3o4ZFI0cE5sSzhNLU5nMHVJVXNBNWU1M0lfOHRyTG5PQTV1cDU3ZzdvYWNxRE9PMFo?oc=5",
-  "headline": "Wayanad Project Delayed",
-  "hook": "Big project in Wayanad faces deadline miss",
-  "what": "The Wayanad township project is running behind schedule. The project will not meet its deadline. An extension is being sought to complete the work.",
-  "why": "This delay may impact the development of the area. It's important for young Indians to stay updated on such projects that can shape their future.",
-  "tags": [
-   "Wayanad",
-   "township",
-   "project",
-   "delay",
-   "extension"
-  ],
-  "beats": {
-   "cover": "WAYANAD PROJECT DELAYED",
-   "cover_accent": "DELAYED",
-   "beats": [
-    {
-     "title": "BIG PROJECT",
-     "accent": "PROJECT",
-     "query": "aerial Wayanad",
-     "en": "A big project in Wayanad is facing a deadline miss. What's going on?",
-     "ml": "Wayanad-il ethiya project, deadline ayi nilkkunnu. Enthukondirikkunnu?"
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "construction site",
-     "en": "But actually, the Wayanad township project is running behind schedule.",
-     "ml": "Pakshe, Wayanad township project schedule-in pinne nilkkunnu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "calendar pages turning",
-     "en": "The project will not meet its deadline, and an extension is being sought.",
-     "ml": "Project deadline-inekkaalum, extension ikkaan vaangunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students looking at map",
-     "en": "This delay may impact the development of the area.",
-     "ml": "Idi nilkkunna delay, area-yude vikaasathine prabhavam thakkuka."
-    },
-    {
-     "title": "STAY UPDATED",
-     "accent": "UPDATED",
-     "query": "iPhone news feed",
-     "en": "It's essential for young Indians to stay updated on such projects that can shape their future.",
-     "ml": "Ithu pole ullae projects, nammale ullae bhavishyathine akaruthi, ennu nammukk avashyam ariyunnu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "993f5a34bf70",
-  "created": "2026-12-10T17:08:57+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Beebom Gadgets",
-  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXBZdks3OUk0ZHhpa2IycUJ6dGE3eHNJa3Q0cFhudkd2a3AwZTIzYWlGZy00UEpZYkdGVE9Ic1lmV0VKWC1JdGdTbFJXQUtzeE11bHJnbGVDX1hqOEdJYkw1MW51Z3BGTzh1XzFqblFyT3l3U21ic1g1YWppWDFtSHBB?oc=5",
-  "headline": "BGMI Air Now Available",
-  "hook": "Get ready to play BGMI Air on your Android and iOS devices",
-  "what": "BGMI Air has been launched in India for Android and iOS devices. The new version has a smaller download size. It also supports cross-play between devices.",
-  "why": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms. They can now download and play the game on their devices.",
-  "tags": [
-   "BGMI",
-   "Gaming",
-   "Tech",
-   "India",
-   "Launch"
-  ],
-  "beats": {
-   "cover": "PLAY BGMI AIR NOW",
-   "cover_accent": "NOW",
-   "beats": [
-    {
-     "title": "NEW GAME ALERT",
-     "accent": "GAME",
-     "query": "gaming console",
-     "en": "Get ready to play BGMI Air on your Android and iOS devices. The wait is over!",
-     "ml": "BGMI Air Android, iOS devices-il play cheyyan pattanam. Wait over aayi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "smartphone comparison",
-     "en": "But actually, BGMI Air has a smaller download size, making it easier to install.",
-     "ml": "Pakshe, BGMI Air download size cheriya aayi, install cheyyan easy aayi."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "gaming friends online",
-     "en": "The new version supports cross-play between devices, so you can play with friends across different platforms.",
-     "ml": "New version cross-play support undu, different platforms-il ullaa friends-od play cheyyan pattanam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students playing game",
-     "en": "This launch matters to young Indian gamers who want to play BGMI with friends across different platforms.",
-     "ml": "Young Indian gamers-ne BGMI cross-platform play cheyyan ishtappedulla launch aayi, avare matter to aavum."
-    },
-    {
-     "title": "GET READY",
-     "accent": "READY",
-     "query": "app store download",
-     "en": "They can now download and play the game on their devices.",
-     "ml": "Avare ippol download cheythu, devices-il play cheyyan pattanam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "c8c21c37c0f8",
-  "created": "2026-12-07T17:45:53+05:30",
-  "category": "entertainment",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/india-biennale-26-live-updates-pm-modi-address-art-architecture-design-cultural-show-at-purana-qila-delhi-latest-news-101796643049465.html",
-  "headline": "PM Modi to open India Biennale 2026 at Purana Qila",
-  "hook": "Delhi’s historic fort is about to become a massive open‑air art gallery.",
-  "what": "Prime Minister Narendra Modi will inaugurate the India Biennale 2026 at Purana Qila. The festival will feature contemporary works from Indian and international artists, turning the heritage site into a public exhibition space.",
-  "why": "Young people can discover fresh art trends and meet creators, which may spark interest in creative careers. Check the schedule for free‑entry days and plan a visit.",
-  "tags": [
-   "art",
-   "biennale",
-   "Delhi",
-   "culture",
-   "PMModi"
-  ],
-  "beats": {
-   "cover": "PURANA QILA BECOMES ART HUB",
-   "cover_accent": "ART",
-   "beats": [
-    {
-     "title": "MASSIVE ART FEST?",
-     "accent": "ART",
-     "query": "Purana Qila aerial",
-     "en": "Delhi’s historic fort is about to become a massive open‑air art gallery.",
-     "ml": "ഡെലിയുടെ പഴയ കോട്ട, പുരാണ കില്ല, ഒരു വലിയ തുറന്ന‑വായു ആർട്ട് ഗാലറിയായി മാറുകയാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "PM Modi speech",
-     "en": "Prime Minister Narendra Modi will officially open the India Biennale 2026 right here at Purana Qila.",
-     "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇന്ത്യാ ബിയന്‍നെല്ലെ 2026‑ന്റെ ഉദ്ഘാടനം ഇവിടെ തന്നെ ചെയ്യുന്നു."
-    },
-    {
-     "title": "GLOBAL CREATORS",
-     "accent": "GLOBAL",
-     "query": "contemporary art exhibition",
-     "en": "The Biennale will showcase contemporary works from Indian and international artists, turning the heritage walls into a living canvas.",
-     "ml": "ഇവിടെ ഇന്ത്യൻ, അന്താരാഷ്ട്ര കലാകാരന്മാർ്റെ ആധുനിക കൃതികൾ പ്രദർശിപ്പിക്കും, ചരിത്ര ഭിത്തികളെ ജീവൻ നിറഞ്ഞ കാൻവാസാക്കി മാറ്റും."
-    },
-    {
-     "title": "FREE ENTRY DAYS",
-     "accent": "FREE",
-     "query": "young people art festival",
-     "en": "Many days are free‑entry, so you can wander the galleries without spending a rupee.",
-     "ml": "ചില ദിവസങ്ങൾ സൗജന്യ പ്രവേശനം, അതിനാൽ നിങ്ങൾക്ക് ഒരു രൂപയും ചെലവില്ലാതെ സഞ്ചരിക്കാൻ കഴിയും."
-    },
-    {
-     "title": "YOUR CREATIVE FUTURE",
-     "accent": "CREATIVE",
-     "query": "teenagers art workshop",
-     "en": "Seeing fresh art trends and meeting creators can spark your own creative career – check the schedule and plan a visit!",
-     "ml": "പുതിയ ആർട്ട് ട്രെൻഡുകൾ കാണുകയും സൃഷ്ടാക്കളെ കണ്ടുമുട്ടുകയും ചെയ്യുന്നത്, നിങ്ങളുടെ സൃഷ്ടിപരമായ കരിയറിനെ പ്രചോദിപ്പിക്കാം – ഷെഡ്യൂൾ നോക്കി പ്ലാൻ ചെയ്യൂ!"
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "eef1d631b405",
-  "created": "2026-12-07T17:46:03+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/punjab/assailants-open-fire-at-sad-district-presidents-office-in-ludhiana-no-one-hurt/article71786713.ece",
-  "headline": "Gunfire at Ludhiana SAD office, no injuries reported",
-  "hook": "Two bikers opened fire on a political office, but nobody was hurt",
-  "what": "CCTV footage captured two individuals on a bike shooting at the shutter of the Shiromani Akali Dal district president's office in Ludhiana. Police confirmed that no one was injured.",
-  "why": "The incident raises concerns about security at political venues. Stay updated on local safety alerts.",
-  "tags": [
-   "Ludhiana",
-   "SAD",
-   "Gunfire",
-   "Police"
-  ],
-  "beats": {
-   "cover": "SHOOTOUT AT POLITICAL OFFICE",
-   "cover_accent": "SHOOTOUT",
-   "beats": [
-    {
-     "title": "A SUDDEN ATTACK?",
-     "accent": "ATTACK",
-     "query": "police siren lights",
-     "en": "Imagine two bikers pulling up and suddenly opening fire on a political office.",
-     "ml": "രണ്ട് ബൈക്കർമാർ വന്ന് ഒരു പൊളിറ്റിക്കൽ ഓഫീസിന് നേരെ വെടിയുതിർക്കുന്നത് ഒന്ന് ആലോചിച്ചു നോക്കൂ."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cctv footage screen",
-     "en": "But actually, the gunfire only hit the office shutter. Nobody was injured.",
-     "ml": "പക്ഷേ സത്യത്തിൽ, വെടിയുണ്ടകൾ പതിച്ചത് ഓഫീസിന്റെ ഷട്ടറിലാണ്. ആർക്കും പരിക്കേറ്റില്ല."
-    },
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "HAPPENED",
-     "query": "ludhiana city street",
-     "en": "This happened at the Shiromani Akali Dal district president's office in Ludhiana.",
-     "ml": "ലുധിയാനയിലെ Shiromani Akali Dal ജില്ലാ പ്രസിഡന്റിന്റെ ഓഫീസിലാണ് ഈ സംഭവം നടന്നത്."
-    },
-    {
-     "title": "CAUGHT ON CAMERA",
-     "accent": "CAMERA",
-     "query": "security camera zoom",
-     "en": "The entire attack was captured on CCTV footage, which police are now using to investigate.",
-     "ml": "ഈ ആക്രമണം മുഴുവൻ CCTV footage-ൽ പതിഞ്ഞിട്ടുണ്ട്. പോലീസ് ഇപ്പോൾ അന്വേഷണം നടത്തുകയാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "security guard patrol",
-     "en": "It raises a big question about security at political venues. Always stay updated on local safety alerts.",
-     "ml": "പൊളിറ്റിക്കൽ ഓഫീസുകളിലെ സെക്യൂരിറ്റിയെക്കുറിച്ച് ഇത് വലിയൊരു ചോദ്യം ഉയർത്തുന്നു. ലോക്കൽ സേഫ്റ്റി അലേർട്ടുകൾ എപ്പോഴും ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "1b36b562f9f7",
-  "created": "2026-12-07T17:46:50+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "ChessBase",
-  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUtqYm9jbjBTZzJORUlSbXBSaC13VWlSNHZPUE9GZlN1X0VSUFJrR0xTVENUZFJsQ2lyWmgzY1djeG1pU1hkX0ZscmV4LTFsS2pkbW9zUHNOclFzb2E0LWpGSlBkMFBkNHE2WWdnc3dMVnVPd2piQlo2azZETVZOdnZB?oc=5",
-  "headline": "Sindarov’s defence halts Gukesh in Geneva Game 10",
-  "hook": "Watch how a bold defence turned the tide in a world title clash.",
-  "what": "In the tenth game of the World Chess Championship in Geneva, Sindarov used a strong defence to stop Gukesh’s attack. Daniel King provided a detailed analysis of the game. A press conference followed, and former champion Dibyendu Barua urged Gukesh to play more aggressively in the upcoming rounds.",
-  "why": "The match features two of India’s top young players, showing the country’s rise in chess. Aspiring players can study the analysis to sharpen their own strategies.",
-  "tags": [
-   "chess",
-   "WorldChampionship",
-   "Geneva",
-   "Gukesh",
-   "Sindarov"
-  ],
-  "beats": {
-   "cover": "CHESS TITANS CLASH",
-   "cover_accent": "TITANS",
-   "beats": [
-    {
-     "title": "WAS GUKESH UNSTOPPABLE?",
-     "accent": "UNSTOPPABLE",
-     "query": "chess players competing",
-     "en": "Gukesh was on a roll, but was he really unstoppable? His opponent had other plans.",
-     "ml": "Gukesh adichu poyirunnu, athu shariyayaanu, ennu karuthunnu. Athanude shatru Sindarov ine oru plan undayirunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "chess board closeup",
-     "en": "But actually, Sindarov's defence was the game-changer. He used a strong defence to stop Gukesh's attack.",
-     "ml": "Pakshe, Sindarovude defence aanu game changer. Avalude balamaya defence Gukeshude attack stop cheythu."
-    },
-    {
-     "title": "HOW DID HE DO IT?",
-     "accent": "IT",
-     "query": "chess analysis animation",
-     "en": "Daniel King provided a detailed analysis of the game, showing how Sindarov outmaneuvered Gukesh.",
-     "ml": "Daniel King game analaysis cheythu, Sindarov eppol Gukeshude outmaneuver cheythirunnu ennu kaanichchu."
-    },
-    {
-     "title": "WHAT'S NEXT FOR GUKESH?",
-     "accent": "NEXT",
-     "query": "press conference room",
-     "en": "Former champion Dibyendu Barua urged Gukesh to play more aggressively in the upcoming rounds.",
-     "ml": "Former champion Dibyendu Barua Gukeshude upcoming rounds il more aggressively play cheyyanam ennu aavashyapetta."
-    },
-    {
-     "title": "WHY IT MATTERS TO YOU",
-     "accent": "YOU",
-     "query": "young chess players studying",
-     "en": "The match features two of India's top young players, showing the country's rise in chess. Aspiring players can study the analysis to sharpen their own strategies.",
-     "ml": "Match il Indiaude top young players aanu, deshathinte chess iluleya growth kanichchu. Aspiring players analaysis padichu avare swantham strategies tijaarichal aavashyam undu."
     }
    ],
    "ml_ok": false

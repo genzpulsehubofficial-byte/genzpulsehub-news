@@ -1,0 +1,89 @@
+{
+ "id": "a53e858f3d34",
+ "created": "2026-12-14T00:58:32+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "DC Group Cracks Megaspeed",
+  "hook": "A small DC team makes a big impact on chip smuggling",
+  "what": "A 60-person group in DC helped crack open Megaspeed, revealing a larger issue. The group's leader runs it like a startup. The chip-smuggling problem is bigger than expected.",
+  "why": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
+  "tags": [
+   "chip smuggling",
+   "Megaspeed",
+   "tech news"
+  ]
+ },
+ "ml": {
+  "headline": "ഡിസി ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കുന്നു",
+  "hook": "ഒരു ചെറിയ ഡിസി ടീം ചിപ്പ് കള്ളക്കടത്തിൽ വലിയ സ്വാധീനം ചെലുത്തുന്നു",
+  "what": "ഡിസിയിലെ 60 പേർ അടങ്ങുന്ന ഒരു ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കാൻ സഹായിച്ചു, ഒരു വലിയ പ്രശ്നം വെളിപ്പെടുത്തി. ഗ്രൂപ്പിന്റെ നേതാവ് അത് ഒരു സ്റ്റാർട്ടപ്പിനെപ്പോലെ പ്രവർത്തിപ്പിക്കുന്നു. ചിപ്പ് കള്ളക്കടത്ത് പ്രശ്നം പ്രതീക്ഷിച്ചതിനേക്കാൾ വലുതാണ്.",
+  "why": "ഈ കണ്ടെത്തൽ യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്, ഇത് പ്രശ്നത്തിന്റെ വ്യാപ്തി കാണിക്കുന്നു. അവർ ഈ പ്രശ്നത്തെക്കുറിച്ചും അതിന്റെ അനന്തരഫലങ്ങളെക്കുറിച്ചും ബോധവാന്മാരായിരിക്കണം.",
+  "tags": [
+   "ചിപ്പ് കള്ളക്കടത്ത്",
+   "മെഗാസ്പീഡ്",
+   "ടെക്ക് വാർത്ത"
+  ],
+  "say": "ഡിസി ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കുന്നു. ഇത് എങ്ങനെ സംഭവിച്ചു. ഒരു ചെറിയ ഡിസി ടീം ചിപ്പ് കള്ളക്കടത്തിൽ വലിയ സ്വാധീനം ചെലുത്തി. 60 പേർ അടങ്ങുന്ന ഗ്രൂപ്പ്, ഒരു സ്റ്റാർട്ടപ്പിനെപ്പോലെ പ്രവർത്തിക്കുന്നു. ചിപ്പ് കള്ളക്കടത്ത് പ്രശ്നം, പ്രതീക്ഷിച്ചതിനേക്കാൾ വലുതാണ്. യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രധാനമാണ്. ഈ പ്രശ്നത്തെക്കുറിച്ചും അതിന്റെ അനന്തരഫലങ്ങളെക്കുറിച്ചും ബോധവാന്മാരായിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "chip smuggling",
+   "Megaspeed",
+   "tech news"
+  ]
+ },
+ "beats": {
+  "cover": "CHIP SMUGGLING EXPOSED",
+  "cover_accent": "EXPOSED",
+  "beats": [
+   {
+    "title": "BIG IMPACT",
+    "accent": "IMPACT",
+    "query": "small team office",
+    "en": "A small team of 60 people in DC made a big impact on chip smuggling. They helped crack open Megaspeed, a major player in the game.",
+    "ml": "DC il 60 per ponnumanulla oru team, chip smuggling il valiya impact tharanju. Megaspeed enna perum playerine crack cheythu."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "chip smuggling news",
+    "en": "But actually, the chip-smuggling problem is bigger than expected. It's a larger issue that needs attention.",
+    "ml": "Pakshe, chip smuggling problem valiya than expected aanu. Valiya issue aanu, attention venam."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "chip smuggling process",
+    "en": "The group's leader runs it like a startup, which helped them crack open Megaspeed. They worked efficiently to reveal the truth.",
+    "ml": "Team leader startup pole ayi run cheyyunnu, Megaspeed crack cheythu. Truth reveal cheyyan efficient aanu work cheythu."
+   },
+   {
+    "title": "THE DISCOVERY",
+    "accent": "DISCOVERY",
+    "query": "chip smuggling evidence",
+    "en": "The discovery of Megaspeed's involvement in chip smuggling is a significant one. It shows the extent of the problem.",
+    "ml": "Megaspeed chip smuggling il involvement discover cheythathu valiya aanu. Problem ente extent kanikunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians concerned",
+    "en": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
+    "ml": "Young Indians ine discover valiya aanu. Problem ente extent, implications ente aware aavaranam."
+   },
+   {
+    "title": "STAY AWARE",
+    "accent": "AWARE",
+    "query": "students using iPhone",
+    "en": "So, stay aware of the issue and its implications. Be informed and take necessary actions.",
+    "ml": "Aa, issue ente aware aavu. Informed aavu, necessary actions edukku."
+   }
+  ],
+  "ml_ok": false
+ }
+}

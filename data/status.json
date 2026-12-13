@@ -1,20 +1,18 @@
 {
- "last_run": "2026-12-13T21:21:49+05:30",
- "fetched": 241,
- "made": 6,
+ "last_run": "2026-12-14T00:58:59+05:30",
+ "fetched": 232,
+ "made": 5,
  "providers": {
-  "groq": 2,
-  "openrouter": 1,
-  "cloudflare": 3
+  "groq": 4,
+  "cloudflare": 1
  },
  "dead_feeds": [
-  "Indian Express",
-  "Good news"
+  "Indian Express"
  ],
  "ai_all_failed": 0,
  "ai_errors": {
   "gemini": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "groq": "429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions | {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7q66gkaeg0886z8r6dtzhrf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7183, Req",
+  "groq": "429 Client Error: Too Many Requests for url: https://api.groq.com/openai/v1/chat/completions | {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7q66gkaeg0886z8r6dtzhrf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7585, Req",
   "openrouter": "429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions | {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y",
   "github_models": "Expecting value: line 1 column 1 (char 0)"
  },

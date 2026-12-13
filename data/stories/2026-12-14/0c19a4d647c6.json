@@ -1,0 +1,88 @@
+{
+ "id": "0c19a4d647c6",
+ "created": "2026-12-14T00:56:59+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/done-in-just-9-months-ex-envoy-on-why-india-canada-trade-deal-is-historic-12459201#publisher=newsstand",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "India-Canada Trade Deal Finalized in 9 Months",
+  "hook": "A historic pact could unlock 34 vital minerals for India.",
+  "what": "Former diplomat Vikas Swarup said the agreement, sealed in just nine months, is historic. Canada holds 34 critical minerals that India needs.",
+  "why": "Access to these minerals can boost India's tech and green energy sectors, so youngsters should watch for new opportunities.",
+  "tags": [
+   "IndiaCanada",
+   "trade",
+   "criticalminerals",
+   "youth",
+   "opportunity"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ 9 മാസത്തിൽ പൂർത്തിയായി",
+  "hook": "34 പ്രധാന ഖനിജങ്ങൾക്കുള്ള ചരിത്രപരമായ കരാർ, ഇന്ത്യക്ക് പുതിയ സാധ്യതകൾ.",
+  "what": "മുൻ ദൂതനായ വികാസ് സ്വരൂപ് പറഞ്ഞു, ഒമ്പത് മാസത്തിനുള്ളിൽ ഒപ്പുവെച്ച ഈ കരാർ ചരിത്രപരമാണ്. കാനഡയിൽ ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 നിർണായക ഖനിജങ്ങൾ ഉണ്ട്.",
+  "why": "ഈ ഖനിജങ്ങൾ ഇന്ത്യയുടെ ടെക്, ഹരിത ഊർജ മേഖലകൾക്ക് സഹായകരമാകും; യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾക്കായി ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "IndiaCanada",
+   "വ്യാപാരം",
+   "ക്രിട്ടിക്കൽമിനറലുകൾ",
+   "യുവാക്കൾ",
+   "അവസരം"
+  ],
+  "say": "34 പ്രധാന ഖനിജങ്ങൾക്കുള്ള ചരിത്രപരമായ കരാർ, ഇന്ത്യക്ക് പുതിയ സാധ്യതകൾ. മുൻ ദൂതനായ വികാസ് സ്വരൂപ് പറഞ്ഞു, ഒമ്പത് മാസത്തിനുള്ളിൽ ഒപ്പുവെച്ച ഈ കരാർ ചരിത്രപരമാണ്. കാനഡയിൽ ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 നിർണായക ഖനിജങ്ങൾ ഉണ്ട്. ഈ ഖനിജങ്ങൾ ഇന്ത്യയുടെ ടെക്, ഹരിത ഊർജ മേഖലകൾക്ക് സഹായകരമാകും. യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾക്കായി ഇത് ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "IndiaCanada",
+   "trade",
+   "criticalminerals",
+   "youth",
+   "opportunity"
+  ]
+ },
+ "beats": {
+  "cover": "CANADA MINERALS UNLOCKED",
+  "cover_accent": "MINERALS",
+  "beats": [
+   {
+    "title": "WHAT'S THE DEAL?",
+    "accent": "DEAL",
+    "query": "handshake agreement",
+    "en": "A trade pact between India and Canada was sealed in just nine months.",
+    "ml": "India-Canada ഇടപാട് വെറും ഒന്‍പത് മാസത്തില്‍ ഒപ്പിട്ടു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "clock fast",
+    "en": "But actually, it’s not just any deal – it opens access to 34 critical minerals that India desperately needs.",
+    "ml": "പക്ഷേ, ഇത് സാധാരണ കരാറല്ല – ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 പ്രധാന ഖനിജങ്ങളിലേക്ക് പ്രവേശനം തുറക്കുന്നു."
+   },
+   {
+    "title": "34 VITAL MINERALS",
+    "accent": "VITAL",
+    "query": "mineral mine",
+    "en": "Canada holds 34 minerals essential for tech, batteries and green energy, from lithium to rare earths.",
+    "ml": "കാനഡില്‍ ലിഥിയം, റെര്‍ എര്‍ത്ത് തുടങ്ങിയ 34 പ്രധാന ഖനിജങ്ങള്‍ ഉണ്ട്, ടെക്, ബാറ്ററി, ഗ്രീന്‍ എനര്‍ജി എന്നിവയ്ക്ക് അനിവാര്യമായവ."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young tech",
+    "en": "These resources can power India’s smartphones, electric cars and renewable projects, creating jobs for the next generation.",
+    "ml": "ഈ ഖനിജങ്ങള്‍ ഇന്ത്യയുടെ സ്മാര്‍ട്ട്‌ഫോണ്‍, ഇ‑കാര്‍, പുതുക്കാവുന്ന ഊര്‍ജ്ജം എന്നിവയ്ക്ക് ഊര്‍ജം നല്‍കും, പുതിയ തലമുറയ്ക്ക് ജോലികള്‍ സൃഷ്ടിക്കും."
+   },
+   {
+    "title": "YOUR FUTURE",
+    "accent": "FUTURE",
+    "query": "students career",
+    "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
+    "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
