@@ -1,0 +1,85 @@
+{
+ "id": "11f033c5d076",
+ "created": "2026-12-13T14:53:27+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
+ "source_count": 3,
+ "provider": "gemini",
+ "en": {
+  "headline": "Sri Lankan President Dissanayake To Be 2027 Republic Day Chief Guest",
+  "hook": "A historic international invitation just dropped for Republic Day 2027.",
+  "what": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027, as the chief guest. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
+  "why": "It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
+  "tags": [
+   "RepublicDay",
+   "CurrentAffairs",
+   "SriLanka",
+   "IndiaNews"
+  ]
+ },
+ "ml": {
+  "headline": "2027-ലെ റിപ്പബ്ലിക് ദിനാഘോഷത്തിൽ ശ്രീലങ്കൻ പ്രസിഡന്റ് ദിസനായകെ മുഖ്യാതിഥിയാകും",
+  "hook": "റിപ്പബ്ലിക് ദിനാഘോഷവുമായി ബന്ധപ്പെട്ട് ഇതാ ഒരു പ്രധാന നയതന്ത്ര വാർത്ത!",
+  "what": "2027 ജനുവരി 26-ന് നടക്കുന്ന റിപ്പബ്ലിക് ദിന ചടങ്ങിൽ ശ്രീലങ്കൻ പ്രസിഡന്റ് ദിസനായകെ മുഖ്യാതിഥിയായി എത്തും. മോദി സർക്കാർ ഒരു ദക്ഷിണേഷ്യൻ രാഷ്ട്രത്തലവനെ ഈ ചടങ്ങിലേക്ക് ക്ഷണിക്കുന്നത് ഇതാദ്യമായാണ്.",
+  "why": "അയൽരാജ്യങ്ങളുമായുള്ള ഇന്ത്യയുടെ നയതന്ത്ര ബന്ധങ്ങൾ മനസ്സിലാക്കാൻ താല്പര്യമുള്ളവർ തീർച്ചയായും അറിഞ്ഞിരിക്കേണ്ട വാർത്തയാണിത്.",
+  "tags": [
+   "റിപ്പബ്ലിക്ദിനം",
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "പ്രധാനവാർത്തകൾ"
+  ],
+  "say": "റിപ്പബ്ലിക് ദിനാഘോഷത്തെക്കുറിച്ച്, ഇതാ ഒരു പ്രധാനപ്പെട്ട നയതന്ത്ര വാർത്ത. 2027 ജനുവരി 26-ന് നടക്കുന്ന റിപ്പബ്ലിക് ദിന ചടങ്ങിൽ, ശ്രീലങ്കൻ പ്രസിഡന്റ് ദിസനായകെ മുഖ്യാതിഥിയായി എത്തും. മോദി സർക്കാർ ഒരു ദക്ഷിണേഷ്യൻ രാഷ്ട്രത്തലവനെ ഈ ചടങ്ങിലേക്ക് ക്ഷണിക്കുന്നത്, ഇതാദ്യമായാണ്. അയൽരാജ്യങ്ങളുമായി ഇന്ത്യയ്ക്കുള്ള ബന്ധങ്ങൾ മനസ്സിലാക്കാൻ, നമ്മൾ തീർച്ചയായും അറിഞ്ഞിരിക്കേണ്ട കാര്യമാണിത്.",
+  "ok": true,
+  "tags_en": [
+   "RepublicDay",
+   "CurrentAffairs",
+   "SriLanka",
+   "IndiaNews"
+  ]
+ },
+ "beats": {
+  "cover": "HISTORIC REPUBLIC DAY GUEST",
+  "cover_accent": "HISTORIC",
+  "beats": [
+   {
+    "title": "A HISTORIC INVITATION",
+    "accent": "HISTORIC",
+    "query": "military parade marching",
+    "en": "A historic international invitation just dropped for Republic Day 2027. Who is taking centre stage in New Delhi?",
+    "ml": "2027-ലെ Republic Day ആഘോഷങ്ങളിലേക്ക് ഒരു ചരിത്രപരമായ ക്ഷണം എത്തിയിരിക്കുകയാണ്. ആരാണ് ഡൽഹിയിലെ പ്രധാന അതിഥിയായി എത്തുന്നത്?"
+   },
+   {
+    "title": "MEET THE GUEST",
+    "accent": "GUEST",
+    "query": "president speech podium",
+    "en": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027. He will be the official chief guest.",
+    "ml": "ശ്രീലങ്കൻ President Dissanayake ആണ് 2027 January 26-ന് ഇന്ത്യയിലെത്തുന്നത്. Republic Day ആഘോഷങ്ങളിലെ chief guest അദ്ദേഹമായിരിക്കും."
+   },
+   {
+    "title": "A DIPLOMATIC FIRST",
+    "accent": "FIRST",
+    "query": "leaders shaking hands",
+    "en": "Here is the big surprise. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
+    "ml": "എന്നാൽ ഇതിലൊരു വലിയ പ്രത്യേകതയുണ്ട്. Modi സർക്കാർ ഒരു South Asian നേതാവിനെ chief guest ആയി ക്ഷണിക്കുന്നത് ഇതാദ്യമായാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "diplomatic summit flags",
+    "en": "So, why did this happen? It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
+    "ml": "എന്തുകൊണ്ടാണ് ഈ ക്ഷണം ഇത്ര പ്രധാനമാകുന്നത്? അയൽരാജ്യങ്ങളുമായുള്ള ബന്ധം കൂടുതൽ ശക്തമാക്കാനുള്ള ഇന്ത്യയുടെ diplomatic ശ്രദ്ധയാണ് ഇതിലൂടെ വ്യക്തമാകുന്നത്."
+   },
+   {
+    "title": "LOOKING TO 2027",
+    "accent": "2027",
+    "query": "india gate celebration",
+    "en": "All eyes will be on January 26, 2027, as India welcomes Sri Lanka's leader for this historic event.",
+    "ml": "2027 January 26-ൽ നടക്കുന്ന ഈ ചരിത്രപരമായ ഒത്തുചേരലിലേക്ക് ഇനി എല്ലാവരും ഉറ്റുനോക്കുകയാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

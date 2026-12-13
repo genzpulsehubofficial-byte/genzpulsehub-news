@@ -1,5 +1,304 @@
 [
  {
+  "id": "11f033c5d076",
+  "created": "2026-12-13T14:53:27+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
+  "headline": "Sri Lankan President Dissanayake To Be 2027 Republic Day Chief Guest",
+  "hook": "A historic international invitation just dropped for Republic Day 2027.",
+  "what": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027, as the chief guest. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
+  "why": "It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
+  "tags": [
+   "RepublicDay",
+   "CurrentAffairs",
+   "SriLanka",
+   "IndiaNews"
+  ],
+  "beats": {
+   "cover": "HISTORIC REPUBLIC DAY GUEST",
+   "cover_accent": "HISTORIC",
+   "beats": [
+    {
+     "title": "A HISTORIC INVITATION",
+     "accent": "HISTORIC",
+     "query": "military parade marching",
+     "en": "A historic international invitation just dropped for Republic Day 2027. Who is taking centre stage in New Delhi?",
+     "ml": "2027-ലെ Republic Day ആഘോഷങ്ങളിലേക്ക് ഒരു ചരിത്രപരമായ ക്ഷണം എത്തിയിരിക്കുകയാണ്. ആരാണ് ഡൽഹിയിലെ പ്രധാന അതിഥിയായി എത്തുന്നത്?"
+    },
+    {
+     "title": "MEET THE GUEST",
+     "accent": "GUEST",
+     "query": "president speech podium",
+     "en": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027. He will be the official chief guest.",
+     "ml": "ശ്രീലങ്കൻ President Dissanayake ആണ് 2027 January 26-ന് ഇന്ത്യയിലെത്തുന്നത്. Republic Day ആഘോഷങ്ങളിലെ chief guest അദ്ദേഹമായിരിക്കും."
+    },
+    {
+     "title": "A DIPLOMATIC FIRST",
+     "accent": "FIRST",
+     "query": "leaders shaking hands",
+     "en": "Here is the big surprise. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
+     "ml": "എന്നാൽ ഇതിലൊരു വലിയ പ്രത്യേകതയുണ്ട്. Modi സർക്കാർ ഒരു South Asian നേതാവിനെ chief guest ആയി ക്ഷണിക്കുന്നത് ഇതാദ്യമായാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "diplomatic summit flags",
+     "en": "So, why did this happen? It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
+     "ml": "എന്തുകൊണ്ടാണ് ഈ ക്ഷണം ഇത്ര പ്രധാനമാകുന്നത്? അയൽരാജ്യങ്ങളുമായുള്ള ബന്ധം കൂടുതൽ ശക്തമാക്കാനുള്ള ഇന്ത്യയുടെ diplomatic ശ്രദ്ധയാണ് ഇതിലൂടെ വ്യക്തമാകുന്നത്."
+    },
+    {
+     "title": "LOOKING TO 2027",
+     "accent": "2027",
+     "query": "india gate celebration",
+     "en": "All eyes will be on January 26, 2027, as India welcomes Sri Lanka's leader for this historic event.",
+     "ml": "2027 January 26-ൽ നടക്കുന്ന ഈ ചരിത്രപരമായ ഒത്തുചേരലിലേക്ക് ഇനി എല്ലാവരും ഉറ്റുനോക്കുകയാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "27768a8b2755",
+  "created": "2026-12-13T14:54:39+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-health-minister-urges-doctors-to-call-off-strike-pti9p5frkt3",
+  "headline": "Kerala Health Minister Urges Doctors To Call Off December 18 Strike",
+  "hook": "Medical postgraduates and senior residents in Kerala are urged to drop their planned strike.",
+  "what": "Kerala Health Minister K Muraleedharan has called on medical postgraduates and senior residents to cancel their strike scheduled for December 18. The minister gave an assurance that their demands regarding stipends will be resolved.",
+  "why": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
+  "tags": [
+   "Kerala",
+   "DoctorsStrike",
+   "HealthNews"
+  ],
+  "beats": {
+   "cover": "WILL DOCTORS STRIKE DEC 18?",
+   "cover_accent": "STRIKE",
+   "beats": [
+    {
+     "title": "HOSPITALS SHUTTING DOWN?",
+     "accent": "SHUTTING",
+     "query": "hospital corridor empty",
+     "en": "Kerala was bracing for a major hospital crisis scheduled for December 18.",
+     "ml": "ഡിസംബർ 18-ന് കേരളത്തിലെ ആശുപത്രികളെ ബാധിക്കുന്ന ഒരു വലിയ സമരം നടക്കാൻ പോകുകയായിരുന്നു."
+    },
+    {
+     "title": "WHO IS PROTESTING?",
+     "accent": "PROTESTING",
+     "query": "young doctors group",
+     "en": "Medical postgraduates and senior residents had planned to go on strike over their stipend demands.",
+     "ml": "മെഡിക്കൽ postgraduates-ഉം senior residents-ഉം ആണ് stipend ആവശ്യങ്ങൾ ഉന്നയിച്ച് strike ചെയ്യാൻ തീരുമാനിച്ചത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "press conference microphone",
+     "en": "Kerala Health Minister K Muraleedharan has now urged the doctors to cancel the strike.",
+     "ml": "എന്നാൽ ഡിസംബർ 18-ലെ strike പിൻവലിക്കാൻ കേരള ആരോഗ്യമന്ത്രി K Muraleedharan ഇപ്പോൾ ആവശ്യപ്പെട്ടിരിക്കുകയാണ്."
+    },
+    {
+     "title": "AN ASSURANCE GIVEN",
+     "accent": "ASSURANCE",
+     "query": "agreement handshake official",
+     "en": "The minister gave a firm assurance that their demands regarding stipends will be resolved.",
+     "ml": "അവരുടെ stipend സംബന്ധിച്ച ആവശ്യങ്ങൾ പരിഹരിക്കാമെന്ന് മന്ത്രി ഉറപ്പ് നൽകിയിട്ടുണ്ട്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "medical students hospital",
+     "en": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
+     "ml": "ഈ stipend ചർച്ചകൾ എങ്ങനെ അവസാനിക്കുമെന്ന് അറിയാൻ മെഡിക്കൽ വിദ്യാർത്ഥികളും resident ഡോക്ടർമാരും വരുന്ന updates ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7d5cf2f3b917",
+  "created": "2026-12-13T14:55:43+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/over-1-000-people-stranded-at-zoji-la-due-to-heavy-snowfall-rescued-101797147629996.html",
+  "headline": "Over 1,000 Stranded Travellers Rescued at Zoji La Pass",
+  "hook": "Intense snowfall trapped hundreds of vehicles along a high-altitude highway until help arrived.",
+  "what": "Heavy snowfall trapped more than 1,000 travellers along the Srinagar-Leh highway at Zoji La. The commuters were stuck across 377 vehicles in the snow. Police carried out an operation and safely rescued all of them.",
+  "why": "Sudden mountain weather can block major routes, showing why checking route status is crucial before heading up north.",
+  "tags": [
+   "ZojiLa",
+   "RescueOperation",
+   "SnowfallAlert",
+   "HighwayUpdate"
+  ],
+  "beats": {
+   "cover": "TRAPPED IN THE SNOW",
+   "cover_accent": "TRAPPED",
+   "beats": [
+    {
+     "title": "TRAPPED AT ZOJI LA?",
+     "accent": "TRAPPED",
+     "query": "snow mountain road",
+     "en": "Imagine getting stuck on a freezing mountain pass with nowhere to go. That is exactly what just happened on the Srinagar-Leh highway.",
+     "ml": "മൈനസ് ഡിഗ്രി തണുപ്പുള്ള ഒരു മലമ്പാതയിൽ, പെട്ടെന്ന് കുടുങ്ങിപ്പോയാൽ എന്താകും അവസ്ഥ? ശ്രീനഗർ-ലേ ഹൈവേയിൽ സംഭവിച്ചത് അതാണ്."
+    },
+    {
+     "title": "HUNDREDS OF CARS",
+     "accent": "HUNDREDS",
+     "query": "cars stuck snow",
+     "en": "Intense snowfall suddenly struck the high-altitude Zoji La pass. Over 1,000 travellers were completely trapped across 377 vehicles.",
+     "ml": "സോജി ലാ പാസിൽ പെട്ടെന്നാണ് കനത്ത മഞ്ഞുവീഴ്ചയുണ്ടായത്. 377 വാഹനങ്ങളിലായി 1,000-ലധികം യാത്രക്കാരാണ് മഞ്ഞിൽ പൂർണ്ണമായും കുടുങ്ങിയത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "police emergency lights",
+     "en": "But actually, help arrived before the freezing cold could turn catastrophic.",
+     "ml": "എന്നാൽ കൊടും തണുപ്പ് വില്ലനാകുന്നതിന് മുൻപ് തന്നെ സഹായം എത്തിക്കഴിഞ്ഞിരുന്നു."
+    },
+    {
+     "title": "MASSIVE POLICE RESCUE",
+     "accent": "RESCUE",
+     "query": "mountain rescue team",
+     "en": "The police launched a swift operation through the snow and safely rescued every single stranded traveller.",
+     "ml": "പോലീസ് പെട്ടെന്ന് തന്നെ ഒരു രക്ഷാപ്രവർത്തനം നടത്തി. കുടുങ്ങിപ്പോയ മുഴുവൻ യാത്രക്കാരെയും സുരക്ഷിതമായി പുറത്തെത്തിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "mountain road drive",
+     "en": "Mountain weather can change instantly and block major highways. If you are heading up north, always check the route status first.",
+     "ml": "മലനിരകളിലെ കാലാവസ്ഥ നിമിഷങ്ങൾ കൊണ്ട് മാറിമറിയാം. വടക്കോട്ട് ട്രിപ്പ് പ്ലാൻ ചെയ്യുന്നുണ്ടെങ്കിൽ, റൂട്ട് സ്റ്റാറ്റസ് ഉറപ്പായും പരിശോധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "65528f418a9d",
+  "created": "2026-12-13T14:57:03+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-samrudhi-sm-85-live-result-today-december-13-2026-hi5l2ucs",
+  "headline": "Kerala Lottery Samrudhi SM-85 Draw Underway With Rs 1 Crore Top Prize",
+  "hook": "Results for today's Kerala Lottery Samrudhi SM-85 draw are coming out.",
+  "what": "The Kerala Lottery Samrudhi SM-85 draw is being conducted on December 13, 2026. This draw offers a top prize of Rs 1 crore. Live updates are providing the winning numbers alongside the complete prize breakdown.",
+  "why": "Anyone who bought a ticket can check the live winning numbers to see the full prize list.",
+  "tags": [
+   "keralalottery",
+   "samrudhism85",
+   "lotteryresults",
+   "kerala"
+  ],
+  "beats": {
+   "cover": "WHO WINS ONE CRORE TODAY?",
+   "cover_accent": "CRORE",
+   "beats": [
+    {
+     "title": "WHO WINS TODAY?",
+     "accent": "WINS",
+     "query": "lottery ticket counter",
+     "en": "Results for today's Kerala Lottery Samrudhi SM-85 draw are coming out right now.",
+     "ml": "ഇന്നത്തെ Kerala Lottery Samrudhi SM-85 നറുക്കെടുപ്പിന്റെ ഫലങ്ങൾ ഇപ്പോൾ പുറത്തുവരികയാണ്."
+    },
+    {
+     "title": "ONE CRORE PRIZE",
+     "accent": "CRORE",
+     "query": "stacks of cash",
+     "en": "And the stakes are huge, because this draw offers a massive top prize of 1 crore rupees!",
+     "ml": "ഇതിലെ ഒന്നാം സമ്മാനം എത്രയാണെന്ന് അറിയാമോ, ഒന്നും രണ്ടും അല്ല, കൃത്യം 1 കോടി രൂപ!"
+    },
+    {
+     "title": "DECEMBER 13 DRAW",
+     "accent": "DRAW",
+     "query": "spinning lottery wheel",
+     "en": "The Kerala Lottery Samrudhi SM-85 draw is being officially conducted on December 13, 2026.",
+     "ml": "2026 ഡിസംബർ 13-നാണ് ഈ Samrudhi SM-85 നറുക്കെടുപ്പ് നടക്കുന്നത്."
+    },
+    {
+     "title": "LIVE WINNING NUMBERS",
+     "accent": "LIVE",
+     "query": "live broadcast screen",
+     "en": "Live updates are currently providing the winning numbers alongside the complete prize breakdown.",
+     "ml": "വിജയിച്ച നമ്പറുകളും മറ്റ് സമ്മാനങ്ങളുടെ വിവരങ്ങളും ഇപ്പോൾ live updates വഴി വരുന്നുണ്ട്."
+    },
+    {
+     "title": "CHECK YOUR TICKET",
+     "accent": "TICKET",
+     "query": "checking paper ticket",
+     "en": "Anyone who bought a ticket can check the live winning numbers right now to see the full prize list.",
+     "ml": "നിങ്ങൾ ticket എടുത്തിട്ടുണ്ടെങ്കിൽ, സമ്മാനം അടിച്ചോ എന്നറിയാൻ ഉടൻ തന്നെ live winning numbers നോക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "fdbcc15e972b",
+  "created": "2026-12-13T14:58:33+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html",
+  "headline": "Reddit Trader Claims ₹88,000 Profit From Quick Gold Trade",
+  "hook": "Can timing the global market actually work out, or is it pure luck?",
+  "what": "A Reddit user claims to have secured an ₹88,000 profit through short-term gold trading. The trader reportedly bought gold after a Fed-driven price dip and exited five minutes before the release of US inflation numbers.",
+  "why": "This move shows how quick trades can play out around major economic announcements. However, it also underlines the steep risks involved in short-term market bets.",
+  "tags": [
+   "gold",
+   "trading",
+   "finance",
+   "markets"
+  ],
+  "beats": {
+   "cover": "MAKE 88,000 FROM GOLD?",
+   "cover_accent": "88,000",
+   "beats": [
+    {
+     "title": "LUCK OR SKILL?",
+     "accent": "SKILL?",
+     "query": "gold bars shining",
+     "en": "Can you really time the global market for quick cash, or is it just pure luck?",
+     "ml": "ഗ്ലോബൽ മാർക്കറ്റിന്റെ ടൈമിംഗ് നോക്കി പെട്ടെന്ന് കാശുണ്ടാക്കാൻ പറ്റുമോ, അതോ വെറും ലക്കാണോ?"
+    },
+    {
+     "title": "REDDIT TRADER WINS",
+     "accent": "WINS",
+     "query": "reddit phone screen",
+     "en": "A Reddit user claims they pocketed an 88,000 rupee profit from a single quick gold trade.",
+     "ml": "ഒരു ഷോർട്ട് ടേം ഗോൾഡ് ട്രേഡിലൂടെ 88,000 രൂപ ലാഭം ഉണ്ടാക്കിയെന്ന് ഒരു Reddit യൂസർ പറയുന്നു."
+    },
+    {
+     "title": "BUYING THE DIP",
+     "accent": "DIP",
+     "query": "stock chart crash",
+     "en": "The trader stepped in to buy gold right after a Fed-driven price dip.",
+     "ml": "Fed കാരണം സ്വർണ്ണവില ഇടിഞ്ഞ സമയത്താണ് ഈ ട്രേഡർ ഗോൾഡ് വാങ്ങിയത്."
+    },
+    {
+     "title": "PERFECT EXIT TIMING",
+     "accent": "TIMING",
+     "query": "clock countdown seconds",
+     "en": "They exited the trade just five minutes before the US inflation numbers were released.",
+     "ml": "US inflation ഡാറ്റ പുറത്തുവരുന്നതിന് കൃത്യം 5 മിനിറ്റ് മുൻപ് ഇയാൾ ട്രേഡിൽ നിന്ന് എക്സിറ്റായി."
+    },
+    {
+     "title": "A DANGEROUS BET",
+     "accent": "DANGEROUS",
+     "query": "stressed trader monitor",
+     "en": "Trading around major economic announcements can pay off, but short-term bets carry steep risks.",
+     "ml": "വൻ സാമ്പത്തിക അനൗൺസ്‌മെന്റുകളിൽ നിന്ന് പെട്ടെന്ന് നേട്ടമുണ്ടാക്കാം, പക്ഷേ ഇത്തരം ഷോർട്ട് ടേം ബെറ്റുകളിൽ വലിയ റിസ്കുണ്ട്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "5c7d6df599c4",
   "created": "2026-12-13T00:57:40+05:30",
   "category": "headlines",
@@ -2177,328 +2476,6 @@
      "query": "students in discussion",
      "en": "So, why does this matter to you? It's because safety protocols are crucial in crowded areas, and being aware of them can save lives.",
      "ml": "Ningalude viyil ithe ennu vyavaharikkunnu, engane janakeeya sthalangalil suraksha binimdakal pradhanam anu, athu arinjikkalum jeevitam rakshikkalum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "af9182159b60",
-  "created": "2026-12-07T15:30:49+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Gizmodo",
-  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vU1JObGh4dkt3dVo2bWhjeWJqbVBzSEF3Qjc1bFpmTXlnUkZSTV9ialN5Y0hVbFFxQXlqRFNaMFNEQXJtcUFpQXhPWEd2LWlmSVlDa3RMQ3QxNlBVanhNSE5kUXBRZmk2cjlqTWtHWmZpUUVUN0kteg?oc=5",
-  "headline": "Spider Man Beyond Trailer",
-  "hook": "Get ready for the ultimate Spider-Man showdown",
-  "what": "The first trailer for Spider-Man: Beyond the Spider-Verse is out, featuring Miles Morales facing off against Prowler. The movie is set to release in 2027 and will be the first animated feature filmed for IMAX. The trailer gives a glimpse into the action-packed storyline",
-  "why": "This movie matters to young Indians who are fans of the Spider-Man franchise and are excited to see the merge of different Spider-Man universes. They should stay tuned for more updates on the movie's release",
-  "tags": [
-   "SpiderMan",
-   "AnimatedMovie",
-   "IMAX",
-   "Superhero"
-  ],
-  "beats": {
-   "cover": "NEW SPIDER MAN MOVIE",
-   "cover_accent": "SPIDER",
-   "beats": [
-    {
-     "title": "SPIDER MAN RETURN",
-     "accent": "RETURN",
-     "query": "superhero logo",
-     "en": "Get ready for the ultimate Spider-Man showdown, as the first trailer for Spider-Man: Beyond the Spider-Verse is out. ",
-     "ml": "Spider-Man: Beyond the Spider-Verse ninakkum trailer ithu poyi, Miles Morales um Prowler um tayyar aayi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "animated movie scenes",
-     "en": "But actually, this movie is not just any ordinary Spider-Man film, it's an animated feature. ",
-     "ml": "Pakshe, ithu oru animation movie aanu, oru ordinary Spider-Man film alla."
-    },
-    {
-     "title": "WHAT TO EXPECT",
-     "accent": "EXPECT",
-     "query": "action movie clips",
-     "en": "The trailer gives a glimpse into the action-packed storyline, featuring Miles Morales facing off against Prowler. ",
-     "ml": "Trailer ithu action packed storyline ine kanichu, Miles Morales um Prowler um tayyar aayi."
-    },
-    {
-     "title": "RELEASE DETAILS",
-     "accent": "DETAILS",
-     "query": "calendar flip",
-     "en": "The movie is set to release in 2027 and will be the first animated feature filmed for IMAX. ",
-     "ml": "2027 ile movie release aavum, IMAX ku veche first animated feature umayirikkum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching movie",
-     "en": "This movie matters to young Indians who are fans of the Spider-Man franchise and are excited to see the merge of different Spider-Man universes. ",
-     "ml": "Ithu movie young Indians ine matter aakkum, Spider-Man franchise ine fans aayirikkum, different Spider-Man universes merge kanekkum."
-    },
-    {
-     "title": "STAY TUNED",
-     "accent": "TUNED",
-     "query": "UPI payment online",
-     "en": "They should stay tuned for more updates on the movie's release. ",
-     "ml": "Movie release ine updates ine young Indians stay tuned aakkede."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "e97199f5b1d2",
-  "created": "2026-12-06T23:45:57+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcmdieFNSUlI3SFBNSlh4Ri1qaVVKRGxLU19BRDZCZ1d4ZHpEQmxyeV9xYkZvZDZwb1hGSVhFcTlONFBaTVVWVG85Z0dMejIyS1IzZVYzektXTWtpZFk3SnBuRFBtR2dGVm9JNUl2UDgyRmVDT0lFZzVoZzNRZHVBXzcydlZ1Sm5NVTd2cWwycFpoWnZaNU9uQ3VVdUljMjZ0TGhtWXEyRmVsbkRFSHUxT3EwSGdRdURLaVJFN1A0Qkd2NjNNZ0x0dXhNZkNVaDNBZGtUNXhXTDN4NzZ5Zk1USmsxblNyek1wRmlLRlFRWTI0R095bnFSVnRSQ2JMY3B3bjFkSkUzR0p1YXowSnfSAZQCQVVfeXFMTkVDQzFhbGpGSzh6dGZNOVB2MldNaUhRYTlzcHJWeEJvN0YzekRuY3FpZ0dWRkk1WVFaZDNPYmUzTGJMQ3MxRHIxd3c5a29pMjh6YkR6MzVYbDc1UUhiU2ZXSm0yWTFfY0JNc1VrOVFNX0xlRFp2Uy1IR01sUnhpbTlfZmNLMjRxc2NrVEVELXJnX2hLdjBsbk5vdXN5SnBDak1laDI4WjN0aDV3bkp2ZnYzYWJlS194SVBNR2Uweko0cERoellueTN4QUpydngwMXBUZENYZ1NnbHZaVi1nVE9uNk85WWdrckFndjZRTVZJcXJRbUJYaWFtUUJaZDh5R0RaZmR5S0Q1alo4LUhUd1BWUUVs?oc=5",
-  "headline": "Rajveer Dey clinches Bigg Boss Bangla Season 3 title",
-  "hook": "Over 30 crore votes decided the reality show finale",
-  "what": "Rajveer Dey won Bigg Boss Bangla Season 3, beating Durnibar Saha in the final. Host Sourav Ganguly said fans cast about 30 crore votes. During the show Rajveer called Nandini beautiful.",
-  "why": "The huge voting turnout shows the show's strong pull among young viewers. Keep an eye on upcoming OTT reality programmes for similar excitement.",
-  "tags": [
-   "BiggBossBangla",
-   "RealityTV",
-   "RajveerDey",
-   "OTT",
-   "Voting"
-  ],
-  "beats": {
-   "cover": "30 CRORE VOTES REVEALED!",
-   "cover_accent": "VOTES",
-   "beats": [
-    {
-     "title": "30 CRORE VOTES?",
-     "accent": "VOTES",
-     "query": "voting hands phone",
-     "en": "Did you know 30 crore votes decided a TV finale?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, 30 കോടി വോട്ടുകൾ ഒരു റിയാലിറ്റി ഫൈനലിനെ തീരുമാനിച്ചു?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised host",
-     "en": "But actually, it was Rajveer Dey who took the crown.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, രാജവീർ ദേയാണ് ചാമ്പ്യൻ ആകിയത്."
-    },
-    {
-     "title": "FINAL SHOWDOWN",
-     "accent": "SHOWDOWN",
-     "query": "bigg boss stage",
-     "en": "He beat Durnibar Saha in the final showdown.",
-     "ml": "അവൻ ഡേർണിബർ സാഹയെ ഫൈനലിൽ തോല്പിച്ചു."
-    },
-    {
-     "title": "HOST'S WORD",
-     "accent": "HOST",
-     "query": "Sourav Ganguly host",
-     "en": "Host Sourav Ganguly announced the massive vote count.",
-     "ml": "ഹോസ്റ്റ് സോരവ് ഗംഗുലി വോട്ടുകളുടെ വലുപ്പം പ്രഖ്യാപിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young audience watching",
-     "en": "The huge turnout shows how reality TV hooks young Indians.",
-     "ml": "ഇത്രയും വലിയ വോട്ട് turnout യുവ ഇന്ത്യക്കാരെ എങ്ങനെ ആകർഷിക്കുന്നു എന്ന് കാണിക്കുന്നു."
-    },
-    {
-     "title": "ROMANTIC MOMENT",
-     "accent": "ROMANTIC",
-     "query": "Rajveer Nandini",
-     "en": "During the show Rajveer called Nandini beautiful, winning hearts.",
-     "ml": "ഷോയിൽ രാജവീർ നന്ദിനിയെ 'ബ്യൂട്ടിഫുൾ' എന്ന് വിളിച്ചു, ഹൃദയങ്ങൾ പിടിച്ചു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3c0c5f373bef",
-  "created": "2026-12-06T23:46:14+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece",
-  "headline": "Congress clinches half of Ladakh hill council seats",
-  "hook": "A major win for Congress in Ladakh's local bodies.",
-  "what": "The party secured 50 out of 100 seats in the Ladakh Autonomous Hill Development Council elections, while the BJP won 20 seats. Congress also gained control of the Leh Municipal Committee.",
-  "why": "This shift could influence development projects and youth opportunities in the region. Stay informed about local governance changes.",
-  "tags": [
-   "Ladakh",
-   "Congress",
-   "BJP",
-   "local elections",
-   "youth"
-  ],
-  "beats": {
-   "cover": "LADAKH ELECTION RESULTS",
-   "cover_accent": "RESULTS",
-   "beats": [
-    {
-     "title": "BIG WIN FOR CONGRESS",
-     "accent": "CONGRESS",
-     "query": "election results board",
-     "en": "Congress has secured a major win in Ladakh's local elections. They won 50 out of 100 seats in the Ladakh Autonomous Hill Development Council elections.",
-     "ml": "Congress, Ladakh ile local election il won 50 seats, 100 il undu, Ladakh Autonomous Hill Development Council election il."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "election map Ladakh",
-     "en": "But actually, this win could have a bigger impact than you think. The BJP won 20 seats, but Congress gained control of the Leh Municipal Committee.",
-     "ml": "Pakshe, actually, ithu vila wonnum valare vishalamaya impact undu, BJP 20 seats won, Congress Leh Municipal Committee ile control undu."
-    },
-    {
-     "title": "HOW DID IT HAPPEN",
-     "accent": "HAPPEN",
-     "query": "voters queue Ladakh",
-     "en": "So, how did Congress manage to secure half of the seats? The people of Ladakh have spoken, and their votes have made a difference.",
-     "ml": "Congress 50 seats ethiyathu, athu eppam happened, Ladakh ile janangal voted, avare vote made a difference."
-    },
-    {
-     "title": "WHAT DOES IT MEAN",
-     "accent": "MEAN",
-     "query": "development projects Ladakh",
-     "en": "This shift in power could influence development projects and youth opportunities in the region. It's essential to stay informed about local governance changes.",
-     "ml": "Ithu power shift, development projects ile youth opportunities ile influence cheyyum, local governance changes ile informed aanothiriyaam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing news",
-     "en": "So, why does this matter to you? Staying updated on local news can help you understand the changes happening around you.",
-     "ml": "Ithu enikku ethra matter undo, local news ile updated aanothiriyaam, ningalude choril happening changes manasilaavanothiriyaam."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "iPhone news app",
-     "en": "Stay informed, and stay ahead. Follow local news and updates to be in the know.",
-     "ml": "Informed aanothiriyaam, ahead aanothiriyaam, local news ile updates follow cheyyuo, ningalude know ile aanothiriyaam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "32ba661f6c9f",
-  "created": "2026-12-06T23:47:03+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0xVR2lyeVRMZmdJdVY1aVFWak5oVmdvczBqUmo4RHNaVnBYUjVKLVZjVVRSR2RRS2NfT2p4dkFkeTZFTmllajYxdG1JdV93RlVnN3h1c3RpZGxVOHJoczRxZk1fdkVDNkZMWlp4Z0R2TDZyOTVVN0FQc0hMSkpabFh0cnY5Y1huWFE?oc=5",
-  "headline": "International League T20 Updates",
-  "hook": "Catch the latest cricket action live",
-  "what": "The International League T20 2026 is underway with exciting matches. MI Emirates faced Sharjah Warriorz in the 20th match. Other teams like Dubai Capitals and Desert Vipers are also in action.",
-  "why": "Young cricket fans can stay updated with the latest scores, schedules, and news. They can follow their favorite teams and players in the league.",
-  "tags": [
-   "cricket",
-   "ILT20",
-   "live scores",
-   "match updates"
-  ],
-  "beats": {
-   "cover": "LIVE CRICKET ACTION",
-   "cover_accent": "LIVE",
-   "beats": [
-    {
-     "title": "CRICKET FEVER",
-     "accent": "CRICKET",
-     "query": "cricket stadium",
-     "en": "The International League T20 2026 is underway with exciting matches. Catch the latest cricket action live!",
-     "ml": "International League T20 2026 aarambichu, pradhana mathukal undu. Live cricket action ethu paathukka."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket teams logo",
-     "en": "But actually, it's not just about one team, many teams like MI Emirates, Sharjah Warriorz, Dubai Capitals, and Desert Vipers are in action.",
-     "ml": "Pakshe, orikkalude team aanennu, MI Emirates, Sharjah Warriorz, Dubai Capitals, Desert Vipers ennua teams undu."
-    },
-    {
-     "title": "MATCH UPDATES",
-     "accent": "UPDATES",
-     "query": "cricket score board",
-     "en": "The 20th match was between MI Emirates and Sharjah Warriorz, with more exciting matches to come.",
-     "ml": "20-am match MI Emirates um Sharjah Warriorz um aayirunnu, ippol more exciting mathukal varum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching cricket",
-     "en": "Young cricket fans can stay updated with the latest scores, schedules, and news.",
-     "ml": "Young cricket fans latest scores, schedules, news ennua paathukka anayum."
-    },
-    {
-     "title": "STAY TUNED",
-     "accent": "TUNED",
-     "query": "iPhone with cricket app",
-     "en": "They can follow their favorite teams and players in the league using UPI, app, or website.",
-     "ml": "Avargal UPI, app, or website usuu favorite teams, players ennua follow chaayum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "3cab62cb98ba",
-  "created": "2026-12-06T23:47:36+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlRuQTI1cjBoV2dhckdKbUIwMlJWS0hHMTB1TVVScU1rX2w5bUdlNGNldFNSYjRSXzBDa0lTVDZ4d2N4REM5SExWdG50MC1VcFNsYm5Lc2s3aG5pVWxhSWYwYnRHTWt5VWk3SHRWY2VHZ09LalBSeWF5R080aFQyQXVqX3ZGeWhXWGR6TGFaZ182NE1SaGNWSzdTQWpiWElFTXdQZ1puR2p1dlBkM2RELW5yeGJrWUlReXZYa0VXVHgxTlZpYWVQajRRM1k2Vjl6QmhNSWpwU3Q1WnVHZ1U2blNUd9IB6AFBVV95cUxNMXdtSE9hN1dlUVQ5UUVuZUJaRHJPaVhRaWFNQ1NHc1g2dFZEYTFlN0VrQWVWcS1zNXlFS3dmT0N1N1JERTU1TVpMVEFjYVNlMTd6dzROem9PNVZ6bUNHaDc4S3I3eGJDckR3bVNrd2ZVNXBza2xSUWRFSTk3bDVRSkNHNkFjaGF4ODZzcjFxc1FGVy10RWdobS1UUWlhRHZQSS1MZVk2UEtlVmlTVXdnZkYyZ1ZuOXhnaVRBT1VZeFQ3REtFcWZ3YWRqekVuUWVTTGljcHR1NkJMcTdOWXJ1NGo0Rk5SUV94?oc=5",
-  "headline": "Kerala Leaders Clash",
-  "hook": "Christmas Eve sparks controversy in Kerala politics",
-  "what": "A dispute has arisen among Kerala leaders regarding the Parliament sitting on Christmas Eve. The leaders are at odds over the scheduling. This has led to a clash between them.",
-  "why": "This matter is significant for young Indians as it affects the political landscape of Kerala. It's essential for them to stay informed about such developments.",
-  "tags": [
-   "Kerala Politics",
-   "Christmas Eve",
-   "Parliament"
-  ],
-  "beats": {
-   "cover": "KERALA CHRISTMAS CLASH",
-   "cover_accent": "CLASH",
-   "beats": [
-    {
-     "title": "CHRISTMAS EVE CONTROVERSY",
-     "accent": "CONTROVERSY",
-     "query": "political news headlines",
-     "en": "A dispute has arisen among Kerala leaders regarding the Parliament sitting on Christmas Eve. This has sparked a controversy in Kerala politics.",
-     "ml": "Kerala rajyathil, Christmas Eve, parliament adhivasam, sambandichathu oru vivadam undayirunnu. Kerala rajyathile, iyathu oru vivadamaya sthitiyil ettithurannu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Kerala politicians arguing",
-     "en": "But actually, the issue is about the scheduling of the Parliament sitting. The leaders are at odds over this.",
-     "ml": "Pakshe, vibhinnam, parliament adhivasam schedule, sambandichathu oru prashnam anu. Netaikal oru pidivillekkulla prashnam anu."
-    },
-    {
-     "title": "WHAT IS HAPPENING",
-     "accent": "HAPPENING",
-     "query": "Kerala news updates",
-     "en": "The clash between the leaders has led to a significant dispute in Kerala politics. This is affecting the political landscape of the state.",
-     "ml": "Netaikalude pidivu, Kerala rajyathil oru mahattaya vivadam undayirunnu. Iyathu Kerala rajyathile rajneetik sthitiyeyil swayamadhikaram undakuvarunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians on smartphones",
-     "en": "This matter is significant for young Indians as it affects the political landscape of Kerala. It's essential for them to stay informed about such developments.",
-     "ml": "Iyathu yuvavargalke, vyapariyaya anu, Kerala rajyathile rajneetik sthitiyil swayamadhikaram undakuvarunnu. Iyathu pole, yuvavargal iyathokke shradhichirikkenda, anu."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "UPI news app",
-     "en": "Stay updated with the latest news and developments in Kerala politics. Download a news app or follow reliable sources to stay informed.",
-     "ml": "Kerala rajyathile, navinatamacharithram, anu, upyogikarikkenda. Oru news app, download cheytheda, athava visvasaniya srotangalude paathyam, anu."
     }
    ],
    "ml_ok": false

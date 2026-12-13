@@ -1,0 +1,82 @@
+{
+ "id": "27768a8b2755",
+ "created": "2026-12-13T14:54:39+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-health-minister-urges-doctors-to-call-off-strike-pti9p5frkt3",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "Kerala Health Minister Urges Doctors To Call Off December 18 Strike",
+  "hook": "Medical postgraduates and senior residents in Kerala are urged to drop their planned strike.",
+  "what": "Kerala Health Minister K Muraleedharan has called on medical postgraduates and senior residents to cancel their strike scheduled for December 18. The minister gave an assurance that their demands regarding stipends will be resolved.",
+  "why": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
+  "tags": [
+   "Kerala",
+   "DoctorsStrike",
+   "HealthNews"
+  ]
+ },
+ "ml": {
+  "headline": "ഡിസംബർ 18-ലെ സമരം പിൻവലിക്കാൻ ഡോക്ടർമാരോട് ആരോഗ്യമന്ത്രി",
+  "hook": "PG ഡോക്ടർമാരും സീനിയർ റസിഡന്റുമാരും പ്രഖ്യാപിച്ച സമരം പിൻവലിക്കാൻ നിർദേശം.",
+  "what": "ഡിസംബർ 18 മുതൽ നടത്താൻ തീരുമാനിച്ച സമരം പിൻവലിക്കണമെന്ന് കേരള ആരോഗ്യമന്ത്രി കെ. മുരളീധരൻ ആവശ്യപ്പെട്ടു. ഡോക്ടർമാരുടെ സ്റ്റൈപ്പൻഡ് സംബന്ധിച്ച ആവശ്യങ്ങൾ പരിഹരിക്കുമെന്ന് അദ്ദേഹം ഉറപ്പുനൽകി.",
+  "why": "മെഡിക്കൽ വിദ്യാർഥികൾക്കും റസിഡന്റ് ഡോക്ടർമാർക്കും തങ്ങളുടെ സ്റ്റൈപ്പൻഡ് വിഷയത്തിലെ തുടർതീരുമാനങ്ങൾ അറിയാൻ ഈ നീക്കം പ്രധാനമാണ്.",
+  "tags": [
+   "കേരളം",
+   "ഡോക്ടർമാർ",
+   "സമരം"
+  ],
+  "say": "PG ഡോക്ടർമാരും senior resident-മാരും പ്രഖ്യാപിച്ച സമരം പിൻവലിക്കാൻ നിർദേശം വന്നിരിക്കുകയാണ്. ഡിസംബർ 18 മുതൽ നടത്താൻ തീരുമാനിച്ച സമരം പിൻവലിക്കണമെന്ന് ആരോഗ്യമന്ത്രി കെ. മുരളീധരൻ ആവശ്യപ്പെട്ടു. stipend സംബന്ധിച്ച ആവശ്യങ്ങൾ പരിഹരിക്കാമെന്ന് അദ്ദേഹം ഉറപ്പും നൽകിയിട്ടുണ്ട്. മെഡിക്കൽ വിദ്യാർഥികൾക്കും resident ഡോക്ടർമാർക്കും stipend വിഷയത്തിലെ ഈ തീരുമാനം ഏറെ പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "DoctorsStrike",
+   "HealthNews"
+  ]
+ },
+ "beats": {
+  "cover": "WILL DOCTORS STRIKE DEC 18?",
+  "cover_accent": "STRIKE",
+  "beats": [
+   {
+    "title": "HOSPITALS SHUTTING DOWN?",
+    "accent": "SHUTTING",
+    "query": "hospital corridor empty",
+    "en": "Kerala was bracing for a major hospital crisis scheduled for December 18.",
+    "ml": "ഡിസംബർ 18-ന് കേരളത്തിലെ ആശുപത്രികളെ ബാധിക്കുന്ന ഒരു വലിയ സമരം നടക്കാൻ പോകുകയായിരുന്നു."
+   },
+   {
+    "title": "WHO IS PROTESTING?",
+    "accent": "PROTESTING",
+    "query": "young doctors group",
+    "en": "Medical postgraduates and senior residents had planned to go on strike over their stipend demands.",
+    "ml": "മെഡിക്കൽ postgraduates-ഉം senior residents-ഉം ആണ് stipend ആവശ്യങ്ങൾ ഉന്നയിച്ച് strike ചെയ്യാൻ തീരുമാനിച്ചത്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "press conference microphone",
+    "en": "Kerala Health Minister K Muraleedharan has now urged the doctors to cancel the strike.",
+    "ml": "എന്നാൽ ഡിസംബർ 18-ലെ strike പിൻവലിക്കാൻ കേരള ആരോഗ്യമന്ത്രി K Muraleedharan ഇപ്പോൾ ആവശ്യപ്പെട്ടിരിക്കുകയാണ്."
+   },
+   {
+    "title": "AN ASSURANCE GIVEN",
+    "accent": "ASSURANCE",
+    "query": "agreement handshake official",
+    "en": "The minister gave a firm assurance that their demands regarding stipends will be resolved.",
+    "ml": "അവരുടെ stipend സംബന്ധിച്ച ആവശ്യങ്ങൾ പരിഹരിക്കാമെന്ന് മന്ത്രി ഉറപ്പ് നൽകിയിട്ടുണ്ട്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "medical students hospital",
+    "en": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
+    "ml": "ഈ stipend ചർച്ചകൾ എങ്ങനെ അവസാനിക്കുമെന്ന് അറിയാൻ മെഡിക്കൽ വിദ്യാർത്ഥികളും resident ഡോക്ടർമാരും വരുന്ന updates ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}
