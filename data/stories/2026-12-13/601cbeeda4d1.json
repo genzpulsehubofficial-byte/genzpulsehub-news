@@ -1,0 +1,85 @@
+{
+ "id": "601cbeeda4d1",
+ "created": "2026-12-13T21:20:00+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricbuzz",
+ "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHFSaUxLQmJ5b2M2RGtSOU50ZVFJOGx1ZlI1SFMwQmFlbFNnNzZlekM3b1ZKazQzNTAzc0FabnliRHFRSHZTSFduTGIzT0VoSThYUWx4QlE1cFVQVnEyU2w4NGpUOXBUaS03YmM4aHR2anpDbm9CbDQ4R3RiT2hLSnNDUndjQjVi?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "India vs Sri Lanka ODI",
+  "hook": "India faces Sri Lanka in the first ODI match",
+  "what": "Sri Lanka has invited India to bat in the 1st ODI. India has picked certain players for the match. The match is part of the India vs Sri Lanka series.",
+  "why": "This match is important for young Indian cricket fans as it's a significant series. They can follow the updates to stay informed about the game.",
+  "tags": [
+   "cricket",
+   "India",
+   "SriLanka",
+   "ODI"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യ vs ശ്രീലങ്ക ഏകദിന ക്രിക്കറ്റ്",
+  "hook": "ഇന്ത്യയും ശ്രീലങ്കയും ആദ്യ ഏകദിന മൽസരത്തിൽ ഏറ്റുമുട്ടുന്നു",
+  "what": "ആദ്യ ഏകദിനത്തിൽ ബാറ്റിംഗിന് ഇന്ത്യയെ ക്ഷണിച്ചു. മൽസരത്തിനായി ഇന്ത്യ ചില കളിക്കാരെ തിരഞ്ഞെടുത്തിട്ടുണ്ട്. ഇന്ത്യ vs ശ്രീലങ്ക പരമ്പരയുടെ ഭാഗമാണ് ഈ മൽസരം.",
+  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകർക്ക് ഈ മൽസരം പ്രധാനപ്പെട്ടതാണ്. കളിയെക്കുറിച്ച് അറിവുള്ളതായിരിക്കാൻ അപ്‌ഡേറ്റുകൾ പിന്തുടരാം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "ഏകദിന"
+  ],
+  "say": "ഇന്ത്യയും ശ്രീലങ്കയും ഏറ്റുമുട്ടുന്നു. ആദ്യ ഏകദിന ക്രിക്കറ്റ് മൽസരം. ഇന്ത്യ ബാറ്റിംഗിന് ക്ഷണിക്കപ്പെട്ടു. ഇന്ത്യ vs ശ്രീലങ്ക പരമ്പരയുടെ ഭാഗമാണ് ഈ മൽസരം. ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകർക്ക് ഈ മൽസരം പ്രധാനപ്പെട്ടതാണ്. കളിയെക്കുറിച്ച് അറിവുള്ളതായിരിക്കാൻ, cricket അപ്‌ഡേറ്റുകൾ പിന്തുടരാം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "India",
+   "SriLanka",
+   "ODI"
+  ]
+ },
+ "beats": {
+  "cover": "CRICKET SERIES BEGINS",
+  "cover_accent": "CRICKET",
+  "beats": [
+   {
+    "title": "BIG MATCH TODAY",
+    "accent": "MATCH",
+    "query": "cricket stadium",
+    "en": "India is facing Sri Lanka in the first ODI match, a significant series for young cricket fans. The series has just begun.",
+    "ml": "India, Sri Lankayude addeham ODI matchil, chuttum, valare pradhana series aanu. Series thudangunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cricket team discussion",
+    "en": "But actually, Sri Lanka has invited India to bat in the 1st ODI. This move can change the game.",
+    "ml": "Pakshe, Sri Lanka, Indiaye battingiku aavashyapetta 1-ODI yil, aaraambechaal ariyathe, game thanniyathu."
+   },
+   {
+    "title": "TEAM SELECTION",
+    "accent": "SELECTION",
+    "query": "cricket players training",
+    "en": "India has picked certain players for the match, and this selection is crucial for the team's performance.",
+    "ml": "India, thalle chuttum playersine eduthu, selection valare pradhana aanu team performanceinu."
+   },
+   {
+    "title": "SERIES UPDATE",
+    "accent": "UPDATE",
+    "query": "sports news update",
+    "en": "The match is part of the India vs Sri Lanka series, and young fans can follow the updates to stay informed.",
+    "ml": "Match, India vs Sri Lanka seriesine bhagikanu, young fans update follow cheythu ariyikkam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching cricket",
+    "en": "This match is important for young Indian cricket fans as it's a significant series, and they can learn from the game.",
+    "ml": "Match, young Indian cricket fansine pradhanamaanu, valare series aanu, avar learn cheyyam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

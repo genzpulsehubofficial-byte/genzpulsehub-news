@@ -1,0 +1,92 @@
+{
+ "id": "6410f094e7b0",
+ "created": "2026-12-13T21:20:57+05:30",
+ "category": "entertainment",
+ "region": "kl",
+ "breaking": false,
+ "source": "Livemint",
+ "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSXJFR3JLTlRMYnd5LThKZDB6dXdDTkI4clJHLU5hQWF1NGFmUlpBMmtlaGpORXUxRGVxMEl6OE1Hc2ZBS3hERDJmaU5XSjlLdDlTNGF4eVA4bHptRzdKR01SVFFCZm9nQU03b0pUYldkek8tRk83VjhkSkZsYXotZ1FkSy0xNzN6N2pPVWNCQTlOSm9IamxrY1JFakMyZmYtbm83RnZZSnNfVnRPby1KQm81SXRiSVhIWVd1NGp6U3hIOVhwQkQtZkxlYVRzNlJsMVRYZWNWdldlaWRJcUZlNzhQalk3ZGtHbTRn?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Film Faces Legal Trouble",
+  "hook": "A movie's screening halted in Australia",
+  "what": "A tribunal in Australia ruled against two cinema chains regarding the screening of a film. The film in question is The Kerala Story. The ruling has led to legal trouble for the movie.",
+  "why": "This development is significant for young Indians interested in global cinema. It highlights the importance of understanding legal issues surrounding film screenings.",
+  "tags": [
+   "cinema",
+   "movies",
+   "Australia",
+   "legal issues"
+  ]
+ },
+ "ml": {
+  "headline": "സിനിമ നിയമപരമായ ബുദ്ധിമുട്ടിലേക്ക്",
+  "hook": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു.",
+  "what": "ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ രണ്ട് സിനിമാ ചെയ്ഞ്ഞെടുപ്പുകൾക്കെതിരായി വിധിച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയുടെ പ്രദർശനത്തെക്കുറിച്ചാണ് ഇത്. ഈ വിധി സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു.",
+  "why": "ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "tags": [
+   "സിനിമ",
+   "സിനിമകൾ",
+   "ഓസ്‌ട്രേലിയ",
+   "നിയമപരമായ കാര്യങ്ങൾ"
+  ],
+  "say": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയാണ് ചർച്ചയിൽ. ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ ഇതിനെക്കുറിച്ച് വിധിച്ചു. സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു. ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "cinema",
+   "movies",
+   "Australia",
+   "legal issues"
+  ]
+ },
+ "beats": {
+  "cover": "MOVIE SCREENING HALTED",
+  "cover_accent": "HALTED",
+  "beats": [
+   {
+    "title": "MOVIE STOPPED",
+    "accent": "STOPPED",
+    "query": "cinema hall empty",
+    "en": "A movie's screening was halted in Australia, but what's the story behind it?",
+    "ml": "Australia ilekku oru movie yude screening stop cheythitundu, athu pole sneham ennu?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "law books library",
+    "en": "But actually, it's a legal issue involving a tribunal and two cinema chains.",
+    "ml": "Pakshe, actually, idu oru tribunal um, 2 cinema chain um ayi related aanu."
+   },
+   {
+    "title": "THE RULING",
+    "accent": "RULING",
+    "query": "judge gavel down",
+    "en": "A tribunal in Australia ruled against the two cinema chains regarding the screening of The Kerala Story.",
+    "ml": "Australia ilekku oru tribunal The Kerala Story yude screening koode 2 cinema chain okke against ruled cheythu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing film",
+    "en": "This development is significant for young Indians interested in global cinema.",
+    "ml": "Idu young Indians ine global cinema ile interest undakkanavare pole pradhana aanu."
+   },
+   {
+    "title": "GLOBAL IMPACT",
+    "accent": "IMPACT",
+    "query": "globe spinning film",
+    "en": "It highlights the importance of understanding legal issues surrounding film screenings.",
+    "ml": "Film screening ile related aanu legal issues understand cheyyanavare pole pradhana aanu."
+   },
+   {
+    "title": "FOR YOU",
+    "accent": "YOU",
+    "query": "iPhone movie app",
+    "en": "So, if you're interested in the film industry, you should know about these legal troubles.",
+    "ml": "Ningal film industry ile interest undengil ennu, ithu pole oru legal trouble undu ennu ariyikkatte."
+   }
+  ],
+  "ml_ok": false
+ }
+}

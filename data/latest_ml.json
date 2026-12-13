@@ -1,5 +1,207 @@
 [
  {
+  "id": "bc77986b6da8",
+  "created": "2026-12-13T21:18:49+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Indian Express",
+  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnZia0RvbFZtX1Q2djBpT0Q3YVZrTE5OM2dIa3FZeWRrcTZ3cDVfZjJhaEFDeU9oSzJPU1BvTUtMUDFUZWlhTFptMEx4XzB0a2l6UmU2RW5JTEJmT3ZjMnFsb0VLMndKdTZ5bmRMVEdNa1BFTkMySGdLWk9EdUdfSGNDNVppcUNOT29lRHd4SERzRl9hamthZ19wWGw3Uk9hcEk5VUFfUUtTR1gtS2NHTGMxeXRVRXdOcEJFSzJMeDJqMVdvVzI1VEF1ekpGSHpYN3loeTZyZ9IB3gFBVV95cUxQcEJCRUg1QU1iZEhoUldrVzJpYWJsNDk4bWRZMTRLSG1VNk1PWDY0NGxaTjNfNmhfay0xeXdUODd0eF81YlBoR2Z4a3lROFBUOVJGT19ZV0Zxb1FYamgzR0RoY01TZzdCLWxDZTNaQUtXZnc3MWtSMmtQeGZXUnZuT0ZlckpfdzdVQjZweXpubGhfU202RmtoS203VGVaa3FuelJNSEhJRlYyWFczeGxjZVd1TnBTU1F3ZkU4cm9RdkxRTkJ5TGd6cG9TRFZOSUpOQk1fWGRWSjgxd1JKWnc?oc=5",
+  "headline": "ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഫൈനലിൽ അഞ്ച് മത്സരകർക്ക് ₹5 മില്യൺ സമ്മാനം",
+  "hook": "മോഹൻലാൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്നിവരോടൊപ്പം ലൈവിൽ ചാറ്റ് ചെയ്തു.",
+  "what": "ബിഗ് ബോസ് മലയാളം സീസൺ 8ന്റെ ഗ്രാൻഡ് ഫൈനലിൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്ന അഞ്ച് മത്സരകർ പങ്കെടുത്തു. മോഹൻലാൽ അവരുമായി സ്റ്റേജിൽ ഇടപെട്ടു, വിജയിക്കാരന്‍ ട്രോഫി നൽകി.",
+  "why": "യുവജനങ്ങൾ ഈ റിയാലിറ്റി ഷോയിൽ വലിയ താൽപ്പര്യം കാണിക്കുന്നു, ₹5 മില്യൺ രൂപയുടെ സമ്മാനം സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു. ആരാധകർ പോൾ വഴി തങ്ങളുടെ പ്രിയപ്പെട്ടവരെ പിന്തുണയ്ക്കാം.",
+  "tags": [
+   "biggboss",
+   "malayalam",
+   "entertainment",
+   "tv",
+   "reality"
+  ],
+  "say": "മോഹൻലാൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്നിവരോടൊപ്പം ലൈവിൽ ചാറ്റ് ചെയ്തു. ഇന്ന് ബിഗ് ബോസ് മലയാളം സീസൺ 8ന്റെ ഗ്രാൻഡ് ഫൈനലിൽ ഈ അഞ്ച് മത്സരകർ സ്റ്റേജിൽ എത്തിയിട്ടുണ്ട്. മോഹൻലാൽ അവരുമായി ഇടപെട്ടു, വിജയിക്കാരന്‍ ട്രോഫി നൽകി. സമ്മാനമായി ₹5 മില്യൺ രൂപം. യുവജനങ്ങൾ ഈ ഷോയിൽ വലിയ താൽപ്പര്യം കാണിക്കുന്നു, സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു. ആരാധകർ പോൾ വഴി തങ്ങളുടെ പ്രിയപ്പെട്ടവരെ പിന്തുണയ്ക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "biggboss",
+   "malayalam",
+   "entertainment",
+   "tv",
+   "reality"
+  ],
+  "beats": {
+   "cover": "WHO WILL CLAIM 5 MILLION?",
+   "cover_accent": "5",
+   "beats": [
+    {
+     "title": "WHO WILL WIN?",
+     "accent": "WIN",
+     "query": "bigg boss stage",
+     "en": "Who will take home the ₹5 million prize in Bigg Boss Malayalam Season 8?",
+     "ml": "Bigg Boss Malayalam Season 8-ല്‍ ആര്‍ ₹5 മില്ല്യണ്‍ സമ്മാനം പിടിക്കും?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mohanlal backstage",
+     "en": "But actually, the drama isn’t just about the contestants – legendary actor Mohanlal is on stage, chatting live with each finalist.",
+     "ml": "പക്ഷേ, കഥയില്‍ മാത്രം മത്സരക്കാര്‍ ഇല്ല – ലെജന്‍ഡറി ആക്ടര്‍ മോഹന്‍ലാല്‍ സ്റ്റേജില്‍ ഇരുന്നു, ഓരോ ഫൈനലിസ്റ്റിനും ലൈവ് ചാറ്റ് ചെയ്യുന്നു."
+    },
+    {
+     "title": "THE FINALISTS",
+     "accent": "FINALISTS",
+     "query": "contestants walking",
+     "en": "The five finalists are Shijin, Kadal Komban, Azif, Neha Fathima and Noby, each with their own fan army.",
+     "ml": "പഞ്ചു ഫൈനലിസ്റ്റുകള്‍ ഷിജിന്‍, കടല്‍ കൊമ്പന്‍, അസിഫ്, നേഹാ ഫാത്തിമ, നോബി – ഓരോരുത്തരുടെയും സ്വന്തം ഫാന്‍ ആർമി ഉണ്ട്."
+    },
+    {
+     "title": "VOTE NOW",
+     "accent": "VOTE",
+     "query": "phone voting app",
+     "en": "Fans can vote through the BB app or UPI codes, pushing their favorite closer to the trophy.",
+     "ml": "ഫാന്‍മാര്‍ BB ആപ്പ് അല്ലെങ്കില്‍ UPI കോഡുകള്‍ ഉപയോഗിച്ച് വോട്ട് ചെയ്യാം, അവരുടെ പ്രിയന്‍ ട്രോഫി അടുത്തു കൊണ്ടുവരാന്‍."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching tv",
+     "en": "With a ₹5 million prize and massive social buzz, the finale shapes trends, memes, and even brand talks among Indian teens.",
+     "ml": "₹5 മില്ല്യണ്‍ സമ്മാനവും വന്‍ സോഷ്യല്‍ ബസ്‌യും കൊണ്ട്, ഫൈനലില്‍ ട്രെന്‍ഡുകള്‍, മീംസ്, ബ്രാന്‍ഡ് ചാറ്റുകള്‍ എല്ലാം ഇന്ത്യയിലെ ടെന്‍agers‑ന്‍ സ്വാധീനിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d070e690de42",
+  "created": "2026-12-13T21:18:58+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/nitish-kumar-proposes-sanjay-jhas-name-as-next-jd-u-chief-12457679#publisher=newsstand",
+  "headline": "നിതീഷ് കുമാർ സഞ്ജയ് കുമാറും ജഹയും ജിഡിയു നേതാക്കളായി",
+  "hook": "ജിഡിയു പുതിയ നേതാവായി സഞ്ജയ്, ജഹയെ തിരഞ്ഞെടുക്കുന്നു.",
+  "what": "ജനതാ ദാൽ (United) സഞ്ജയ് കുമാർ ജഹയെ പുതിയ തലവനായി പ്രഖ്യാപിച്ചു, നിതീഷ് കുമാറിന്റെ സ്ഥാനമാറ്റം ചെയ്തു. ഈ തീരുമാനത്തെക്കുറിച്ച് മുൻകൂട്ടി പ്രവചിച്ചിരുന്നു.",
+  "why": "ഇത് പാർട്ടിയുടെ തെരഞ്ഞെടുപ്പ് തന്ത്രത്തെ ബാധിക്കും; യുവവോട്ടർമാർ നയ മാറ്റങ്ങൾ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "JDU",
+   "SanjayJha",
+   "NitishKumar",
+   "politics",
+   "India"
+  ],
+  "say": "ജിഡിയു പുതിയ നേതാവായി സഞ്ജയ്, ജഹയെ തിരഞ്ഞെടുക്കുന്നു. ജനതാ ദാൽ (United) സഞ്ജയ് കുമാർ ജഹയെ പുതിയ തലവനായി പ്രഖ്യാപിച്ചു, നിതീഷ് കുമാർ സ്ഥാനമാറ്റം ചെയ്തു. ഈ തീരുമാനം മുൻകൂട്ടി പ്രവചിച്ചിരുന്നു. ഇതു പാർട്ടിയുടെ തെരഞ്ഞെടുപ്പ് തന്ത്രത്തെ ബാധിക്കും, അതിനാൽ യുവവോട്ടർമാർ നയ മാറ്റങ്ങൾ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "JDU",
+   "SanjayJha",
+   "NitishKumar",
+   "politics",
+   "India"
+  ]
+ },
+ {
+  "id": "c8c581e0cd63",
+  "created": "2026-12-13T21:19:14+05:30",
+  "category": "trending",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/bihar/new-jdu-chief-has-to-protect-partys-ebc-vote-from-bjp-match-nitish-kumars-persona/article71810702.ece",
+  "headline": "JD(U)-വിന്റെ പുതിയ പ്രസിഡന്റ് സഞ്ജയ് കുമാർ ജ",
+  "hook": "വലിയ രാഷ്ട്രീയ പോരാട്ടത്തിന് പുതിയ നേതാവ് എത്തി.",
+  "what": "JD(U)-വിന്റെ പുതിയ പ്രസിഡന്റ് സഞ്ജയ് കുമാർ ജ ചുമതലയേറ്റു. അദ്ദേഹത്തിന്റെ പ്രധാന ലക്ഷ്യം EBC വോട്ടുകൾ BJP കൈപ്പിടിയിൽ നിന്ന് പുറത്താക്കുക.",
+  "why": "ഇത് സംസ്ഥാന രാഷ്ട്രീയത്തിൽ JD(U)-വിന്റെ പ്രസക്തി നിലനിർത്താൻ സഹായിക്കും.",
+  "tags": [
+   "politics",
+   "JD(U)",
+   "BJP",
+   "Bihar"
+  ],
+  "say": "വലിയ രാഷ്ട്രീയ പോരാട്ടത്തിന് പുതിയ നേതാവ് എത്തി. JD(U)-വിന്റെ പുതിയ പ്രസിഡന്റ് സഞ്ജയ് കുമാർ ജ ചുമതലയേറ്റു. അദ്ദേഹത്തിന്റെ പ്രധാന ലക്ഷ്യം EBC വോട്ടുകൾ BJP കൈപ്പിടിയിൽ നിന്ന് പുറത്താക്കുക. ഇത് സംസ്ഥാന രാഷ്ട്രീയത്തിൽ JD(U)-വിന്റെ പ്രസക്തി നിലനിർത്താൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "politics",
+   "JD(U)",
+   "BJP",
+   "Bihar"
+  ]
+ },
+ {
+  "id": "601cbeeda4d1",
+  "created": "2026-12-13T21:20:00+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHFSaUxLQmJ5b2M2RGtSOU50ZVFJOGx1ZlI1SFMwQmFlbFNnNzZlekM3b1ZKazQzNTAzc0FabnliRHFRSHZTSFduTGIzT0VoSThYUWx4QlE1cFVQVnEyU2w4NGpUOXBUaS03YmM4aHR2anpDbm9CbDQ4R3RiT2hLSnNDUndjQjVi?oc=5",
+  "headline": "ഇന്ത്യ vs ശ്രീലങ്ക ഏകദിന ക്രിക്കറ്റ്",
+  "hook": "ഇന്ത്യയും ശ്രീലങ്കയും ആദ്യ ഏകദിന മൽസരത്തിൽ ഏറ്റുമുട്ടുന്നു",
+  "what": "ആദ്യ ഏകദിനത്തിൽ ബാറ്റിംഗിന് ഇന്ത്യയെ ക്ഷണിച്ചു. മൽസരത്തിനായി ഇന്ത്യ ചില കളിക്കാരെ തിരഞ്ഞെടുത്തിട്ടുണ്ട്. ഇന്ത്യ vs ശ്രീലങ്ക പരമ്പരയുടെ ഭാഗമാണ് ഈ മൽസരം.",
+  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകർക്ക് ഈ മൽസരം പ്രധാനപ്പെട്ടതാണ്. കളിയെക്കുറിച്ച് അറിവുള്ളതായിരിക്കാൻ അപ്‌ഡേറ്റുകൾ പിന്തുടരാം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "ഏകദിന"
+  ],
+  "say": "ഇന്ത്യയും ശ്രീലങ്കയും ഏറ്റുമുട്ടുന്നു. ആദ്യ ഏകദിന ക്രിക്കറ്റ് മൽസരം. ഇന്ത്യ ബാറ്റിംഗിന് ക്ഷണിക്കപ്പെട്ടു. ഇന്ത്യ vs ശ്രീലങ്ക പരമ്പരയുടെ ഭാഗമാണ് ഈ മൽസരം. ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകർക്ക് ഈ മൽസരം പ്രധാനപ്പെട്ടതാണ്. കളിയെക്കുറിച്ച് അറിവുള്ളതായിരിക്കാൻ, cricket അപ്‌ഡേറ്റുകൾ പിന്തുടരാം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "India",
+   "SriLanka",
+   "ODI"
+  ]
+ },
+ {
+  "id": "6410f094e7b0",
+  "created": "2026-12-13T21:20:57+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSXJFR3JLTlRMYnd5LThKZDB6dXdDTkI4clJHLU5hQWF1NGFmUlpBMmtlaGpORXUxRGVxMEl6OE1Hc2ZBS3hERDJmaU5XSjlLdDlTNGF4eVA4bHptRzdKR01SVFFCZm9nQU03b0pUYldkek8tRk83VjhkSkZsYXotZ1FkSy0xNzN6N2pPVWNCQTlOSm9IamxrY1JFakMyZmYtbm83RnZZSnNfVnRPby1KQm81SXRiSVhIWVd1NGp6U3hIOVhwQkQtZkxlYVRzNlJsMVRYZWNWdldlaWRJcUZlNzhQalk3ZGtHbTRn?oc=5",
+  "headline": "സിനിമ നിയമപരമായ ബുദ്ധിമുട്ടിലേക്ക്",
+  "hook": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു.",
+  "what": "ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ രണ്ട് സിനിമാ ചെയ്ഞ്ഞെടുപ്പുകൾക്കെതിരായി വിധിച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയുടെ പ്രദർശനത്തെക്കുറിച്ചാണ് ഇത്. ഈ വിധി സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു.",
+  "why": "ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "tags": [
+   "സിനിമ",
+   "സിനിമകൾ",
+   "ഓസ്‌ട്രേലിയ",
+   "നിയമപരമായ കാര്യങ്ങൾ"
+  ],
+  "say": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയാണ് ചർച്ചയിൽ. ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ ഇതിനെക്കുറിച്ച് വിധിച്ചു. സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു. ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "cinema",
+   "movies",
+   "Australia",
+   "legal issues"
+  ]
+ },
+ {
+  "id": "bec21f78fb12",
+  "created": "2026-12-13T21:21:41+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2ktUUJHTWRmRW9yNWdZNTB1dmwwNDlxTFl1dlVGa2YyMElNWmYwbzMtNEhKRktsaVYtcWYyNEh6ZGtCVE5uQUhLT29ib2FtR2szTGk3T3VVUVdIOC1Bc3d1MGJFX1YzdVZPS2FFckRJTzF3aExaRDNZelMtbjladWpxUUcxVV9ZSllFQ3ZtMlJiWkJVWHM2VGN4bUdxLWtvVkhmVURzWnlkbTE0a2lRRHF3eHYtanZWclNrbFRqTlB5X2ZPYnVLYktoX2dORTdtYWprQW92bExhdw?oc=5",
+  "headline": "MBBS വിദ്യാർത്ഥിയെ മർദ്ദിക്കുന്നു",
+  "hook": "കൊച്ചിയിൽ രാഗിംഗിന്റെ ഒരു ഞെട്ടുപിടിച്ച സംഭവം",
+  "what": "കൊച്ചിയിലെ ഒരു MBBS വിദ്യാർത്ഥിയെ മുതിർന്നവർ മർദ്ദിച്ചു. കേരളത്തിൽ Anti-Ragging Act പാസാക്കിയ അതേ ദിവസം തന്നെയാണ് സംഭവം നടന്നത്. വിദ്യാർത്ഥി മുതിർന്നവരുടെ രാഗിംഗിന് ഇരയായി.",
+  "why": "വിദ്യാർത്ഥികളുടെ സുരക്ഷ ഉറപ്പുവരുത്താൻ രാഗിംഗ് നിയമങ്ങൾ കഠിനമായി നടപ്പിലാക്കേണ്ടതിന്റെ ആവശ്യകത ഈ സംഭവം എടുത്തുകാണിക്കുന്നു. ഇന്ത്യൻ യുവാക്കൾക്ക് അവരുടെ അവകാശങ്ങളെക്കുറിച്ചും അവരെ സംരക്ഷിക്കുന്ന നിയമങ്ങളെക്കുറിച്ചും അറിവുണ്ടായിരിക്കണം.",
+  "tags": [
+   "രാഗിംഗ്",
+   "കേരളം",
+   "വിദ്യാർത്ഥി സുരക്ഷ",
+   "AntiRaggingAct"
+  ],
+  "say": "കൊച്ചിയിൽ ഒരു ദുരന്തം. ഒരു MBBS വിദ്യാർത്ഥിയെ മുതിർന്നവർ മർദ്ദിച്ചു. കേരളത്തിൽ Anti-Ragging Act പാസാക്കിയ അതേ ദിവസം തന്നെയാണ് ഇത് നടന്നത്. ഇത് വളരെ ദുഃഖകരമാണ്. വിദ്യാർത്ഥികളുടെ സുരക്ഷ ഉറപ്പുവരുത്താൻ, രാഗിംഗ് നിയമങ്ങൾ കഠിനമായി നടപ്പിലാക്കണം. നമ്മുടെ അവകാശങ്ങളും നിയമങ്ങളും നമുക്ക് അറിയാം.",
+  "ok": true,
+  "tags_en": [
+   "Ragging",
+   "Kerala",
+   "Student Safety",
+   "AntiRaggingAct"
+  ]
+ },
+ {
   "id": "11f033c5d076",
   "created": "2026-12-13T14:53:27+05:30",
   "category": "headlines",
@@ -1975,261 +2177,6 @@
    "Geneva",
    "Gukesh",
    "Sindarov"
-  ]
- },
- {
-  "id": "5e1a253cdbde",
-  "created": "2026-12-07T17:47:36+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGlLcHdsTlU4UHFITjhuOGhfMDg1cmhJQ1RoOEk3a0RnWlBxR0lnMUtmQUU4SjJqNTZLeUVWRXduVDFZckpPQm14a3JrLUJ2WmZQcjkwb1Z1V0p1VkhGdGxtS0NTdEtNRmNZUHN4amlQODczYzFDdDhMV2dOcFlIcEQ2bzAyN294Z3VkWFlabjliT2RDMVIyRUVYN3B5dEpRWVhnQy1FNFFKNU1tZVZCVlc4RTM3QQ?oc=5",
-  "headline": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ അപകടത്തിന്റെ കേന്ദ്രമായി",
-  "hook": "കോട്ടയത്തിലെ അപകടകരമായ സ്ഥലത്തെക്കുറിച്ച് ഡ്രൈവർമാർ അറിഞ്ഞിരിക്കേണ്ടത്",
-  "what": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷനിൽ അപകടങ്ങൾ പെരുകുന്നു. മോട്ടോർ വാഹനങ്ങൾക്ക് അപകടകരമായ പ്രദേശമായി ഈ ജംഗ്ഷൻ മാറിയിരിക്കുന്നു.",
-  "why": "പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ ഈ ജംഗ്ഷനിലൂടെ കടന്നുപോകുമ്പോൾ ശ്രദ്ധിക്കണം. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
-  "tags": [
-   "കോട്ടയം",
-   "അപകടം",
-   "മോട്ടോര്‍ വാഹനങ്ങള്‍",
-   "സുരക്ഷ",
-   "ജംഗ്ഷന്‍"
-  ],
-  "say": "കോട്ടയത്തിലെ കാഞ്ഞിക്കുഴി ജംഗ്ഷൻ. ഇവിടെ അപകടങ്ങൾ പെരുകുന്നു. ഡ്രൈവർമാർക്ക് ശ്രദ്ധിക്കണം. പ്രത്യേകിച്ച് യുവ ഡ്രൈവർമാർ. സുരക്ഷിതത്വം ഉറപ്പുവരുത്താൻ അപകട സാധ്യതകൾ അറിഞ്ഞിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Kottayam",
-   "Accident",
-   "Motorists",
-   "Safety",
-   "Junction"
-  ]
- },
- {
-  "id": "9ceec582fc1b",
-  "created": "2026-12-07T17:48:16+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbHNxOXpuZFpMT01kUVpkSGZ1UVZGWWw5bVhCSmkydjk5UjZfX0k0RHJXWHJqS0dXazJKV0s5NmhSSXVjX0JFZ3JKdFVBUWZya2xxbUczd0ZMeERjSmFFMGduYXphamhCSXp0X3dXci1GYlJ2SG5La1dKa1NicGZrSUxCOG9mN3ZTVjBLUVpnSHV5RE1veEM1NGd5RWQ3VjEzWUhYeTFKOVk3VGRCdm9BUF9uQXpVaXcwZkxxZU0tLWsxRldkQUlXZXYtZURETDdhTER5RHI2RERzVWxXa3ZfcEIzNVktd9IB6wFBVV95cUxQX3ExU1BscU9IYXdhY2xqSGdGZU9rUm0yaTZsdjhodi16RDJmQnpHZ0pSM1ZKdmxUOWVyQW94RWtpUjRMZHJTNUZiOEFJa1NKSmVveER6akhVZXp5M0hXc3dNSnJyNEplSXRvYklVcm9VWGxXOG8tU210Q3lUR2xPZGUwaHZ4ck1yWjN2Mm8tWkF3bU1EQTRDVUFOWUV3bC1qQU8tRVNqQUUwNF82YWZyZ0s3WHZyT0JHaUJxczFyUUI4bVYwYzl2S3hGYm5VTnpORmVYMlJGSlp6aDZ4bDJIQnprc1RMYy1lNjlF?oc=5",
-  "headline": "BGMI Air ഇന്ത്യയിൽ എത്തി",
-  "hook": "കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് പുതിയ ഗെയിമിംഗ് ഓപ്ഷൻ",
-  "what": "BGMI Air എന്നത് ഗെയിമിന്റെ ഒരു ലൈറ്റ് പതിപ്പാണ്. പരിമിതമായ സ്റ്റോറേജ് ഉള്ള ഉപകരണങ്ങൾക്ക് അനുയോജ്യമാണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നതിനായി ഇത് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്കായി ലക്ഷ്യമിട്ടുള്ളതാണ് ഈ ലോഞ്ച്.",
-  "why": "സ്റ്റോറേജ് സ്പേസ് പറ്റി ആകുലപ്പെടാതെ ഗെയിം കളിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ലോഞ്ച് പ്രധാനമാണ്. ഇപ്പോൾ അവർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
-  "tags": [
-   "ഗെയിമിംഗ്",
-   "ടെക്ക്",
-   "BGMI",
-   "കുറഞ്ഞ സ്റ്റോറേജ്"
-  ],
-  "say": "BGMI Air ഇന്ത്യയിൽ എത്തി. കുറഞ്ഞ സ്റ്റോറേജ് ഉള്ള ഫോൺ ഉപയോഗിക്കുന്നവർക്ക് ഇത് ഒരു മികച്ച ഗെയിമിംഗ് ഓപ്ഷൻ ആണ്. BGMI Air, ഒരു ലൈറ്റ് പതിപ്പ് ആണ്. സമാനമായ ഗെയിമിംഗ് അനുഭവം നൽകുന്നു. സ്റ്റോറേജ് പരിമിതികൾ ഉള്ള ഗെയ്മർമാർക്ക് വേണ്ടിയാണ് ഇത് ലക്ഷ്യമിട്ടുള്ളത്. ഇപ്പോൾ, യുവ ഇന്ത്യൻ ഗെയ്മർമാർക്ക് ഈ ഓപ്ഷൻ പരിഗണിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "gaming",
-   "tech",
-   "BGMI",
-   "low storage"
-  ]
- },
- {
-  "id": "1cc9197898d6",
-  "created": "2026-12-07T15:27:46+05:30",
-  "category": "entertainment",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/supreme-court-on-salman-khans-maatrubhumi-song-row-madirapan-karenge-saare-why-did-you-show-army-in-bad-light-12428075#publisher=newsstand",
-  "headline": "Supreme Court ചോദിച്ചു മാതൃഭൂമി ഗാനത്തിലെ സൈനിക ചിത്രീകരണം",
-  "hook": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു.",
-  "what": "Supreme Court “Madirapan Karenge Saare” എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഈ ഗാനത്തില്‍ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാം എന്ന് അവർ പറയുന്നു.",
-  "why": "യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇടയാക്കാം, അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കുക.",
-  "tags": [
-   "SupremeCourt",
-   "Army",
-   "Maatrubhumi",
-   "SongControversy",
-   "YouthMedia"
-  ],
-  "say": "ഒരു ഹിറ്റ് ട്രാക്കിൽ സൈനികർ പാർട്ടി ചെയ്യുന്നത് കാണിച്ചു, കോടതി ഇടപെട്ടു. Supreme Court ‘Madirapan Karenge Saare’ എന്ന ഗാനത്തെക്കുറിച്ച് ആശങ്ക പ്രകടിപ്പിച്ചു. ഗാനത്തിൽ യൂണിഫോം ധരിച്ച സൈനികർ കുടിച്ച് നൃത്തം ചെയ്യുന്നത് കാണിക്കുന്നു. അവർ പറയുന്നു, ഇത് സൈന്യത്തെ നെഗറ്റീവ് ആയി കാണിക്കാൻ ഇടയാകും. യുവാക്കൾക്ക് സൈന്യത്തെ ലഘുവായി കാണാൻ ഇത് കാരണമാകാം. അതിനാൽ ഉള്ളടക്കം ശ്രദ്ധാപൂർവം പരിശോധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "SupremeCourt",
-   "Army",
-   "Maatrubhumi",
-   "SongControversy",
-   "YouthMedia"
-  ],
-  "beats": {
-   "cover": "WHEN SONGS SHOW SOLDIERS PARTYING",
-   "cover_accent": "SOLDIERS",
-   "beats": [
-    {
-     "title": "ARMY ON SCREEN?",
-     "accent": "ARMY",
-     "query": "movie song soldiers",
-     "en": "A catchy song shows soldiers drinking and dancing. Is that okay?",
-     "ml": "ഒരു ഹിറ്റുള്ള ഗാനത്തിൽ സൈനികർ കുടിച്ചും നൃത്തം ചെയ്തും കാണിക്കുന്നു. അതെന്ത് ശരി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court gavel",
-     "en": "The Supreme Court stepped in, questioning the portrayal.",
-     "ml": "എന്നാൽ സുപ്രീം കോടതി ഇടപെട്ടു, ആ ചിത്രീകരണം ചോദ്യം ചെയ്തു."
-    },
-    {
-     "title": "COURT'S CONCERN",
-     "accent": "COURT",
-     "query": "legal documents",
-     "en": "Officials say showing uniformed troops in a casual light could damage the army’s image.",
-     "ml": "അധികാരികൾ പറയുന്നു, യൂണിഫോം ധരിച്ച സൈനികരെ സാധാരണ ജീവിതത്തിൽ കാണിക്കുന്നത് സൈന്യത്തിന്റെ ഇമേജ് നശിപ്പിക്കാം."
-    },
-    {
-     "title": "YOUTH IMPACT",
-     "accent": "YOUTH",
-     "query": "teenagers watching phone",
-     "en": "Young viewers might start seeing the army as just another party crew.",
-     "ml": "യുവാക്കൾക്ക് സൈന്യം ഒരു പാർട്ടി ഗ്രൂപ്പായി തോന്നാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "respect flag",
-     "en": "Respect for the forces shapes national pride, so we must watch what we share.",
-     "ml": "ഫോഴ്‌സുകളോടുള്ള ആദരം രാജ്യത്തിന്റെ അഭിമാനത്തെ രൂപപ്പെടുത്തുന്നു, അതിനാൽ നാം പങ്കിടുന്ന ഉള്ളടക്കം ശ്രദ്ധിക്കണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "489de3f6bdc6",
-  "created": "2026-12-07T15:27:55+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece",
-  "headline": "സുപ്രീം കോടതി മാനിപ്പൂരിലെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം ആവശ്യപ്പെട്ടു",
-  "hook": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ പുതിയ മുന്നേറ്റം.",
-  "what": "മെയ് 4, 2023-ലെ സംഭവത്തിൽ മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്.",
-  "why": "ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണയ്ക്ക് അത്യാവശ്യമാണ്; ഇത് ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ശ്രദ്ധ നൽകുന്നു.",
-  "tags": [
-   "മാനിപ്പൂർ",
-   "സുപ്രീംകോടതി",
-   "സി.ബി.ഐ",
-   "ന്യായം",
-   "സർവൈവർ"
-  ],
-  "say": "മാനിപ്പൂരിലെ ലൈംഗിക ഹിംസാ കേസിൽ ഒരു പുതിയ മുന്നേറ്റം. മെയ് 4, 2023-ന് മൂന്ന് സ്ത്രീകളെ ഒരു കൂട്ടം തൊബാൽ ജില്ലയിൽ വസ്ത്രം എടുത്തു പര്യവേക്ഷണം ചെയ്തു. അതിന്റെ മൂന്നാമത്തെ സാക്ഷിയുടെ വിവർത്തനം രേഖപ്പെടുത്താൻ CBI-ക്ക് സുപ്രീം കോടതി ആവശ്യപ്പെട്ടു. ആ ആക്രമണം ജാതി കലഹ സമയത്ത് നടന്നതാണ്. ബാധിതയ്ക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ സൗകര്യം നൽകുന്നത് നീതിപൂർണ്ണ വിചാരണക്ക് അത്യാവശ്യമാണ്, ഹിംസാ ഇരകളുടെ അവകാശങ്ങൾക്ക് ഇത് ശ്രദ്ധ നൽകുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "Manipur",
-   "SupremeCourt",
-   "CBI",
-   "Justice",
-   "Survivor"
-  ],
-  "beats": {
-   "cover": "MANIPUR'S THIRD SURVIVOR SPEAKS",
-   "cover_accent": "SURVIVOR",
-   "beats": [
-    {
-     "title": "THIRD SURVIVOR?",
-     "accent": "SURVIVOR",
-     "query": "courtroom interior",
-     "en": "What if the third survivor of Manipur’s brutal attacks finally gets to speak?",
-     "ml": "Manipur‑ലെ ആ ക്രൂരമായ ആക്രമണത്തിൽ മൂന്നാമത്തെ ജീവന്‍ രക്ഷപ്പെട്ടവൾ finally സംസാരിക്കാൻ കഴിയുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "gavel slam",
-     "en": "But actually, the Supreme Court just ordered a crucial step.",
-     "ml": "പക്ഷേ, Supreme Court ഇപ്പോൾ ഒരു പ്രധാന ചുവടു എടുത്തു."
-    },
-    {
-     "title": "SC ORDERS INTERPRETER",
-     "accent": "INTERPRETER",
-     "query": "interpreter speaking",
-     "en": "The Court told the CBI to provide an interpreter so she can give testimony in her own language.",
-     "ml": "Court CBI‑നെ പറഞ്ഞത്, അവൾക്ക് സ്വന്തം ഭാഷയിൽ സാക്ഷ്യം പറയാൻ ഒരു interpreter നൽകാൻ."
-    },
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "HAPPENED",
-     "query": "mob protest",
-     "en": "On May 4, 2023, a mob in Thoubal stripped and paraded three Kuki‑Zo women during ethnic clashes.",
-     "ml": "2023‑മെയ് 4‑ന്, Thoubal‑ൽ ഒരു കൂട്ടം ആളുകൾ മൂന്ന് Kuki‑Zo സ്ത്രീകളെ strip ചെയ്ത് parade ചെയ്തു, ജാതി കലഹത്തിന്റെ ഭാഗമായിരുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "justice scales",
-     "en": "Speaking in her language ensures a fair trial and shows justice can reach even the most vulnerable.",
-     "ml": "അവൾക്ക് സ്വന്തം ഭാഷയിൽ സംസാരിക്കാൻ കഴിയുന്നത് നീതിയുള്ള വിചാരണ ഉറപ്പാക്കും, ഏറ്റവും ദുര്‍ബലരായവർക്കും നീതി എത്തുമെന്ന് കാണിക്കും."
-    },
-    {
-     "title": "YOUR VOICE MATTERS",
-     "accent": "VOICE",
-     "query": "teenagers using phone",
-     "en": "When the system listens, every young Indian can trust that their rights are protected.",
-     "ml": "സിസ്റ്റം കേൾക്കുമ്പോൾ, ഓരോ യുവ ഇന്ത്യക്കാരനും അവരുടെ അവകാശങ്ങൾ സംരക്ഷിക്കപ്പെടുമെന്ന് വിശ്വസിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "dc7ef1356747",
-  "created": "2026-12-07T15:28:43+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/crime/after-kozhikode-train-borne-gang-reaches-kannur-5-member-armed-burglary-team-sparks-fear-f9tn7c8i",
-  "headline": "കണ്ണൂരിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം",
-  "hook": "കേരളത്തിൽ ആയുധധാരികളായ മോഷ്ടാക്കൂട്ടം ഉണ്ടെന്ന റിപ്പോർട്ട്",
-  "what": "കണ്ണൂരിലെ തഴേച്ചോവ്വയിൽ സിസിടിവി കാമറകൾക്ക് മുന്നിൽ ആയുധങ്ങൾ പിടിച്ച അഞ്ച് പേരെ കണ്ടെത്തി. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ഇവർ ബന്ധപ്പെട്ടിരിക്കുന്നു. താളക്കട്ടും വാതിലുകളും തകർത്ത് ഭയം പടർത്തിയെന്ന് പറയപ്പെടുന്നു.",
-  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രധാനമായ ഈ സംഭവം, സമൂഹത്തിലെ സുരക്ഷയുടെ പ്രാധാന്യം എടുത്തുകാണിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് റിപ്പോർട്ട് ചെയ്യാൻ യുവാക്കൾ ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "കേരളം",
-   "കുറ്റകൃത്യം",
-   "മോഷണം",
-   "സുരക്ഷ",
-   "ജാഗ്രത"
-  ],
-  "say": "കണ്ണൂരിൽ ആയുധം പിടിച്ച മോഷ്ടാക്കൾ പിടിയിലായി. 5 പേരുണ്ടത്രേ ഈ സംഘത്തിൽ. കോഴിക്കോട് നടന്ന ഒരു മോഷ്ടിക്കേസുമായി ബന്ധമുണ്ട്. താളക്കട്ടും വാതിലുകളും തകർത്തു, ഭയം പടർത്തി. ഇത് നമ്മുടെ സുരക്ഷ എത്ര പ്രധാനമോ അത് മനസ്സിലാക്കാൻ നമ്മളെ പ്രേരിപ്പിക്കുന്നു. സംശയാസ്പദമായ കാര്യങ്ങൾ അധികാരികൾക്ക് പറയാൻ മറക്കരുത്.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "crime",
-   "burglary",
-   "safety",
-   "vigilance"
-  ]
- },
- {
-  "id": "5072abac132d",
-  "created": "2026-12-07T15:29:31+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/guruvayur-temple-explosion-kerala-hc-safety-report-k5041jys",
-  "headline": "ഗുരുവായൂർ ക്ഷേത്ര സുരക്ഷ അന്വേഷിക്കപ്പെടുന്നു",
-  "hook": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി.",
-  "what": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുള്ള ഒരു സ്ഫോടനത്തിൽ മരണമടഞ്ഞവരുണ്ട്. കേരള ഹൈക്കോടതി ഇതിനെക്കുറിച്ച് ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ പ്രസ്തുത മാസ്റ്റർ പ്ലാനിന്റെ അടിസ്ഥാനത്തിൽ, തീസുരക്ഷാ സൌകര്യങ്ങളുടെ ആവശ്യകതകൾ കോടതി അധികാരികളോട് അളക്കാൻ ആവശ്യപ്പെട്ടിരിക്കുന്നു.",
-  "why": "ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ ഏറ്റവും പ്രധാനമാണ്. പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകളുടെ പ്രാധാന്യത്തെക്കുറിച്ച് യുവ ഇന്ത്യക്കാരെ ബോധവത്കരിക്കുന്നു.",
-  "tags": [
-   "ഗുരുവായൂർ ക്ഷേത്രം",
-   "സുരക്ഷാ മാപ്പിംഗ്",
-   "കേരള ഹൈക്കോടതി",
-   "സ്ഫോടനം"
-  ],
-  "say": "ഗുരുവായൂർ ക്ഷേത്രത്തിനടുത്തുണ്ടായ സ്ഫോടനം, 3 പേരുടെ മരണത്തിന് കാരണമായി. ഇതിനെക്കുറിച്ച് കേരള ഹൈക്കോടതി ഒരു റിപ്പോർട്ട് ആവശ്യപ്പെട്ടിരിക്കുന്നു. ക്ഷേത്രത്തിന്റെ സുരക്ഷാ സൌകര്യങ്ങൾ പരിശോധിക്കപ്പെടുന്നു. ജനക്കൂട്ടമുള്ള സ്ഥലങ്ങളിൽ ശക്തമായ സുരക്ഷ പ്രധാനമാണ്, അതുകൊണ്ട് പൊതുസ്ഥലങ്ങളിലെ സുരക്ഷാ പ്രോട്ടോക്കോളുകൾ മെച്ചപ്പെടുത്തേണ്ടത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Guruvayur Temple",
-   "Safety Measures",
-   "Kerala High Court",
-   "Explosion"
   ]
  }
 ]
