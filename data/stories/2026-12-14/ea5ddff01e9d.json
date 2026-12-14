@@ -1,0 +1,95 @@
+{
+ "id": "ea5ddff01e9d",
+ "created": "2026-12-14T15:20:18+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "Reuters",
+ "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+ "source_count": 4,
+ "provider": "groq",
+ "en": {
+  "headline": "IndiGo scraps 287 flights after Microsoft Azure glitch",
+  "hook": "Thousands of travelers stuck as a cloud outage hits flights.",
+  "what": "IndiGo announced the cancellation of 287 scheduled flights, affecting about 51,000 passengers. The disruption stemmed from an outage in Microsoft’s Azure cloud services used by the airline.",
+  "why": "Young travelers should check alternate options or refunds, and the event highlights how tech failures can ripple into travel plans.",
+  "tags": [
+   "IndiGo",
+   "AzureOutage",
+   "FlightCancellations",
+   "Travel",
+   "TechGlitch"
+  ]
+ },
+ "ml": {
+  "headline": "IndiGo-ന് 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, Microsoft Azure തകരാറു",
+  "hook": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി.",
+  "what": "IndiGo 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. ഇതിന്റെ കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്.",
+  "why": "യാത്രാ പദ്ധതികള്‍ മാറ്റാന്‍ അല്ലെങ്കില്‍ റീഫണ്ട് നേടാന്‍ യുവ യാത്രികര്‍ ശ്രദ്ധിക്കണം. ടെക് പ്രശ്നങ്ങള്‍ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "IndiGo",
+   "AzureOutage",
+   "FlightCancel",
+   "Travel",
+   "Tech"
+  ],
+  "say": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി. IndiGo 287 വിമാനങ്ങൾ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്. യാത്രാ പദ്ധതികൾ മാറ്റാൻ അല്ലെങ്കിൽ റീഫണ്ട് നേടാൻ യുവ യാത്രികർ ശ്രദ്ധിക്കണം. ഇതു ടെക് പ്രശ്നങ്ങൾ നമ്മുടെ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് കാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "IndiGo",
+   "AzureOutage",
+   "FlightCancellations",
+   "Travel",
+   "TechGlitch"
+  ]
+ },
+ "beats": {
+  "cover": "FLIGHT CHAOS FROM CLOUD GLITCH",
+  "cover_accent": "CLOUD",
+  "beats": [
+   {
+    "title": "WHY FLIGHTS VANISHED?",
+    "accent": "FLIGHTS",
+    "query": "airport board",
+    "en": "Ever wondered why a whole airline can suddenly lose dozens of flights?",
+    "ml": "നിങ്ങൾ ഒരുദിവസം മുഴുവൻ വിമാനങ്ങൾ അപ്രത്യക്ഷമാകുന്നത് എന്തുകൊണ്ടാണെന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cloud data center",
+    "en": "It wasn’t a pilot strike or bad weather – it was a Microsoft Azure outage.",
+    "ml": "പൈലറ്റ് സ്ട്രൈക്ക് അല്ല, മോശം കാലാവസ്ഥയും അല്ല – മൈക്രോസോഫ്റ്റ് ആസ്യൂർ ഡൗൺ ആയതായിരുന്നു കാരണം."
+   },
+   {
+    "title": "CLOUD OUTAGE",
+    "accent": "OUTAGE",
+    "query": "server error",
+    "en": "IndiGo relies on Azure’s cloud to manage bookings, schedules, and check‑ins.",
+    "ml": "IndiGoയുടെ ബുക്കിംഗ്, ഷെഡ്യൂൾ, ചെക്ക്‑ഇൻ എല്ലാം ആസ്യൂറിന്റെ ക്ലൗഡിൽ ആശ്രയിക്കുന്നു."
+   },
+   {
+    "title": "FLIGHT CANCELLATIONS",
+    "accent": "CANCELLATIONS",
+    "query": "empty gate",
+    "en": "When Azure went down, the airline couldn’t access its system, forcing it to cancel 287 flights and affect about 51,000 passengers.",
+    "ml": "ക്ലൗഡ് തകരാറിലായപ്പോൾ, സിസ്റ്റം ആക്സസ് ചെയ്യാൻ കഴിയാതെ 287 വിമാനങ്ങളും 51,000 യാത്രക്കാരും റദ്ദാക്കി."
+   },
+   {
+    "title": "WHAT TO DO",
+    "accent": "DO",
+    "query": "young traveler",
+    "en": "If you’re booked, check the airline app or UPI for refunds, and look for alternate trains or buses.",
+    "ml": "നിങ്ങൾ ബുക്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, ആപ്പിലോ UPIയിലോ റീഫണ്ട് പരിശോധിക്കുക, ട്രെയിൻ അല്ലെങ്കിൽ ബസ് പോലുള്ള മറ്റ് മാർഗങ്ങൾ നോക്കുക."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students travel",
+    "en": "A single tech glitch can ruin your plans, so always have a backup and stay updated.",
+    "ml": "ഒരു ടെക്ക് ഗ്ലിച്ച് നിങ്ങളുടെ പ്ലാനുകൾ തകർക്കാം, അതിനാൽ ബാക്കപ്പ് പ്ലാൻ ഉണ്ടാക്കുക, അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

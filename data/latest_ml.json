@@ -1,5 +1,227 @@
 [
  {
+  "id": "374356fddf07",
+  "created": "2026-12-14T15:20:10+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Esquire India",
+  "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmM3a3Nhby05VTUyVGhaeHZxOFo3NzRYQ212bFpkUWN6MGJ2enBKUDZXYnF3d2lkaEUxZkZPcE1GUTdLcDQweVcyNGt1OF96WWh3bUxJd0RCMTVGVVRWVGhtQnF0MEJETXNVdlhXU0lkeEhWdERYUmZ4Y01taFpQQkdSbjhqMkEzOUZKWGNDV0FEZVNnbXJaU3JWNjM2U3lES0prY2ZuQUhYdk1lYnhiQkR4eWh3Y2dpUXJsd21ZelBGOXNyLWMzalNmdmNDNkI1c05mVjdDUVdrVk5OQzQ1Ti1WM3JhaXR1ZjRJaEtzeURrdFZXT1lv0gGEAkFVX3lxTE5pX3l3cjluV2ItODVJcTl3UGp0eGdHcF91ZmlBTHo4X2JOOVN2dy1lTGVvS0otVENEaFJySnRDOTVlWHdYWEE2VWhWaUEwdG5pelVyUjZPTm5ucWtSNVlub0ZadUl6RUZoQnFsTGhVTlFMd3RjcERhaGtfajhUbjZ6dGd6RkNQajZpRW9HdU81c2c0NnZLU0dMdGFfOS12OTZ3ZUVKcEp3MndZRUtfSXdSTWdfUWIzcmRVb2Nzb1NFNFRCLU81NnFwd2M4M0tjVjJHcXp0STlsc0MwY1o2VDdnM0txeEtjeHVhSmZTWk96S0tmU3NRLTVOX1dtYWdiWmxaTmJT?oc=5",
+  "headline": "ഈ ആഴ്ച Prime Video, JioHoster-ൽ 9 പുതിയ OTT ശീർഷകങ്ങൾ",
+  "hook": "വാരാന്ത്യത്തിൽ പുതിയ ഷോകൾ കൊണ്ട് സമയം ചെലവഴിക്കൂ.",
+  "what": "ഡിസംബർ 14‑20 വരെ, Prime Video, JioHoster എന്നിവയിൽ ഒമ്പത് പുതിയ സീരീസ്, സിനിമകൾ ലഭ്യമാണ്. മറ്റ് OTT പ്ലാറ്റ്ഫോംമുകളിലും ചില ശീർഷകങ്ങൾ വരുന്നു.",
+  "why": "പുതിയ കണ്ടന്റ് അറിയുന്നത് വാരാന്ത്യത്തിൽ ബിംജ്-വാച്ചിംഗ് പ്ലാനുകൾക്ക് സഹായകരമാണ്.",
+  "tags": [
+   "OTT",
+   "പുതിയ റിലീസ്",
+   "PrimeVideo",
+   "JioHotstar",
+   "ബിംജ്"
+  ],
+  "say": "വാരാന്ത്യത്തിൽ പുതിയ ഷോകൾ കൊണ്ട് സമയം ചെലവഴിക്കൂ. ഡിസംബർ 14‑20 വരെ Prime Video, JioHoster-ൽ ഒമ്പത് പുതിയ സീരീസ്, സിനിമകൾ വരുന്നു. മറ്റ് OTT പ്ലാറ്റ്ഫോംമുകളിലും ചില ശീർഷകങ്ങൾ കാണാം. പുതിയ കണ്ടന്റ് അറിയുമ്പോൾ, വാരാന്ത്യത്തിൽ ബിംജ്-വാച്ചിംഗ് പ്ലാനുകൾക്ക് സഹായം ലഭിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "OTT",
+   "newreleases",
+   "PrimeVideo",
+   "JioHotstar",
+   "binge"
+  ],
+  "beats": {
+   "cover": "9 NEW OTT DROPS THIS WEEK!",
+   "cover_accent": "NEW",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "young streaming",
+     "en": "Nine brand‑new shows and movies are landing this week.",
+     "ml": "ഈ ആഴ്ച ഒമ്പത് പുതിയ ഷോകളും സിനിമകളും വരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But it’s not just Prime Video – JioHotstar and other apps are joining the party.",
+     "ml": "പക്ഷേ, ഇത് പ്രൈം വീഡിയോ മാത്രം അല്ല – ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് ആപ്പുകളും ഇതിൽ ചേരുന്നു."
+    },
+    {
+     "title": "DEC 14‑20",
+     "accent": "DEC",
+     "query": "calendar dates",
+     "en": "From December 14 to December 20, the fresh titles go live.",
+     "ml": "ഡിസംബർ 14 മുതൽ 20 വരെ, ഈ പുതിയ ടൈറ്റിലുകൾ ഓൺലൈനിൽ കാണാം."
+    },
+    {
+     "title": "WHAT'S AVAILABLE?",
+     "accent": "AVAILABLE",
+     "query": "streaming thumbnails",
+     "en": "Series, movies, and even some hidden‑gem genres drop across Prime, JioHotstar and more.",
+     "ml": "സീരീസ്, സിനിമകൾ, ചില മറഞ്ഞ ജെൻറുകൾ – പ്രൈം, ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് പ്ലാറ്റ്ഫോംമുകളിൽ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen binge",
+     "en": "Stay ahead of the crowd, binge‑watch the weekend, and discover your next favorite genre.",
+     "ml": "മറ്റുള്ളവരെക്കാൾ മുൻപിൽ നിൽക്കൂ, വാരാന്ത്യത്തിൽ ബിംജ്‑വാച്ച് ചെയ്യൂ, പുതിയ ജെൻറുകൾ കണ്ടെത്തൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ea5ddff01e9d",
+  "created": "2026-12-14T15:20:18+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Reuters",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+  "headline": "IndiGo-ന് 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, Microsoft Azure തകരാറു",
+  "hook": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി.",
+  "what": "IndiGo 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. ഇതിന്റെ കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്.",
+  "why": "യാത്രാ പദ്ധതികള്‍ മാറ്റാന്‍ അല്ലെങ്കില്‍ റീഫണ്ട് നേടാന്‍ യുവ യാത്രികര്‍ ശ്രദ്ധിക്കണം. ടെക് പ്രശ്നങ്ങള്‍ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് ഇത് കാണിക്കുന്നു.",
+  "tags": [
+   "IndiGo",
+   "AzureOutage",
+   "FlightCancel",
+   "Travel",
+   "Tech"
+  ],
+  "say": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി. IndiGo 287 വിമാനങ്ങൾ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്. യാത്രാ പദ്ധതികൾ മാറ്റാൻ അല്ലെങ്കിൽ റീഫണ്ട് നേടാൻ യുവ യാത്രികർ ശ്രദ്ധിക്കണം. ഇതു ടെക് പ്രശ്നങ്ങൾ നമ്മുടെ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് കാണിക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "IndiGo",
+   "AzureOutage",
+   "FlightCancellations",
+   "Travel",
+   "TechGlitch"
+  ],
+  "beats": {
+   "cover": "FLIGHT CHAOS FROM CLOUD GLITCH",
+   "cover_accent": "CLOUD",
+   "beats": [
+    {
+     "title": "WHY FLIGHTS VANISHED?",
+     "accent": "FLIGHTS",
+     "query": "airport board",
+     "en": "Ever wondered why a whole airline can suddenly lose dozens of flights?",
+     "ml": "നിങ്ങൾ ഒരുദിവസം മുഴുവൻ വിമാനങ്ങൾ അപ്രത്യക്ഷമാകുന്നത് എന്തുകൊണ്ടാണെന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cloud data center",
+     "en": "It wasn’t a pilot strike or bad weather – it was a Microsoft Azure outage.",
+     "ml": "പൈലറ്റ് സ്ട്രൈക്ക് അല്ല, മോശം കാലാവസ്ഥയും അല്ല – മൈക്രോസോഫ്റ്റ് ആസ്യൂർ ഡൗൺ ആയതായിരുന്നു കാരണം."
+    },
+    {
+     "title": "CLOUD OUTAGE",
+     "accent": "OUTAGE",
+     "query": "server error",
+     "en": "IndiGo relies on Azure’s cloud to manage bookings, schedules, and check‑ins.",
+     "ml": "IndiGoയുടെ ബുക്കിംഗ്, ഷെഡ്യൂൾ, ചെക്ക്‑ഇൻ എല്ലാം ആസ്യൂറിന്റെ ക്ലൗഡിൽ ആശ്രയിക്കുന്നു."
+    },
+    {
+     "title": "FLIGHT CANCELLATIONS",
+     "accent": "CANCELLATIONS",
+     "query": "empty gate",
+     "en": "When Azure went down, the airline couldn’t access its system, forcing it to cancel 287 flights and affect about 51,000 passengers.",
+     "ml": "ക്ലൗഡ് തകരാറിലായപ്പോൾ, സിസ്റ്റം ആക്സസ് ചെയ്യാൻ കഴിയാതെ 287 വിമാനങ്ങളും 51,000 യാത്രക്കാരും റദ്ദാക്കി."
+    },
+    {
+     "title": "WHAT TO DO",
+     "accent": "DO",
+     "query": "young traveler",
+     "en": "If you’re booked, check the airline app or UPI for refunds, and look for alternate trains or buses.",
+     "ml": "നിങ്ങൾ ബുക്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, ആപ്പിലോ UPIയിലോ റീഫണ്ട് പരിശോധിക്കുക, ട്രെയിൻ അല്ലെങ്കിൽ ബസ് പോലുള്ള മറ്റ് മാർഗങ്ങൾ നോക്കുക."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students travel",
+     "en": "A single tech glitch can ruin your plans, so always have a backup and stay updated.",
+     "ml": "ഒരു ടെക്ക് ഗ്ലിച്ച് നിങ്ങളുടെ പ്ലാനുകൾ തകർക്കാം, അതിനാൽ ബാക്കപ്പ് പ്ലാൻ ഉണ്ടാക്കുക, അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "add4bd5f85ac",
+  "created": "2026-12-14T15:23:25+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/supreme-court-notice-to-kerala-judge-over-bail-in-mercedes-crash-case-12461071#publisher=newsstand",
+  "headline": "സുപ്രീംകോടതി കേരള ജഡ്ജിക്ക് Mercedes കേസ് നോട്ട്‌സ്",
+  "hook": "മുതിർന്ന ജഡ്ജിയുടെ മകന്റെ കാർ അപകടം, കോടതി ചോദ്യം.",
+  "what": "സുപ്രീംകോടതി കേരള ഹൈക്കോടതിയുടെ ജഡ്ജിക്ക് Mercedes കാർയുടെ ബെയിലിനെക്കുറിച്ച് നോട്ട്‌സ് അയച്ചു. ആ കാർ ജഡ്ജിയുടെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്, പക്ഷേ പോലീസ് പറയുന്നു അത് അവന്റെ ചെറുപ്പക്കാരനായ മകൻ ഓടിച്ചതാണ്.",
+  "why": "ഇത് നിയമം എല്ലാവർക്കും ബാധകമാണെന്ന് കാണിക്കുന്നു, യുവാക്കൾക്ക് ട്രാഫിക് നിയമങ്ങൾ പാലിക്കാൻ പ്രേരിപ്പിക്കുന്നു.",
+  "tags": [
+   "കേരളം",
+   "നിയമം",
+   "ട്രാഫിക്",
+   "മേഴ്സിഡസ്"
+  ],
+  "say": "മുതിർന്ന ജഡ്ജിയുടെ മകന്റെ കാർ അപകടം, കോടതി ചോദ്യം. സുപ്രീംകോടതി കേരള ഹൈക്കോടതിയുടെ ജഡ്ജിക്ക് Mercedes കാർയുടെ ബെയിലിനെക്കുറിച്ച് നോട്ട്‌സ് അയച്ചു. ആ കാർ ജഡ്ജിയുടെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്. പക്ഷേ പോലീസ് പറയുന്നു അത് അവന്റെ ചെറുപ്പക്കാരനായ മകൻ ഓടിച്ചതാണ്. ഇതിലൂടെ നിയമം എല്ലാവർക്കും ബാധകമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ട്രാഫിക് നിയമങ്ങൾ പാലിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "SupremeCourt",
+   "LegalNews",
+   "TrafficSafety"
+  ],
+  "beats": {
+   "cover": "WHEN A JUDGE DRIVES A MERCEDES",
+   "cover_accent": "DRIVES",
+   "beats": [
+    {
+     "title": "MERCEDES MYSTERY?",
+     "accent": "MYSTERY",
+     "query": "Mercedes crash",
+     "en": "A senior Kerala judge’s son crashed a Mercedes—who’s really behind the wheel?",
+     "ml": "ഒരു സീനിയർ കേരള ജഡ്ജിയുടെ മകൻ മെർസിഡീസ് കാർ തകർത്ത്—വാസ്തവത്തിൽ ആരാണ് ഡ്രൈവ് ചെയ്തതെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "court notice",
+     "en": "But actually, the Supreme Court has sent a notice to the judge himself over the bail plea.",
+     "ml": "പക്ഷേ, സൂപ്രീം കോടതി ജഡ്ജിക്ക് തന്നെ ബെയിൽ അപേക്ഷയെക്കുറിച്ച് നോട്ടീസ് അയച്ചിട്ടുണ്ട്."
+    },
+    {
+     "title": "JUDGE'S BAIL",
+     "accent": "BAIL",
+     "query": "high court judge",
+     "en": "The judge filed for bail, claiming the car is registered to him, not his son.",
+     "ml": "ജഡ്ജി ബെയിലിനായി അപേക്ഷിച്ചു, കാർ അദ്ദേഹത്തിന്റെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്, മകന്റെ പേരല്ലെന്ന്."
+    },
+    {
+     "title": "MINOR DRIVER",
+     "accent": "MINOR",
+     "query": "teen driver",
+     "en": "Police say the driver was his minor son, making the case more serious.",
+     "ml": "പോലീസ് പറയുന്നു ഡ്രൈവർ അദ്ദേഹത്തിന്റെ മൈനർ മകനാണ്, അതിനാൽ കേസ് കൂടുതൽ ഗൗരവം."
+    },
+    {
+     "title": "LAW ABOVE ALL",
+     "accent": "LAW",
+     "query": "court building",
+     "en": "The Supreme Court’s move signals that even high‑ranking officials aren’t above the law.",
+     "ml": "സൂപ്രീം കോടതിയുടെ ഈ നടപടി, ഉയർന്ന സ്ഥാനങ്ങളിലുള്ളവരും നിയമത്തിന് മീതെ നിൽക്കില്ലെന്ന് കാണിക്കുന്നു."
+    },
+    {
+     "title": "YOUR SAFETY",
+     "accent": "SAFETY",
+     "query": "teenagers road",
+     "en": "So remember, no matter who you are, obey traffic rules—your life and future depend on it.",
+     "ml": "അതിനാൽ, ആരാണെങ്കിലും, ട്രാഫിക് നിയമങ്ങൾ പാലിക്കുക—നിങ്ങളുടെ ജീവിതവും ഭാവിയും അതിൽ ആശ്രയിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "4147265f26b0",
   "created": "2026-12-14T00:55:48+05:30",
   "category": "entertainment",
@@ -2096,83 +2318,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "c2fb18053e39",
-  "created": "2026-12-10T17:06:37+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Moneycontrol.com",
-  "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNWxjNUh1ZlZxMWN6REowQVRKQWJwOWFqbENwTjcwYk5IaGlWS0JhNmhrVGdFNVNkcEstV2VvajFnMDRDWlFDVTdKaURoZXRqM0pJQ3l3c194eTZaeTF6QUFQTzloRlNwamd2OFRDcG9CdGlYTm9vUkwwVVVHZU9OaUtNdTN0b2ZuaF9VOG5Ta1E5X2lOckpCU0VKZzVwamZoOU9yRm1qSVZDM1ZoZDAzVDZOVUU3aUpMM2tPREtheGNrSXc2VzZibHM0bnlYMmtTSGZCRmg5UWF3eGJ50gHiAUFVX3lxTE9HdUY0X2YtUk1aVDVnMnBOXzl5eUpyUWxjZ3dTZWpWN3A3ekE5dXljNjFLelNadmcyNXFlb0V6dWU3ZGtHS0IwWk5kemRPT0ZsUFlCVzljeEx4YWpnTm1BMlcyUndTdE5FNTZCc1ZlTGVmWnJGem83WTVpTkFJNXV0X1ozNl9FZnB2WFBmUjYwNUdpMURjMVBvVEg5bExoOXN4aGpldGtldU1IQXVSODFOcTdfZ1FhMnlKbHBTSEFidElueVo0bFd6dV8ydG5NMEVUQXQxWTZzNk1tZWI4U05SZ2c?oc=5",
-  "headline": "Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും വെള്ളിയാഴ്ച",
-  "hook": "വീക്ക്എന്‍ഡ് ബിംജി പ്ലാൻ ഇനി കൂടുതൽ നിറവേറുന്നു!",
-  "what": "വെള്ളിയാഴ്ച Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും ലോഞ്ച് ചെയ്യും. നിരവധി സിനിമകളും സീരീസുകളും OTT പ്ലാറ്റ്ഫോമുകളിൽ ചേർക്കപ്പെടും.",
-  "why": "ഇത് യുവാക്കൾക്ക് പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കാൻ ഒരു നല്ല അവസരമാണ്. വെള്ളിയാഴ്ച പ്ലാറ്റ്ഫോം തുറന്ന് പുതിയ റിലീസുകൾ പരിശോധിക്കൂ.",
-  "tags": [
-   "Netflix",
-   "PrimeVideo",
-   "OTT",
-   "ബിംജി",
-   "വെള്ളിയാഴ്ച"
-  ],
-  "say": "വീക്ക്എന്‍ഡ് ബിംജി പ്ലാൻ ഇനി കൂടുതൽ നിറവേറുന്നു! വെള്ളിയാഴ്ച Netflix, Prime Video-ൽ പുതിയ സിനിമകളും ഷോകളും ലോഞ്ച് ചെയ്യും. നിരവധി സിനിമകളും സീരീസുകളും OTT പ്ലാറ്റ്ഫോമുകളിൽ ചേർക്കപ്പെടും. യുവാക്കൾക്ക് പുതിയ കണ്ടന്റുകൾ ആസ്വദിക്കാൻ ഇത് ഒരു നല്ല അവസരമാണ്. വെള്ളിയാഴ്ച പ്ലാറ്റ്ഫോം തുറന്ന് പുതിയ റിലീസുകൾ പരിശോധിക്കൂ.",
-  "ok": true,
-  "tags_en": [
-   "Netflix",
-   "PrimeVideo",
-   "OTT",
-   "BingeWatch",
-   "FridayRelease"
-  ]
- },
- {
-  "id": "89ec77aa1c3b",
-  "created": "2026-12-10T17:06:53+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/opinion/ahead-of-modis-canada-visit-how-the-west-should-read-india-12444881#publisher=newsstand",
-  "headline": "ഇന്ത്യയുടെ തന്ത്രപരമായ സ്വതന്ത്ര നിലപാട് കാനഡയ്ക്ക് പുതിയ അവസരങ്ങൾ നൽകുന്നു",
-  "hook": "പരസ്പര വിശ്വാസത്തിലൂടെ ഇന്ത്യയ്ക്കും കാനഡയ്ക്കും ശക്തമായ ബന്ധം കെട്ടിപ്പടുക്കാൻ കഴിയുമോ?",
-  "what": "പ്രധാനമന്ത്രി മോദിയുടെ കാനഡ സന്ദർശനത്തിന് മുന്നോടിയായി ഇന്ത്യയുടെ തന്ത്രപരമായ നിലപാടുകളെക്കുറിച്ച് ചർച്ചകൾ നടക്കുന്നു. സ്ഥിരതയുള്ള നയങ്ങളും പരസ്പര സ്വാതന്ത്ര്യവും ദീർഘകാല പങ്കാളിത്തത്തിന് അത്യാവശ്യമാണ്.",
-  "why": "ആഗോള മാറ്റങ്ങൾ അന്താരാഷ്ട്ര ബന്ധങ്ങളെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് മനസ്സിലാക്കുന്നത് പുതിയ ട്രെൻഡുകൾ അറിയാൻ സഹായിക്കും.",
-  "tags": [
-   "India Canada",
-   "Global News",
-   "Diplomacy",
-   "Geopolitics"
-  ],
-  "say": "പരസ്പര വിശ്വാസം ഉണ്ടെങ്കിൽ ഇന്ത്യക്കും കാനഡക്കും ശക്തമായ ബന്ധം കെട്ടിപ്പടുക്കാൻ സാധിക്കുമോ? പ്രധാനമന്ത്രി മോഡി കാനഡയിലേക്ക് പോകാൻ തയ്യാറെടുക്കുമ്പോൾ, ഇന്ത്യയുടെ തന്ത്രപരമായ നിലപാടുകളെക്കുറിച്ച് ചർച്ചകൾ നടക്കുന്നു. സ്ഥിരതയുള്ള നയങ്ങളും പരസ്പര സ്വാതന്ത്ര്യവും ദീർഘകാല പങ്കാളിത്തത്തിന് അത്യാവശ്യമാണ്. ആഗോള മാറ്റങ്ങൾ അന്താരാഷ്ട്ര ബന്ധങ്ങളെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് മനസ്സിലാക്കുന്നത്, പുതിയ ട്രെൻഡുകൾ അറിയാൻ സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "India Canada",
-   "Global News",
-   "Diplomacy",
-   "Geopolitics"
-  ]
- },
- {
-  "id": "301ea5136c3f",
-  "created": "2026-12-10T17:07:42+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/mahadev-betting-app-case-ed-arrests-noida-based-former-film-producer/article71798866.ece",
-  "headline": "സിനിമാ നിർമ്മാതാവിനെ അറസ്റ്റ് ചെയ്തു",
-  "hook": "ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ നിയമപ്രശ്നങ്ങളിൽ ഏർപ്പെടുത്തി",
-  "what": "മഹാദേവ് ബെറ്റിംഗ് ആപ്പ് കേസിലെ ബന്ധം പുലർത്തുന്ന നോയ്ഡയിലെ ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ എഡി അറസ്റ്റ് ചെയ്തു. ഒരു പ്രത്യേക കോടതിയെ മുമ്പാകെ അവതരിപ്പിച്ചു, 15 ഡിസംബർ വരെ ഏജൻസിയുടെ കസ്റ്റഡിയിലേക്ക് അയച്ചു",
-  "why": "നിയമവിരുദ്ധമായ പ്രവർത്തനങ്ങളുടെ പരിണതഫലങ്ങളെ കുറിച്ച് ഈ കേസ് കാണിക്കുന്നു. ഇത്തരം പ്രവർത്തനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമങ്ങളും നിയന്ത്രണങ്ങളും കുറിച്ച് യുവ ഇന്ത്യക്കാർ ബോധവാന്മാരായിരിക്കണം",
-  "tags": [
-   "ബെറ്റിംഗ് ആപ്പ്",
-   "എഡി അറസ്റ്റ്",
-   "സിനിമാ നിർമ്മാതാവ്"
-  ],
-  "say": "ഒരു പുതിയ കേസ് റിപ്പോർട്ട് ചെയ്യപ്പെട്ടു. ഒരു മുൻ സിനിമാ നിർമ്മാതാവിനെ എഡി അറസ്റ്റ് ചെയ്തു, മഹാദേവ് ബെറ്റിംഗ് ആപ്പ് കേസിലെ ബന്ധം പുലർത്തുന്നു. ഇയാൾ 15 ഡിസംബർ വരെ ഏജൻസിയുടെ കസ്റ്റഡിയിലാണ്. നിയമവിരുദ്ധമായ പ്രവർത്തനങ്ങളുടെ പരിണതഫലങ്ങളെ കുറിച്ച് ഈ കേസ് കാണിക്കുന്നു. യുവ ഇന്ത്യക്കാർക്ക് ഇത്തരം പ്രവർത്തനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമങ്ങളും നിയന്ത്രണങ്ങളും കുറിച്ച് ബോധവാന്മാരായിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "betting app",
-   "ED arrest",
-   "film producer"
-  ]
  }
 ]
