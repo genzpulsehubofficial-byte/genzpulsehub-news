@@ -1,5 +1,252 @@
 [
  {
+  "id": "c939ba043c16",
+  "created": "2026-12-15T00:26:20+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece",
+  "headline": "Protests Erupt in Bengal Over Trapped Mine Workers",
+  "hook": "Frustrated families are clashing with police after workers got stuck inside a Bengal mine.",
+  "what": "Workers remain trapped inside a mine in the Chinakuri area near Asansol. Tensions flared as anxious family members and local residents clashed with police officers on the scene. Authorities have enforced prohibitory orders against large gatherings, while families allege that mine operators ignored basic safety measures.",
+  "why": "Workplace safety guidelines and crisis management are vital issues that impact thousands of working-class families across India.",
+  "tags": [
+   "BengalMine",
+   "Asansol",
+   "WorkerSafety",
+   "Headlines"
+  ],
+  "beats": {
+   "cover": "TRAPPED MINERS SPARK CHAOS",
+   "cover_accent": "TRAPPED",
+   "beats": [
+    {
+     "title": "TRAPPED UNDERGROUND",
+     "accent": "TRAPPED",
+     "query": "dark coal mine",
+     "en": "Workers are trapped deep inside a mine in Bengal, and outside, complete chaos has broken out.",
+     "ml": "Bengal-ൽ ഒരു ഖനിക്കുള്ളിൽ തൊഴിലാളികൾ കുടുങ്ങിക്കിടക്കുകയാണ്. പുറത്ത് വലിയ സംഘർഷവും."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "angry crowd protest",
+     "en": "Tensions quickly flared up as anxious family members and local residents clashed directly with police at the site.",
+     "ml": "ഭയന്നുവിറച്ച കുടുംബാംഗങ്ങളും നാട്ടുകാരും സംഭവസ്ഥലത്ത് പോലീസുമായി നേരിട്ട് ഏറ്റുമുട്ടി."
+    },
+    {
+     "title": "EMERGENCY ORDERS ISSUED",
+     "accent": "EMERGENCY",
+     "query": "police barricade crowd",
+     "en": "The crisis unfolded in the Chinakuri area near Asansol, forcing authorities to enforce prohibitory orders against large gatherings.",
+     "ml": "Asansol-നടുത്തുള്ള Chinakuri മേഖലയിലാണ് സംഭവം. തുടർന്ന് അധികൃതർ കൂട്ടംകൂടുന്നതിന് വിലക്ക് ഏർപ്പെടുത്തി."
+    },
+    {
+     "title": "SAFETY RULES IGNORED?",
+     "accent": "SAFETY",
+     "query": "industrial safety gear",
+     "en": "The frustrated families allege that mine operators ignored basic safety measures before the accident.",
+     "ml": "ഖനി ഉടമകൾ അടിസ്ഥാന safety മാനദണ്ഡങ്ങൾ പോലും അവഗണിച്ചതാണ് ഇതിന് കാരണമെന്ന് കുടുംബങ്ങൾ ആരോപിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "factory workers silhouettes",
+     "en": "Workplace safety guidelines and effective crisis management impact thousands of working-class families across India.",
+     "ml": "ജോലിസ്ഥലത്തെ സുരക്ഷയും crisis management-ഉം, ഇന്ത്യയിലെ ആയിരക്കണക്കിന് സാധാരണ കുടുംബങ്ങളുടെ ജീവിതത്തെ നേരിട്ട് ബാധിക്കുന്ന കാര്യമാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "355c4a6c2bfe",
+  "created": "2026-12-15T00:28:04+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNWWZwZEJHM0NzQkkxczUyVUppT2NvOHo0dHlocEFnZEhRUzkwMUh3bzNjcW5xMWE2ZTlCQTl2YldCU3QzNG1OSTN4amVLWV9PSnRDZzRGOC1YZ3pLbE5rV0JEb3dYRHd6T1lpTlRKeXR0cWEyNVNkR04zLXhVUTZuYnh4YVpObXNfeDBiVWpFOEp3YzloQk5XNV96cHEtNVp5M3EzWWs0QUp1Q1B1blpQa2hPZEgzWUxma2pvLVZNbjRxOGNYTkVsS2tqMFh0RXlBUVJzTDMxVmhmcDlfV2F4RUtvcTZVUTU5ZTBka3ZQLWtzRXcxN0VxWTFvcUVHLXRlb2dOcGh3V0MtNlk1UUQtZFMzQUFVME9VVWVQLVFuRk5Cb1pyM0VkVUMtRGwxNUpBNnZyY2dGZTBGdExXU2VuTVdkV0JTTnktUHVEem42TnpRdllhOHlLTU1qTEN6OFZ0VTQyNDhBb0ZhcndqT0E?oc=5",
+  "headline": "Archana Puran Singh's Son Buys Mumbai Apartment With YouTube Earnings",
+  "hook": "Content creation on YouTube just funded a 34th-floor dream home in Mumbai.",
+  "what": "Aaryamann Sethi, son of Archana Puran Singh and Parmeet Sethi, has purchased a 3BHK apartment on the 34th floor in Mumbai. The purchase was funded entirely through his YouTube earnings. Reports state that he was facing debt just two years prior to buying the property.",
+  "why": "This shows how serious digital content creation has become as a viable financial path for youth today.",
+  "tags": [
+   "AaryamannSethi",
+   "YouTube",
+   "ArchanaPuranSingh",
+   "Mumbai"
+  ],
+  "beats": {
+   "cover": "YOUTUBE BOUGHT MUMBAI HOME",
+   "cover_accent": "YOUTUBE",
+   "beats": [
+    {
+     "title": "CAN YOUTUBE BUY FLATS?",
+     "accent": "YOUTUBE",
+     "query": "mumbai luxury skyscraper",
+     "en": "Can making videos on YouTube actually fund a luxury home in Mumbai?",
+     "ml": "വെറും YouTube വീഡിയോകള്‍ കൊണ്ട്, Mumbai-യില്‍ ഒരു ആഡംബര വീട് വാങ്ങാന്‍ കഴിയുമോ?"
+    },
+    {
+     "title": "34TH FLOOR DREAM",
+     "accent": "DREAM",
+     "query": "highrise apartment balcony",
+     "en": "Archana Puran Singh and Parmeet Sethi's son, Aaryamann Sethi, just bought a 3BHK apartment on the 34th floor in Mumbai.",
+     "ml": "Archana Puran Singh-ന്റെയും Parmeet Sethi-യുടെയും മകനായ Aaryamann Sethi, Mumbai-യില്‍ 34-ാം നിലയില്‍ ഒരു 3BHK അപ്പാർട്ട്മെന്റ് വാങ്ങി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "stressed young man",
+     "en": "But actually, reports state that he was facing debt just two years prior to buying this property.",
+     "ml": "But actually, ഈ പ്രോപ്പർട്ടി വാങ്ങുന്നതിന് വെറും 2 വർഷം മുൻപ്, അദ്ദേഹം കടത്തിലായിരുന്നു എന്നാണ് റിപ്പോർട്ടുകൾ."
+    },
+    {
+     "title": "100 PERCENT YOUTUBE",
+     "accent": "YOUTUBE",
+     "query": "video creator recording",
+     "en": "Yet, this entire purchase was funded completely through his YouTube earnings.",
+     "ml": "എന്നിട്ടും, ഈ അപ്പാർട്ട്മെന്റ് മുഴുവനായും വാങ്ങിയത് തന്റെ YouTube വരുമാനം കൊണ്ടാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager editing video",
+     "en": "This shows how serious digital content creation has become as a viable financial path for youth today.",
+     "ml": "ഇന്നത്തെ youth-ന് തിരഞ്ഞെടുക്കാവുന്ന ഒരു യഥാർത്ഥ financial path-ആയി digital content creation മാറിക്കഴിഞ്ഞു എന്ന് ഇത് തെളിയിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "c2e665a36abd",
+  "created": "2026-12-15T00:28:29+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+  "headline": "Microsoft 365 Down: Teams And OneDrive Face Global Outage",
+  "hook": "If your Teams or OneDrive isn't working today, you aren't alone.",
+  "what": "Microsoft is investigating a fresh disruption affecting several 365 services, including Teams, OneDrive, and SharePoint. The company is actively working to bring everything back online. Most of the user complaints have surfaced from Europe.",
+  "why": "If your school projects or group presentations rely on Microsoft apps, expect some downtime until the issue is fixed.",
+  "tags": [
+   "Microsoft",
+   "Teams",
+   "TechNews",
+   "Outage"
+  ],
+  "beats": {
+   "cover": "GLOBAL MICROSOFT OUTAGE!",
+   "cover_accent": "OUTAGE",
+   "beats": [
+    {
+     "title": "TEAMS NOT WORKING?",
+     "accent": "TEAMS",
+     "query": "students laptop Teams",
+     "en": "If your Teams or OneDrive isn’t working today, you aren’t alone.",
+     "ml": "നിങ്ങളുടെ Teams അല്ലെങ്കിൽ OneDrive ഇന്ന് പ്രവർത്തിക്കാത്തപക്ഷം, നിങ്ങൾ മാത്രം അല്ല."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "global server outage",
+     "en": "Microsoft confirms a fresh global outage across several 365 services.",
+     "ml": "Microsoft പറയുന്നു, 365 സേവനങ്ങളിലുടനീളം പുതിയ ഒരു ഗ്ലോബൽ ഔട്ടേജ് സംഭവിച്ചുവെന്ന്."
+    },
+    {
+     "title": "WHAT'S AFFECTED?",
+     "accent": "AFFECTED",
+     "query": "Teams OneDrive SharePoint",
+     "en": "Teams, OneDrive and SharePoint are all down right now.",
+     "ml": "Teams, OneDrive, SharePoint എല്ലാം ഇപ്പോൾ ഡൗൺ ആണ്."
+    },
+    {
+     "title": "WHERE'S THE PROBLEM?",
+     "accent": "PROBLEM",
+     "query": "europe city skyline",
+     "en": "Most complaints are coming from users in Europe.",
+     "ml": "യൂറോപ്പിലെ ഉപയോക്താക്കളിൽ നിന്ന് ഏറ്റവും കൂടുതൽ പരാതികൾ വരുന്നു."
+    },
+    {
+     "title": "STUDENT IMPACT",
+     "accent": "STUDENT",
+     "query": "students group project",
+     "en": "If your school project or group presentation relies on these apps, expect delays.",
+     "ml": "നിങ്ങളുടെ സ്കൂൾ പ്രോജക്റ്റ് അല്ലെങ്കിൽ ഗ്രൂപ്പ് പ്രെസന്റേഷൻ ഈ ആപ്പുകളിൽ ആശ്രയിച്ചിരിക്കുകയാണെങ്കിൽ, വൈകിയേക്കാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "clock ticking deadline",
+     "en": "Stay patient, keep backups, and plan alternative tools until Microsoft restores service.",
+     "ml": "ശാന്തമായി ഇരിക്കുക, ബാക്കപ്പ് സൂക്ഷിക്കുക, Microsoft സേവനം തിരികെ വരുന്നതുവരെ മറ്റൊരു ടൂൾ ഉപയോഗിക്കാൻ പ്ലാൻ ചെയ്യുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "927acda6b7dd",
+  "created": "2026-12-15T00:28:38+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Sportstar",
+  "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkstczZ1RjVfOExtaUFzem9vUUJFU01SSUNzNmVKQURJUkVUX1BuSXptM1RLallWZzBkQ1d5Sko3MEhuQlh0UVlxdDdDS0Y0UzM1MGRybWJyd0c1NDlnbHJzUTc2MjVyMTlFUEFKM0pYWW1CRW5McEFuYVdnSjRoYTc0aGhYQk91bDR3OXIyYkVjNFlTU2VZVmItU2NOUDBTd3dFZl9ULVJSLVM2NElrWGx5U1RRdVY0Rk5LUzdjQ1NXamlJeEVvLS0yUkZZSXNBcjB6dHFOcDRFdXNLUEFlbVlNVDnSAesBQVVfeXFMUGFGQ0d2NkpERXRxSUpXVVk3Y0hmekpUdzVKeVYtSTRDTGJwaVNiSE51R0lGYldMNmZpS3Bndk9kM1VobGJCOFJpM2VGMFp6cjNxQk1xQWJjNzdzSldsM1J1TUx1Mzg3VWZlYzhjbWJwTlVuR3BrWFFqOENuZ1kzZWN2dVg0QjUya0NuRkgtR0dBLTZZQV9NZEJrc2ozVGRmelFaR0FUSk44VjZhZUw2aEFCRGNHazlfMTBrYWpfTm1naVV5VzZsRUxWZlZUYVc5WGItdWxuQjFqcFlESG5nV0M5RG5wdUpqWktTaw?oc=5",
+  "headline": "Kerala Blasters, Punjab FC settle for draw after penalty controversy",
+  "hook": "A disputed spot‑kick stole the spotlight in the ISL clash.",
+  "what": "Kerala Blasters faced Punjab FC in an ISL 2026-27 match that ended level. The game was marked by a contentious penalty decision. Both sides shared the points.",
+  "why": "The incident shows how refereeing calls can influence outcomes, reminding fans to stay aware of game rules. Keep watching the league for more action.",
+  "tags": [
+   "ISL",
+   "KeralaBlasters",
+   "PunjabFC",
+   "PenaltyDrama"
+  ],
+  "beats": {
+   "cover": "DISPUTED PENALTY STUNNS ISL",
+   "cover_accent": "PENALTY",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "football stadium crowd",
+     "en": "A heated ISL clash between Kerala Blasters and Punjab FC ended in a surprising draw.",
+     "ml": "Kerala Blasters-നും Punjab FC-നും ഇടയില്‍ ഒരു തീവ്രമായ ISL മത്സരം, അപ്രതീക്ഷിതമായി ഡ്രോ ആയി അവസാനിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "referee penalty controversy",
+     "en": "But actually, the spotlight wasn’t the goals – it was a disputed spot‑kick.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ശ്രദ്ധ നേടിയത് ഗോൾമല്ല – ഒരു വിവാദ സ്പോട്ട്‑കിക്ക് ആയിരുന്നു."
+    },
+    {
+     "title": "THE CONTROVERSY",
+     "accent": "CONTROVERSY",
+     "query": "penalty decision replay",
+     "en": "The referee pointed to the spot, but replays showed the foul was questionable.",
+     "ml": "റഫറി സ്പോട്ട്‌വിലേക്ക് സൂചിപ്പിച്ചു, പക്ഷേ റീപ്ലേയിൽ ഫൗൾ സംശയാസ്പദമായതായി കാണിച്ചു."
+    },
+    {
+     "title": "POINTS SHARED",
+     "accent": "POINTS",
+     "query": "team shaking hands",
+     "en": "Both teams walked away with one point each after the match ended level.",
+     "ml": "മത്സരം തുല്യമായി അവസാനിച്ചതിനാൽ, ഇരുവരും ഒരു പോയിന്റ് വീതം നേടി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "fans watching TV",
+     "en": "It shows how a single call can swing a game, reminding fans to know the rules.",
+     "ml": "ഒരു തീരുമാനമാത്രം ഗെയിം മാറ്റാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു, അതിനാൽ ഫാൻമാർ നിയമങ്ങൾ അറിയണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "374356fddf07",
   "created": "2026-12-14T15:20:10+05:30",
   "category": "entertainment",
@@ -2190,262 +2437,6 @@
      "query": "justice scale balance",
      "en": "This matters because it shows how courts hold officials accountable for maintaining neutral and professional language.",
      "ml": "ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥർ എപ്പോഴും നിഷ്പക്ഷവും ഔദ്യോഗികവുമായ ഭാഷ പാലിക്കണമെന്ന് കോടതികൾ ഉറപ്പാക്കുന്നു എന്നതിൻ്റെ തെളിവാണിത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "af7408909761",
-  "created": "2026-12-11T02:45:22+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-opens-order-on-noida-dm-medha-roopam-with-quote-from-how-democracies-die-book-nsa-detention-powers-101796924715549.html",
-  "headline": "Allahabad HC cites ‘How Democracies Die’ in Noida DM order",
-  "hook": "A top court used a democracy‑study book to frame a local official’s case.",
-  "what": "The Allahabad High Court issued an order involving Noida Deputy Mayor Medha Roopam. The order included a quotation from the 2018 book ‘How Democracies Die’. The book says modern democracies can erode through elections and legal processes.",
-  "why": "It shows how legal decisions can reference broader ideas about democracy, reminding youths to stay aware of how institutions work. Understanding such references can help them follow civic debates.",
-  "tags": [
-   "court",
-   "democracy",
-   "news",
-   "india",
-   "youth"
-  ],
-  "beats": {
-   "cover": "WHY DID COURT QUOTE THIS?",
-   "cover_accent": "QUOTE",
-   "beats": [
-    {
-     "title": "COURT CITES A BOOK?",
-     "accent": "BOOK?",
-     "query": "judge courtroom gavel",
-     "en": "Why would a top Indian court quote a famous political book while deciding an official's case?",
-     "ml": "ഒരു ഉദ്യോഗസ്ഥന്റെ കേസ് പരിഗണിക്കുമ്പോൾ, ഒരു ഹൈക്കോടതി എന്തിനാണ് ഒരു രാഷ്ട്രീയ പുസ്തകത്തെ പരാമർശിച്ചത്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY...",
-     "query": "high court exterior",
-     "en": "This happened at the Allahabad High Court, in an order involving Noida Deputy Mayor Medha Roopam.",
-     "ml": "അലഹബാദ് High Court-ലാണ് ഇത് സംഭവിച്ചത്. നോയിഡ Deputy Mayor മേധ രൂപവുമായി ബന്ധപ്പെട്ട ഉത്തരവിലായിരുന്നു അത്."
-    },
-    {
-     "title": "HOW DEMOCRACIES DIE",
-     "accent": "DEMOCRACIES",
-     "query": "reading book library",
-     "en": "The court's order included a quotation from the 2018 book, 'How Democracies Die'.",
-     "ml": "2018-ൽ ഇറങ്ങിയ 'How Democracies Die' എന്ന പുസ്തകത്തിലെ വരികളാണ് കോടതി ഉദ്ധരിച്ചത്."
-    },
-    {
-     "title": "THE BIG WARNING",
-     "accent": "WARNING",
-     "query": "voting ballot box",
-     "en": "The book points out that modern democracies can actually erode through elections and legal processes.",
-     "ml": "തിരഞ്ഞെടുപ്പുകളിലൂടെയും നിയമപരമായ നടപടികളിലൂടെയും പോലും ആധുനിക ജനാധിപത്യം തകർന്നടിയാം എന്നാണ് ഈ പുസ്തകം പറയുന്നത്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenager reading phone",
-     "en": "It shows how court orders reference wider democratic ideas, reminding us to watch how institutions work and follow civic debates.",
-     "ml": "നമ്മുടെ സ്ഥാപനങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് നിരീക്ഷിക്കാൻ ഇത്തരം കോടതി പരാമർശങ്ങൾ നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. ഇത് പൊതുചർച്ചകളെ അടുത്തറിയാൻ നമ്മെ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "862afd1dbf82",
-  "created": "2026-12-11T02:46:36+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-  "headline": "FBI Data Breach Exposes Personal Records Of 100,000 Individuals",
-  "hook": "Even the world's most famous investigative agencies face serious digital security breaches.",
-  "what": "A data breach at the FBI has exposed the personal details of 100,000 individuals, according to US lawmaker Rep. Jamie Raskin. The lawmaker also accused the FBI director of attempting to hide a second security breach at the agency this year.",
-  "why": "It shows that cyber threats can hit top security networks, serving as a reminder of how vulnerable personal data can be online.",
-  "tags": [
-   "cybersecurity",
-   "databreach",
-   "fbi",
-   "technews"
-  ],
-  "beats": {
-   "cover": "FBI HACKED: ARE YOU SAFE?",
-   "cover_accent": "HACKED",
-   "beats": [
-    {
-     "title": "WHO'S REALLY SAFE?",
-     "accent": "SAFE",
-     "query": "cybersecurity lock",
-     "en": "Even the FBI, the world’s top investigative agency, got hacked.",
-     "ml": "ലോകത്തിലെ ഏറ്റവും വലിയ അന്വേഷണ ഏജൻസി FBI‑യും ഹാക്ക്‌ ചെയ്തു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "server breach",
-     "en": "A breach exposed personal data of 100,000 people.",
-     "ml": "ഒരു ഡാറ്റാ ബ്രീച്ച് 100,000 ആളുകളുടെ വ്യക്തിഗത വിവരങ്ങൾ പുറത്ത് വെച്ചു."
-    },
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "WHAT",
-     "query": "data leak screen",
-     "en": "Names, addresses, and more were leaked.",
-     "ml": "പേരുകൾ, വിലാസങ്ങൾ, മറ്റ് വിവരങ്ങൾ എല്ലാം ചോർന്നു."
-    },
-    {
-     "title": "SECOND BREACH?",
-     "accent": "SECOND",
-     "query": "secret files",
-     "en": "Rep. Jamie Raskin says the FBI director tried to hide a second breach this year.",
-     "ml": "റിപ്പബ്ലിക്കൻ പ്രതിനിധി ജെയ്മി റാസ്കിൻ പറയുന്നു, FBI ഡയറക്ടർ ഈ വർഷം രണ്ടാമത്തെ ബ്രീച്ച് മറച്ചുവെക്കാൻ ശ്രമിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen using phone",
-     "en": "If the FBI can be hacked, your own data on apps and UPI isn’t safe.",
-     "ml": "FBI‑ക്കും ഹാക്ക്‌ ആയാൽ, നിങ്ങളുടെ iPhone, UPI, ആപ്പുകൾ里的 ഡാറ്റയും സുരക്ഷിതമല്ല."
-    },
-    {
-     "title": "STAY SAFE",
-     "accent": "SAFE",
-     "query": "cybersecurity tips",
-     "en": "Use strong passwords, enable 2FA, and keep apps updated.",
-     "ml": "ശക്തമായ പാസ്‌വേഡ് ഉപയോഗിക്കുക, 2FA ഓൺ ചെയ്യുക, ആപ്പുകൾ അപ്ഡേറ്റ് ചെയ്യുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3d60c04ddc55",
-  "created": "2026-12-11T02:46:46+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Hindustan Times",
-  "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQ2ZoYURPd0JaNmpmWmVEamI3WFlHNWxoWmRkNGpueGdTYWViZmdkaVV5V1hqWE1kWWVYeVhNVkNreFd0MnhMUWRrc01FZHYtNjlxdkxFRGhsZ1Q0RXM2UWhicldoVjBqelRGUmpIRE01QTlmRUVza0hnN05KRV9wMVd5LUpseC1YV0xSWThvTVBTWTdRRjFRWXlFTHFpZEs3dTItUjdJQmt6WVZ2MHEtNEJMRk5ieklEVFg2ZHlKNjVSZWpSSm5EOFFDQTBJUWdxaERSQUNjUDY3emtSVEhCTjFndk9HMFFmQUI3SWxaVEhQajR6bUt2X3gyWU1qOWl6VFV5bVVOYTIzOEZUX1ZXb2NyUmZEMFA2V01obkJUc9IBpAJBVV95cUxPazRaWlFoMk9rVlJ3RWc1MFZCYmhGSk5RMkgwWnpjeDJWYVV1U2xEVHVHLWJmQUFrbnczd1ZnaElGeWZyUTNqTGZwQVdzM192anNKcHlfVF9MYXVDSHJIMmU2QTRTWUhUanNWSEVtTDJRXzZaWXpucTZqdGs2ekJjQXd6SmliSWFEdUxiNzRRSzhySUFTTEluZlJWMTQ5M2VLY2FlRFhFVkVZYW1XeFE3SkJBLUYwYXJCWEcyLU10Y21ub2M2YXJJYm1qRHB0TWpKRktMNWhWa091T1NlMHAxTEtqbTdlQUN0RWdMMEY5aVlJUUdRRngtckNRcU1RYVlac3hBajh5WUtRLTlQLXYzQ0JXbGUxb1lSZ2toS1VOaW1ubFVt?oc=5",
-  "headline": "Maatrubhumi earns under ₹30 cr in first week",
-  "hook": "Salman's war drama sees flat earnings after day six.",
-  "what": "The film collected about ₹26.5 cr by day five and rose to ₹28 cr on day six. By the end of day seven the total stayed below ₹30 cr, showing no further growth.",
-  "why": "Box‑office performance signals audience interest; teens may choose other releases or wait for streaming.",
-  "tags": [
-   "Maatrubhumi",
-   "SalmanKhan",
-   "BoxOffice",
-   "Bollywood"
-  ],
-  "beats": {
-   "cover": "SALMAN'S WAR DRAMA FLATLINES",
-   "cover_accent": "FLATLINES",
-   "beats": [
-    {
-     "title": "BOX OFFICE SURPRISE?",
-     "accent": "SURPRISE",
-     "query": "movie theater crowd",
-     "en": "Did you know Salman’s latest war drama barely crossed ₹30 crore in its first week?",
-     "ml": "Salman-ന്റെ പുതിയ യുദ്ധ ചിത്രം ആദ്യ ആഴ്ചയിൽ 30 കോടിക്ക് താഴെ മാത്രമേ വരുമാനം നേടി എന്ന് നിങ്ങൾ അറിഞ്ഞോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "film earnings chart",
-     "en": "But actually, the numbers stalled after day six.",
-     "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ആറാം ദിവസം കഴിഞ്ഞ് വരുമാനം നിർത്തി."
-    },
-    {
-     "title": "DAY‑BY‑DAY GROWTH",
-     "accent": "GROWTH",
-     "query": "calendar numbers",
-     "en": "It earned about ₹26.5 crore by day five, rose to ₹28 crore on day six.",
-     "ml": "പഞ്ചാം ദിവസം വരെ ഏകദേശം ₹26.5 കോടി, ആറാം ദിവസം ₹28 കോടിയായി."
-    },
-    {
-     "title": "FLATLINE WEEKEND",
-     "accent": "FLATLINE",
-     "query": "empty theater seats",
-     "en": "By day seven, the total stayed below ₹30 crore, showing no further rise.",
-     "ml": "എഴാം ദിവസം വരെ മൊത്തം 30 കോടിക്ക് താഴെയായി, വളർച്ചയില്ല."
-    },
-    {
-     "title": "WHAT THIS MEANS",
-     "accent": "MEANS",
-     "query": "teenagers watching phone",
-     "en": "For us teens, it means the buzz is shifting to other releases or waiting for the film on streaming platforms.",
-     "ml": "ഇത് ഞങ്ങള്ക്ക് അർത്ഥമാക്കുന്നത്, ശ്രദ്ധ മറ്റ് സിനിമകളിലേക്കോ, അല്ലെങ്കിൽ സ്റ്റ്രീമിംഗ് ആപ്പുകളിൽ കാത്തിരിക്കാനോ മാറുന്നു."
-    },
-    {
-     "title": "COMING TO STREAMING",
-     "accent": "STREAMING",
-     "query": "streaming icons",
-     "en": "Soon it might hit OTT services, where you can watch it on your iPhone or TV.",
-     "ml": "വേഗത്തിൽ ഇത് OTT-ലേക്ക് വരും, നിങ്ങളുടെ iPhone അല്ലെങ്കിൽ TV-യിൽ കാണാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "56ccfe515962",
-  "created": "2026-12-10T17:06:30+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/womans-body-parts-found-perumbavoor-rubber-plantation-oz7v373q",
-  "headline": "Unidentified woman's body parts found in Perumbavoor rubber plantation",
-  "hook": "A grisly find in a rubber field raises murder fears",
-  "what": "Police recovered several body parts of an unknown woman from a rubber plantation in Perumbavoor, Ernakulam. A separate foot was also located in a nearby house yard. Investigators are treating the case as a possible murder.",
-  "why": "The incident highlights safety concerns in the region and underscores the need for vigilance. Stay alert and report any suspicious activity to authorities.",
-  "tags": [
-   "Perumbavoor",
-   "Kerala",
-   "Police",
-   "Investigation",
-   "Crime"
-  ],
-  "beats": {
-   "cover": "MURDER IN RUBBER FIELD?",
-   "cover_accent": "MURDER",
-   "beats": [
-    {
-     "title": "GRISLY DISCOVERY?",
-     "accent": "GRISLY",
-     "query": "rubber plantation night",
-     "en": "A rubber field in Perumbavoor turned into a crime scene when police found body parts.",
-     "ml": "Perumbavoor‑ലെ ഒരു റബർ ഫീൽഡിൽ പോലീസ് ശരീരഭാഗങ്ങൾ കണ്ടെത്തി, അതൊരു ക്രൈം സീനായി മാറി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police evidence bag",
-     "en": "But actually, it wasn't an accident – the fragments belonged to an unidentified woman.",
-     "ml": "എന്നാൽ, ഇത് ഒരു അപകടമല്ല – ഈ ഭാഗങ്ങൾ ഒരു തിരിച്ചറിയാൻ കഴിയാത്ത സ്ത്രീയുടെതായിരുന്നു."
-    },
-    {
-     "title": "BODY PARTS FOUND",
-     "accent": "BODY",
-     "query": "hand dismembered",
-     "en": "Investigators recovered several dismembered parts, including a hand, from the plantation.",
-     "ml": "പോലീസ് പ്ലാന്റേഷനിൽ നിന്ന് ഒരു കൈ ഉൾപ്പെടെ പല വിച്ഛേദിത ഭാഗങ്ങളും കണ്ടെത്തി."
-    },
-    {
-     "title": "FOOT IN YARD",
-     "accent": "FOOT",
-     "query": "foot in yard",
-     "en": "A separate foot was later discovered in the yard of a nearby house.",
-     "ml": "അടുത്തുള്ള വീട്ടിന്റെ യാർഡിൽ മറ്റൊരു കാൽ കണ്ടെത്തി."
-    },
-    {
-     "title": "STAY ALERT",
-     "accent": "ALERT",
-     "query": "teenagers safety",
-     "en": "This chilling case warns us to stay vigilant and report anything suspicious to the authorities.",
-     "ml": "ഇത് നമ്മെ ജാഗ്രതയോടെ ഇരിക്കാൻ, സംശയകരമായ കാര്യങ്ങൾ പോലീസ്‌ക്ക് റിപ്പോർട്ട് ചെയ്യാൻ ഓർമ്മപ്പെടുത്തുന്നു."
     }
    ],
    "ml_ok": true
