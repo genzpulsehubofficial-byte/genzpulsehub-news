@@ -1,0 +1,95 @@
+{
+ "id": "9a48e34e00cf",
+ "created": "2026-12-16T20:56:27+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Indian Express",
+ "source_url": "https://indianexpress.com/article/india/mother-of-all-deals-india-eu-sign-mega-trade-deal-in-brussels-11008808/",
+ "source_count": 3,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "India EU Sign Mega Trade Deal",
+  "hook": "India and EU just made a massive trade agreement",
+  "what": "India and the EU have signed a major trade deal in Brussels. This deal is expected to have significant implications. The agreement was finalized after negotiations.",
+  "why": "This trade deal matters to young Indians as it can impact the country's economy and their future opportunities. They should be aware of such developments to understand the global landscape.",
+  "tags": [
+   "India",
+   "EU",
+   "Trade",
+   "Deal",
+   "Economy"
+  ]
+ },
+ "ml": {
+  "headline": "ഇന്ത്യ EU വിപുലമായ വ്യാപാര കരാർ ഒപ്പിട്ടു",
+  "hook": "ഇന്ത്യയും EU യും വമ്പിച്ച വ്യാപാര കരാർ ഉണ്ടാക്കിയത് ഏതെന്ന് അറിയാം",
+  "what": "ബ്രസ്സൽസിൽ ഇന്ത്യയും EU യും തുടർച്ചയായി ഒരു വലിയ വ്യാപാര കരാർ ഒപ്പിട്ടു. ഈ കരാർ ഗണ്യമായ ആഘാതം ഉണ്ടാക്കും. ചർച്ചകൾക്ക് ശേഷം കരാർ അംഗീകരിച്ചു.",
+  "why": "ഇന്ത്യയുടെ സമ്പദ്‌വ്യവസ്ഥയെയും അവരുടെ ഭാവി അവസരങ്ങളെയും ബാധിക്കുമെന്ന് ഈ വ്യാപാര കരാർ പ്രതീക്ഷിക്കുന്നു. അതിനാൽ ഗ്ലോബൽ രംഗം മനസ്സിലാക്കാൻ ഇത്തരം വികസനങ്ങൾ യുവ ഇന്ത്യക്കാർക്ക് അറിയണം.",
+  "tags": [
+   "ഇന്ത്യ",
+   "EU",
+   "വ്യാപാരം",
+   "കരാർ",
+   "സമ്പദ്‌വ്യവസ്ഥ"
+  ],
+  "say": "ഇന്ത്യയും EU യും ഒരു പുതിയ വ്യാപാര കരാർ ഒപ്പിട്ടു. ബ്രസ്സൽസിലാണ് ഇത് നടന്നത്. ഇന്ത്യയുടെ സമ്പദ്‌വ്യവസ്ഥയെ ഇത് എങ്ങനെ ബാധിക്കുമെന്ന് നോക്കാം. ഇന്ത്യയുടെ ഭാവിയെ ഇത് എങ്ങനെ സ്വാധീനിക്കുമെന്ന് മനസ്സിലാക്കാൻ യുവതീയുവാക്കൾക്ക് ഇത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "EU",
+   "Trade",
+   "Deal",
+   "Economy"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA EU MEGA DEAL",
+  "cover_accent": "MEGA",
+  "beats": [
+   {
+    "title": "BIG TRADE DEAL",
+    "accent": "BIG",
+    "query": "european union building",
+    "en": "India and the EU just made a massive trade agreement, but what does it mean?",
+    "ml": "India um EU um valiya trade agreement ine, athu enna artham?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "negotiation table",
+    "en": "But actually, this deal was finalized after intense negotiations in Brussels.",
+    "ml": "Pakshe, athu Brussels ile negotiations ayi final aayi."
+   },
+   {
+    "title": "WHAT IS IT",
+    "accent": "IT",
+    "query": "trade agreement documents",
+    "en": "This deal is expected to have significant implications for India's economy.",
+    "ml": "India ye economy ye significant implications undakum enna deal aanu."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "global trade animation",
+    "en": "The agreement will impact trade between India and the EU, changing the global landscape.",
+    "ml": "India um EU um ayi trade ine global landscape ine maati vidum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing news",
+    "en": "This trade deal matters to young Indians as it can impact their future opportunities.",
+    "ml": "India ye yuva pidhi ye future opportunities ine impact cheyyum enna deal aanu, avare awareness undayirikku."
+   },
+   {
+    "title": "STAY AWARE",
+    "accent": "AWARE",
+    "query": "iPhone news app",
+    "en": "So, stay updated to understand the global landscape and its implications.",
+    "ml": "Aa reason al, global landscape um implications um manassilakku, update aayi irikkuk."
+   }
+  ],
+  "ml_ok": false
+ }
+}

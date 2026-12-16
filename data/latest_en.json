@@ -1,5 +1,351 @@
 [
  {
+  "id": "77e107887a26",
+  "created": "2026-12-16T20:55:18+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "FlipItMoney",
+  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0Zad2FMa3prbjQ1TUVLTGZJR2c0WjlYaWhXWmFna0YxMF84NkpPRUZrRkd5QjhmLUE5cExpVHlNWFY5bjcxYzdhOGhidjJ0TkprbXczcTRYNWE4elBvUXpzcThZMDBmYkhJb0sxRjdNSjZUb3FGcTMwM0VYWmJLSzhRaFJsT1djSGZtV3NGMVhIdHE0?oc=5",
+  "headline": "Six New Telugu & Kannada OTT Shows Drop This Week",
+  "hook": "Stream the latest regional hits, including ENE Repeat, now!",
+  "what": "This week, six fresh Telugu and Kannada titles have arrived on OTT platforms. One of the releases is the series ENE Repeat.",
+  "why": "Young viewers get more regional content to binge, expanding their entertainment choices.",
+  "tags": [
+   "Telugu",
+   "Kannada",
+   "OTT",
+   "Streaming",
+   "ENERepeat"
+  ],
+  "beats": {
+   "cover": "6 NEW REGIONAL SHOWS DROP",
+   "cover_accent": "NEW",
+   "beats": [
+    {
+     "title": "REGIONAL BINGE ALERT",
+     "accent": "BINGE",
+     "query": "young streaming",
+     "en": "Six brand‑new Telugu and Kannada series just landed on OTT platforms.",
+     "ml": "ഈ ആഴ്ച OTT-ൽ ആറു പുതിയ ടെലുങ്കും കന്നഡയും സീരീസ് ഇറങ്ങി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised reaction",
+     "en": "But it’s not just any shows – one of them is the buzz‑worthy ENE Repeat.",
+     "ml": "പക്ഷേ, ഇത് സാധാരണ ഷോകൾ അല്ല – അതിൽ ENE Repeat എന്ന ഹോട്ട് സീരീസ് ഉണ്ട്."
+    },
+    {
+     "title": "WHAT'S ENE REPEAT?",
+     "accent": "ENE",
+     "query": "show logo ENE",
+     "en": "ENE Repeat is a fresh Telugu drama that mixes comedy with everyday life twists.",
+     "ml": "ENE Repeat ഒരു പുതിയ ടെലുങ്കു ഡ്രാമാ, കോമഡി, ദിനംപ്രതി ജീവിതം എന്നിവയുടെ മിശ്രിതം."
+    },
+    {
+     "title": "MORE REGIONAL GEMS",
+     "accent": "GEMS",
+     "query": "Kannada series teaser",
+     "en": "Alongside it, five more Kannada and Telugu titles bring new stories, from romance to thriller.",
+     "ml": "ഇതോടൊപ്പം, മറ്റൊരു അഞ്ച് കന്നഡും ടെലുങ്കും സീരീസുകൾ, പ്രണയത്തിൽ നിന്ന് ത്രില്ലർ വരെ, പുതിയ കഥകൾ കൊണ്ടുവരുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching phone",
+     "en": "For Indian teens, this means more local content to binge, keeping culture alive on your screen.",
+     "ml": "ഇന്ത്യൻ ടെൻഎജേഴ്സിന്, ഇതിലൂടെ കൂടുതൽ പ്രാദേശിക കണ്ടന്റ് ലഭിക്കും, നിങ്ങളുടെ സ്ക്രീനിൽ സംസ്കാരം ജീവിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "52f06d5ffa9a",
+  "created": "2026-12-16T20:55:37+05:30",
+  "category": "money",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/india-eu-sign-historic-fta-during-pm-modi-belgium-visit-mother-of-all-deals-free-trade-agreement-101797433928781.html",
+  "headline": "India and EU seal historic free‑trade pact",
+  "hook": "A new trade deal could affect prices of gadgets you buy",
+  "what": "India and the European Union signed a free‑trade agreement during Prime Minister Modi’s visit to Belgium. The ceremony was attended by EU leaders Antonio Costa and Ursula von der Leyen.",
+  "why": "The pact may lower import costs and expand market access, potentially impacting prices of consumer goods and job opportunities. Keep an eye on how it influences the products you use.",
+  "tags": [
+   "IndiaEU",
+   "FreeTrade",
+   "YouthEconomy",
+   "GlobalMarket"
+  ],
+  "beats": {
+   "cover": "TRADE DEAL ALERT",
+   "cover_accent": "ALERT",
+   "beats": [
+    {
+     "title": "GADGET PRICES",
+     "accent": "PRICES",
+     "query": "gadgets store",
+     "en": "A new trade deal could affect the prices of gadgets you buy. This is because of a historic agreement between two major economies.",
+     "ml": "Ningal vangum gadget-ine price affect cheyyum, India, EU-yude historic agreement-karanam."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "EU India flags",
+     "en": "But actually, this deal is between India and the European Union, signed during Prime Minister Modi's visit to Belgium.",
+     "ml": "Pakshe, India, EU-yude deal-anu, Prime Minister Modi-yude Belgium yathra-kalam sign cheythatu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "Belgium ceremony",
+     "en": "The ceremony was attended by EU leaders Antonio Costa and Ursula von der Leyen, marking a new era in trade relations.",
+     "ml": "EU leaders Antonio Costa, Ursula von der Leyen-um ceremony-il attend cheythu, trade relation-il new era mark cheythu."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "import export graph",
+     "en": "The pact may lower import costs and expand market access, potentially impacting prices of consumer goods.",
+     "ml": "Import cost reduce cheyyum, market access expand cheyyum, consumer goods price-il impact cheyyum ennathu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using gadgets",
+     "en": "So, keep an eye on how it influences the products you use, from gadgets to other consumer goods.",
+     "ml": "Ningal use cheyyunna products-il, gadgets-muthal consumer goods-vare, influence cheyyum ennathu kazhinju."
+    },
+    {
+     "title": "NEXT STEPS",
+     "accent": "STEPS",
+     "query": "job market graph",
+     "en": "This deal could also impact job opportunities, so stay informed about the developments.",
+     "ml": "Job opportunity-il impact cheyyum, ennathu, developments kazhinju, informed-aa irikku."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "9a48e34e00cf",
+  "created": "2026-12-16T20:56:27+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Indian Express",
+  "source_url": "https://indianexpress.com/article/india/mother-of-all-deals-india-eu-sign-mega-trade-deal-in-brussels-11008808/",
+  "headline": "India EU Sign Mega Trade Deal",
+  "hook": "India and EU just made a massive trade agreement",
+  "what": "India and the EU have signed a major trade deal in Brussels. This deal is expected to have significant implications. The agreement was finalized after negotiations.",
+  "why": "This trade deal matters to young Indians as it can impact the country's economy and their future opportunities. They should be aware of such developments to understand the global landscape.",
+  "tags": [
+   "India",
+   "EU",
+   "Trade",
+   "Deal",
+   "Economy"
+  ],
+  "beats": {
+   "cover": "INDIA EU MEGA DEAL",
+   "cover_accent": "MEGA",
+   "beats": [
+    {
+     "title": "BIG TRADE DEAL",
+     "accent": "BIG",
+     "query": "european union building",
+     "en": "India and the EU just made a massive trade agreement, but what does it mean?",
+     "ml": "India um EU um valiya trade agreement ine, athu enna artham?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "negotiation table",
+     "en": "But actually, this deal was finalized after intense negotiations in Brussels.",
+     "ml": "Pakshe, athu Brussels ile negotiations ayi final aayi."
+    },
+    {
+     "title": "WHAT IS IT",
+     "accent": "IT",
+     "query": "trade agreement documents",
+     "en": "This deal is expected to have significant implications for India's economy.",
+     "ml": "India ye economy ye significant implications undakum enna deal aanu."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "global trade animation",
+     "en": "The agreement will impact trade between India and the EU, changing the global landscape.",
+     "ml": "India um EU um ayi trade ine global landscape ine maati vidum."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing news",
+     "en": "This trade deal matters to young Indians as it can impact their future opportunities.",
+     "ml": "India ye yuva pidhi ye future opportunities ine impact cheyyum enna deal aanu, avare awareness undayirikku."
+    },
+    {
+     "title": "STAY AWARE",
+     "accent": "AWARE",
+     "query": "iPhone news app",
+     "en": "So, stay updated to understand the global landscape and its implications.",
+     "ml": "Aa reason al, global landscape um implications um manassilakku, update aayi irikkuk."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "eead7eaa25c3",
+  "created": "2026-12-16T20:57:03+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/milma-rs-10-milk-price-hike-kerala-fodder-subsidy-lopfto6a",
+  "headline": "Milk Price Hike Proposed",
+  "hook": "Get ready to pay more for milk in Kerala",
+  "what": "Milma has proposed a price hike for milk in Kerala. The company has also suggested an alternative plan. This plan includes a subsidy for dairy farmers if the price hike is not approved.",
+  "why": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala. Young Indians should be aware of the potential changes in the dairy industry.",
+  "tags": [
+   "milk price",
+   "Kerala news",
+   "dairy farmers"
+  ],
+  "beats": {
+   "cover": "MILK PRICE SHOCK",
+   "cover_accent": "SHOCK",
+   "beats": [
+    {
+     "title": "MILK PRICE HIKE",
+     "accent": "HIKE",
+     "query": "milk packets shop",
+     "en": "Get ready to pay more for milk in Kerala. Milma has proposed a price hike for milk.",
+     "ml": "Keralathile paalinte vilambara, Milma paalinte vilavilakku aavashyapetta undu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "dairy farmer field",
+     "en": "But actually, the company has also suggested an alternative plan to support dairy farmers.",
+     "ml": "Ennaal, company oru alternative planum dairy farmersine support cheyyanundu."
+    },
+    {
+     "title": "THE ALTERNATIVE",
+     "accent": "ALTERNATIVE",
+     "query": "dairy farm cows",
+     "en": "This plan includes a subsidy for dairy farmers if the price hike is not approved.",
+     "ml": "Price hike approve cheythillaengil dairy farmersine subsidy undu, ennathu planil undu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students drinking milk",
+     "en": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala.",
+     "ml": "Vilavilakku, alternative plan Keralathile paalinte vilavum dairy farmersine prabhavam cheythu."
+    },
+    {
+     "title": "YOU AND MILK",
+     "accent": "YOU",
+     "query": "young girl drinking milk",
+     "en": "Young Indians should be aware of the potential changes in the dairy industry.",
+     "ml": "Young Indians paaludayogikkunna dairy industryle ullathu marupadiyum arinjukkenda."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "news on iPhone",
+     "en": "Stay informed about the latest updates on the milk price hike proposal.",
+     "ml": "Paalinte vilavilakku proposalude latest updates arinjukkenda, informed aakkam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "49ff3bed49bc",
+  "created": "2026-12-16T20:57:51+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Gadgets360",
+  "source_url": "https://www.gadgets360.com/apps/news/apple-music-selfie-sing-feature-rolls-out-to-select-iphones-with-ios-27-3-12473181",
+  "headline": "Apple Music Intros Selfie Sing",
+  "hook": "Sing your heart out with Apple Music's new feature",
+  "what": "Apple Music has introduced a feature called Selfie Sing, which displays song lyrics while recording performances. This feature is available on certain iPhone models. It allows users to record themselves singing along to their favorite songs.",
+  "why": "This feature matters to young music lovers as it provides a new way to engage with their favorite songs. Users can try out this feature to create fun music videos.",
+  "tags": [
+   "Apple Music",
+   "iPhone",
+   "Selfie Sing",
+   "Music"
+  ]
+ },
+ {
+  "id": "4d53a89e599e",
+  "created": "2026-12-16T20:58:40+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdk9BbFNQTlBVVTREdFNOYkplR2JzSnM5QXVtOE1iVVNKREhGSU5LMC1FZDNKZUNMeVYyWVk0aDlpRmNzcDZERV84cmJDZWQ1OHhRQzV1QTNKNDdFMUVCZzVyeGc2NGxlQkczQThjZGtNXzFxRjdINTI5d0NNdXZxQ0VDbU9yckpkVVhTYWVGZlNQUTNXMWI1NVhrWC00MFYzUmxoRDNSMA?oc=5",
+  "headline": "L&T Chairman Emeritus Passes Away",
+  "hook": "A legendary business leader is no more",
+  "what": "AM Naik, Chairman Emeritus of Larsen & Toubro, has passed away in Mumbai at the age of 84. He leaves behind a legacy of six decades. He was a veteran of the company.",
+  "why": "This news is significant as it marks the end of an era for one of India's leading business figures. Young Indians can learn from his long and illustrious career",
+  "tags": [
+   "Larsen & Toubro",
+   "Business Leader",
+   "Legacy"
+  ],
+  "beats": {
+   "cover": "BUSINESS LEGEND PASSES AWAY",
+   "cover_accent": "LEGEND",
+   "beats": [
+    {
+     "title": "WHO WAS AM NAIK",
+     "accent": "NAIK",
+     "query": "business leader portrait",
+     "en": "A legendary business leader is no more, AM Naik, Chairman Emeritus of Larsen & Toubro has passed away. He was 84 years old.",
+     "ml": "Oru legendary business leader ine, AM Naik, Larsen & Toubro Chairman Emeritus, 84 aayussinte pradhanam, Mumbaiyil nidhanamayyithu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "L&T company footage",
+     "en": "But actually, his legacy spans six decades, a veteran of the company he led.",
+     "ml": "Pinne, athu thanne, avarude legacy 6 dasakangalilpeechedulla, companyte veteran aayirunnu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "Mumbai cityscape",
+     "en": "He passed away in Mumbai, leaving behind a remarkable career.",
+     "ml": "Mumbaiyil avare nidhanamayyithu, ashakarayamaya career orma undaakki."
+    },
+    {
+     "title": "HIS LEGACY",
+     "accent": "LEGACY",
+     "query": "L&T construction site",
+     "en": "AM Naik's legacy is one of leadership and dedication, inspiring generations to come.",
+     "ml": "AM Naikude legacy leadershipum dedicationum aanu, varthamanangalum prerna edukkum."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in discussion",
+     "en": "This news is significant as it marks the end of an era for one of India's leading business figures, a lesson for young Indians.",
+     "ml": "Itha samacharam mahatvapoornam aanu, Indiayle leading business figuresile oru yugathinte avasananu, young Indiansine ullathu oru padam."
+    },
+    {
+     "title": "LESSON FOR US",
+     "accent": "US",
+     "query": "young Indians working",
+     "en": "Young Indians can learn from his long and illustrious career, a true inspiration.",
+     "ml": "Young Indians avarude valiya careeril ninnu padikkam, oru yathartha prerna."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "c939ba043c16",
   "created": "2026-12-15T00:26:20+05:30",
   "category": "headlines",
@@ -2064,379 +2410,6 @@
      "query": "future cultural event",
      "en": "Keep an eye on upcoming cultural events – more talks might be rescheduled soon.",
      "ml": "അടുത്തിടെ നടക്കുന്ന സാംസ്കാരിക ഇവന്റുകൾ ശ്രദ്ധിക്കുക – talks വീണ്ടും ഷെഡ്യൂൾ ചെയ്യപ്പെടാൻ സാധ്യത."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "9a7b93a1c395",
-  "created": "2026-12-11T23:42:14+05:30",
-  "category": "money",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/kg-basin-gas-migration-case-sc-informed-ril-govt-dispute-settled-amicably/article71803091.ece",
-  "headline": "Reliance to clear ₹16,371 cr KG gas dispute by 2027",
-  "hook": "Big cash settlement could affect fuel prices and jobs.",
-  "what": "Reliance Industries has agreed to pay the government ₹16,371 crore to resolve the KG Basin gas dispute. The payment will be made in two parts, one in December 2026 and the other in April 2027.",
-  "why": "The settlement may influence energy costs and the company's investment plans, impacting job prospects and fuel prices for youth. Keep an eye on any changes in gas pricing or employment opportunities in the sector.",
-  "tags": [
-   "Reliance",
-   "KG Basin",
-   "gas settlement",
-   "energy",
-   "India"
-  ],
-  "beats": {
-   "cover": "RELIANCE'S ₹16K CR SETTLEMENT",
-   "cover_accent": "SETTLEMENT",
-   "beats": [
-    {
-     "title": "GAS BILL SHOCK?",
-     "accent": "SHOCK",
-     "query": "city gas station",
-     "en": "What if a single settlement could change the price you pay for fuel?",
-     "ml": "ഒരു സിംഗിൾ സെറ്റിൽമെന്റ് നിങ്ങളുടെ ഫ്യൂവൽ വിലയെ മാറ്റി വെക്കുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "government building",
-     "en": "Reliance Industries has agreed to pay the government ₹16,371 crore to end the KG Basin gas dispute.",
-     "ml": "റിലയൻസ് ഇൻഡസ്ട്രീസ് സർക്കാർക്ക് 16,371 കോടി രൂപ നൽകി കെജെ ബേസിൻ ഗ്യാസ് വിവാദം തീർക്കാൻ സമ്മതിച്ചു."
-    },
-    {
-     "title": "PAYMENT SPLIT",
-     "accent": "SPLIT",
-     "query": "calendar pages",
-     "en": "The money will be paid in two chunks – the first in December 2026, the second in April 2027.",
-     "ml": "പണം രണ്ട് ഭാഗങ്ങളായി അടയ്ക്കും – ആദ്യത് ഡിസംബർ 2026, രണ്ടാമത് ഏപ്രിൽ 2027."
-    },
-    {
-     "title": "ENERGY PRICES",
-     "accent": "ENERGY",
-     "query": "fuel pump",
-     "en": "Such a huge payout could push up gas prices, which eventually affect petrol and diesel costs for everyone.",
-     "ml": "ഇത്ര വലിയ പെയ്മെന്റ് ഗ്യാസ് വില ഉയർത്താം, അതിലൂടെ പെട്രോൾ, ഡീസൽ വിലയും ഉയരും."
-    },
-    {
-     "title": "JOB FUTURE",
-     "accent": "JOB",
-     "query": "young professionals",
-     "en": "It also shapes Reliance’s investment plans, influencing new jobs in the energy sector for Indian youth.",
-     "ml": "ഇത് റിലയൻസിന്റെ നിക്ഷേപ പദ്ധതികളെ സ്വാധീനിച്ച്, ഊർജ്ജ മേഖലയിൽ യുവജനങ്ങൾക്ക് പുതിയ ജോലികൾ സൃഷ്ടിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers smartphone",
-     "en": "Keep an eye on gas pricing and hiring trends – they could affect your pocket and career choices.",
-     "ml": "ഗ്യാസ് വിലയും ഹയർിംഗ് ട്രെൻഡുകളും ശ്രദ്ധിക്കുക – നിങ്ങളുടെ പക്കറ്റിനും കരിയർ തിരഞ്ഞെടുപ്പിനും ഇതിന്റെ സ്വാധീനം ഉണ്ടാകും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "112277a490ca",
-  "created": "2026-12-11T23:42:33+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Bar and Bench",
-  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODA5cUdua3dlQWJQelpNall3dzlXcFFmR3Q5aWl3ZkpyREowR1JOQVJyT1B5NkVfcUY1dms1SnhsekYyMHFkUFlhUG42QWJCWnFXUTlzZGY0MThMOExSVFQwdWlfWkdlRmhWc1BiZk5HTmRSTzVFb18xdEdTX0d0eGZHdUh1T2dTRHhCUmdXdC1SS3FteUhHVUl2ZHN3aGVsWDZWQ3dldXRhZ1V6WkhadXRUaFctQUx2NFJUZUtuRFh5Y20tTDNwRnFIczF1WFJWRk9XNnYxYzN4NWhldkHSAesBQVVfeXFMUENQREd1SG1mZUZtVncxd0hsdFZ2OVZrUU5KVnFlXzRvcnUyTU85SXF0SWozV3c5QU1uWkk2b0hLNmw1dGswS1BvVlhWb1k3NWdaeXMyamFNQW1Gb2NNQlkzOGZHSnlTUUdKcEdQSm1Dd2llV0FtMmZGSWNNdFY4WnYtUXNUMUNFaV9fb3VGZEVVR0FqSE9UQjJFMTUxbHJqQ3RnYVdpV1d5ci1pVWVHY2J6WFRocnFtUDhOYzF4ODBUWkJodkZLQ2JoZDR4UDRBWXBiR2M5UUszRXRlbW8yZDFVR0w2OW9CcC1kZw?oc=5",
-  "headline": "Rani Mukerji asks Bombay HC to tighten social media ID checks",
-  "hook": "Actress challenges platforms over fake accounts using her name",
-  "what": "Rani Mukerji filed a petition in the Bombay High Court seeking protection of her personality rights. The court questioned why social media platforms allow users to register without strict identity verification, raising concerns about misuse of her identity.",
-  "why": "It shows the importance of safe online spaces and proper ID checks, especially for young users who share and consume content. Being aware can help avoid spreading false or harmful material.",
-  "tags": [
-   "RaniMukerji",
-   "personalityrights",
-   "socialmedia",
-   "BombayHC"
-  ],
-  "beats": {
-   "cover": "FAKE ACCOUNTS ALERT",
-   "cover_accent": "ALERT",
-   "beats": [
-    {
-     "title": "FAKE ACCOUNTS RISE",
-     "accent": "RISE",
-     "query": "social media login",
-     "en": "Did you know that fake accounts are on the rise on social media platforms? Rani Mukerji recently filed a petition in the Bombay High Court to stop them.",
-     "ml": "Fake accounts social media platform-il ethra perum aanennu thonnunnu, Rani Mukerji Bombay High Court-il petition file cheythu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "courtroom drama",
-     "en": "But actually, the court is questioning why social media platforms allow users to register without strict identity verification.",
-     "ml": "Pakshe, court social media platform-ukal user-kr register akkan strict identity verification illathe anu chodiyaanu."
-    },
-    {
-     "title": "WHAT IS HAPPENING",
-     "accent": "HAPPENING",
-     "query": "aerial coastline",
-     "en": "Rani Mukerji is seeking protection of her personality rights, as fake accounts using her name are being created.",
-     "ml": "Rani Mukerji aara personality rights protect cheyyan saadhichu, aare peru usich fake accounts create cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students exam hall",
-     "en": "This shows the importance of safe online spaces and proper ID checks, especially for young users who share and consume content.",
-     "ml": "Young users share cheyyunna, consume cheyyunna content-il safe online spaces, proper ID checks ethra avashyam aanennu ithu kaanichu."
-    },
-    {
-     "title": "BE AWARE",
-     "accent": "AWARE",
-     "query": "iPhone screen",
-     "en": "Being aware can help avoid spreading false or harmful material, so be cautious when using social media.",
-     "ml": "False, harmful material spread cheyyatha, social media use cheyyumbol cautious aakkam, aware aakkam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "765a20fe4326",
-  "created": "2026-12-11T23:43:19+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHU5SHBjektWWnJEQnI2dFpBNFVDc0VwOTRKajRZNm84VGg2NTk2andTSlZiangtTmh4a1F4M05TWUJla0gtVW9oOEQyX3AwM1FBMFpZb1dVaVdLYUNhNndVTFRjQTBzOFpsN0NTU3BvV0taZXNsUkw1YS1pSmptMzROWVc0WDJm?oc=5",
-  "headline": "Idupu Kayitham Earns 53 Lakhs",
-  "hook": "New movie Idupu Kayitham hits the box office",
-  "what": "Idupu Kayitham has earned a significant amount on its first day. The movie features Priyadarshi and Naga Durga in key roles. It has received attention for its marriage drama storyline.",
-  "why": "The film's performance is notable for young Indians interested in Telugu cinema. They can look forward to watching the movie if they enjoy relatable drama stories.",
-  "tags": [
-   "Idupu Kayitham",
-   "Telugu movie",
-   "box office"
-  ],
-  "beats": {
-   "cover": "BOX OFFICE HIT",
-   "cover_accent": "HIT",
-   "beats": [
-    {
-     "title": "NEW MOVIE RELEASE",
-     "accent": "MOVIE",
-     "query": "movie poster",
-     "en": "A new movie, Idupu Kayitham, has hit the box office. It features Priyadarshi and Naga Durga in key roles.",
-     "ml": "Oru puthiya cinema, Idupu Kayitham, box officeil vannu. Priyadarshi, Naga Durga ennale pradhana veshangal ille."
-    },
-    {
-     "title": "BIG EARNINGS",
-     "accent": "EARNINGS",
-     "query": "money counter",
-     "en": "The movie has earned a significant amount on its first day, 53 lakhs to be exact.",
-     "ml": "Cinma 53 lakhs vendi avasanam kazhikkunnu, adhwaanam dina l prabhatham."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised face",
-     "en": "But what's actually interesting is its marriage drama storyline.",
-     "ml": "Pakshe, shinimayude marriage drama kathapathram aavashyam oru interest ukkam."
-    },
-    {
-     "title": "WHAT IS IT ABOUT",
-     "accent": "ABOUT",
-     "query": "romantic couple",
-     "en": "The movie's storyline has received attention for its relatable drama.",
-     "ml": "Cinmayude katha pathram oru relatable drama aanennu shradhikkukkunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing",
-     "en": "This is notable for young Indians interested in Telugu cinema, who can look forward to watching the movie.",
-     "ml": "Ithu Telugu cinimayil interest ullavarkku pradhanam aanu, avarkku cinimayile kotha parayunnu."
-    },
-    {
-     "title": "WATCH OUT",
-     "accent": "OUT",
-     "query": "movie tickets",
-     "en": "So, if you enjoy relatable drama stories, you can watch out for this movie.",
-     "ml": "Ningalkku relatable drama kathakal ishtamaanennl, ningal cinimayile kanikkukkoo."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "bcdad37149fd",
-  "created": "2026-12-11T23:44:15+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
-  "headline": "Air Force Vet Wins Pension Case",
-  "hook": "A 48-year-old rank dispute finally resolved for retired sergeant",
-  "what": "A retired Air Force sergeant was incorrectly designated as a junior rank until near retirement. The Armed Forces Tribunal has now resolved the issue. The sergeant will receive a higher pension due to the corrected rank.",
-  "why": "The resolution of this case matters to young Indians who may consider a career in the armed forces, as it shows that disputes can be addressed. It's essential for them to be aware of their rights and ranks.",
-  "tags": [
-   "AirForce",
-   "pension",
-   "career"
-  ],
-  "beats": {
-   "cover": "JUSTICE AFTER 48 YEARS",
-   "cover_accent": "JUSTICE",
-   "beats": [
-    {
-     "title": "RANK DISPUTE",
-     "accent": "DISPUTE",
-     "query": "military rank insignia",
-     "en": "A 48-year-old rank dispute has finally been resolved for a retired Air Force sergeant. The sergeant was incorrectly designated as a junior rank until near retirement.",
-     "ml": "48 വര്‍ഷത്തെ റാങ്ക് തർക്കം ഒരു റിട്ടയേഡ് എയര്‍ ഫോഴ്സ് സാര്‍ജന്റിന്റെ കാര്യത്തില്‍ പരിഹരിച്ചു. റിട്ടയർമെന്റിന് അടുത്ത് വരെ അദ്ദേഹത്തെ ഒരു ജൂനിയര്‍ റാങ്കായി തെറ്റായി പരിഗണിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "courtroom proceedings",
-     "en": "But actually, the Armed Forces Tribunal has now resolved the issue, correcting the sergeant's rank.",
-     "ml": "പക്ഷേ യഥാര്‍ത്ഥത്തില്‍, ആര്‍മി ഫോഴ്സസ് ട്രിബ്യൂണല്‍ ഇപ്പോഴത്തെ പ്രശ്നം പരിഹരിച്ചു, സാര്‍ജന്റിന്റെ റാങ്ക് തിരുത്തി."
-    },
-    {
-     "title": "NEW PENSION",
-     "accent": "PENSION",
-     "query": "retirement pension papers",
-     "en": "The sergeant will now receive a higher pension due to the corrected rank.",
-     "ml": "തിരുത്തിയ റാങ്ക് കാരണം സാര്‍ജന്റിന് ഇപ്പോള്‍ ഉയര്‍ന്ന വിരമിക്കല്‍ പെന്‍ഷന്‍ ലഭിക്കും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in uniform",
-     "en": "The resolution of this case matters to young Indians who may consider a career in the armed forces.",
-     "ml": "ആര്‍മിയില്‍ ഒരു ജോലി കരസ്ഥമാക്കാന്‍ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യാക്കാരെ ഈ കേസിന്റെ പരിഹാരം സംബന്ധിക്കുന്നു."
-    },
-    {
-     "title": "KNOW YOUR RIGHTS",
-     "accent": "RIGHTS",
-     "query": "UPI payment on iPhone",
-     "en": "It's essential for them to be aware of their rights and ranks, and to know how to address any disputes that may arise.",
-     "ml": "അവരുടെ അവകാശങ്ങളും റാങ്കുകളും അറിഞ്ഞിരിക്കേണ്ടത് അവര്‍ക്ക് പ്രധാനമാണ്, ഉയര്‍ന്നുവരുന്ന തർക്കങ്ങള്‍ എങ്ങനെ പരിഹരിക്കാം എന്ന് അറിയാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "9da85bb30de5",
-  "created": "2026-12-11T23:45:25+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUtUNjloVmhPUmVOQkFZeUl6VEJfdTFaYkNaemZpYjQ2c2ZZNXE5WEZ5NEVnSkxxbWtTdkV2aFc1dlFGa3dnZ3R5eEs5bHlzWDVTUXdzSlMzN0Q4UFNfVFJfZnRVYldmLTY1bGRQTV9MU1QtMjA1OVFQOGoweWpDU0c4el9HN1NRT2Q3WFp1a0FmSHFEcWJTbklfVUVBREctQW95SF9XMA?oc=5",
-  "headline": "India Faces Question Ahead",
-  "hook": "Young player seeks game time in upcoming series",
-  "what": "The Indian team is set to face Sri Lanka in a series. A young player has expressed his desire for game time. He has been preparing and seeking guidance from experienced players.",
-  "why": "This series is important for young Indian players to gain experience and prove themselves. They should be prepared to seize opportunities and learn from their seniors.",
-  "tags": [
-   "India",
-   "SriLanka",
-   "ODI",
-   "series"
-  ],
-  "beats": {
-   "cover": "YOUNG PLAYER SEEKING GAME TIME",
-   "cover_accent": "GAME",
-   "beats": [
-    {
-     "title": "BIG QUESTION",
-     "accent": "BIG",
-     "query": "cricket stadium",
-     "en": "Will the young player get a chance to play in the upcoming series? The Indian team is set to face Sri Lanka.",
-     "ml": "ഈ യുവ കളിക്കാരന് അവസരം ലഭിക്കുമോ? ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഏറ്റുമുട്ടും."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "young cricketer training",
-     "en": "But actually, the young player has been preparing and seeking guidance from experienced players.",
-     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, യുവ കളിക്കാരന് പരിശീലനം നടത്തുകയും അനുഭവജ്ഞരുടെ മാർഗനിർദേശം തേടുകയും ചെയ്യുന്നു."
-    },
-    {
-     "title": "THE SERIES",
-     "accent": "SERIES",
-     "query": "cricket series news",
-     "en": "The Indian team is set to face Sri Lanka in a series, which is a great opportunity for young players.",
-     "ml": "ഇന്ത്യൻ ടീം ശ്രീലങ്കയുമായി ഒരു പരമ്പരയിൽ ഏറ്റുമുട്ടും, ഇത് യുവ കളിക്കാർക്ക് ഒരു മികച്ച അവസരമാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young players discussing",
-     "en": "This series is important for young Indian players to gain experience and prove themselves.",
-     "ml": "ഇന്ത്യൻ യുവ കളിക്കാർക്ക് അനുഭവം നേടുന്നതിനും തങ്ങളെ തെളിയിക്കുന്നതിനും ഈ പരമ്പര പ്രധാനമാണ്."
-    },
-    {
-     "title": "NEXT STEP",
-     "accent": "STEP",
-     "query": "cricket player in action",
-     "en": "They should be prepared to seize opportunities and learn from their seniors.",
-     "ml": "അവർ അവസരങ്ങൾ പിടിച്ചെടുക്കാനും മുതിർന്നവരിൽ നിന്ന് പഠിക്കാനും തയ്യാറായിരിക്കണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "44106c7a5c03",
-  "created": "2026-12-11T02:44:42+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/allahabad-hc-rebukes-noida-dm-medha-roopam-for-describing-journalist-as-andolan-jeevi-101796931343321.html",
-  "headline": "Allahabad High Court Reprimands Noida DM Over Remarks Against Journalist",
-  "hook": "The High Court called out an official for using informal political words against a reporter.",
-  "what": "The Allahabad High Court pulled up Noida District Magistrate Medha Roopam for labeling a journalist as an 'andolan jeevi'. The judges noted that this choice of words mirrored political speech rather than the cold, formal communication expected from an administrator.",
-  "why": "It shows how courts hold government officials accountable for maintaining professional and neutral language.",
-  "tags": [
-   "AllahabadHC",
-   "NoidaDM",
-   "LegalNews",
-   "Journalism"
-  ],
-  "beats": {
-   "cover": "CAN OFFICIALS USE POLITICAL WORDS?",
-   "cover_accent": "POLITICAL",
-   "beats": [
-    {
-     "title": "WORDS HAVE CONSEQUENCES",
-     "accent": "CONSEQUENCES",
-     "query": "court judge gavel",
-     "en": "Can a top government official speak like an active politician? A recent court reprimand just drew the line.",
-     "ml": "ഒരു ഉന്നത ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥന് ഒരു രാഷ്ട്രീയക്കാരനെപ്പോലെ സംസാരിക്കാൻ കഴിയുമോ? അങ്ങനെയൊരു അതിർവരമ്പ് ഇപ്പോൾ കോടതി വ്യക്തമാക്കിയിരിക്കുകയാണ്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "high court building",
-     "en": "The High Court intervened when an officer used informal political words against a reporter.",
-     "ml": "എന്നാൽ ഒരു ഉദ്യോഗസ്ഥ ഒരു reporter-ക്ക് എതിരെ രാഷ്ട്രീയ വാക്കുകൾ ഉപയോഗിച്ചപ്പോൾ, High Court നേരിട്ട് ഇടപെട്ടു."
-    },
-    {
-     "title": "THE CONTROVERSIAL LABEL",
-     "accent": "LABEL",
-     "query": "journalist taking notes",
-     "en": "The issue began when Noida District Magistrate Medha Roopam labeled a journalist as an 'andolan jeevi'.",
-     "ml": "നോയിഡ District Magistrate മേധാ രൂപം, ഒരു journalist-നെ 'ആന്ദോളൻ ജീവി' എന്ന് വിളിച്ചതാണ് പ്രശ്നങ്ങൾക്ക് തുടക്കമിട്ടത്."
-    },
-    {
-     "title": "NOT POLITICAL SPEECH",
-     "accent": "POLITICAL",
-     "query": "courtroom judges bench",
-     "en": "The Allahabad High Court pulled up the official. Judges noted that this mirrored political speech rather than cold, formal administrative communication.",
-     "ml": "അലഹബാദ് High Court ഉദ്യോഗസ്ഥയെ ശാസിച്ചു. ഭരണാധികാരികളിൽ നിന്ന് പ്രതീക്ഷിക്കുന്ന ഔദ്യോഗിക ഭാഷയ്ക്ക് പകരം, ഇത് രാഷ്ട്രീയ പ്രസംഗം പോലെയാണെന്ന് ജഡ്ജിമാർ ചൂണ്ടിക്കാട്ടി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "justice scale balance",
-     "en": "This matters because it shows how courts hold officials accountable for maintaining neutral and professional language.",
-     "ml": "ഗവൺമെൻ്റ് ഉദ്യോഗസ്ഥർ എപ്പോഴും നിഷ്പക്ഷവും ഔദ്യോഗികവുമായ ഭാഷ പാലിക്കണമെന്ന് കോടതികൾ ഉറപ്പാക്കുന്നു എന്നതിൻ്റെ തെളിവാണിത്."
     }
    ],
    "ml_ok": true

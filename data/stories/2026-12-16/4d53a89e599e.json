@@ -1,0 +1,89 @@
+{
+ "id": "4d53a89e599e",
+ "created": "2026-12-16T20:58:40+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdk9BbFNQTlBVVTREdFNOYkplR2JzSnM5QXVtOE1iVVNKREhGSU5LMC1FZDNKZUNMeVYyWVk0aDlpRmNzcDZERV84cmJDZWQ1OHhRQzV1QTNKNDdFMUVCZzVyeGc2NGxlQkczQThjZGtNXzFxRjdINTI5d0NNdXZxQ0VDbU9yckpkVVhTYWVGZlNQUTNXMWI1NVhrWC00MFYzUmxoRDNSMA?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "L&T Chairman Emeritus Passes Away",
+  "hook": "A legendary business leader is no more",
+  "what": "AM Naik, Chairman Emeritus of Larsen & Toubro, has passed away in Mumbai at the age of 84. He leaves behind a legacy of six decades. He was a veteran of the company.",
+  "why": "This news is significant as it marks the end of an era for one of India's leading business figures. Young Indians can learn from his long and illustrious career",
+  "tags": [
+   "Larsen & Toubro",
+   "Business Leader",
+   "Legacy"
+  ]
+ },
+ "ml": {
+  "headline": "എൽഐടി ചെയർമാൻ എമെറിറ്റസ് അന്തരിച്ചു",
+  "hook": "ഒരു ദിഗ്ഭരമായ ബിസിനസ്സ് നേതാവ് ഇല്ലാതായി",
+  "what": "എൽഐടിയുടെ ചെയർമാൻ എമെറിറ്റസ് എം. ആറു ദശാബ്ദക്കാലത്തെ പ്രവർത്തനത്തിന്റെ പാരമ്പര്യം പിന്നിലാക്കി, മുംബൈയിൽ വച്ച് അന്തരിച്ചു. അദ്ദേഹത്തിന് 84 വയസ്സായിരുന്നു. കമ്പനിയിലെ ഒരു പഴയ പ്രവർത്തകനായിരുന്നു അദ്ദേഹം",
+  "why": "ഇന്ത്യയിലെ പ്രമുഖ ബിസിനസ്സ് നേതാക്കളിൽ ഒരാളുടെ കാലം അവസാനിച്ചതിന്റെ വാർത്തയാണിത്. അദ്ദേഹത്തിന്റെ ദീർഘവും പ്രശസ്തവുമായ ഔദ്യോഗിക ജീവിതത്തിൽ നിന്ന് യുവ ഇന്ത്യക്കാർക്ക് പാഠങ്ങൾ നേടാം",
+  "tags": [
+   "എൽഐടി",
+   "ബിസിനസ്സ് നേതാവ്",
+   "പാരമ്പര്യം"
+  ],
+  "say": "ഒരു മികച്ച ബിസിനസ്സ് നേതാവ് ഇല്ലാതായി. എൽഐടിയുടെ ചെയർമാൻ എമെറിറ്റസ് മുംബൈയിൽ വച്ച് അന്തരിച്ചു. 84 വയസ്സായിരുന്നു അദ്ദേഹത്തിന്. ഇന്ത്യയിലെ പ്രമുഖ ബിസിനസ്സ് നേതാക്കളിൽ ഒരാളായിരുന്നു അദ്ദേഹം. അദ്ദേഹത്തിന്റെ ജീവിതത്തിൽ നിന്ന് യുവാക്കൾക്ക് പാഠങ്ങൾ നേടാം, ഒരു മികച്ച ജോലി ചെയ്യാൻ എങ്ങനെയെന്ന്.",
+  "ok": true,
+  "tags_en": [
+   "Larsen & Toubro",
+   "Business Leader",
+   "Legacy"
+  ]
+ },
+ "beats": {
+  "cover": "BUSINESS LEGEND PASSES AWAY",
+  "cover_accent": "LEGEND",
+  "beats": [
+   {
+    "title": "WHO WAS AM NAIK",
+    "accent": "NAIK",
+    "query": "business leader portrait",
+    "en": "A legendary business leader is no more, AM Naik, Chairman Emeritus of Larsen & Toubro has passed away. He was 84 years old.",
+    "ml": "Oru legendary business leader ine, AM Naik, Larsen & Toubro Chairman Emeritus, 84 aayussinte pradhanam, Mumbaiyil nidhanamayyithu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "L&T company footage",
+    "en": "But actually, his legacy spans six decades, a veteran of the company he led.",
+    "ml": "Pinne, athu thanne, avarude legacy 6 dasakangalilpeechedulla, companyte veteran aayirunnu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "Mumbai cityscape",
+    "en": "He passed away in Mumbai, leaving behind a remarkable career.",
+    "ml": "Mumbaiyil avare nidhanamayyithu, ashakarayamaya career orma undaakki."
+   },
+   {
+    "title": "HIS LEGACY",
+    "accent": "LEGACY",
+    "query": "L&T construction site",
+    "en": "AM Naik's legacy is one of leadership and dedication, inspiring generations to come.",
+    "ml": "AM Naikude legacy leadershipum dedicationum aanu, varthamanangalum prerna edukkum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in discussion",
+    "en": "This news is significant as it marks the end of an era for one of India's leading business figures, a lesson for young Indians.",
+    "ml": "Itha samacharam mahatvapoornam aanu, Indiayle leading business figuresile oru yugathinte avasananu, young Indiansine ullathu oru padam."
+   },
+   {
+    "title": "LESSON FOR US",
+    "accent": "US",
+    "query": "young Indians working",
+    "en": "Young Indians can learn from his long and illustrious career, a true inspiration.",
+    "ml": "Young Indians avarude valiya careeril ninnu padikkam, oru yathartha prerna."
+   }
+  ],
+  "ml_ok": false
+ }
+}

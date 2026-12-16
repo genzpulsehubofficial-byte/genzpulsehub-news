@@ -1,0 +1,89 @@
+{
+ "id": "eead7eaa25c3",
+ "created": "2026-12-16T20:57:03+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/milma-rs-10-milk-price-hike-kerala-fodder-subsidy-lopfto6a",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Milk Price Hike Proposed",
+  "hook": "Get ready to pay more for milk in Kerala",
+  "what": "Milma has proposed a price hike for milk in Kerala. The company has also suggested an alternative plan. This plan includes a subsidy for dairy farmers if the price hike is not approved.",
+  "why": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala. Young Indians should be aware of the potential changes in the dairy industry.",
+  "tags": [
+   "milk price",
+   "Kerala news",
+   "dairy farmers"
+  ]
+ },
+ "ml": {
+  "headline": "പാലിന്റെ വില ഉയരുമോ",
+  "hook": "പാലിന്റെ വില കൂടുന്നതിനെ കുറിച്ച് അറിയൂ",
+  "what": "മിൽമ പാലിന്റെ വില ഉയർത്താൻ ആവശ്യപ്പെട്ടിരിക്കുന്നു. കന്നുകാലി കർഷകരുടെ പിന്തുണയ്ക്ക് ഒരു പദ്ധതിയും അവർ മുന്നോട്ട് വച്ചിട്ടുണ്ട്.",
+  "why": "പാലിന്റെ വില ഉയർത്തലും പദ്ധതിയും കേരളത്തിലെ പാലിന്റെ വിലയെയും കന്നുകാലി കർഷകരെയും ബാധിക്കും. ഇതെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അറിയാവുന്നത് നന്നായിരിക്കും.",
+  "tags": [
+   "പാലിന്റെ വില",
+   "കേരള വാർത്ത",
+   "കന്നുകാലി കർഷകർ"
+  ],
+  "say": "പാലിന്റെ വില ഉയരുമോ എന്നറിയാം. മിൽമ പാലിന്റെ വില ഉയർത്താൻ ആവശ്യപ്പെട്ടിരിക്കുന്നു. കന്നുകാലി കർഷകരുടെ പിന്തുണയ്ക്ക്, ഒരു പദ്ധതി അവർ മുന്നോട്ട് വച്ചിട്ടുണ്ട്. ഇത് കേരളത്തിലെ പാലിന്റെ വിലയെയും കന്നുകാലി കർഷകരെയും ബാധിക്കും. അതുകൊണ്ട്, ഇതെക്കുറിച്ച് നമുക്ക് അറിയാനും ചിന്തിക്കാനും കഴിയാം.",
+  "ok": true,
+  "tags_en": [
+   "milk price",
+   "Kerala news",
+   "dairy farmers"
+  ]
+ },
+ "beats": {
+  "cover": "MILK PRICE SHOCK",
+  "cover_accent": "SHOCK",
+  "beats": [
+   {
+    "title": "MILK PRICE HIKE",
+    "accent": "HIKE",
+    "query": "milk packets shop",
+    "en": "Get ready to pay more for milk in Kerala. Milma has proposed a price hike for milk.",
+    "ml": "Keralathile paalinte vilambara, Milma paalinte vilavilakku aavashyapetta undu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "dairy farmer field",
+    "en": "But actually, the company has also suggested an alternative plan to support dairy farmers.",
+    "ml": "Ennaal, company oru alternative planum dairy farmersine support cheyyanundu."
+   },
+   {
+    "title": "THE ALTERNATIVE",
+    "accent": "ALTERNATIVE",
+    "query": "dairy farm cows",
+    "en": "This plan includes a subsidy for dairy farmers if the price hike is not approved.",
+    "ml": "Price hike approve cheythillaengil dairy farmersine subsidy undu, ennathu planil undu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students drinking milk",
+    "en": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala.",
+    "ml": "Vilavilakku, alternative plan Keralathile paalinte vilavum dairy farmersine prabhavam cheythu."
+   },
+   {
+    "title": "YOU AND MILK",
+    "accent": "YOU",
+    "query": "young girl drinking milk",
+    "en": "Young Indians should be aware of the potential changes in the dairy industry.",
+    "ml": "Young Indians paaludayogikkunna dairy industryle ullathu marupadiyum arinjukkenda."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "news on iPhone",
+    "en": "Stay informed about the latest updates on the milk price hike proposal.",
+    "ml": "Paalinte vilavilakku proposalude latest updates arinjukkenda, informed aakkam."
+   }
+  ],
+  "ml_ok": false
+ }
+}
