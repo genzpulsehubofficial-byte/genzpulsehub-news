@@ -1,0 +1,88 @@
+{
+ "id": "5a1f9e8c9182",
+ "created": "2026-12-17T03:04:32+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Forbes",
+ "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEFMR2YwbG9TVmZFUHRaQkRqaGFhZUd2aUtWckpJeVpUVDBtZmV3ZGFFWm1aamhLNVU5ZklxOUtFN05MbnZOd2FOVWltclkxWnJZcGpyM0NVRmIzTlZJeXlpa1Y4MVQtb19pakt1Qm14NlFfWV9SNFJZMUN6RVp5bUFUcWVSc1RoZFZ4SUVkODJzTTBRMWJTZl81QkplaUJUNEY4WGlkbUtjelBKWjZTanNjUC1LV1FUWHhrcA?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Critics Not All Against Avengers: Doomsday, Says Forbes",
+  "hook": "Fans think critics hate the new MCU film, but the picture is more mixed.",
+  "what": "Multiple outlets such as IndieWire, The Verge, BBC and Variety published reviews of the MCU title Avengers: Doomsday. The film received comments ranging from “disappointing” to “messy but diverting”. Forbes points out that the idea of a uniform critic backlash is inaccurate.",
+  "why": "Young viewers should look beyond fan chatter and read actual reviews before deciding to watch. It helps avoid missing a movie that might still be worth a try.",
+  "tags": [
+   "Avengers",
+   "MCU",
+   "movieReviews",
+   "GenZ",
+   "entertainment"
+  ]
+ },
+ "ml": {
+  "headline": "Avengers: Doomsday-ക്കെതിരെ എല്ലാ critics-ഉം തിരിഞ്ഞിട്ടില്ലെന്ന് Forbes",
+  "hook": "പുതിയ MCU സിനിമയെ വിമർശകർ ഒന്നടങ്കം എതിർക്കുന്നുവെന്നാണ് fans കരുതുന്നത്, എന്നാൽ കാര്യങ്ങൾ അങ്ങനെയല്ല.",
+  "what": "IndieWire, The Verge, BBC, Variety തുടങ്ങിയവരുടെ Avengers: Doomsday reviews പുറത്തുവന്നു. സിനിമ 'ഗംഭീരമല്ല' എന്നതുമുതൽ 'കുറവുകളുണ്ടെങ്കിലും ആകർഷകമാണ്' എന്നതുവരെ വ്യത്യസ്ത അഭിപ്രായങ്ങളാണ് ഇവർ പങ്കുവെച്ചത്. വിമർശകരെല്ലാം ഒരേപോലെ negative ആണെന്ന ധാരണ തെറ്റാണെന്ന് Forbes വ്യക്തമാക്കുന്നു.",
+  "why": "Fans പറയുന്നത് മാത്രം വിശ്വസിക്കാതെ, യഥാർത്ഥ reviews വായിച്ചുനോക്കി സിനിമ കാണണോ എന്ന് തീരുമാനിക്കാം. സിനിമയെ കൃത്യമായി വിലയിരുത്താൻ ഇത് സഹായിക്കും.",
+  "tags": [
+   "Avengers",
+   "MCU",
+   "movieReviews",
+   "GenZ",
+   "entertainment"
+  ],
+  "say": "പുതിയ MCU സിനിമയെ വിമർശകർ ഒന്നടങ്കം തള്ളിപ്പറഞ്ഞെന്നാണ് കരുതിയതെങ്കിൽ, തെറ്റി! Avengers: Doomsday-ക്കെതിരെ എല്ലാ critics-ഉം തിരിഞ്ഞിട്ടില്ലെന്ന് Forbes വ്യക്തമാക്കുന്നു. IndieWire, The Verge, BBC, Variety തുടങ്ങിയവരുടെ reviews ഇപ്പോൾ പുറത്തുവന്നിട്ടുണ്ട്. സിനിമ അത്ര ഗംഭീരമല്ലെന്ന് ചിലർ പറയുമ്പോൾ, കുറവുകളുണ്ടെങ്കിലും കണ്ടിരിക്കാൻ നല്ലതാണെന്ന് മറ്റു ചിലർ പറയുന്നു. വിമർശകരെല്ലാം ഒരേപോലെ negative ആണെന്ന ധാരണ തെറ്റാണെന്നാണ് Forbes പറയുന്നത്. അതുകൊണ്ട് fans പറയുന്ന കേട്ടുകേൾവികൾ മാത്രം വിശ്വസിക്കാതെ, യഥാർത്ഥ reviews വായിച്ച് സിനിമ കാണണോ എന്ന് സ്വയം തീരുമാനിക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "MCU",
+   "movieReviews",
+   "GenZ",
+   "entertainment"
+  ]
+ },
+ "beats": {
+  "cover": "NOT ALL CRITICS HATE IT",
+  "cover_accent": "HATE",
+  "beats": [
+   {
+    "title": "CRITICS HATE IT?",
+    "accent": "HATE",
+    "query": "movie theater crowd",
+    "en": "Fans are convinced every critic slammed Avengers: Doomsday.",
+    "ml": "Fans കരുതുന്നു എല്ലാ ക്രിട്ടിക്കുകളും Avengers: Doomsday നെ നിന്ദിച്ചു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "newspaper headlines",
+    "en": "But actually, reviews are far from unanimous.",
+    "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, അവലോകനങ്ങൾ ഒരേപോലെയല്ല."
+   },
+   {
+    "title": "MIXED REVIEWS",
+    "accent": "MIXED",
+    "query": "media logos",
+    "en": "Outlets like IndieWire, The Verge, BBC and Variety called it disappointing, messy but diverting, and more.",
+    "ml": "IndieWire, The Verge, BBC, Variety പോലുള്ള മാധ്യമങ്ങൾ അത് ‘disappointing’, ‘messy but diverting’ എന്നിങ്ങനെ വിവരണം ചെയ്തു."
+   },
+   {
+    "title": "FORBES FACT",
+    "accent": "FORBES",
+    "query": "forbes logo",
+    "en": "Forbes notes the myth of a uniform critic backlash is simply wrong.",
+    "ml": "Forbes പറയുന്നു, എല്ലാ ക്രിട്ടിക്കുകളും ഒരേ രീതിയിൽ പ്രതികരിച്ചെന്ന ആശയം തെറ്റാണ്."
+   },
+   {
+    "title": "WATCH SMART",
+    "accent": "SMART",
+    "query": "teenagers watching",
+    "en": "So before you decide, read the actual reviews – you might find a film worth your time.",
+    "ml": "അതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് അവലോകനങ്ങൾ വായിക്കുക – നിങ്ങൾക്ക് സമയം ചെലവഴിക്കാൻ മൂല്യമുള്ള സിനിമ കണ്ടെത്താം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

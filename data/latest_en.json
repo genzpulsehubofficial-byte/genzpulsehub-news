@@ -1,5 +1,224 @@
 [
  {
+  "id": "5a1f9e8c9182",
+  "created": "2026-12-17T03:04:32+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Forbes",
+  "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEFMR2YwbG9TVmZFUHRaQkRqaGFhZUd2aUtWckpJeVpUVDBtZmV3ZGFFWm1aamhLNVU5ZklxOUtFN05MbnZOd2FOVWltclkxWnJZcGpyM0NVRmIzTlZJeXlpa1Y4MVQtb19pakt1Qm14NlFfWV9SNFJZMUN6RVp5bUFUcWVSc1RoZFZ4SUVkODJzTTBRMWJTZl81QkplaUJUNEY4WGlkbUtjelBKWjZTanNjUC1LV1FUWHhrcA?oc=5",
+  "headline": "Critics Not All Against Avengers: Doomsday, Says Forbes",
+  "hook": "Fans think critics hate the new MCU film, but the picture is more mixed.",
+  "what": "Multiple outlets such as IndieWire, The Verge, BBC and Variety published reviews of the MCU title Avengers: Doomsday. The film received comments ranging from “disappointing” to “messy but diverting”. Forbes points out that the idea of a uniform critic backlash is inaccurate.",
+  "why": "Young viewers should look beyond fan chatter and read actual reviews before deciding to watch. It helps avoid missing a movie that might still be worth a try.",
+  "tags": [
+   "Avengers",
+   "MCU",
+   "movieReviews",
+   "GenZ",
+   "entertainment"
+  ],
+  "beats": {
+   "cover": "NOT ALL CRITICS HATE IT",
+   "cover_accent": "HATE",
+   "beats": [
+    {
+     "title": "CRITICS HATE IT?",
+     "accent": "HATE",
+     "query": "movie theater crowd",
+     "en": "Fans are convinced every critic slammed Avengers: Doomsday.",
+     "ml": "Fans കരുതുന്നു എല്ലാ ക്രിട്ടിക്കുകളും Avengers: Doomsday നെ നിന്ദിച്ചു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "newspaper headlines",
+     "en": "But actually, reviews are far from unanimous.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, അവലോകനങ്ങൾ ഒരേപോലെയല്ല."
+    },
+    {
+     "title": "MIXED REVIEWS",
+     "accent": "MIXED",
+     "query": "media logos",
+     "en": "Outlets like IndieWire, The Verge, BBC and Variety called it disappointing, messy but diverting, and more.",
+     "ml": "IndieWire, The Verge, BBC, Variety പോലുള്ള മാധ്യമങ്ങൾ അത് ‘disappointing’, ‘messy but diverting’ എന്നിങ്ങനെ വിവരണം ചെയ്തു."
+    },
+    {
+     "title": "FORBES FACT",
+     "accent": "FORBES",
+     "query": "forbes logo",
+     "en": "Forbes notes the myth of a uniform critic backlash is simply wrong.",
+     "ml": "Forbes പറയുന്നു, എല്ലാ ക്രിട്ടിക്കുകളും ഒരേ രീതിയിൽ പ്രതികരിച്ചെന്ന ആശയം തെറ്റാണ്."
+    },
+    {
+     "title": "WATCH SMART",
+     "accent": "SMART",
+     "query": "teenagers watching",
+     "en": "So before you decide, read the actual reviews – you might find a film worth your time.",
+     "ml": "അതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് അവലോകനങ്ങൾ വായിക്കുക – നിങ്ങൾക്ക് സമയം ചെലവഴിക്കാൻ മൂല്യമുള്ള സിനിമ കണ്ടെത്താം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "b0e01349c5fe",
+  "created": "2026-12-17T03:05:37+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpMczF5ZkR3MEdhRDlfRnF6WW82M1plek1mZU9tbWc4VlRMZDlfX01ONXhOWW53TmlzQ0pNdEZfUkNaT3JGZ0hXdXN4cngydlMyRnFFMURYY0NLU0FoUzE3VjZFWFJGMlEyMjJzYkIyUWZJdHRtNVg3NjFsZFNmS3RrbXFoUHZG?oc=5",
+  "headline": "Idupu Kayitham Success",
+  "hook": "New movie gets grand success congratulations",
+  "what": "Idupu Kayitham movie has achieved grand success. The team received congratulations from a popular actor. The movie's success is being discussed in various media outlets.",
+  "why": "The success of Idupu Kayitham matters to young Indians as it shows the potential of new movies. It is worth checking out what the movie is about and why it is being talked about.",
+  "tags": [
+   "Idupu Kayitham",
+   "movie success",
+   "new release",
+   "entertainment news"
+  ]
+ },
+ {
+  "id": "54d65ad4561f",
+  "created": "2026-12-17T03:06:30+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Indian Express",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWEw1RzdydmRTZG5hV1RldVhsMXhnek9aVDdxT2hlSzRDeXZ4c2gzZXdYbURxa05nTGRIdG8zXzF5TlJCcm14bnBmUVBJR0xSRzZPS2NkbXhMSWtYak5UWFRVcGt2ZlpWSmJkd3Q5Y0V0ZDBuVDJxeERUQUdOS2FYeXJUQ3REM1JOalctU2JsVEx0bUhtN2x2VnFUWGt4R25jdGRDWngxaVlRQmV6d3dSaFRUakRuWTdULXRfazhBSFJKalI0Rnc0LUlocGVXc3ByXzQyRWRFU3DSAd8BQVVfeXFMTUhTdEYzVGkyd3Z5LUtEc21tX3RLeDNVYWNUakJ3emYxRDUtU1AzYjRDMG1FQnU2NFJMcEE4RzVGS1FsR09rdHBnX2Z2YlFRT1g4UklNTllqV1hzRWJmT0NqUVFSZUs3RWpDWjAxVnh0dGphRy1jWFo1MEF5ZXVDRXM2STlLZnJ4ZGxJMnMzRWF1Vl9YeVNiNWQ4REd2bUJvMnUwNDJKX1NEdmIxTFRuZWZxZjBlaUxWOXV1cGQwNHB3NkZHWXBxd1l3d01aa1hpUVdqZjBPb21idncwN2I4dw?oc=5",
+  "headline": "IPL Auction 2027 Sees Record Breakers",
+  "hook": "New faces and records made at the IPL auction",
+  "what": "The IPL Auction 2027 saw new names added to the register and some players removed. Record-breaking players were sold, including an uncapped player. Last-minute additions also joined the auction list.",
+  "why": "The IPL auction is significant for young Indian cricket fans as it shapes the teams for the upcoming season. Fans can look forward to seeing new talent in action.",
+  "tags": [
+   "IPL Auction",
+   "Cricket",
+   "New Players",
+   "Record Breakers",
+   "Sports"
+  ],
+  "beats": {
+   "cover": "RECORD BREAKING IPL",
+   "cover_accent": "BREAKING",
+   "beats": [
+    {
+     "title": "NEW FACES EMERGE",
+     "accent": "EMERGE",
+     "query": "cricket players auction",
+     "en": "The IPL Auction 2027 saw new names added to the register, and some players were removed. This year's auction was one to watch.",
+     "ml": "IPL Auction 2027, puthiya peygambharude registryil chernnu, chilarum remove aayi. Ithu varshathu auction valare interesting aayi."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised cricket fans",
+     "en": "But actually, it was the record-breaking players who stole the show, including an uncapped player. The bidding was fierce.",
+     "ml": "Pakshe, actually, record breaking players aanu show tile chaithu, athil uncapped player umundu. Bidding valare fierce aayi."
+    },
+    {
+     "title": "LAST MINUTE ADDITIONS",
+     "accent": "ADDITIONS",
+     "query": "cricket players list",
+     "en": "Last-minute additions also joined the auction list, making it even more exciting. The teams were eager to grab the best players.",
+     "ml": "Last minute additions umayum auction listil chernnu, avar ivalkku valare exciting aayi. Teams best playersine grab cheyyan eager aayirunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young cricket fans",
+     "en": "The IPL auction is significant for young Indian cricket fans as it shapes the teams for the upcoming season. Fans can look forward to seeing new talent in action.",
+     "ml": "IPL auction young Indian cricket fansine significant aayi, upcoming season teamsine shape cheyyunnu. Fans puthiya talentine actionil kanekkkaan look forward cheyyam."
+    },
+    {
+     "title": "THE FUTURE LOOKS BRIGHT",
+     "accent": "BRIGHT",
+     "query": "cricket stadium crowd",
+     "en": "With new faces and record-breakers, the future of IPL looks bright. Get ready for an exciting season.",
+     "ml": "Puthiya peygambharum, record breakers umayum, IPLnte future bright aayi. Exciting seasonine get ready cheyyu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "bba0b4a3b03b",
+  "created": "2026-12-17T03:07:13+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/3-nepalese-un-peacekeepers-in-syria-killed-in-israeli-shelling-indian-soldiers-safe-12474877#publisher=newsstand",
+  "headline": "UN Peacekeepers Killed In Syria",
+  "hook": "Indian soldiers escape harm in deadly attack",
+  "what": "Three Nepalese UN peacekeepers were killed in an attack in Syria. The peacekeepers were part of the UNDOF mission. Indian soldiers are also part of this mission.",
+  "why": "The incident highlights the risks faced by peacekeepers in conflict zones. Indian soldiers are safe, but the attack is a concern for those with family members in similar missions.",
+  "tags": [
+   "Syria",
+   "UN Peacekeepers",
+   "India",
+   "Nepal",
+   "Conflict"
+  ]
+ },
+ {
+  "id": "c958c4d0f87e",
+  "created": "2026-12-17T03:08:03+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "headline": "State AGs Act On AI Safety",
+  "hook": "Top lawyers take matters into their own hands on AI",
+  "what": "State attorneys general are using existing laws to stop potentially dangerous AI development. They are invoking laws related to negligence and public nuisance. This approach allows them to take action without waiting for new legislation.",
+  "why": "This move is important for young Indians as it shows how existing laws can be used to address new technologies. It's a reminder to stay informed about the latest developments in AI and their potential impact.",
+  "tags": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Law"
+  ],
+  "beats": {
+   "cover": "AI SAFETY UNDER ATTACK",
+   "cover_accent": "SAFETY",
+   "beats": [
+    {
+     "title": "WHO CONTROLS AI?",
+     "accent": "CONTROLS",
+     "query": "lawyers in court",
+     "en": "Top lawyers are taking matters into their own hands when it comes to AI safety. They're using existing laws to stop potentially dangerous AI development.",
+     "ml": "AI സുരക്ഷയെ കുറിച്ച് ആരാണ് നിയന്ത്രിക്കുന്നത്. അവർ ഹാനികരമായ എഐ വികസനത്തെ തടയാൻ നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "law books on shelf",
+     "en": "But actually, they're invoking laws related to negligence and public nuisance to take action without waiting for new legislation.",
+     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, പുതിയ നിയമങ്ങൾക്ക് കാത്തിരിക്കാതെ പ്രവർത്തനങ്ങൾ ആരംഭിക്കാൻ അവർ അശ്രദ്ധ, പൊതു ക്രൂരത്വം എന്നിവയുമായി ബന്ധപ്പെട്ട നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
+    },
+    {
+     "title": "HOW IT WORKS",
+     "accent": "WORKS",
+     "query": "UPI payment on iPhone",
+     "en": "This approach allows state attorneys general to use existing laws to address new technologies like AI.",
+     "ml": "ഈ സമീപനം സംസ്ഥാന അറ്റോർണി ജനറലുകൾക്ക് എഐ പോലുള്ള പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കാൻ അനുവദിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using app",
+     "en": "This move is important for young Indians as it shows how existing laws can be used to address new technologies.",
+     "ml": "ഇത് പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ എങ്ങനെ ഉപയോഗിക്കാം എന്ന് കാണിക്കുന്നതിനാൽ ഇത് യുവ ഇന്ത്യാക്കാർക്ക് പ്രധാനമാണ്."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "news on iPhone",
+     "en": "It's a reminder to stay informed about the latest developments in AI and their potential impact.",
+     "ml": "എഐ യുടെ ഏറ്റവും പുതിയ വികസനങ്ങളെയും അവയുടെ സാധ്യമായ സ്വാധീനത്തെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കാൻ ഇത് ഓർമ്മപ്പെടുത്തുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d86fd5c06513",
   "created": "2026-12-16T23:32:41+05:30",
   "category": "headlines",
@@ -2121,323 +2340,6 @@
      "query": "stressed trader monitor",
      "en": "Trading around major economic announcements can pay off, but short-term bets carry steep risks.",
      "ml": "വൻ സാമ്പത്തിക അനൗൺസ്‌മെന്റുകളിൽ നിന്ന് പെട്ടെന്ന് നേട്ടമുണ്ടാക്കാം, പക്ഷേ ഇത്തരം ഷോർട്ട് ടേം ബെറ്റുകളിൽ വലിയ റിസ്കുണ്ട്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "5c7d6df599c4",
-  "created": "2026-12-13T00:57:40+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/bsf-foils-infiltration-bid-by-suspected-terrorists-along-j-ks-samba-border-101797096607095.html",
-  "headline": "BSF Foils Infiltration Attempt Along Border In Jammu And Kashmir",
-  "hook": "Security forces quickly took action after spotting suspicious movement near the border.",
-  "what": "The Border Security Force foiled an infiltration bid by suspected terrorists along the border in Jammu and Kashmir. Troops detected movement in the Ghagwal area of Samba district. Upon noticing the activity, security personnel opened fire.",
-  "why": "Keeping track of border updates helps citizens stay informed about national security and ongoing defense operations.",
-  "tags": [
-   "BSF",
-   "JammuAndKashmir",
-   "NationalSecurity",
-   "IndiaNews"
-  ],
-  "beats": {
-   "cover": "BORDER INTRUSION STOPPED!",
-   "cover_accent": "STOPPED",
-   "beats": [
-    {
-     "title": "MYSTERIOUS MOVEMENT?",
-     "accent": "MYSTERIOUS",
-     "query": "border patrol",
-     "en": "A sudden, unexplained movement was spotted near the India‑Pakistan border in Jammu and Kashmir.",
-     "ml": "Jammu‑Kashmir‑ലെ ഇന്ത്യ‑പാകിസ്താൻ അതിർത്തിയിൽ ഒരു അപ്രതീക്ഷിത ചലനം കണ്ടു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "soldiers on watch",
-     "en": "It wasn’t wildlife – it was a group of suspected terrorists trying to slip across.",
-     "ml": "അത് മൃഗങ്ങൾ അല്ല, അതിർത്തി കടക്കാൻ ശ്രമിച്ച സംശയിത ഭീകരർ ആയിരുന്നു."
-    },
-    {
-     "title": "DETECTED FAST",
-     "accent": "FAST",
-     "query": "radar detection",
-     "en": "BSF troops in Ghagwal, Samba district, spotted the movement and raised the alarm.",
-     "ml": "Samba ജില്ലയിലെ ഘഗ്വാൽ‑ൽ BSF സൈന്യം ആ ചലനം കണ്ടു, അലാറം ഉയർത്തി."
-    },
-    {
-     "title": "OPENED FIRE",
-     "accent": "FIRE",
-     "query": "soldiers firing",
-     "en": "Within seconds, they opened fire, stopping the infiltration attempt.",
-     "ml": "കുറച്ച് നിമിഷങ്ങൾക്കുള്ളിൽ അവർ തീയിൽ ചുമത്തി, ചോരൽ ശ്രമം നിർത്തി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "national security",
-     "en": "Every such alert keeps our borders safe and reminds us why national security is everyone's concern.",
-     "ml": "ഇത്തരമൊരു ജാഗ്രത നമ്മുടെ അതിർത്തി സുരക്ഷിതമാക്കുന്നു, രാജ്യ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4ebfdd93c6f4",
-  "created": "2026-12-13T00:58:20+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Times of India",
-  "source_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNTjdjQVpYMVhXa3FEVUUxN0NiUFgzcmFKR2NYMFpUY1oxWHZmUUdLT3h1aEVndGlTd3lhLW13STJ1LU1lM0E0MFNmWG4wb2EzQnZCdEZlQXZ5R2JrZDBETXRMdF9YNFA5aXRfZ3FZaGhwNGNrdDYyM2R2ZkM1U0FGWWFoMzRxXzAxbWZWRVMyUVl3MUVJdjVwdmRqMU52SW9KNjVwZmVoU1k2bnVJUUZ6Q19CNTU3cm5DUFdMcTFoeWdTWDlfMkVoZnRZU3RnSV9uNTBvQVR5dl9ZYjB1aFBxelJ3NnRYclZwOVo3a1VPUmlJUTBOQmp2MUV4cmlKbm0yZ3ZKdE1rbGU2ZGY4SXpWaXF3Z0ZxalNKUHhNVC1NVW9lN21CUU5VcDVXNlU0RnpuYnYxQXo5TFBpSmc2aUd4WWI4WmZYUmxpTXNZZXdEYzJVX3Q2UHREaQ?oc=5",
-  "headline": "Angelina Jolie Rocks a Maang Teeka at Red Carpet Event",
-  "hook": "Hollywood superstar Angelina Jolie just served pure desi glam on the red carpet!",
-  "what": "Angelina Jolie turned heads at an event by rocking a traditional Indian maang teeka. She paired the sparkling hair accessory with a flowy, kaftan-style outfit.",
-  "why": "Seeing global stars experiment with traditional Indian jewelry shows how desi aesthetics are making waves on international red carpets.",
-  "tags": [
-   "AngelinaJolie",
-   "DesiFashion",
-   "MaangTeeka",
-   "RedCarpet"
-  ],
-  "beats": {
-   "cover": "HOLLYWOOD'S DESI MOMENT?",
-   "cover_accent": "DESI",
-   "beats": [
-    {
-     "title": "DESI GLAM?",
-     "accent": "DESI",
-     "query": "red carpet glamour",
-     "en": "Did you know a Hollywood icon just wore a traditional Indian maang teeka on the red carpet?",
-     "ml": "നിങ്ങൾക്കറിയാമോ, ഒരു ഹോളിവുഡ് ഐക്കൺ റെഡ് കാർപ്പറ്റിൽ പരമ്പരാഗത ഇന്ത്യൻ മാങ്ങ ടീക്കാ ധരിച്ചിട്ടുണ്ടെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "angelina jolie maang teeka",
-     "en": "But actually, it was Angelina Jolie who chose the sparkling maang teeka for her look.",
-     "ml": "പക്ഷേ, അത് ആംഗലീന ജോളി തന്നെയാണ് മാങ്ങ ടീക്കാ തിരഞ്ഞെടുക്കിയത്."
-    },
-    {
-     "title": "WHAT SHE WORE",
-     "accent": "WORE",
-     "query": "kaftan outfit runway",
-     "en": "She paired the teeka with a flowy, kaftan‑style dress that draped elegantly.",
-     "ml": "അവൾ അതിനെ ഫ്ലോയ്, കഫ്താൻ‑സ്റ്റൈൽ ഡ്രസ്സുമായി ചേർത്തു, അതിന്റെ ഡ്രാപ്പ് അതിസുന്ദരമായിരുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "global fashion influence",
-     "en": "Seeing a global star embrace Indian jewelry shows that desi aesthetics are going mainstream worldwide.",
-     "ml": "ഗ്ലോബൽ സ്റ്റാർ ഇന്ത്യൻ ജ്വല്ലറി സ്വീകരിക്കുന്നത്, ദെസി എസ്തറ്റിക്സ് ലോകമെമ്പാടും ട്രെൻഡായി മാറുന്നുവെന്നു കാണിക്കുന്നു."
-    },
-    {
-     "title": "YOUR STYLE TIP",
-     "accent": "STYLE",
-     "query": "teen fashion accessories",
-     "en": "So next time you style a party outfit, add a bold accessory like a maang teeka for that extra wow factor.",
-     "ml": "അതിനാൽ, നിങ്ങളുടെ അടുത്ത പാർട്ടി ലുക്കിൽ ഒരു മാങ്ങ ടീക്കാ പോലുള്ള ധൈര്യമായ ആക്‌സസറി ചേർത്ത്, എല്ലാവരുടെയും ശ്രദ്ധ പിടിച്ചുപറ്റൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "7d063d70ee36",
-  "created": "2026-12-13T00:58:30+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSERXa1Fpd2RkSWMwY05aeFIyVVh3OUN3OURfUHVuTEZHREJXV2YzdUpkS0hEcHdOUDdUVnl5MnZ2VHFCTWFwWlVycUxfaTBMRVpIQjh0Vzk1VlhENHZSVkctSWhvRUJpVEt0TjlIaENRdjI4S3g2dDQ2ME1ORmN0anh0bnV6THFu?oc=5",
-  "headline": "Idupu Kayitham sees steady Day‑2 earnings, mixed reviews",
-  "hook": "Telugu teens, the new marriage drama is drawing attention",
-  "what": "The Telugu film Idupu Kayitham reported its box‑office takings for the second day. Critics highlighted strong performances by Priyadarshi and Naga Durga, while some felt the story offered little new. The lead actor thanked the audience for their support.",
-  "why": "Young viewers can gauge current trends in regional cinema and decide if the film’s themes resonate with them. Checking reviews before watching can help pick movies that match personal taste.",
-  "tags": [
-   "IdupuKayitham",
-   "TeluguCinema",
-   "BoxOffice",
-   "MovieReviews",
-   "GenZ"
-  ],
-  "beats": {
-   "cover": "IS THIS TELUGU DRAMA A HIT?",
-   "cover_accent": "DRAMA",
-   "beats": [
-    {
-     "title": "NEW DRAMA ALERT?",
-     "accent": "DRAMA",
-     "query": "teens watching movie",
-     "en": "Telugu teens, a fresh marriage drama is buzzing online.",
-     "ml": "Telugu teenmar, oru puthiya vivaham drama online‑um buzz aayi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "box office numbers",
-     "en": "But actually, its day‑two earnings are just steady, not explosive.",
-     "ml": "Pakshe, nischayam, day‑2 earnings steady aayi, explosion alla."
-    },
-    {
-     "title": "MIXED REVIEWS",
-     "accent": "MIXED",
-     "query": "movie critics panel",
-     "en": "Critics praised Priyadarshi and Naga Durga’s performances.",
-     "ml": "Critics Priyadarshi‑um Naga Durga‑um performance ne praise cheythu."
-    },
-    {
-     "title": "STORY GAP",
-     "accent": "STORY",
-     "query": "script pages",
-     "en": "Yet some felt the story didn’t bring anything new.",
-     "ml": "Paksha, chila reviewers story‑il puthiya vishayam illa enn paranju."
-    },
-    {
-     "title": "THANK YOU",
-     "accent": "THANK",
-     "query": "actor on stage",
-     "en": "The lead actor thanked fans for their support.",
-     "ml": "Lead actor fans‑ine supportinu thanks cheythu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers choosing movies",
-     "en": "So you can decide if this trend fits your taste before you hit the theater.",
-     "ml": "Pinne, ningalude taste‑inu suit aakumo enn decide cheyyan, cinema‑il pokunnathinu munpe."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "97dbe5d486aa",
-  "created": "2026-12-13T01:05:57+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/delhi-records-warmest-december-morning-in-15-years-for-2nd-day-straight-12454910#publisher=newsstand",
-  "headline": "Delhi's second straight warmest December morning in 15 years",
-  "hook": "Delhi's warmest December morning in 15 years has arrived again",
-  "what": "Delhi recorded its warmest December morning in 15 years. This was the second consecutive day. The IMD forecast mostly clear skies on Sunday.",
-  "why": "For young Indians in Delhi, this warm December morning record is the key update. Sunday's skies are forecast to be mostly clear.",
-  "tags": [
-   "Delhi",
-   "December",
-   "Weather",
-   "IMD",
-   "ClearSkies"
-  ],
-  "beats": {
-   "cover": "DELHI'S WINTER HEAT SPIKE",
-   "cover_accent": "HEAT",
-   "beats": [
-    {
-     "title": "WARMEST DEC MORNINGS?",
-     "accent": "WARMEST",
-     "query": "Delhi sunrise winter",
-     "en": "Did you know Delhi just hit its warmest December morning in 15 years?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, ഡെലിയിൽ 15 വർഷം കൊണ്ട് ഏറ്റവും ചൂടുള്ള ഡിസംബർ രാവിലെ വന്നതെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "temperature graph winter",
-     "en": "And it didn’t happen just once – it happened two days in a row.",
-     "ml": "ഇത് ഒരു ദിവസം മാത്രം അല്ല, രണ്ടുദിവസം തുടർച്ചയായി സംഭവിച്ചു."
-    },
-    {
-     "title": "WHAT'S HAPPENING?",
-     "accent": "WHAT'S",
-     "query": "weather radar Delhi",
-     "en": "The India Meteorological Department recorded the highest temperature for a December morning, breaking the 15‑year record.",
-     "ml": "ഇന്ത്യാ കാലാവസ്ഥ വകുപ്പ് ഡിസംബർ രാവിലത്തെ ഏറ്റവും ഉയർന്ന താപനില രേഖപ്പെടുത്തി, 15 വർഷത്തെ റെക്കോർഡ് തകർത്തു."
-    },
-    {
-     "title": "SKIES TODAY?",
-     "accent": "SKIES",
-     "query": "clear sky Delhi",
-     "en": "Good news – the forecast says mostly clear skies for Sunday.",
-     "ml": "നല്ല വാർത്ത – ഞായറാഴ്ചയ്ക്ക് പ്രധാനമായും തുറന്ന ആകാശം പ്രതീക്ഷിക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers Delhi park",
-     "en": "For Delhi teens, a warm, clear morning means you can ditch the heavy jacket and enjoy the day.",
-     "ml": "ഡെലിയുടെ ടെൻമാർക്ക്, ചൂടുള്ള തുറന്ന രാവിലെ ജാക്കറ്റ് ഒഴിവാക്കി ദിനം ആസ്വദിക്കാൻ കഴിയും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6f51de6ae5f8",
-  "created": "2026-12-12T17:31:27+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/had-abdul-ghaffar-khan-in-mind-rajendra-gautam-issues-fresh-apology-on-jinnah-remark/article71807601.ece",
-  "headline": "Gautam apologizes again, cites Abdul Ghaffar Khan over Jinnah comment",
-  "hook": "The Delhi minister clarifies his stance on a controversial historical figure.",
-  "what": "Delhi minister Rajendra Pal Gautam posted a new video apologising for his earlier remark about Muhammad Ali Jinnah. He said the comment was inspired by the legacy of Abdul Ghaffar Khan. He also stated that his party never supported the politics of Partition.",
-  "why": "Knowing how politicians address historic sensitivities helps young Indians stay informed about current debates. Keep an eye on official party statements for context.",
-  "tags": [
-   "politics",
-   "history",
-   "apology",
-   "India",
-   "youth"
-  ],
-  "beats": {
-   "cover": "DELHI MINISTER'S NEW APOLOGY",
-   "cover_accent": "APOLOGY",
-   "beats": [
-    {
-     "title": "WHAT DID HE SAY?",
-     "accent": "WHAT",
-     "query": "minister speech",
-     "en": "Delhi’s Rajendra Pal Gautam sparked debate with a remark about Muhammad Ali Jinnah.",
-     "ml": "Delhi‑ലെ Rajendra Pal Gautam Jinnah‑നെ കുറിച്ച് ഒരു അഭിപ്രായം പറഞ്ഞ് ചർച്ച സൃഷ്ടിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised reaction",
-     "en": "But actually, he later posted a video apologising for that comment.",
-     "ml": "പക്ഷേ, പിന്നീട് അദ്ദേഹം ആ അഭിപ്രായത്തിന് ക്ഷമാപണം ചെയ്യുന്ന ഒരു വീഡിയോ പോസ്റ്റ് ചെയ്തു."
-    },
-    {
-     "title": "APOLOGY VIDEO",
-     "accent": "APOLOGY",
-     "query": "video apology",
-     "en": "In the clip, Gautam says the remark was a mistake and asks for forgiveness.",
-     "ml": "വീഡിയോയിൽ Gautam ആ അഭിപ്രായം ഒരു പിഴവാണെന്ന്, ക്ഷമ ചോദിക്കുന്നു."
-    },
-    {
-     "title": "ABDUl'S LEGACY?",
-     "accent": "LEGACY",
-     "query": "Abdul portrait",
-     "en": "He claims the comment was inspired by the legacy of Abdul Ghaffar Khan, the ‘Frontier Gandhi’.",
-     "ml": "അദ്ദേഹം ആ അഭിപ്രായം ‘Frontier Gandhi’ എന്ന് അറിയപ്പെടുന്ന Abdul Ghaffar Khan‑ന്റെ പൈതൃകത്തിൽ നിന്നാണ് വന്നതെന്ന് പറയുന്നു."
-    },
-    {
-     "title": "PARTY'S STANCE",
-     "accent": "STANCE",
-     "query": "party rally",
-     "en": "Gautam also reminded that his party never supported the politics of Partition.",
-     "ml": "Gautam തന്റെ പാർട്ടി Partition‑ന്റെ രാഷ്ട്രീയത്തെ ഒരിക്കലും പിന്തുണച്ചിട്ടില്ലെന്ന് കൂടി ചൂണ്ടിക്കാട്ടി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students listening",
-     "en": "Understanding how leaders handle historic sensitivities keeps us informed about today’s political debates.",
-     "ml": "ചരിത്രത്തെക്കുറിച്ചുള്ള സംവേദനങ്ങൾ നേതാക്കൾ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു എന്ന് അറിയുന്നത്, ഇന്നത്തെ രാഷ്ട്രീയ ചർച്ചകളിൽ നമ്മെ അറിയിച്ചിരിക്കും."
     }
    ],
    "ml_ok": true

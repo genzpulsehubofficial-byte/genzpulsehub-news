@@ -1,0 +1,85 @@
+{
+ "id": "c958c4d0f87e",
+ "created": "2026-12-17T03:08:03+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "State AGs Act On AI Safety",
+  "hook": "Top lawyers take matters into their own hands on AI",
+  "what": "State attorneys general are using existing laws to stop potentially dangerous AI development. They are invoking laws related to negligence and public nuisance. This approach allows them to take action without waiting for new legislation.",
+  "why": "This move is important for young Indians as it shows how existing laws can be used to address new technologies. It's a reminder to stay informed about the latest developments in AI and their potential impact.",
+  "tags": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Law"
+  ]
+ },
+ "ml": {
+  "headline": "സംസ്ഥാന അഭിഭാഷകർ എഐ സുരക്ഷയിൽ പ്രവർത്തിക്കുന്നു",
+  "hook": "മുഖ്യ അഭിഭാഷകർ എഐ യെ കുറിച്ച് സ്വന്തം കൈകളിൽ എടുക്കുന്നു",
+  "what": "സംസ്ഥാന അഭിഭാഷകർ സാധ്യതയുള്ള അപകടകരമായ എഐ വികസനത്തെ തടയാൻ നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കുന്നു. അവർ അശ്രദ്ധ, പൊതു അസൌകര്യം എന്നിവയുമായി ബന്ധപ്പെട്ട നിയമങ്ങൾ ഉപയോഗിക്കുന്നു.",
+  "why": "ഇത് പുതിയ സാങ്കേതികവിദ്യകൾ കൈകാര്യം ചെയ്യാൻ നിലവിലുള്ള നിയമങ്ങൾ എങ്ങനെ ഉപയോഗിക്കാമെന്ന് കാണിക്കുന്നതിനാൽ ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. എഐ യുടെ ഏറ്റവും പുതിയ വികസനങ്ങളെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "എഐ",
+   "ടെക്ക്",
+   "സുരക്ഷ",
+   "നിയമം"
+  ],
+  "say": "സംസ്ഥാന അഭിഭാഷകർ എഐ യെ കുറിച്ച് സ്വന്തം കൈകളിൽ എടുക്കുന്നു. അപകടകരമായ എഐ വികസനങ്ങളെ തടയാൻ, നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കുന്നു. അശ്രദ്ധ, പൊതു അസൌകര്യം എന്നിവയുമായി ബന്ധപ്പെട്ട നിയമങ്ങൾ ഉപയോഗിക്കുന്നു. പുതിയ സാങ്കേതികവിദ്യകൾ കൈകാര്യം ചെയ്യാൻ, നിലവിലുള്ള നിയമങ്ങൾ എങ്ങനെ ഉപയോഗിക്കാമെന്ന് കാണിക്കുന്നതിനാൽ, യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രധാനമാണ്. എഐ യുടെ പുതിയ വികസനങ്ങളെക്കുറിച്ച് അറിവുള്ളതായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "AI",
+   "Tech",
+   "Safety",
+   "Law"
+  ]
+ },
+ "beats": {
+  "cover": "AI SAFETY UNDER ATTACK",
+  "cover_accent": "SAFETY",
+  "beats": [
+   {
+    "title": "WHO CONTROLS AI?",
+    "accent": "CONTROLS",
+    "query": "lawyers in court",
+    "en": "Top lawyers are taking matters into their own hands when it comes to AI safety. They're using existing laws to stop potentially dangerous AI development.",
+    "ml": "AI സുരക്ഷയെ കുറിച്ച് ആരാണ് നിയന്ത്രിക്കുന്നത്. അവർ ഹാനികരമായ എഐ വികസനത്തെ തടയാൻ നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "law books on shelf",
+    "en": "But actually, they're invoking laws related to negligence and public nuisance to take action without waiting for new legislation.",
+    "ml": "പക്ഷേ യാഥാർത്ഥ്യം, പുതിയ നിയമങ്ങൾക്ക് കാത്തിരിക്കാതെ പ്രവർത്തനങ്ങൾ ആരംഭിക്കാൻ അവർ അശ്രദ്ധ, പൊതു ക്രൂരത്വം എന്നിവയുമായി ബന്ധപ്പെട്ട നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "WORKS",
+    "query": "UPI payment on iPhone",
+    "en": "This approach allows state attorneys general to use existing laws to address new technologies like AI.",
+    "ml": "ഈ സമീപനം സംസ്ഥാന അറ്റോർണി ജനറലുകൾക്ക് എഐ പോലുള്ള പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കാൻ അനുവദിക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students using app",
+    "en": "This move is important for young Indians as it shows how existing laws can be used to address new technologies.",
+    "ml": "ഇത് പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ എങ്ങനെ ഉപയോഗിക്കാം എന്ന് കാണിക്കുന്നതിനാൽ ഇത് യുവ ഇന്ത്യാക്കാർക്ക് പ്രധാനമാണ്."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "news on iPhone",
+    "en": "It's a reminder to stay informed about the latest developments in AI and their potential impact.",
+    "ml": "എഐ യുടെ ഏറ്റവും പുതിയ വികസനങ്ങളെയും അവയുടെ സാധ്യമായ സ്വാധീനത്തെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കാൻ ഇത് ഓർമ്മപ്പെടുത്തുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}
