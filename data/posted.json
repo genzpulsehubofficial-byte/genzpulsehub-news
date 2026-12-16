@@ -3145,6 +3145,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:3067207460289682"
+  },
+  "d86fd5c06513": {
+   "at": "2026-12-16 20:29",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18410079571206363",
+   "facebook": "fb:1834699040986275"
   }
  }
 }
