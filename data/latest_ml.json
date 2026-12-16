@@ -1,5 +1,254 @@
 [
  {
+  "id": "d86fd5c06513",
+  "created": "2026-12-16T23:32:41+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
+  "headline": "പഞ്ചാബ്-ഹരിയാന ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസിനെ സുപ്രീം കോടതി ജഡ്ജിയാക്കാൻ കൊളീജിയം ശുപാർശ",
+  "hook": "സുപ്രീം കോടതിക്ക് ഉടൻ പുതിയൊരു ജഡ്ജിയെ ലഭിച്ചേക്കും.",
+  "what": "പഞ്ചാബ്-ഹരിയാന ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് അശ്വനി കുമാർ മിശ്രയെ സുപ്രീം കോടതി ജഡ്ജിയായി നിയമിക്കാൻ കൊളീജിയം ശുപാർശ ചെയ്തു. ഈ ശുപാർശ അംഗീകരിച്ചാൽ സുപ്രീം കോടതിയിലെ ജഡ്ജിമാരുടെ എണ്ണം 37 ആയി ഉയരും.",
+  "why": "ജഡ്ജിമാരുടെ എണ്ണം കൂടുന്നത് യുവാക്കളുമായി ബന്ധപ്പെട്ട നിയമപ്രശ്നങ്ങൾ വേഗത്തിൽ തീർക്കാൻ സഹായിക്കും. നിയമനത്തിലെ പുതിയ വിവരങ്ങൾക്കായി കാത്തിരിക്കാം.",
+  "tags": [
+   "SupremeCourt",
+   "Judiciary",
+   "India",
+   "LegalNews"
+  ],
+  "say": "സുപ്രീം കോടതിക്ക് ഉടൻ തന്നെ പുതിയൊരു ജഡ്ജിയെ കിട്ടിയേക്കും. പഞ്ചാബ്-ഹരിയാന ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് അശ്വനി കുമാർ മിശ്രയെ, സുപ്രീം കോടതി ജഡ്ജിയാക്കാൻ Collegium ശുപാർശ ചെയ്തു. ഈ ശുപാർശ അംഗീകരിച്ചാൽ, സുപ്രീം കോടതിയിലെ ജഡ്ജിമാരുടെ എണ്ണം 37 ആയി കൂടും. കോടതിയിൽ കൂടുതൽ ആളുകൾ വരുന്നത്, ചെറുപ്പക്കാരെ ബാധിക്കുന്ന നിയമപ്രശ്നങ്ങൾ വേഗത്തിൽ തീർപ്പാക്കാൻ സഹായിക്കും. ഇതിന്റെ പുതിയ updates ഉടൻ അറിയാം.",
+  "ok": true,
+  "tags_en": [
+   "SupremeCourt",
+   "Judiciary",
+   "India",
+   "LegalNews"
+  ],
+  "beats": {
+   "cover": "NEW SUPREME COURT JUDGE COMING?",
+   "cover_accent": "JUDGE",
+   "beats": [
+    {
+     "title": "A NEW JUDGE?",
+     "accent": "JUDGE",
+     "query": "supreme court building",
+     "en": "Could India's highest court be getting a new member very soon?",
+     "ml": "ഇന്ത്യയുടെ Supreme Court-ലേക്ക് ഉടൻ തന്നെ ഒരു പുതിയ ജഡ്ജി എത്തുമോ?"
+    },
+    {
+     "title": "THE BIG RECOMMENDATION",
+     "accent": "RECOMMENDATION",
+     "query": "courtroom judge gavel",
+     "en": "The collegium has recommended Ashwani Kumar Mishra, Chief Justice of the Punjab and Haryana High Court, to become a Supreme Court judge.",
+     "ml": "പഞ്ചാബ്-ഹരിയാന ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് Ashwani Kumar Mishra-യെ Supreme Court ജഡ്ജിയാക്കാൻ collegium ശുപാർശ ചെയ്തിരിക്കുകയാണ്."
+    },
+    {
+     "title": "STRENGTH RISES TO 37",
+     "accent": "37",
+     "query": "judges row bench",
+     "en": "If this recommendation is officially approved, the court's strength will rise to 37 judges.",
+     "ml": "ഈ ശുപാർശ അംഗീകരിക്കപ്പെട്ടാൽ, കോടതിയിലെ ആകെ ജഡ്ജിമാരുടെ എണ്ണം 37 ആയി ഉയരും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students using laptops",
+     "en": "A larger bench can speed up key decisions on youth issues, like education and digital rights.",
+     "ml": "കൂടുതൽ ജഡ്ജിമാർ ഉണ്ടാകുന്നത് വിദ്യാഭ്യാസം, digital rights എന്നിവ പോലുള്ള നമ്മളെ ബാധിക്കുന്ന വിഷയങ്ങളിൽ വേഗത്തിൽ തീരുമാനമെടുക്കാൻ സഹായിക്കും."
+    },
+    {
+     "title": "WATCH FOR UPDATES",
+     "accent": "UPDATES",
+     "query": "person reading phone",
+     "en": "Keep an eye out for updates on this important appointment.",
+     "ml": "ഈ നിയമനത്തെക്കുറിച്ചുള്ള പുതിയ വാർത്തകൾക്കായി കാത്തിരിക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "6f9f1104b2e1",
+  "created": "2026-12-16T23:32:59+05:30",
+  "category": "trending",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html",
+  "headline": "EU വൈൻ വിലകൾ ഇന്ത്യയിൽ കുറയും, വ്യാപാര ഉടമ്പടി ശേഷം",
+  "hook": "യൂറോപ്യൻ വൈൻ ഇനി കൂടുതൽ സുലഭം ആകാം.",
+  "what": "പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡി സാന്നിധ്യത്തിൽ, ബ്രസ്സല്സിൽ ഇന്ത്യ-യൂറോപ്യൻ യൂണിയൻ ഫ്രീ ട്രേഡ് ഉടമ്പടി ഒപ്പുവെച്ചു. ഈ കരാർ 2027-ൽ പ്രാബല്യത്തിൽ വരും. ഇതോടെ യൂറോപ്യൻ വൈൻ ഇറക്കുമതിയുടെ ശുല്കം കുറയും.",
+  "why": "വൈൻ വിലകൾ കുറഞ്ഞാൽ യുവാക്കൾക്കും റസ്റ്റോറന്റുകൾക്കും കൂടുതൽ തിരഞ്ഞെടുപ്പുകൾ ലഭിക്കും. ഉടമ്പടി നടപ്പിലാകുമ്പോൾ വില മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "EUIndiaDeal",
+   "വൈൻ",
+   "വിലകുറവ്",
+   "യുവാക്കൾ",
+   "FTA"
+  ],
+  "say": "യൂറോപ്യൻ വൈൻ ഇനി കൂടുതൽ സുലഭം ആകാം. പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡി സാന്നിധ്യത്തിൽ, ബ്രസ്സല്സിൽ ഇന്ത്യ-യൂറോപ്യൻ യൂണിയൻ ഫ്രീ ട്രേഡ് ഉടമ്പടി ഒപ്പുവെച്ചു. ഈ കരാർ 2027-ൽ പ്രാബല്യത്തിൽ വരും. ഇതോടെ യൂറോപ്യൻ വൈൻ ഇറക്കുമതിയുടെ ശുല്കം കുറയും. വൈൻ വിലകൾ കുറഞ്ഞാൽ യുവാക്കൾക്കും റസ്റ്റോറന്റുകൾക്കും കൂടുതൽ തിരഞ്ഞെടുപ്പുകൾ ലഭിക്കും. ഉടമ്പടി നടപ്പിലാകുമ്പോൾ വില മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "EUIndiaDeal",
+   "wine",
+   "pricecut",
+   "youngconsumers",
+   "FTA"
+  ],
+  "beats": {
+   "cover": "CHEAPER EUROPEAN WINE COMING?",
+   "cover_accent": "CHEAPER",
+   "beats": [
+    {
+     "title": "CHEAPER LUXURY DRINKS?",
+     "accent": "CHEAPER",
+     "query": "luxury wine glass",
+     "en": "Ever wondered if your favorite European wine could suddenly become cheaper?",
+     "ml": "നിങ്ങളുടെ ഫേവറിറ്റ് European wine പെട്ടെന്ന് വില കുറഞ്ഞാലോ? ചിന്തിച്ചിട്ടുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "handshake business",
+     "en": "It's actually happening. India and the European Union just signed a major free trade agreement in Brussels.",
+     "ml": "അത് സംഭവിക്കാൻ പോവുകയാണ്. India-യും European Union-ഉം Brussels-ൽ വെച്ച് ഒരു free trade agreement ഒപ്പിട്ടു."
+    },
+    {
+     "title": "THE BIG DEAL",
+     "accent": "BIG",
+     "query": "PM Modi Brussels",
+     "en": "Witnessed by PM Narendra Modi, this deal will lower the tariffs on European wines entering India.",
+     "ml": "PM Narendra Modi സാക്ഷിയായ ഈ കരാർ വഴി, India-യിലേക്ക് വരുന്ന European wine-കളുടെ ടാക്സ് കുറയും."
+    },
+    {
+     "title": "WHEN DOES IT START?",
+     "accent": "WHEN",
+     "query": "calendar animation",
+     "en": "But you can't buy it tomorrow. The agreement is slated to start being applied around 2027.",
+     "ml": "പക്ഷേ ഇത് നാളെ മുതൽ തുടങ്ങില്ല. 2027 ഓടെ മാത്രമേ ഈ മാറ്റങ്ങൾ വരികയുള്ളൂ."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "fancy restaurant interior",
+     "en": "This means more affordable options for young consumers and restaurants across the country.",
+     "ml": "അതുകൊണ്ട് തന്നെ, യുവാക്കൾക്കും റെസ്റ്റോറന്റുകൾക്കും കുറഞ്ഞ വിലയിൽ കൂടുതൽ ഓപ്ഷനുകൾ ലഭിക്കും."
+    },
+    {
+     "title": "KEEP AN EYE",
+     "accent": "EYE",
+     "query": "price tag close up",
+     "en": "Keep an eye on those price tags as the agreement rolls out!",
+     "ml": "ഈ കരാർ നടപ്പിലാക്കുമ്പോൾ, പ്രൈസ് ടാഗുകളിൽ ഒന്ന് ശ്രദ്ധിക്കുമല്ലോ!"
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "c4f2d1b1e4a5",
+  "created": "2026-12-16T23:33:52+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Guardian",
+  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU9rV3RSdTZRY1d2ajhNdlF1SDB6aWp1YWxSekpZRDlNV2VPY0FzdkNUelpBa1ZDSnA4RXBkR1FNaGM5LXczZy1KRlFyYm5TQURiU0k2cGMyYmZNbHZJSHJnNTRPU294VmkxMmlfUVVnOTlJYlRmZFlLN3RHYjhMQW5iTGUzM2d2WmRLZkw0M1JhUjlXdkZYNzFSTGtwRG96OGY4ZE56S0NCalk?oc=5",
+  "headline": "ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം റെക്കോർഡ് വിലയ്ക്ക്",
+  "hook": "ഒരു യുവ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം ഐപിഎൽ വില റെക്കോർഡുകൾ തകർത്തു",
+  "what": "സോണി ബേക്കർ ഇപ്പോൾ ഐപിഎല്ലിലെ ഏറ്റവും ചെലവേറിയ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരമാണ്. ഡൽഹി ക്യാപിറ്റൽസ് അദ്ദേഹത്തെ വാങ്ങിച്ചു. കളിക്കാരന്റെ വിൽപ്പന മുമ്പത്തെ റെക്കോർഡുകളെ മറികടന്നു.",
+  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ലീഗിൽ യുവ ഇംഗ്ലീഷ് പ്രതിഭകളുടെ വളർന്നുവരുന്ന മൂല്യം ഈ വിൽപ്പന കാണിക്കുന്നു. ക്രിക്കറ്റ് ആരാധകർക്ക് പിന്തുടരാൻ താൽപ്പര്യമുള്ള ഒരു വികസനമാണിത്.",
+  "tags": [
+   "ഐപിഎൽ",
+   "ക്രിക്കറ്റ്",
+   "ഇംഗ്ലണ്ട്",
+   "ഡൽഹി ക്യാപിറ്റൽസ്"
+  ],
+  "say": "ഒരു യുവ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം, സോണി ബേക്കർ. ഐപിഎൽ റെക്കോർഡ് വിലയ്ക്ക് വാങ്ങിച്ചു. ഡൽഹി ക്യാപിറ്റൽസിനാണ് അദ്ദേഹത്തെ വാങ്ങിയത്. ഇത് മുമ്പത്തെ എല്ലാ റെക്കോർഡുകളെയും മറികടക്കുന്നു. ഇന്ത്യൻ ക്രിക്കറ്റ് ലീഗിൽ യുവ ഇംഗ്ലീഷ് കളിക്കാരുടെ വില വർദ്ധിക്കുന്നതിന്റെ ഒരു ലക്ഷണമാണിത്. ക്രിക്കറ്റ് പ്രേമികൾക്ക് ഇത് ഒരു പുതിയ വികസനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "IPL",
+   "cricket",
+   "England",
+   "Delhi Capitals"
+  ]
+ },
+ {
+  "id": "a85fa31c04b2",
+  "created": "2026-12-16T23:34:31+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWxVZUV2cjREaGJ2NU9jQ0hJQVNfU1JRQmhPLUowYjZmWDFMZDk3NTdjdmlORFZOZDhNdElyc1VkY1EzQ3d2VDF4Mkp6ZC0wZXVGMWk1aEl2UV9wQ0JuNjZuQ2RoV2U0UHByaVRMSjlveGhESm9DdVlxTGxRN1B5OE0teXByQ3FpYWJVRGl3alM2TEVWaXA2cQ?oc=5",
+  "headline": "ഇന്ത്യ തുല്യതയിലേക്ക്",
+  "hook": "രോഹിത്തിന്റെ വലിയ സ്കോർ ഇന്ത്യയെ രണ്ടാം ഏകദിനത്തിൽ വിജയത്തിലെത്തിച്ചു",
+  "what": "ശ്രീലങ്കയ്ക്കെതിരെ ഇന്ത്യ രണ്ടാം ഏകദിനം കളിച്ചു, വിജയിച്ചു. മത്സരം അടുത്ത് നിൽക്കുന്നതായിരുന്നു. ഇന്ത്യയുടെ ഈ വിജയം പരമ്പര 1-1 നിലയിൽ തുല്യമാക്കി.",
+  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകരുടെ വീക്ഷണത്തിൽ ഈ വിജയം പ്രധാനപ്പെട്ടതാണ്. കാരണം, ടീമിന്റെ ശക്തി ഇത് കാണിക്കുന്നു. കൂടുതൽ സിന്നാകുള്ള മത്സരങ്ങൾക്കായി ആരാധകർക്ക് പരമ്പര പിന്തുടരാം.",
+  "tags": [
+   "ഇന്ത്യ",
+   "ശ്രീലങ്ക",
+   "ക്രിക്കറ്റ്",
+   "ഏകദിന",
+   "പരമ്പര"
+  ],
+  "say": "ഇന്ത്യ, ശ്രീലങ്കയ്ക്കെതിരെ രണ്ടാം ഏകദിനത്തിൽ വിജയിച്ചു. രോഹിത്തിന്റെ മികച്ച ബാറ്റിംഗ്. ഇന്ത്യയ്ക്ക് ഈ വിജയം പ്രധാനപ്പെട്ടതാണ്. കാരണം, ടീമിന്റെ ശക്തി കാണിക്കുന്നു. ഇനിയുള്ള മത്സരങ്ങൾ സിന്നാകുള്ളതായിരിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "SriLanka",
+   "Cricket",
+   "ODI",
+   "Series"
+  ]
+ },
+ {
+  "id": "aa352af68582",
+  "created": "2026-12-16T23:35:13+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/suresh-gopi-slams-guruvayur-mla-for-sitting-mid-vande-mataram-nk-akbar-calls-it-political-stand-dsi21k2s",
+  "headline": "വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്ന എംഎൽഎ വിവാദമായി",
+  "hook": "ദേശീയഗാനം പാടുന്നപ്പോൾ ഒരു രാഷ്ട്രീയക്കാരന്റെ പ്രവർത്തനം ശ്രദ്ധേയമായി",
+  "what": "ഗുരുവായൂർ എംഎൽഎ വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്നു. ഇതിനെ വിമർശിച്ചു, രാഷ്ട്രീയ നിലപാട് എന്ന് പറഞ്ഞു. നിയമപരമായ നടപടി എടുക്കുമെന്ന് മുന്നറിയിപ്പ് നൽകി",
+  "why": "ഈ സംഭവം ഒരു ചർച്ചയ്ക്ക് കാരണമായി. ദേശീയ പ്രതീകങ്ങളുടെ പ്രാധാന്യം യുവ ഇന്ത്യക്കാർക്ക് അറിയാം. ദേശീയഗാനത്തോടുള്ള ബഹുമാനം മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്",
+  "tags": [
+   "വന്ദേ മാതരം",
+   "ദേശീയഗാനം",
+   "രാഷ്ട്രീയക്കാരൻ",
+   "വിവാദം"
+  ],
+  "say": "ഒരു രാഷ്ട്രീയക്കാരന്റെ പ്രവർത്തനം ശ്രദ്ധേയമായി. ഗുരുവായൂർ എംഎൽഎ, വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്നു. ഇതിനെ വിമർശിച്ചു. നിയമപരമായ നടപടി എടുക്കുമെന്ന് പറഞ്ഞു. ദേശീയ പ്രതീകങ്ങൾ, ദേശീയഗാനം എന്നിവയുടെ പ്രാധാന്യം യുവതലമുറയ്ക്ക് അറിയാം. ദേശീയഗാനത്തോടുള്ള ബഹുമാനം, മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Vande Mataram",
+   "National Song",
+   "Politician",
+   "Controversy"
+  ]
+ },
+ {
+  "id": "f1734db1d552",
+  "created": "2026-12-16T23:35:52+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/crime/palakkad-thrithala-five-year-old-poisoned-biryani-school-mothers-partner-arrested-jk8v7l6i",
+  "headline": "സ്കൂളിൽ കുട്ടിക്ക് വിഷം കൊടുത്തു",
+  "hook": "കേരളത്തിലെ ഒരു സ്കൂളിൽ ഭക്ഷണം വഴിയുള്ള വിഷബീജം",
+  "what": "തൃത്താലയിലെ ഒരു സ്കൂളിൽ 5 വയസ്സുള്ള ഒരു പെണ്ണിന് വിഷം കലർത്തിയ ബിരിയാണി നൽകി. ഈ കേസിൽ ഒരാൾ അറസ്റ്റിലായി.",
+  "why": "സ്കൂളുകളിൽ കുട്ടികളുടെ സുരക്ഷയെക്കുറിച്ച് ഈ സംഭവം ആശങ്ക ഉയർത്തുന്നു. സ്കൂളുകളിൽ കുട്ടികൾക്ക് നൽകുന്ന ഭക്ഷണവും പാനീയവും ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "സ്കൂൾ സുരക്ഷ",
+   "ഭക്ഷ്യ വിഷം",
+   "കേരള വാർത്ത"
+  ],
+  "say": "കേരളത്തിൽ, ഒരു സ്കൂളിൽ നടന്ന ഒരു ദുരൂഹ സംഭവം. 5 വയസ്സുള്ള ഒരു പെണ്ണിന് വിഷം കലർത്തിയ ബിരിയാണി കൊടുത്തു. ഇതിനെത്തുടർന്ന്, ഒരാൾ പോലീസ് കസ്റ്റഡിയിലായി. ഈ സംഭവം, സ്കൂളുകളിൽ കുട്ടികളുടെ സുരക്ഷ ശക്തമാക്കണമെന്ന ആവശ്യം ഉയർത്തുന്നു. കുട്ടികൾക്ക് നൽകുന്ന ഭക്ഷണവും പാനീയവും വളരെ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "school safety",
+   "food poisoning",
+   "Kerala news"
+  ]
+ },
+ {
   "id": "77e107887a26",
   "created": "2026-12-16T20:55:18+05:30",
   "category": "entertainment",
@@ -1762,416 +2011,6 @@
      "query": "students listening",
      "en": "Understanding how leaders handle historic sensitivities keeps us informed about today’s political debates.",
      "ml": "ചരിത്രത്തെക്കുറിച്ചുള്ള സംവേദനങ്ങൾ നേതാക്കൾ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു എന്ന് അറിയുന്നത്, ഇന്നത്തെ രാഷ്ട്രീയ ചർച്ചകളിൽ നമ്മെ അറിയിച്ചിരിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "ff779f5bffa9",
-  "created": "2026-12-12T17:31:36+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWpOaGhFdnhocWU1aUh2OUVCVWVUcHotWVk3d2hGeW8tNFNRdkY4bk05NVhxNElFeEU2c04temdCSzNuMWVWTk9GbzV3ZXFIZFloSHM4Qk8xYXlvUURRUE1qQnlVT3VpdWcyc2ZvZnpfVHpfenVHRVQ5WU1QSjFJdFpFN0M5eWNNbEdvTXZkanlrSzhGTFlKUEJwcTA4V2U4YTB0Znd4T0FoSUxlMWJuV3NORjN1MlY4eE96Q09SRl91SlYwOVZYMndMZ1hYd9IB0wFBVV95cUxQT1dEandVM0FDa2RDd1ZBYllhOVVUNFpGXy1GUmZhbFBldjZpQ3FvQkR2amRvNWVPTDdyNVJjaEg3QXE4dEx5LU4yY1RKWFVDQnRvUnMwTVlsUkZXcUxzTUk2QmFibk1lUnEzTmhJWV9NM0ltMXpRdmFOdlFKQnhBVm5TMUxzTE00VWRJcDYyLWZNUmEybTZxTUtxanlYdHhLMms4WUQxNTRBeGxJQjlBQWFlYVc0Vnh6WmN6QThRUTI3aks1Z0JOSVNHSzFBOUxNYW13?oc=5",
-  "headline": "ഡിയാ മിർസാ, ഫയർക്രാക്കർ വിവാദത്തിൽ മത ലേബൽ നിരാകരിക്കുന്നു",
-  "hook": "അവൾ പറയുന്നു, വിശ്വാസം പ്രശ്നമല്ല, ശുദ്ധവായു പ്രധാനമാണ്.",
-  "what": "മുംബൈയിലെ ഫയർക്രാക്കർ മലിനീകരണത്തെക്കുറിച്ച് ഒരു വീഡിയോയ്ക്ക് ശേഷം ഡിയാ മിർസാ സോഷ്യൽ മീഡിയയിൽ ട്രോൾ ചെയ്യപ്പെട്ടു. അവൾ താൻ മുസ്ലിം അല്ലെന്ന്, ബി.എം.സി.യിലേക്ക് കത്ത് അയച്ചിട്ടില്ലെന്ന് വ്യക്തമാക്കിയിട്ടുണ്ട്.",
-  "why": "ഇത് യുവാക്കൾക്ക് സോഷ്യൽ മീഡിയയിൽ ലേബലിംഗ് എളുപ്പം നടക്കുന്നതും, പരിസ്ഥിതി പ്രശ്നങ്ങളിലേയ്ക്ക് ശ്രദ്ധ കേന്ദ്രീകരിക്കേണ്ടതുമാണ് കാണിക്കുന്നത്.",
-  "tags": [
-   "DiaMirza",
-   "firecrackers",
-   "cleanair",
-   "activism",
-   "socialmedia"
-  ],
-  "say": "ഡിയാ മിർസാ പറയുന്നു, വിശ്വാസം പ്രശ്നമല്ല, ശുദ്ധവായു പ്രധാനമാണ്. മുംബൈയിലെ ഫയർക്രാക്കർ മലിനീകരണത്തെക്കുറിച്ച് ഒരു വീഡിയോയുണ്ടായി. അതിനു ശേഷം അവളെ സോഷ്യൽ മീഡിയയിൽ ട്രോൾ ചെയ്തു. അവൾ താൻ മുസ്ലിം അല്ല, ബി.എം.സി.യിലേക്ക് കത്ത് അയച്ചിട്ടില്ലെന്ന് വ്യക്തമാക്കിയിട്ടുണ്ട്. ഇതു കാണിക്കുന്നു, സോഷ്യൽ മീഡിയയിൽ ലേബലിംഗ് എളുപ്പം നടക്കുന്നു, പക്ഷേ നമ്മൾ പരിസ്ഥിതി പ്രശ്നങ്ങളിലേയ്ക്ക് ശ്രദ്ധ നൽകണം.",
-  "ok": true,
-  "tags_en": [
-   "DiaMirza",
-   "firecrackers",
-   "cleanair",
-   "activism",
-   "socialmedia"
-  ],
-  "beats": {
-   "cover": "FIRECRACKER FURY OR FAITH?",
-   "cover_accent": "FAITH",
-   "beats": [
-    {
-     "title": "FIRECRACKER FURY?",
-     "accent": "FIRECRACKER",
-     "query": "Mumbai fireworks pollution",
-     "en": "Why did a video about fireworks spark a massive online debate?",
-     "ml": "എന്തുകൊണ്ട് ഒരു ഫയർക്രാക്കർ വീഡിയോ അത്ര വലിയ ഓൺലൈൻ ചർച്ചക്ക് കാരണമായി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Dia Mirza interview",
-     "en": "But actually, the actress isn’t talking about religion at all.",
-     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഡിയ മിർസാ മതത്തെക്കുറിച്ച് ഒന്നും പറയുന്നില്ല."
-    },
-    {
-     "title": "MISLABELLED ACTIVISM",
-     "accent": "MISLABELLED",
-     "query": "social media trolling",
-     "en": "She was wrongly labeled Muslim and accused of sending a letter to the BMC.",
-     "ml": "അവളെ തെറ്റായി മുസ്ലിം എന്ന് ലേബൽ ചെയ്തു, ബി.എം.സി‑ക്ക് ഒരു കത്ത് അയച്ചുവെന്ന് ആരോപിച്ചു."
-    },
-    {
-     "title": "ENVIRONMENT FIRST",
-     "accent": "ENVIRONMENT",
-     "query": "air pollution Mumbai",
-     "en": "Dia clarified that her concern is clean air, not faith.",
-     "ml": "ഡിയയുടെ വ്യക്തമായത്, അവൾക്ക് പ്രശ്നം ശുദ്ധവായുവാണ്, മതമല്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers social media",
-     "en": "For us, it shows how quickly activism can be twisted, and why we must keep the focus on the planet.",
-     "ml": "ഇത് നമ്മെ കാണിക്കുന്നു, ആക്ടിവിസം എത്ര വേഗം തെറ്റിദ്ധരിപ്പിക്കപ്പെടാം, അതിനാൽ ശ്രദ്ധ ഭൂമിയിലേയ്ക്കു തന്നെ വേണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4ad8abbb1a14",
-  "created": "2026-12-12T17:41:52+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "NDTV Profit",
-  "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcFpEeC1Ca0pvZ1hsNlNrcFlyVXlDZ2wyVVFGWlRPYzdxMzRlSGoyU1RUb0NDV0FyMEEycjdHSGFGWm1qRlYza0ZkbGdYRWtnRm1oNWpuQWlmYXVkejNKV3BfbXpVb2NyTmcxSWlwZ1lJU0JYanlpanZ6c3oxRUxjS2J6RWc3NlkyeGdCckRvNF9vTnJkTlI5bFV3WXl2UzhreDdENG5uUkZZcktUa1hlLW1sd25Va25uUVJ5NjJueGpuSlBtRTFqNTNBbjV6QktTV0VQb1lpNmNyMUVfWmpUSW9qSW5ER0ktNlN4ZkZSOFItQmIxVEI5WHJlcFE0LVdlVXRXbQ?oc=5",
-  "headline": "Mayan 12% വളർച്ച, 9 ദിവസത്തില്‍ 1.63 കോടി",
-  "hook": "ത്രില്ലറിന്റെ വരുമാനം ഉയർന്നു—ഇത് എന്തുകൊണ്ട് ചർച്ചയിലാണെന്ന് നോക്കൂ.",
-  "what": "മലയാളം ചിത്രം Mayan – Beyond The Shadows, ജയസൂര്യയുടെ നായകനായി, ഒമ്പതാം ദിവസം 12.4% ബോക്സ് ഓഫീസ് വർധനവ് രേഖപ്പെടുത്തി. ആകെ വരുമാനം 1.63 കോടി രൂപയായി.",
-  "why": "ഇത് പ്രേക്ഷകർ സിനിമയോട് താല്പര്യം കാണിക്കുന്നതിന്റെ സൂചനയാണ്, അതിനാൽ നിങ്ങൾക്കും സിനിമ കാണാൻ സമയം കണ്ടെത്താം.",
-  "tags": [
-   "Mayan",
-   "ബോക്സ്‌ഓഫീസ്",
-   "ജയസൂര്യ",
-   "മലയാളചലച്ചിത്രം"
-  ],
-  "say": "ത്രില്ലറിന്റെ വരുമാനം ഉയർന്നു. ഇതെന്തുകൊണ്ട് ചർച്ചയിലാണെന്ന് നോക്കാം. മലയാളം ചിത്രം Mayan – Beyond The Shadows, ജയസൂര്യയുടെ നായകനായി, ഒമ്പതാം ദിവസം 12.4% ബോക്സ് ഓഫീസ് വർധനവ് നേടി. ആകെ വരുമാനം 1.63 കോടി രൂപ. ഇത് പ്രേക്ഷകർ സിനിമയോട് താല്പര്യം കാണിക്കുന്നതിന്റെ അടയാളയാണ്. അതിനാൽ നിങ്ങൾക്കും സമയം കണ്ടെത്തി സിനിമ കാണാം.",
-  "ok": true,
-  "tags_en": [
-   "Mayan",
-   "BoxOffice",
-   "Jayasurya",
-   "MalayalamCinema"
-  ],
-  "beats": {
-   "cover": "MAYAN'S 12% BOX‑OFFICE SURGE",
-   "cover_accent": "SURGE",
-   "beats": [
-    {
-     "title": "MAYAN'S SURPRISE?",
-     "accent": "SURPRISE",
-     "query": "movie theater crowd",
-     "en": "Did you know a Malayalam thriller just jumped 12% in just nine days?",
-     "ml": "നിങ്ങൾക്കറിയാമോ, ഒരു മലയാളം ത്രില്ലർ ഒമ്പത് ദിവസത്തിൽ 12% വരെ ഉയർന്നുവെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "box office numbers",
-     "en": "But actually, it's not a glitch – the film’s collection hit Rs 1.63 crore.",
-     "ml": "പക്ഷേ, ഇത് ഒരു പിഴവ് അല്ല – സിനിമയുടെ മൊത്തം വരുമാനം 1.63 കോടി രൂപയിലേക്ക് എത്തി."
-    },
-    {
-     "title": "BOX‑OFFICE BOOST",
-     "accent": "BOOST",
-     "query": "graph rising line",
-     "en": "On day nine, the earnings rose by 12.4%, a rare jump for a regional release.",
-     "ml": "ഒമ്പതാം ദിവസം, വരുമാനം 12.4% ഉയർന്നു, പ്രദേശിക റിലീസുകളിൽ ഇത് അപൂർവം."
-    },
-    {
-     "title": "JAYASURYA'S MAGNETISM",
-     "accent": "MAGNETISM",
-     "query": "actor Jayasurya on set",
-     "en": "Fans are flocking because Jayasurya’s performance pulls them into the shadows.",
-     "ml": "ജയസൂര്യയുടെ പ്രകടനം ആളുകളെ ആകർഷിക്കുന്നു, അതുകൊണ്ട് അവർ ഷാഡോവിലേക്ക് വരുന്നു."
-    },
-    {
-     "title": "WHY WATCH?",
-     "accent": "WATCH",
-     "query": "audience cheering cinema",
-     "en": "That buzz means the movie is a must‑see in theatres right now.",
-     "ml": "അതിനാൽ, ഈ ചലച്ചിത്രം ഇപ്പോൾ തിയേറ്ററുകളിൽ കാണേണ്ടതാണ്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d6873e34cdeb",
-  "created": "2026-12-12T16:28:20+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1RuazIxWkJxZXJfM2kyekM4ZlpPTjhXY2ZldlhnUVJzN0R4Ml96UWpSTkhKMEtTNkVKM3R6RnRUSHloaXA5ZHhnQnBsbEFaRG9rSklDcnNSRWx3R0ZwMG1XYVl6Q0VHSnMwYVpHN05sMGExMWVCVDVycFNyUk1TV1Vldw?oc=5",
-  "headline": "ഡ്യൂൺ: പാർട്ട് ത്രീ അഡ്വാൻസ് ബുക്കിങ് തുടങ്ങി; ആദ്യ റിവ്യൂകളും എത്തി",
-  "hook": "ബിഗ് സ്ക്രീൻ വിസ്മയം കാണാൻ കാത്തിരിക്കുന്നവർക്കായി ടിക്കറ്റ് ബുക്കിങ് തുടങ്ങി.",
-  "what": "'ഡ്യൂൺ: പാർട്ട് ത്രീ' സിനിമയുടെ അഡ്വാൻസ് ടിക്കറ്റ് ബുക്കിങ് ആരംഭിച്ചു. തിമോത്തി ഷാലമേ, സെൻഡയ എന്നിവരുടെ അഭിനയത്തെയും വമ്പൻ വിഷ്വലുകളെയും പരാമർശിച്ചുള്ള ആദ്യ നിരൂപണങ്ങളും പുറത്തുവന്നു.",
-  "why": "തിയേറ്ററിൽ ചിത്രം കാണാൻ ആഗ്രഹിക്കുന്ന സിനിമാപ്രേമികൾക്ക് ഇപ്പോൾത്തന്നെ സീറ്റുകൾ മുൻകൂട്ടി ഉറപ്പാക്കാം.",
-  "tags": [
-   "DunePartThree",
-   "സിനിമ",
-   "ഹോളിവുഡ്",
-   "എന്റർടൈൻമെന്റ്"
-  ],
-  "say": "ബിഗ് സ്ക്രീൻ വിസ്മയം കാണാൻ കാത്തിരിക്കുന്നവർക്കായി, ഇതാ ടിക്കറ്റ് booking തുടങ്ങി. Dune: Part Three സിനിമയുടെ advance ticket booking ആരംഭിച്ചു. Timothée Chalamet, Zendaya എന്നിവരുടെ അഭിനയത്തെയും, വമ്പൻ visuals-നെയും പരാമർശിച്ചുള്ള ആദ്യ reviews പുറത്തുവന്നു കഴിഞ്ഞു. Theater-ൽ ചിത്രം കാണാൻ ആഗ്രഹിക്കുന്ന സിനിമ പ്രേമികൾക്ക്, ഇപ്പോൾത്തന്നെ സീറ്റുകൾ ഉറപ്പാക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "DunePartThree",
-   "TimotheeChalamet",
-   "Zendaya",
-   "Entertainment"
-  ],
-  "beats": {
-   "cover": "DUNE 3 TICKETS ARE LIVE",
-   "cover_accent": "LIVE",
-   "beats": [
-    {
-     "title": "THE FINAL BATTLE?",
-     "accent": "BATTLE",
-     "query": "desert sand dunes",
-     "en": "Ready to head back to the desert planet one last time?",
-     "ml": "മരുഭൂമിയുടെ ആ ലോകത്തേക്ക് അവസാനമായി ഒരു യാത്രയ്ക്ക് നിങ്ങൾ റെഡിയാണോ?"
-    },
-    {
-     "title": "THE FINALE ARRIVES",
-     "accent": "FINALE",
-     "query": "cinematic movie screen",
-     "en": "Denis Villeneuve's epic sci-fi finale, Dune: Part Three, has officially hit the headlines.",
-     "ml": "Denis Villeneuve ഒരുക്കുന്ന വമ്പൻ sci-fi finale, Dune: Part Three ഇതാ എത്തിക്കഴിഞ്ഞു."
-    },
-    {
-     "title": "BOOKINGS ARE LIVE",
-     "accent": "BOOKINGS",
-     "query": "smartphone booking app",
-     "en": "Advance ticket sales for the film have now officially gone live worldwide.",
-     "ml": "ചിത്രത്തിന്റെ advance ticket ബുക്കിങ് ഇപ്പോൾ ഔദ്യോഗികമായി തുടങ്ങിയിരിക്കുകയാണ്."
-    },
-    {
-     "title": "FIRST REVIEWS DROP",
-     "accent": "REVIEWS",
-     "query": "movie theater audience",
-     "en": "Early reviews are out, praising massive action spectacles alongside performances from Timothée Chalamet and Zendaya.",
-     "ml": "ആദ്യ reviews ഇപ്പോൾ പുറത്തുവന്നു. Timothée Chalamet, Zendaya എന്നിവരുടെ പ്രകടനങ്ങളും വമ്പൻ action രംഗങ്ങളും ഗംഭീരമാണെന്നാണ് critics പറയുന്നത്."
-    },
-    {
-     "title": "GRAB YOUR SEATS",
-     "accent": "SEATS",
-     "query": "empty cinema seats",
-     "en": "If you are tracking the conclusion of this sci-fi trilogy, you can now reserve your theater seats early.",
-     "ml": "ഈ sci-fi trilogy-യുടെ ക്ലൈമാക്സ് കാണാൻ കാത്തിരിക്കുന്ന fans-ന് തിയേറ്റർ സീറ്റുകൾ ഇപ്പോൾ തന്നെ ബുക്ക് ചെയ്യാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d298ac26b662",
-  "created": "2026-12-12T16:31:10+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/pinarayi-vijayan-criticises-udf-kk-muhammed-event-ptikjzibkkr",
-  "headline": "കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ചതിൽ കോൺഗ്രസിനെ വിമർശിച്ച് പിണറായി വിജയൻ",
-  "hook": "കോൺഗ്രസിന്റെ മതേതര നിലപാടിനെ ചോദ്യം ചെയ്ത് പിണറായി വിജയൻ രംഗത്ത്.",
-  "what": "പുരാവസ്തു ഗവേഷകൻ കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ച് പരിപാടി സംഘടിപ്പിച്ചതിൽ കോൺഗ്രസിനെ CPI(M) നേതാവ് പിണറായി വിജയൻ വിമർശിച്ചു. ബാബറി മസ്ജിദ് വിഷയത്തിലെ പാർട്ടിയുടെ മതേതര നിലപാടിനെയും അദ്ദേഹം ചോദ്യം ചെയ്തു.",
-  "why": "കേരളത്തിലെ രാഷ്ട്രീയ പാർട്ടികൾക്കിടയിൽ നടക്കുന്ന പ്രധാന ചർച്ചകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
-  "tags": [
-   "കേരളരാഷ്ട്രീയം",
-   "പിണറായിവിജയൻ",
-   "കോൺഗ്രസ്",
-   "ബാബറിമസ്ജിദ്"
-  ],
-  "say": "കോൺഗ്രസിന്റെ മതേതര നിലപാടിനെ ചോദ്യം ചെയ്ത്, പിണറായി വിജയൻ രംഗത്ത് എത്തിയിരിക്കുകയാണ്. പുരാവസ്തു ഗവേഷകൻ കെ.കെ. മുഹമ്മദിനെ പങ്കെടുപ്പിച്ച് ഒരു പരിപാടി നടത്തിയതിനാണ്, CPI(M) നേതാവ് പിണറായി വിജയൻ കോൺഗ്രസിനെ വിമർശിച്ചത്. ബാബറി മസ്ജിദ് വിഷയത്തിൽ കോൺഗ്രസിന്റെ നിലപാട് എന്താണെന്ന് അദ്ദേഹം ചോദിച്ചു. കേരളത്തിലെ പ്രധാന രാഷ്ട്രീയ ചർച്ചകളെക്കുറിച്ച് മനസ്സിലാക്കാൻ, ഈ വാർത്ത നിങ്ങളെ സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "KeralaPolitics",
-   "PinarayiVijayan",
-   "Congress",
-   "BabriMasjid"
-  ],
-  "beats": {
-   "cover": "KERALA'S NEW SECULARISM DEBATE",
-   "cover_accent": "SECULARISM",
-   "beats": [
-    {
-     "title": "ARCHAEOLOGY SPARKING POLITICS?",
-     "accent": "POLITICS",
-     "query": "ancient ruins excavation",
-     "en": "Can an archaeology event spark a heated political debate in Kerala? That is exactly what just unfolded.",
-     "ml": "ഒരു ആർക്കിയോളജി ഇവന്റ് കേരളത്തിൽ വലിയൊരു രാഷ്ട്രീയ വിവാദത്തിന് കാരണമാകുമോ? അതാണ് ഇപ്പോൾ സംഭവിച്ചിരിക്കുന്നത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "political press conference",
-     "en": "The issue began after the Congress party hosted an event featuring archaeologist K K Muhammed.",
-     "ml": "പ്രമുഖ ആർക്കിയോളജിസ്റ്റ് K K Muhammed പങ്കെടുത്ത ഒരു പരിപാടി Congress പാർട്ടി സംഘടിപ്പിച്ചതോടെയാണ് പ്രശ്നങ്ങൾ തുടങ്ങിയത്."
-    },
-    {
-     "title": "PINARAYI QUESTIONS CONGRESS",
-     "accent": "QUESTIONS",
-     "query": "politician speaking microphone",
-     "en": "According to reports, CPI(M) leader Pinarayi Vijayan strongly criticized the Congress for hosting him.",
-     "ml": "അദ്ദേഹത്തെ ക്ഷണിച്ചതിൽ Congress പാർട്ടിയെ CPI(M) നേതാവ് Pinarayi Vijayan പരസ്യമായി വിമർശിച്ചു."
-    },
-    {
-     "title": "SECULAR STANCE QUESTIONED",
-     "accent": "SECULAR",
-     "query": "historical mosque architecture",
-     "en": "He specifically questioned the Congress party's secular stance regarding the Babri Masjid issue.",
-     "ml": "Babri Masjid വിഷയവുമായി ബന്ധപ്പെടുത്തി, Congress പാർട്ടിയുടെ മതേതര നിലപാടിനെത്തന്നെ അദ്ദേഹം ചോദ്യം ചെയ്തു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "voters crowd debate",
-     "en": "This incident shows how top leaders in Kerala continue to actively debate secularism and past controversies.",
-     "ml": "മതേതരത്വത്തെക്കുറിച്ചും പഴയ വിവാദങ്ങളെക്കുറിച്ചും കേരളത്തിലെ രാഷ്ട്രീയ നേതാക്കൾ ഇപ്പോഴും വലിയ ചർച്ചകൾ നടത്തുന്നു എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "5463ed7c4649",
-  "created": "2026-12-12T16:31:47+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnVxOGVfTWFGcWcyVm5xVk9NanNDN0hndzZBZWduekpDU0ZZUF9VVGRTOVhVSk80S2lLdGtyVDBjbHJ0UGhKZjNSQjUtTExBZGFfcGRaNEE0NVRYczRQVjViS2ZGenlwa1ZjLWZDazhiVno4SGx6VEpEMXJXNDBDb0pYUHl6QXpWTnFJY3Z6dkYtazlpXzl0LXVFRzI3WEVFYWhsRGlxZERaZw?oc=5",
-  "headline": "അലോശി കൊഴിക്കോഡ് ബീച്ചിൽ സംഗീതം ചൊരിഞ്ഞു",
-  "hook": "ബീച്ചിൽ നടന്ന സംഗീത കച്ചേരി യുവാക്കൾക്ക് പുതിയ ആവേശം നൽകി",
-  "what": "ഗായകൻ അലോശി കൊഴിക്കോഡ് ബീച്ചിൽ പ്രകടനം നടത്തി, പ്രേക്ഷകർ അതിൽ ആകർഷിതരായി. സംഗീതം മുഴുവൻ രാത്രി പ്രേക്ഷകർ ആവേശത്തോടെ അനുഭവിച്ചു.",
-  "why": "ഇത്തരമൊരു ലൈവ് കോൺസർട്ട് യുവാക്കൾക്ക് സൗജന്യ വിനോദം നൽകുന്നു. അടുത്തുള്ള ഇവന്റുകൾ ശ്രദ്ധിക്കൂ.",
-  "tags": [
-   "Aloshi",
-   "KozhikodeBeach",
-   "LiveMusic",
-   "Concert"
-  ],
-  "say": "കൊഴിക്കോഡ് ബീച്ചിൽ സംഗീതം ചൊരിഞ്ഞു, യുവാക്കൾക്ക് പുതിയ ആവേശം! ഗായകൻ അലോശി ബീച്ചിൽ പ്രകടനം നൽകി. പ്രേക്ഷകർ അതിൽ ആകർഷിതരായി. സംഗീതം മുഴുവൻ രാത്രി ആവേശം നിറഞ്ഞു. ഇത്തരമൊരു ലൈവ് കോൺസർട്ട് സൗജന്യ വിനോദം നൽകുന്നു. അടുത്തുള്ള ഇവന്റുകൾ ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Aloshi",
-   "KozhikodeBeach",
-   "LiveMusic",
-   "Concert"
-  ],
-  "beats": {
-   "cover": "BEACH VIBES: ALOSI LIVE",
-   "cover_accent": "VIBES",
-   "beats": [
-    {
-     "title": "BEACH CONCERT MAGIC",
-     "accent": "MAGIC",
-     "query": "Kozhikode beach night",
-     "en": "Ever wondered what a sunset concert on Kozhikode Beach looks like?",
-     "ml": "Kozhikode beach-ലെ സന്ധ്യാസമയത്തിൽ ഒരു കോൺസേർട്ട് എങ്ങനെയിരിക്കും എന്ന് നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "singer on stage",
-     "en": "But actually, it was singer Aloshi who turned the sand into a stage.",
-     "ml": "പക്ഷേ, യാഥാർത്ഥ്യം ഇതാണ് – ഗായകൻ Aloshi മണലിനെ സ്റ്റേജാക്കി മാറ്റി."
-    },
-    {
-     "title": "ALOSI'S PERFORMANCE",
-     "accent": "ALOSI",
-     "query": "singer performing live",
-     "en": "He delivered a lively set that kept the waves humming along.",
-     "ml": "അവൻ ഒരു ഊർജ്ജസ്വലമായ സജ്ജം അവതരിപ്പിച്ചു, തിരകൾ പോലും താളം പിടിച്ചു."
-    },
-    {
-     "title": "CROWD GOES WILD",
-     "accent": "WILD",
-     "query": "crowd cheering beach",
-     "en": "The crowd cheered, danced, and sang along the whole night.",
-     "ml": "പ്രേക്ഷകർ മുഴുവൻ രാത്രി ചീറി, നൃത്തം ചെയ്തു, ഗാനംപാടി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers enjoying concert",
-     "en": "Free beach concerts showcase local talent and give teens a fun, safe hangout.",
-     "ml": "ഇത്തരമൊരു സൗജന്യ ബീച്ച് കോൺസേർട്ട് പ്രാദേശിക പ്രതിഭയെ പ്രദർശിപ്പിക്കുകയും, ടെൻസുകൾക്ക് സുരക്ഷിതവും രസകരവുമായ ഇടം നൽകുകയും ചെയ്യുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "521d206c3984",
-  "created": "2026-12-11T23:42:05+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/bengal-finance-minister-expresses-disappointment-over-cancellation-of-oxford-historians-kolkata-lectures-101797008539561.html",
-  "headline": "ഓക്സ്ഫോർഡ് ചരിത്രകാരന്റെ കൊല്ലം ലെക്ചറുകൾ റദ്ദായി, ധനമന്ത്രി നിരാശ",
-  "hook": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി.",
-  "what": "ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു.",
-  "why": "ഇത് വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "കൊല്കത്ത",
-   "ചരിത്രം",
-   "ഇവെന്റ്",
-   "വിദ്യാഭ്യാസം"
-  ],
-  "say": "വാഗ്ദാനം ചെയ്ത ചരിത്ര ലെക്ചറുകൾ അപ്രതീക്ഷിതമായി റദ്ദായി. ഓക്സ്ഫോർഡ് ചരിത്രകാരൻ കൊല്ലത്തിൽ നടത്താൻ പദ്ധതിയിട്ട ലെക്ചറുകൾ റദ്ദാക്കി. ബെംഗളൂരു ധനമന്ത്രിയായ ദാസ്ഗുപ്തി, പരിപാടികളിൽ ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി, അതിനാൽ നിരാശ പ്രകടിപ്പിച്ചു. ഇതോടെ വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും വലിയ നഷ്ടം അനുഭവിക്കും. ഭാവിയിലെ സാംസ്കാരിക പരിപാടികളിൽ അപ്ഡേറ്റുകൾക്കായി ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Kolkata",
-   "History",
-   "Events",
-   "Education"
-  ],
-  "beats": {
-   "cover": "HISTORY LECTURES CANCELLED?",
-   "cover_accent": "CANCELLED",
-   "beats": [
-    {
-     "title": "WHAT HAPPENED?",
-     "accent": "WHAT",
-     "query": "Oxford historian Kolkata",
-     "en": "An Oxford historian was set to give a series of talks in Kolkata, but they’ve been called off.",
-     "ml": "Oxford historian Kolkata-ൽ ഒരു സീരീസ് talks നൽകാൻ പോകുകയായിരുന്നു, പക്ഷേ അവ റദ്ദായി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "empty lecture hall",
-     "en": "The cancellation wasn’t due to security threats – the finance minister had even assured organizers there was none.",
-     "ml": "റദ്ദാക്കലിന് സുരക്ഷാ ഭീഷണി കാരണമായിരുന്നില്ല – ധനമന്ത്രി തന്നെ സംഘാടകരോട് ഭീഷണി ഇല്ലെന്ന് ഉറപ്പു നൽകി."
-    },
-    {
-     "title": "WHO SAID WHAT?",
-     "accent": "WHO",
-     "query": "finance minister speaking",
-     "en": "Bengal’s finance minister publicly expressed his disappointment over the decision.",
-     "ml": "ബംഗാളിന്റെ ധനമന്ത്രി ഈ തീരുമാനത്തിൽ നിരാശ പ്രകടിപ്പിച്ചു."
-    },
-    {
-     "title": "STUDENTS IMPACTED",
-     "accent": "STUDENTS",
-     "query": "students listening lecture",
-     "en": "Students and history buffs now miss a rare chance to hear an Oxford expert live.",
-     "ml": "വിദ്യാർത്ഥികളും ചരിത്രപ്രേമികളും ഒരു Oxford വിദഗ്ധനെ നേരിട്ട് കേൾക്കാനുള്ള അപൂർവ്വ അവസരം നഷ്ടപ്പെട്ടു."
-    },
-    {
-     "title": "WHAT'S NEXT?",
-     "accent": "NEXT",
-     "query": "future cultural event",
-     "en": "Keep an eye on upcoming cultural events – more talks might be rescheduled soon.",
-     "ml": "അടുത്തിടെ നടക്കുന്ന സാംസ്കാരിക ഇവന്റുകൾ ശ്രദ്ധിക്കുക – talks വീണ്ടും ഷെഡ്യൂൾ ചെയ്യപ്പെടാൻ സാധ്യത."
     }
    ],
    "ml_ok": true
