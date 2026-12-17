@@ -1589,21 +1589,21 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1734167561639180"
+  },
+  "709080538622": {
+   "at": "2026-12-17 22:41",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1491994685674736"
+  },
+  "511fb1fdf8bc": {
+   "at": "2026-12-17 22:41",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2265824771017268"
   }
  },
  "ml": {
-  "4a3396c4b254": {
-   "at": "2026-11-25 18:02",
-   "youtube": "https://youtube.com/shorts/f23uRAO2plU",
-   "instagram": "ig:18103916822072034",
-   "facebook": "fb:978591408322838"
-  },
-  "f9f4d2afc88c": {
-   "at": "2026-11-26 04:32",
-   "youtube": "error: 400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
-   "instagram": "ig:18656477014057401",
-   "facebook": "fb:1724098632707890"
-  },
   "d85d6e2fe2b0": {
    "at": "2026-11-26 04:33",
    "youtube": "error: 400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
@@ -3391,6 +3391,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18127977850937755",
    "facebook": "fb:1497177779254750"
+  },
+  "709080538622": {
+   "at": "2026-12-17 22:42",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18004430708826423",
+   "facebook": "fb:1854338609235080"
+  },
+  "511fb1fdf8bc": {
+   "at": "2026-12-17 22:43",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18505206547096227",
+   "facebook": "fb:1026297456639871"
   }
  }
 }
