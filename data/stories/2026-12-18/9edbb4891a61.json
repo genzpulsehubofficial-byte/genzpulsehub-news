@@ -1,0 +1,46 @@
+{
+ "id": "9edbb4891a61",
+ "created": "2026-12-18T04:30:27+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Tesla Cybercab crashes in Texas, no injuries reported",
+  "hook": "A lone Tesla robotaxi hit a snag in its new zone.",
+  "what": "A Tesla Cybercab was involved in a single-vehicle accident in Texas. The incident happened after the company expanded its robotaxi service area. No one was hurt.",
+  "why": "It highlights the challenges of scaling driverless rides, reminding young commuters to stay aware around autonomous vehicles.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "Texas",
+   "autonomous",
+   "safety"
+  ]
+ },
+ "ml": {
+  "headline": "ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ അപകടം, പരിക്കില്ല",
+  "hook": "പുതുതായി തുറന്ന റോബോട്ട്‌ടാക്സി മേഖലയിൽ ഒറ്റവാഹന അപകടം.",
+  "what": "ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ ഒരു ഏകവാഹന അപകടത്തില്‍ ഇടപെട്ടു. കമ്പനി റോബോട്ട്‌ടാക്സി സേവനം വ്യാപിപ്പിച്ച പ്രദേശത്ത് ഇത് സംഭവിച്ചു. ആരും പരിക്കേറ്റില്ല.",
+  "why": "സ്വയംചാലിത വാഹനങ്ങളുടെ എണ്ണം കൂടുമ്പോള്‍ സാങ്കേതിക പ്രശ്നങ്ങള്‍ ഉണ്ടാകാം, അതിനാല്‍ യുവ യാത്രികര്‍ ജാഗ്രത പാലിക്കണം.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "Texas",
+   "autonomous",
+   "safety"
+  ],
+  "say": "പുതുതായി തുറന്ന റോബോട്ട്‌ടാക്സി മേഖലയിൽ ഒറ്റവാഹന അപകടം. ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ ഒരു ഏകവാഹന അപകടത്തില്‍ ഇടപെട്ടു. കമ്പനി റോബോട്ട്‌ടാക്സി സേവനം വ്യാപിപ്പിച്ച പ്രദേശത്ത് ഇത് സംഭവിച്ചു. ആരും പരിക്കേറ്റില്ല. സ്വയംചാലിത വാഹനങ്ങളുടെ എണ്ണം കൂടുമ്പോള്‍ സാങ്കേതിക പ്രശ്നങ്ങള്‍ ഉണ്ടാകാം, അതിനാല്‍ യുവ യാത്രികര്‍ ജാഗ്രത പാലിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Tesla",
+   "robotaxi",
+   "Texas",
+   "autonomous",
+   "safety"
+  ]
+ }
+}

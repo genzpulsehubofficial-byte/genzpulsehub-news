@@ -1,5 +1,24 @@
 [
  {
+  "id": "9edbb4891a61",
+  "created": "2026-12-18T04:30:27+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+  "headline": "Tesla Cybercab crashes in Texas, no injuries reported",
+  "hook": "A lone Tesla robotaxi hit a snag in its new zone.",
+  "what": "A Tesla Cybercab was involved in a single-vehicle accident in Texas. The incident happened after the company expanded its robotaxi service area. No one was hurt.",
+  "why": "It highlights the challenges of scaling driverless rides, reminding young commuters to stay aware around autonomous vehicles.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "Texas",
+   "autonomous",
+   "safety"
+  ]
+ },
+ {
   "id": "94c76ff7ded6",
   "created": "2026-12-18T03:58:34+05:30",
   "category": "headlines",
@@ -2099,67 +2118,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "77e107887a26",
-  "created": "2026-12-16T20:55:18+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "FlipItMoney",
-  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0Zad2FMa3prbjQ1TUVLTGZJR2c0WjlYaWhXWmFna0YxMF84NkpPRUZrRkd5QjhmLUE5cExpVHlNWFY5bjcxYzdhOGhidjJ0TkprbXczcTRYNWE4elBvUXpzcThZMDBmYkhJb0sxRjdNSjZUb3FGcTMwM0VYWmJLSzhRaFJsT1djSGZtV3NGMVhIdHE0?oc=5",
-  "headline": "Six New Telugu & Kannada OTT Shows Drop This Week",
-  "hook": "Stream the latest regional hits, including ENE Repeat, now!",
-  "what": "This week, six fresh Telugu and Kannada titles have arrived on OTT platforms. One of the releases is the series ENE Repeat.",
-  "why": "Young viewers get more regional content to binge, expanding their entertainment choices.",
-  "tags": [
-   "Telugu",
-   "Kannada",
-   "OTT",
-   "Streaming",
-   "ENERepeat"
-  ],
-  "beats": {
-   "cover": "6 NEW REGIONAL SHOWS DROP",
-   "cover_accent": "NEW",
-   "beats": [
-    {
-     "title": "REGIONAL BINGE ALERT",
-     "accent": "BINGE",
-     "query": "young streaming",
-     "en": "Six brand‑new Telugu and Kannada series just landed on OTT platforms.",
-     "ml": "ഈ ആഴ്ച OTT-ൽ ആറു പുതിയ ടെലുങ്കും കന്നഡയും സീരീസ് ഇറങ്ങി."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised reaction",
-     "en": "But it’s not just any shows – one of them is the buzz‑worthy ENE Repeat.",
-     "ml": "പക്ഷേ, ഇത് സാധാരണ ഷോകൾ അല്ല – അതിൽ ENE Repeat എന്ന ഹോട്ട് സീരീസ് ഉണ്ട്."
-    },
-    {
-     "title": "WHAT'S ENE REPEAT?",
-     "accent": "ENE",
-     "query": "show logo ENE",
-     "en": "ENE Repeat is a fresh Telugu drama that mixes comedy with everyday life twists.",
-     "ml": "ENE Repeat ഒരു പുതിയ ടെലുങ്കു ഡ്രാമാ, കോമഡി, ദിനംപ്രതി ജീവിതം എന്നിവയുടെ മിശ്രിതം."
-    },
-    {
-     "title": "MORE REGIONAL GEMS",
-     "accent": "GEMS",
-     "query": "Kannada series teaser",
-     "en": "Alongside it, five more Kannada and Telugu titles bring new stories, from romance to thriller.",
-     "ml": "ഇതോടൊപ്പം, മറ്റൊരു അഞ്ച് കന്നഡും ടെലുങ്കും സീരീസുകൾ, പ്രണയത്തിൽ നിന്ന് ത്രില്ലർ വരെ, പുതിയ കഥകൾ കൊണ്ടുവരുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching phone",
-     "en": "For Indian teens, this means more local content to binge, keeping culture alive on your screen.",
-     "ml": "ഇന്ത്യൻ ടെൻഎജേഴ്സിന്, ഇതിലൂടെ കൂടുതൽ പ്രാദേശിക കണ്ടന്റ് ലഭിക്കും, നിങ്ങളുടെ സ്ക്രീനിൽ സംസ്കാരം ജീവിക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]
