@@ -1,0 +1,45 @@
+{
+ "id": "d34bd2152a4a",
+ "created": "2026-12-17T08:34:06+05:30",
+ "category": "money",
+ "region": "in",
+ "breaking": false,
+ "source": "Livemint",
+ "source_url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
+ "source_count": 1,
+ "provider": "openrouter",
+ "en": {
+  "headline": "8th Pay Commission: Big banks predict salary hikes up to 23.55%",
+  "hook": "Two global banking giants just shared very different numbers for the next big salary revision.",
+  "what": "Two global banks have released their estimates for the 8th Pay Commission salary revision. JPMorgan projects a 23.55% hike, while Morgan Stanley expects a 10-20% increase. Both banks also see substantial arrears (back pay), with payouts possibly spread across FY28 and FY29.",
+  "why": "If your parents work in government jobs, these projections could shape future pay slips at home. If you're aiming for a government job, keep an eye on the commission's final decision.",
+  "tags": [
+   "8th Pay Commission",
+   "salary hike",
+   "arrears",
+   "JPMorgan",
+   "Morgan Stanley"
+  ]
+ },
+ "ml": {
+  "headline": "എട്ടാം ശമ്പള കമ്മീഷൻ: വലിയ ബാങ്കുകൾ 23.55% വരെ വേതന വർദ്ധന പ്രവചിക്കുന്നു",
+  "hook": "അടുത്ത വലിയ ശമ്പള പരിഷ്കാരത്തെക്കുറിച്ച് രണ്ട് ആഗോള ബാങ്കുകൾ പറയുന്നത് രണ്ട് വ്യത്യസ്ത കണക്കുകളാണ്.",
+  "what": "എട്ടാം ശമ്പള കമ്മീഷനിലെ വേതന വർദ്ധനയെക്കുറിച്ച് രണ്ട് ആഗോള ബാങ്കുകൾ തങ്ങളുടെ കണക്കുകൾ പുറത്തിട്ടു. JPMorgan 23.55% വർദ്ധനയാണ് പ്രതീക്ഷിക്കുന്നത്; Morgan Stanley-യുടെ പ്രവചനം 10-20% ആണ്. രണ്ട് ബാങ്കുകളും വലിയ തുകയിലുള്ള കുടിശ്ശിക വേതനം വരുമെന്ന് കരുതുന്നു, അത് FY28, FY29 വർഷങ്ങളിലായി നൽകാം.",
+  "why": "വീട്ടിൽ ആരെങ്കിലും സർക്കാർ ജോലിക്കാരാണെങ്കിൽ, ഈ കണക്കുകൾ നാളത്തെ ശമ്പളത്തെ ബാധിച്ചേക്കാം. സർക്കാർ ജോലി ലക്ഷ്യമിടുന്നവർ കമ്മീഷന്റെ അന്തിമ തീരുമാനം ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "ശമ്പള കമ്മീഷൻ",
+   "വേതന വർദ്ധന",
+   "സർക്കാർ ജോലി",
+   "കുടിശ്ശിക",
+   "ബാങ്ക് പ്രവചനം"
+  ],
+  "ok": true,
+  "tags_en": [
+   "8th Pay Commission",
+   "salary hike",
+   "arrears",
+   "JPMorgan",
+   "Morgan Stanley"
+  ]
+ }
+}

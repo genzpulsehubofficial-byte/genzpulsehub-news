@@ -1,0 +1,95 @@
+{
+ "id": "39ec83f58c94",
+ "created": "2026-12-17T08:27:51+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "Hindustan Times",
+ "source_url": "https://www.hindustantimes.com/india-news/oppn-india-bloc-to-push-for-debate-on-us-trade-deal-sir-101797450708129.html",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Opposition bloc seeks debate on US trade pact, electoral roll review",
+  "hook": "Parliament’s winter session may see heated talks on trade and voting lists.",
+  "what": "The INDIA alliance parties are expected to ask the winter session of Parliament to discuss finalising the India‑US interim trade deal. They also want a debate on a special intensive revision of electoral rolls and on chief election commissioner Gyanesh Kumar.",
+  "why": "The trade agreement could influence jobs and prices for young Indians, while changes to voter lists may affect their voting rights. Stay informed and be ready to voice opinions when the debate happens.",
+  "tags": [
+   "india",
+   "trade",
+   "elections",
+   "parliament",
+   "youth"
+  ]
+ },
+ "ml": {
+  "headline": "വിരുദ്ധ ബ്ലോക്ക് യു.എസ് ട്രേഡ് ഉടമ്പടി, തിരഞ്ഞെടുപ്പ് പട്ടികയുടെ പരിശോധന ചർച്ച ചെയ്യാൻ ആവശ്യപ്പെടുന്നു",
+  "hook": "ശീതകാല സെഷനിൽ ട്രേഡ്, തിരഞ്ഞെടുപ്പ് പട്ടികകൾക്ക് ചൂടേറിയ ചർച്ചകൾ.",
+  "what": "ഇന്ത്യൻ നാഷണൽ ഡെവലപ്മെന്റൽ ഇൻക്ലൂസീവ് അലയൻസ് (INDIA) ബ്ലോക്ക് പാർട്ടികൾ, ഇന്ത്യ‑യു.എസ് ഇടക്കാല വ്യാപാര ഉടമ്പടി അന്തിമമാക്കലും, തിരഞ്ഞെടുപ്പ് rolls-ന്റെ സ്പെഷ്യൽ ഇൻറെൻസീവ് റിവിഷനും, ചീഫ് ഇലക്ഷൻ കമ്മീഷണർ ഗ്യാനേഷ് കുമാറിനുമുള്ള ചർച്ചയും ശീതകാല പാർലമെന്റ് സെഷനിൽ ആവശ്യപ്പെടാൻ സാധ്യതയുണ്ട്.",
+  "why": "ട്രേഡ് ഉടമ്പടി യുവജന തൊഴിലവസരങ്ങളും വിലകളും ബാധിക്കാം; തിരഞ്ഞെടുപ്പ് പട്ടികയിലെ മാറ്റം യുവാക്കളുടെ വോട്ട് അവകാശത്തെ നേരിട്ട് സ്വാധീനിക്കും. ചർച്ച നടക്കുമ്പോൾ വിവരങ്ങൾ അറിയുകയും നിങ്ങളുടെ അഭിപ്രായം പ്രകടിപ്പിക്കാൻ തയ്യാറാവുകയും ചെയ്യുക.",
+  "tags": [
+   "india",
+   "trade",
+   "elections",
+   "parliament",
+   "youth"
+  ],
+  "say": "ശീതകാല സെഷനിൽ ട്രേഡ്, തിരഞ്ഞെടുപ്പ് പട്ടികകൾക്ക് ചൂടേറിയ ചർച്ചകൾ. ഇന്ത്യൻ നാഷണൽ ഡെവലപ്മെന്റൽ ഇൻക്ലൂസീവ് അലയൻസ് (INDIA) ബ്ലോക്ക് പാർട്ടികൾ, ഇന്ത്യ‑യു.എസ് ഇടക്കാല വ്യാപാര ഉടമ്പടി അന്തിമമാക്കാൻ, തിരഞ്ഞെടുപ്പ് rolls-ന്റെ സ്പെഷ്യൽ ഇൻറെൻസീവ് റിവിഷൻ ചെയ്യാൻ, ചീഫ് ഇലക്ഷൻ കമ്മീഷണർ ഗ്യാനേഷ് കുമാറിനോട് ചർച്ച ചെയ്യാൻ ശീതകാല പാർലമെന്റ് സെഷനിൽ ആവശ്യപ്പെടാൻ സാധ്യതയുണ്ട്. ട്രേഡ് ഉടമ്പടി യുവജന തൊഴിലവസരങ്ങളും വിലകളും ബാധിക്കാം; തിരഞ്ഞെടുപ്പ് പട്ടികയിലെ മാറ്റം യുവാക്കളുടെ വോട്ട് അവകാശത്തെ നേരിട്ട് സ്വാധീനിക്കും. ചർച്ച നടക്കുമ്പോൾ വിവരങ്ങൾ അറിയുകയും നിങ്ങളുടെ അഭിപ്രായം പ്രകടിപ്പിക്കാൻ തയ്യാറാവുകയും ചെയ്യുക.",
+  "ok": true,
+  "tags_en": [
+   "india",
+   "trade",
+   "elections",
+   "parliament",
+   "youth"
+  ]
+ },
+ "beats": {
+  "cover": "PARLIAMENT'S WINTER IS HEATING UP",
+  "cover_accent": "HEATING",
+  "beats": [
+   {
+    "title": "A HOT WINTER?",
+    "accent": "HOT",
+    "query": "indian parliament building",
+    "en": "It's Parliament's winter session. But this time, things are about to get heated.",
+    "ml": "Ippo Parliament-il winter session aanu. Aanal ee varsham, karyangal choodu kooduthal aakum."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "politicians press conference",
+    "en": "But actually — this isn't routine politics. The opposition INDIA alliance is walking in with a plan.",
+    "ml": "Aanal actually, ithu sadharana politics alla. Opposition INDIA alliance oru plan-ode aanu varunnathu."
+   },
+   {
+    "title": "THE US TRADE DEAL",
+    "accent": "TRADE",
+    "query": "cargo containers port",
+    "en": "Demand one: a debate on finalising the India-US interim trade deal.",
+    "ml": "Aadyam, India-US interim trade deal finalise cheyyunnathine pattikkunna oru debate venam ennu avar aagrahikkunnu."
+   },
+   {
+    "title": "WHO'S ON THE LIST?",
+    "accent": "LIST",
+    "query": "voter id card",
+    "en": "Demand two: a debate on a special intensive revision of electoral rolls — and on chief election commissioner Gyanesh Kumar.",
+    "ml": "Randu, voter list-nte special intensive revision. Athumalla, Chief Election Commissioner Gyanesh Kumar-ine pattiyum oru debate venam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young indians working",
+    "en": "Why should you care? The trade deal could shape jobs and prices, and voter list changes could affect your right to vote.",
+    "ml": "Ningal enthina ithu care cheyyentathu? Trade deal job-ukal-um price-ukal-um maattum. Voter list-il maattam varumbol, athu ningalude voting right-ukku affect cheyyum."
+   },
+   {
+    "title": "RAISE YOUR VOICE",
+    "accent": "VOICE",
+    "query": "first time voter",
+    "en": "So stay informed — and when the debate happens, be ready to voice your opinion.",
+    "ml": "Athal kondu update aayi irikkanam. Debate nadakkumbol, ningalude opinion parayaan ready aayirikkoo."
+   }
+  ],
+  "ml_ok": false
+ }
+}

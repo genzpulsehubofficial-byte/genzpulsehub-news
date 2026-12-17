@@ -1,5 +1,92 @@
 [
  {
+  "id": "39ec83f58c94",
+  "created": "2026-12-17T08:27:51+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "Hindustan Times",
+  "source_url": "https://www.hindustantimes.com/india-news/oppn-india-bloc-to-push-for-debate-on-us-trade-deal-sir-101797450708129.html",
+  "headline": "Opposition bloc seeks debate on US trade pact, electoral roll review",
+  "hook": "Parliament’s winter session may see heated talks on trade and voting lists.",
+  "what": "The INDIA alliance parties are expected to ask the winter session of Parliament to discuss finalising the India‑US interim trade deal. They also want a debate on a special intensive revision of electoral rolls and on chief election commissioner Gyanesh Kumar.",
+  "why": "The trade agreement could influence jobs and prices for young Indians, while changes to voter lists may affect their voting rights. Stay informed and be ready to voice opinions when the debate happens.",
+  "tags": [
+   "india",
+   "trade",
+   "elections",
+   "parliament",
+   "youth"
+  ],
+  "beats": {
+   "cover": "PARLIAMENT'S WINTER IS HEATING UP",
+   "cover_accent": "HEATING",
+   "beats": [
+    {
+     "title": "A HOT WINTER?",
+     "accent": "HOT",
+     "query": "indian parliament building",
+     "en": "It's Parliament's winter session. But this time, things are about to get heated.",
+     "ml": "Ippo Parliament-il winter session aanu. Aanal ee varsham, karyangal choodu kooduthal aakum."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "politicians press conference",
+     "en": "But actually — this isn't routine politics. The opposition INDIA alliance is walking in with a plan.",
+     "ml": "Aanal actually, ithu sadharana politics alla. Opposition INDIA alliance oru plan-ode aanu varunnathu."
+    },
+    {
+     "title": "THE US TRADE DEAL",
+     "accent": "TRADE",
+     "query": "cargo containers port",
+     "en": "Demand one: a debate on finalising the India-US interim trade deal.",
+     "ml": "Aadyam, India-US interim trade deal finalise cheyyunnathine pattikkunna oru debate venam ennu avar aagrahikkunnu."
+    },
+    {
+     "title": "WHO'S ON THE LIST?",
+     "accent": "LIST",
+     "query": "voter id card",
+     "en": "Demand two: a debate on a special intensive revision of electoral rolls — and on chief election commissioner Gyanesh Kumar.",
+     "ml": "Randu, voter list-nte special intensive revision. Athumalla, Chief Election Commissioner Gyanesh Kumar-ine pattiyum oru debate venam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young indians working",
+     "en": "Why should you care? The trade deal could shape jobs and prices, and voter list changes could affect your right to vote.",
+     "ml": "Ningal enthina ithu care cheyyentathu? Trade deal job-ukal-um price-ukal-um maattum. Voter list-il maattam varumbol, athu ningalude voting right-ukku affect cheyyum."
+    },
+    {
+     "title": "RAISE YOUR VOICE",
+     "accent": "VOICE",
+     "query": "first time voter",
+     "en": "So stay informed — and when the debate happens, be ready to voice your opinion.",
+     "ml": "Athal kondu update aayi irikkanam. Debate nadakkumbol, ningalude opinion parayaan ready aayirikkoo."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "d34bd2152a4a",
+  "created": "2026-12-17T08:34:06+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
+  "headline": "8th Pay Commission: Big banks predict salary hikes up to 23.55%",
+  "hook": "Two global banking giants just shared very different numbers for the next big salary revision.",
+  "what": "Two global banks have released their estimates for the 8th Pay Commission salary revision. JPMorgan projects a 23.55% hike, while Morgan Stanley expects a 10-20% increase. Both banks also see substantial arrears (back pay), with payouts possibly spread across FY28 and FY29.",
+  "why": "If your parents work in government jobs, these projections could shape future pay slips at home. If you're aiming for a government job, keep an eye on the commission's final decision.",
+  "tags": [
+   "8th Pay Commission",
+   "salary hike",
+   "arrears",
+   "JPMorgan",
+   "Morgan Stanley"
+  ]
+ },
+ {
   "id": "a97704632a7f",
   "created": "2026-12-17T07:50:13+05:30",
   "category": "tech",
@@ -2179,126 +2266,6 @@
      "query": "medical students hospital",
      "en": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
      "ml": "ഈ stipend ചർച്ചകൾ എങ്ങനെ അവസാനിക്കുമെന്ന് അറിയാൻ മെഡിക്കൽ വിദ്യാർത്ഥികളും resident ഡോക്ടർമാരും വരുന്ന updates ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "7d5cf2f3b917",
-  "created": "2026-12-13T14:55:43+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/over-1-000-people-stranded-at-zoji-la-due-to-heavy-snowfall-rescued-101797147629996.html",
-  "headline": "Over 1,000 Stranded Travellers Rescued at Zoji La Pass",
-  "hook": "Intense snowfall trapped hundreds of vehicles along a high-altitude highway until help arrived.",
-  "what": "Heavy snowfall trapped more than 1,000 travellers along the Srinagar-Leh highway at Zoji La. The commuters were stuck across 377 vehicles in the snow. Police carried out an operation and safely rescued all of them.",
-  "why": "Sudden mountain weather can block major routes, showing why checking route status is crucial before heading up north.",
-  "tags": [
-   "ZojiLa",
-   "RescueOperation",
-   "SnowfallAlert",
-   "HighwayUpdate"
-  ],
-  "beats": {
-   "cover": "TRAPPED IN THE SNOW",
-   "cover_accent": "TRAPPED",
-   "beats": [
-    {
-     "title": "TRAPPED AT ZOJI LA?",
-     "accent": "TRAPPED",
-     "query": "snow mountain road",
-     "en": "Imagine getting stuck on a freezing mountain pass with nowhere to go. That is exactly what just happened on the Srinagar-Leh highway.",
-     "ml": "മൈനസ് ഡിഗ്രി തണുപ്പുള്ള ഒരു മലമ്പാതയിൽ, പെട്ടെന്ന് കുടുങ്ങിപ്പോയാൽ എന്താകും അവസ്ഥ? ശ്രീനഗർ-ലേ ഹൈവേയിൽ സംഭവിച്ചത് അതാണ്."
-    },
-    {
-     "title": "HUNDREDS OF CARS",
-     "accent": "HUNDREDS",
-     "query": "cars stuck snow",
-     "en": "Intense snowfall suddenly struck the high-altitude Zoji La pass. Over 1,000 travellers were completely trapped across 377 vehicles.",
-     "ml": "സോജി ലാ പാസിൽ പെട്ടെന്നാണ് കനത്ത മഞ്ഞുവീഴ്ചയുണ്ടായത്. 377 വാഹനങ്ങളിലായി 1,000-ലധികം യാത്രക്കാരാണ് മഞ്ഞിൽ പൂർണ്ണമായും കുടുങ്ങിയത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police emergency lights",
-     "en": "But actually, help arrived before the freezing cold could turn catastrophic.",
-     "ml": "എന്നാൽ കൊടും തണുപ്പ് വില്ലനാകുന്നതിന് മുൻപ് തന്നെ സഹായം എത്തിക്കഴിഞ്ഞിരുന്നു."
-    },
-    {
-     "title": "MASSIVE POLICE RESCUE",
-     "accent": "RESCUE",
-     "query": "mountain rescue team",
-     "en": "The police launched a swift operation through the snow and safely rescued every single stranded traveller.",
-     "ml": "പോലീസ് പെട്ടെന്ന് തന്നെ ഒരു രക്ഷാപ്രവർത്തനം നടത്തി. കുടുങ്ങിപ്പോയ മുഴുവൻ യാത്രക്കാരെയും സുരക്ഷിതമായി പുറത്തെത്തിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "mountain road drive",
-     "en": "Mountain weather can change instantly and block major highways. If you are heading up north, always check the route status first.",
-     "ml": "മലനിരകളിലെ കാലാവസ്ഥ നിമിഷങ്ങൾ കൊണ്ട് മാറിമറിയാം. വടക്കോട്ട് ട്രിപ്പ് പ്ലാൻ ചെയ്യുന്നുണ്ടെങ്കിൽ, റൂട്ട് സ്റ്റാറ്റസ് ഉറപ്പായും പരിശോധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "65528f418a9d",
-  "created": "2026-12-13T14:57:03+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-samrudhi-sm-85-live-result-today-december-13-2026-hi5l2ucs",
-  "headline": "Kerala Lottery Samrudhi SM-85 Draw Underway With Rs 1 Crore Top Prize",
-  "hook": "Results for today's Kerala Lottery Samrudhi SM-85 draw are coming out.",
-  "what": "The Kerala Lottery Samrudhi SM-85 draw is being conducted on December 13, 2026. This draw offers a top prize of Rs 1 crore. Live updates are providing the winning numbers alongside the complete prize breakdown.",
-  "why": "Anyone who bought a ticket can check the live winning numbers to see the full prize list.",
-  "tags": [
-   "keralalottery",
-   "samrudhism85",
-   "lotteryresults",
-   "kerala"
-  ],
-  "beats": {
-   "cover": "WHO WINS ONE CRORE TODAY?",
-   "cover_accent": "CRORE",
-   "beats": [
-    {
-     "title": "WHO WINS TODAY?",
-     "accent": "WINS",
-     "query": "lottery ticket counter",
-     "en": "Results for today's Kerala Lottery Samrudhi SM-85 draw are coming out right now.",
-     "ml": "ഇന്നത്തെ Kerala Lottery Samrudhi SM-85 നറുക്കെടുപ്പിന്റെ ഫലങ്ങൾ ഇപ്പോൾ പുറത്തുവരികയാണ്."
-    },
-    {
-     "title": "ONE CRORE PRIZE",
-     "accent": "CRORE",
-     "query": "stacks of cash",
-     "en": "And the stakes are huge, because this draw offers a massive top prize of 1 crore rupees!",
-     "ml": "ഇതിലെ ഒന്നാം സമ്മാനം എത്രയാണെന്ന് അറിയാമോ, ഒന്നും രണ്ടും അല്ല, കൃത്യം 1 കോടി രൂപ!"
-    },
-    {
-     "title": "DECEMBER 13 DRAW",
-     "accent": "DRAW",
-     "query": "spinning lottery wheel",
-     "en": "The Kerala Lottery Samrudhi SM-85 draw is being officially conducted on December 13, 2026.",
-     "ml": "2026 ഡിസംബർ 13-നാണ് ഈ Samrudhi SM-85 നറുക്കെടുപ്പ് നടക്കുന്നത്."
-    },
-    {
-     "title": "LIVE WINNING NUMBERS",
-     "accent": "LIVE",
-     "query": "live broadcast screen",
-     "en": "Live updates are currently providing the winning numbers alongside the complete prize breakdown.",
-     "ml": "വിജയിച്ച നമ്പറുകളും മറ്റ് സമ്മാനങ്ങളുടെ വിവരങ്ങളും ഇപ്പോൾ live updates വഴി വരുന്നുണ്ട്."
-    },
-    {
-     "title": "CHECK YOUR TICKET",
-     "accent": "TICKET",
-     "query": "checking paper ticket",
-     "en": "Anyone who bought a ticket can check the live winning numbers right now to see the full prize list.",
-     "ml": "നിങ്ങൾ ticket എടുത്തിട്ടുണ്ടെങ്കിൽ, സമ്മാനം അടിച്ചോ എന്നറിയാൻ ഉടൻ തന്നെ live winning numbers നോക്കൂ."
     }
    ],
    "ml_ok": true
