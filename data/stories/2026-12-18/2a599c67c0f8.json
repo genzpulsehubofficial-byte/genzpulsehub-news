@@ -1,0 +1,43 @@
+{
+ "id": "2a599c67c0f8",
+ "created": "2026-12-18T05:01:36+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Livemint",
+ "source_url": "https://www.livemint.com/money/aditya-birla-health-rejects-man-s-claim-despite-medical-reports-consumer-commission-orders-rs-1-74-lakh-payout-11797529593057.html",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Consumer panel orders Aditya Birla Health to pay ₹1.74 Lakh",
+  "hook": "A court says a health insurer must cough up cash after rejecting a claim.",
+  "what": "Mohd Anas Khan filed a complaint after Aditya Birla Health turned down his claim despite medical reports. The consumer commission directed the insurer to pay him ₹1.74 lakh, covering the amount claimed and interest.",
+  "why": "It shows that consumer bodies can enforce payouts when insurers refuse legitimate claims, so keep records and know your rights before filing health insurance claims.",
+  "tags": [
+   "consumerrights",
+   "healthinsurance",
+   "India",
+   "youngadults"
+  ]
+ },
+ "ml": {
+  "headline": "ഉപഭോക്തൃ കമ്മീഷന്‍ ആദിത്യ ബിര്‍ലാ ഹെല്‍ത്ത്‌ക്ക് ₹1.74 ലക്ഷം അടയ്ക്കാന്‍ വിധിച്ചു",
+  "hook": "മെഡിക്കല്‍ റിപ്പോര്‍ട്ടുകള്‍ ഉണ്ടായിട്ടും ക്ലെയിം നിരസിച്ച ആരോഗ്യ ഇന്‍ഷുറന്‍സറിന് കോടതി പണം നല്‍കാന്‍ നിര്‍ദ്ദേശിച്ചു.",
+  "what": "മോഹംദ് ആന്‍സ് ഖാന്‍ മെഡിക്കല്‍ റിപ്പോര്‍ട്ടുകള്‍ ഉണ്ടായിട്ടും ആദിത്യ ബിര്‍ലാ ഹെല്‍ത്ത്‌യുടെ ക്ലെയിം നിരസിച്ചതിന് ശേഷം പരാതി നല്‍കി. ഉപഭോക്തൃ കമ്മീഷന്‍ ഇന്‍ഷുറന്‍സറിനെ ₹1.74 ലക്ഷം, അതില്‍ താല്‍പര്യവും ഉള്‍പ്പെടെ, അടയ്ക്കാന്‍ വിധിച്ചു.",
+  "why": "ഇന്‍ഷുറന്‍സ് ക്ലെയിമുകള്‍ നിരസിക്കപ്പെടുമ്പോള്‍ ഉപഭോക്തൃ അവകാശങ്ങള്‍ സംരക്ഷിക്കാന്‍ കമ്മീഷന്‍ ഇടപെടും; അതിനാല്‍ നിങ്ങളുടെ രേഖകള്‍ സൂക്ഷിച്ച് അവകാശങ്ങള്‍ അറിയുക.",
+  "tags": [
+   "ഉപഭോക്തൃഅവകാശം",
+   "ആരോഗ്യബീമ",
+   "ഇന്ത്യ",
+   "യുവജനങ്ങൾ"
+  ],
+  "say": "മെഡിക്കല്‍ റിപ്പോര്‍ട്ടുകള്‍ ഉണ്ടെങ്കിലും ക്ലെയിം നിരസിച്ച ഇന്‍ഷുറന്‍സറിന് കോടതി പണം നല്‍കാന്‍ നിര്‍ദ്ദേശിച്ചു. മോഹംദ് ആന്‍സ് ഖാന്‍ പറഞ്ഞത്, മെഡിക്കല്‍ റിപ്പോര്‍ട്ടുകള്‍ ഉണ്ടെങ്കിലും ആദിത്യ ബിര്‍ലാ ഹെല്‍ത്ത്‌ ക്ലെയിം നിരസിച്ചു. അതിനാല്‍ ഉപഭോക്തൃ കമ്മീഷന്‍ ഇന്‍ഷുറന്‍സറിനെ ₹1.74 ലക്ഷം, താല്‍പര്യവും ഉള്‍പ്പെടെ, അടയ്ക്കാന്‍ വിധിച്ചു. ഇന്‍ഷുറന്‍സ് ക്ലെയിം നിരസിക്കുമ്പോള്‍ നിങ്ങളുടെ അവകാശങ്ങള്‍ സംരക്ഷിക്കാന്‍ കമ്മീഷന്‍ സഹായിക്കും; അതിനാല്‍ രേഖകള്‍ സൂക്ഷിച്ച് അവകാശങ്ങള്‍ അറിയുക.",
+  "ok": true,
+  "tags_en": [
+   "consumerrights",
+   "healthinsurance",
+   "India",
+   "youngadults"
+  ]
+ }
+}

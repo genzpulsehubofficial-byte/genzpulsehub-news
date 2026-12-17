@@ -1,5 +1,23 @@
 [
  {
+  "id": "2a599c67c0f8",
+  "created": "2026-12-18T05:01:36+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/aditya-birla-health-rejects-man-s-claim-despite-medical-reports-consumer-commission-orders-rs-1-74-lakh-payout-11797529593057.html",
+  "headline": "Consumer panel orders Aditya Birla Health to pay ₹1.74 Lakh",
+  "hook": "A court says a health insurer must cough up cash after rejecting a claim.",
+  "what": "Mohd Anas Khan filed a complaint after Aditya Birla Health turned down his claim despite medical reports. The consumer commission directed the insurer to pay him ₹1.74 lakh, covering the amount claimed and interest.",
+  "why": "It shows that consumer bodies can enforce payouts when insurers refuse legitimate claims, so keep records and know your rights before filing health insurance claims.",
+  "tags": [
+   "consumerrights",
+   "healthinsurance",
+   "India",
+   "youngadults"
+  ]
+ },
+ {
   "id": "9edbb4891a61",
   "created": "2026-12-18T04:30:27+05:30",
   "category": "tech",
@@ -2049,72 +2067,6 @@
      "query": "public discussion",
      "en": "The incident has sparked a debate on the importance of national symbols and respect.",
      "ml": "Rashtriyachinangludae mahatvavum, bhaavavum chernna charcha tuddarnnu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "f1734db1d552",
-  "created": "2026-12-16T23:35:52+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/crime/palakkad-thrithala-five-year-old-poisoned-biryani-school-mothers-partner-arrested-jk8v7l6i",
-  "headline": "Girl Poisoned At School",
-  "hook": "A shocking incident of food poisoning at a Kerala school",
-  "what": "A five-year-old girl was given poisoned biryani and juice at her school. A man has been arrested in connection with the incident. The incident occurred at a school in Thrithala, Palakkad.",
-  "why": "This incident raises concerns about student safety at schools. Parents and authorities should be vigilant about food and drink given to children at school.",
-  "tags": [
-   "school safety",
-   "food poisoning",
-   "Kerala news"
-  ],
-  "beats": {
-   "cover": "FOOD POISONING AT SCHOOL",
-   "cover_accent": "POISONING",
-   "beats": [
-    {
-     "title": "SCHOOL FOOD SAFE?",
-     "accent": "SAFE",
-     "query": "school canteen food",
-     "en": "Is the food served at schools really safe for consumption? A recent incident in Kerala raises some serious questions.",
-     "ml": "Schoolilekku padikkukarumakum undakkunna food safe ano? Keralaile nadannnu nadannne oru incident undu, ariyappedutha chila prashnam."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "aerial Palakkad",
-     "en": "But actually, a 5-year-old girl was poisoned at a school in Thrithala, Palakkad, after consuming biryani and juice.",
-     "ml": "Pakshe, Thrithalayile oru schoolil 5 varsham prathyashamulla oru pennkuttiyude biryaniyum juiceyum kuttan shesham poisoned aayi."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "police arrest",
-     "en": "The incident led to the arrest of a man in connection with the poisoning, and an investigation is underway.",
-     "ml": "Incidentinu shesham oru aalane arrest cheythu, investigation nadakkunnu."
-    },
-    {
-     "title": "STUDENT SAFETY",
-     "accent": "SAFETY",
-     "query": "students exam hall",
-     "en": "This incident highlights the need for increased vigilance about the food and drinks given to children at school.",
-     "ml": "I incidentile schoolilekku kidukkunna food, drinksnude safety kurichu kuttanam, ariyikkunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "parents meeting",
-     "en": "So, why does this matter to you? As a student or a parent, it's crucial to be aware of the safety measures in place at your school.",
-     "ml": "Ningalode schoolile safety measures ethu ano? Student aakanam, parent aakanam, ithu ariyikkathe, vazhittathe."
-    },
-    {
-     "title": "STAY VIGILANT",
-     "accent": "VIGILANT",
-     "query": "UPI payment",
-     "en": "Stay vigilant, and ensure that your school is taking the necessary steps to keep you and your friends safe.",
-     "ml": "Ningalude school safety kurichu kuttanam, athu kondu vazhikkanam, ningalkku, ningalude friendskku safe aanam."
     }
    ],
    "ml_ok": false
