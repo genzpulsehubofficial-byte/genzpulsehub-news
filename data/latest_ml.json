@@ -1,5 +1,32 @@
 [
  {
+  "id": "a97704632a7f",
+  "created": "2026-12-17T07:50:13+05:30",
+  "category": "tech",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/google-agrees-to-pay-1-billion-will-let-schools-turn-off-ai-search-features-12475517#publisher=newsstand",
+  "headline": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്ക് AI തിരച്ചിൽ ഓഫാക്കും",
+  "hook": "വിദ്യാർത്ഥികൾക്ക് AI നിർദ്ദേശങ്ങളില്ലാതെ തിരയാം.",
+  "what": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്കുള്ള ഡീഫോൾട്ട് AI തിരച്ചിൽ സവിശേഷതകൾ ഓഫാക്കാൻ തീരുമാനിച്ചു. സ്കൂളുകൾക്ക് ഈ ഫീച്ചർ ഓഫ് ചെയ്യാൻ കഴിയും.",
+  "why": "ഇത് അധ്യാപകർക്ക് വിദ്യാർത്ഥികളുടെ ഡിജിറ്റൽ പഠനം നിയന്ത്രിക്കാൻ സഹായിക്കും.",
+  "tags": [
+   "ഗൂഗിൾ",
+   "AI",
+   "വിദ്യാഭ്യാസം",
+   "വിദ്യാർത്ഥികൾ",
+   "ടെക്"
+  ],
+  "ok": true,
+  "tags_en": [
+   "Google",
+   "AI",
+   "Education",
+   "Students",
+   "Tech"
+  ]
+ },
+ {
   "id": "5a1f9e8c9182",
   "created": "2026-12-17T03:04:32+05:30",
   "category": "entertainment",
@@ -1852,74 +1879,6 @@
      "query": "checking paper ticket",
      "en": "Anyone who bought a ticket can check the live winning numbers right now to see the full prize list.",
      "ml": "നിങ്ങൾ ticket എടുത്തിട്ടുണ്ടെങ്കിൽ, സമ്മാനം അടിച്ചോ എന്നറിയാൻ ഉടൻ തന്നെ live winning numbers നോക്കൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "fdbcc15e972b",
-  "created": "2026-12-13T14:58:33+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html",
-  "headline": "സ്വർണ വ്യാപാരത്തിലൂടെ ₹88,000 ലാഭം നേടിയെന്ന് Reddit ഉപയോക്താവ്",
-  "hook": "മാർക്കറ്റിലെ കൃത്യമായ സമയം നോക്കി ട്രേഡിങ് നടത്തി ലാഭം കൊയ്ത ഒരു കഥ!",
-  "what": "US Fed നടപടികൾക്ക് ശേഷം വില കുറഞ്ഞപ്പോൾ സ്വർണം വാങ്ങുകയും, പണപ്പെരുപ്പ കണക്കുകൾ വരുന്നതിന് 5 മിനിറ്റ് മുൻപ് വിൽക്കുകയും ചെയ്ത് ₹88,000 ലാഭമുണ്ടാക്കിയെന്ന് ഒരു Reddit ഉപയോക്താവ് അവകാശപ്പെടുന്നു. ഒരു റിപ്പോർട്ടിലാണ് ഈ ട്രേഡിങ്ങിനെക്കുറിച്ച് വ്യക്തമാക്കുന്നത്.",
-  "why": "ഹ്രസ്വകാല ട്രേഡിങ്ങിലെ വലിയ ലാഭസാധ്യതകളും, ഒപ്പം അതിലുള്ള കനത്ത റിസ്കും വ്യക്തമാക്കുന്നതാണ് ഈ സംഭവം.",
-  "tags": [
-   "സ്വർണ്ണം",
-   "ട്രേഡിങ്",
-   "പണം",
-   "വിപണി"
-  ],
-  "say": "മാർക്കറ്റിലെ കൃത്യമായ സമയം നോക്കി, ട്രേഡിങ് നടത്തി ലാഭം കൊയ്ത ഒരു കഥ കേൾക്കണോ? US Fed നടപടികൾക്ക് ശേഷം വില കുറഞ്ഞപ്പോൾ സ്വർണം വാങ്ങി. പണപ്പെരുപ്പ ഡാറ്റ വരുന്നതിന് വെറും 5 മിനിറ്റ് മുൻപ് അത് വിൽക്കുകയും ചെയ്തു. ഇങ്ങനെ ₹88,000 ലാഭം നേടിയെന്നാണ് ഒരു Reddit യൂസർ പറയുന്നത്. ഒരു റിപ്പോർട്ടിലാണ് ഈ വിവരം പുറത്തുവന്നത്. short-term ട്രേഡിങ്ങിലെ ലാഭസാധ്യതയും, ഒപ്പം അതിലുള്ള വലിയ risk-ഉം കൂടിയാണ് ഈ സംഭവം വ്യക്തമാക്കുന്നത്.",
-  "ok": true,
-  "tags_en": [
-   "gold",
-   "trading",
-   "finance",
-   "markets"
-  ],
-  "beats": {
-   "cover": "MAKE 88,000 FROM GOLD?",
-   "cover_accent": "88,000",
-   "beats": [
-    {
-     "title": "LUCK OR SKILL?",
-     "accent": "SKILL?",
-     "query": "gold bars shining",
-     "en": "Can you really time the global market for quick cash, or is it just pure luck?",
-     "ml": "ഗ്ലോബൽ മാർക്കറ്റിന്റെ ടൈമിംഗ് നോക്കി പെട്ടെന്ന് കാശുണ്ടാക്കാൻ പറ്റുമോ, അതോ വെറും ലക്കാണോ?"
-    },
-    {
-     "title": "REDDIT TRADER WINS",
-     "accent": "WINS",
-     "query": "reddit phone screen",
-     "en": "A Reddit user claims they pocketed an 88,000 rupee profit from a single quick gold trade.",
-     "ml": "ഒരു ഷോർട്ട് ടേം ഗോൾഡ് ട്രേഡിലൂടെ 88,000 രൂപ ലാഭം ഉണ്ടാക്കിയെന്ന് ഒരു Reddit യൂസർ പറയുന്നു."
-    },
-    {
-     "title": "BUYING THE DIP",
-     "accent": "DIP",
-     "query": "stock chart crash",
-     "en": "The trader stepped in to buy gold right after a Fed-driven price dip.",
-     "ml": "Fed കാരണം സ്വർണ്ണവില ഇടിഞ്ഞ സമയത്താണ് ഈ ട്രേഡർ ഗോൾഡ് വാങ്ങിയത്."
-    },
-    {
-     "title": "PERFECT EXIT TIMING",
-     "accent": "TIMING",
-     "query": "clock countdown seconds",
-     "en": "They exited the trade just five minutes before the US inflation numbers were released.",
-     "ml": "US inflation ഡാറ്റ പുറത്തുവരുന്നതിന് കൃത്യം 5 മിനിറ്റ് മുൻപ് ഇയാൾ ട്രേഡിൽ നിന്ന് എക്സിറ്റായി."
-    },
-    {
-     "title": "A DANGEROUS BET",
-     "accent": "DANGEROUS",
-     "query": "stressed trader monitor",
-     "en": "Trading around major economic announcements can pay off, but short-term bets carry steep risks.",
-     "ml": "വൻ സാമ്പത്തിക അനൗൺസ്‌മെന്റുകളിൽ നിന്ന് പെട്ടെന്ന് നേട്ടമുണ്ടാക്കാം, പക്ഷേ ഇത്തരം ഷോർട്ട് ടേം ബെറ്റുകളിൽ വലിയ റിസ്കുണ്ട്."
     }
    ],
    "ml_ok": true

@@ -1,0 +1,45 @@
+{
+ "id": "a97704632a7f",
+ "created": "2026-12-17T07:50:13+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/world-news/google-agrees-to-pay-1-billion-will-let-schools-turn-off-ai-search-features-12475517#publisher=newsstand",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Google to Disable AI Search for School Kids",
+  "hook": "Students can now browse without AI suggestions.",
+  "what": "Google has decided to stop the default AI tools in its search for schoolchildren. The change lets schools turn off these features if they choose.",
+  "why": "This gives educators control over what tech students see, helping manage digital learning environments.",
+  "tags": [
+   "Google",
+   "AI",
+   "Education",
+   "Students",
+   "Tech"
+  ]
+ },
+ "ml": {
+  "headline": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്ക് AI തിരച്ചിൽ ഓഫാക്കും",
+  "hook": "വിദ്യാർത്ഥികൾക്ക് AI നിർദ്ദേശങ്ങളില്ലാതെ തിരയാം.",
+  "what": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്കുള്ള ഡീഫോൾട്ട് AI തിരച്ചിൽ സവിശേഷതകൾ ഓഫാക്കാൻ തീരുമാനിച്ചു. സ്കൂളുകൾക്ക് ഈ ഫീച്ചർ ഓഫ് ചെയ്യാൻ കഴിയും.",
+  "why": "ഇത് അധ്യാപകർക്ക് വിദ്യാർത്ഥികളുടെ ഡിജിറ്റൽ പഠനം നിയന്ത്രിക്കാൻ സഹായിക്കും.",
+  "tags": [
+   "ഗൂഗിൾ",
+   "AI",
+   "വിദ്യാഭ്യാസം",
+   "വിദ്യാർത്ഥികൾ",
+   "ടെക്"
+  ],
+  "ok": true,
+  "tags_en": [
+   "Google",
+   "AI",
+   "Education",
+   "Students",
+   "Tech"
+  ]
+ }
+}
