@@ -1,0 +1,95 @@
+{
+ "id": "852c610b08a5",
+ "created": "2026-12-18T03:18:52+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "Inc42",
+ "source_url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Apple teams up with Servify for self‑service repairs in India",
+  "hook": "Fix your iPhone yourself, no Apple Store needed.",
+  "what": "Apple has joined forces with device‑management platform Servify to roll out a self‑service repair option in India. The partnership aims to broaden the range of repair and service choices for Indian users.",
+  "why": "It gives young users quicker, cheaper ways to fix their devices, reducing wait times. Look out for the new service in the Apple Support app.",
+  "tags": [
+   "Apple",
+   "Servify",
+   "SelfServiceRepair",
+   "India",
+   "Tech"
+  ]
+ },
+ "ml": {
+  "headline": "Apple-നും Servify-നും ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ",
+  "hook": "iPhone സ്വയം ശരിയാക്കൂ, Apple Store ആവശ്യമില്ല.",
+  "what": "Apple, Servify-നൊപ്പം പങ്കാളിത്തം സ്ഥാപിച്ച് ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ സേവനം ആരംഭിച്ചു. ഈ കൂട്ടുകെട്ട് ഉപയോക്താക്കൾക്ക് കൂടുതൽ റിപെയർ, സർവീസ് ഓപ്ഷനുകൾ നൽകും.",
+  "why": "ഇത് യുവജനങ്ങൾക്ക് വേഗത്തിൽ, ചെലവ് കുറച്ച് ഫോൺ ശരിയാക്കാൻ സഹായിക്കും. Apple Support ആപ്പിൽ പുതിയ സേവനം ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "Apple",
+   "Servify",
+   "SelfServiceRepair",
+   "India",
+   "Tech"
+  ],
+  "say": "iPhone സ്വയം ശരിയാക്കൂ, Apple Store ആവശ്യമില്ല. Apple, Servify-നൊപ്പം പങ്കാളിത്തം സ്ഥാപിച്ച് ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ സേവനം ആരംഭിച്ചു. ഇനി ആപ്പ് വഴിയേ ഫോണിന്റെ പ്രശ്നം പരിഹരിക്കാം. ഇത് യുവജനങ്ങൾക്ക് വേഗത്തിൽ, ചെലവ് കുറച്ച് ഫോൺ ശരിയാക്കാൻ സഹായിക്കും. പുതിയ സേവനം Apple Support ആപ്പിൽ കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "Apple",
+   "Servify",
+   "SelfServiceRepair",
+   "India",
+   "Tech"
+  ]
+ },
+ "beats": {
+  "cover": "FIX YOUR IPHONE",
+  "cover_accent": "iPhone",
+  "beats": [
+   {
+    "title": "NO APPLE STORE",
+    "accent": "Store",
+    "query": "iPhone repair shop",
+    "en": "Imagine fixing your iPhone without visiting an Apple Store. It's now possible in India.",
+    "ml": "Apple Store-il poyo, iPhone theerkanam. India-yil ippol ithu sambhavam."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "actually",
+    "query": "partnership agreement",
+    "en": "But actually, Apple has partnered with Servify to make this happen.",
+    "ml": "Pakshe, Apple Servify-ye koduthu ithu saktham akkiyathu."
+   },
+   {
+    "title": "HOW IT WORKS",
+    "accent": "works",
+    "query": "device management platform",
+    "en": "The partnership aims to broaden the range of repair and service choices for Indian users through Servify's device-management platform.",
+    "ml": "Indian users-kk ippol repair, service vibhagangal Servify-ye udhaharanamulla platform-il kayyil akkiyathu."
+   },
+   {
+    "title": "QUICKER REPAIRS",
+    "accent": "quicker",
+    "en": "This means quicker, cheaper ways to fix your device, reducing wait times.",
+    "query": "students using iPhone",
+    "ml": "Ithu artham, device theerkanam veendum, randum, kazhinja samayam kurayum."
+   },
+   {
+    "title": "WHERE TO FIND",
+    "accent": "find",
+    "query": "Apple Support app",
+    "en": "You can find this new service in the Apple Support app.",
+    "ml": "Ithu puthiya service Apple Support app-il kayyil kidakkum."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "matters",
+    "query": "young users happy",
+    "en": "So, young users like you can enjoy a hassle-free experience with your iPhone.",
+    "ml": "Anayatha, ningalde iPhone-od ippol hassle-free anubhavam kazhinja samayam nammal kidakkum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "1a57e42c0816",
+ "created": "2026-12-18T03:20:28+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Trump Backs Duo For 2028",
+  "hook": "US President reveals surprising pick for next election",
+  "what": "US President Donald Trump has expressed support for two candidates to run together in the 2028 White House race. The two candidates are JD Vance and Marco Rubio. Trump did not specify who should lead the ticket.",
+  "why": "This development is significant for young Indians who follow international politics, as it may impact global relationships and policies. It's essential to stay informed about global events and their potential implications.",
+  "tags": [
+   "US Election",
+   "White House",
+   "Politics"
+  ]
+ },
+ "ml": {
+  "headline": "ട്രംപ് 2028 ലെ തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു",
+  "hook": "അമേരിക്കൻ പ്രസിഡന്റ് അടുത്ത തിരഞ്ഞെടുപ്പിൽ ആശ്ചര്യകരമായ തിരഞ്ഞെടുപ്പിനെ വെളിപ്പെടുത്തി",
+  "what": "ഡോണാൾഡ് ട്രംപ് 2028-ലെ വൈറ്റ് ഹൗസ് തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു. ടിക്കറ്റിന് നേതൃത്വം നൽകേണ്ടത് ആരെന്ന് ട്രംപ് വ്യക്തമാക്കിയില്ല.",
+  "why": "അന്താരാഷ്ട്ര രാഷ്ട്രീയം പിന്തുടരുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനമാണ്, ഇത് ആഗോള ബന്ധങ്ങളെയും നയങ്ങളെയും ബാധിക്കും. ആഗോള സംഭവങ്ങളെയും അവയുടെ സാധ്യമായ അനന്തരഫലങ്ങളെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "യുഎസ് തിരഞ്ഞെടുപ്പ്",
+   "വൈറ്റ് ഹൗസ്",
+   "രാഷ്ട്രീയം"
+  ],
+  "say": "അമേരിക്കൻ പ്രസിഡന്റ് ഡോണാൾഡ് ട്രംപ്, 2028-ലെ തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു. ഇത് ഒരു പ്രധാന വികസനമാണ്. കാരണം, അമേരിക്കയുടെ തിരഞ്ഞെടുപ്പ് ലോകത്തെ സ്വാധീനിക്കുന്നു. അതിനാൽ, ആഗോള സംഭവങ്ങളെയും അവയുടെ സാധ്യമായ അനന്തരഫലങ്ങളെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "US Election",
+   "White House",
+   "Politics"
+  ]
+ },
+ "beats": {
+  "cover": "TRUMP'S SHOCKING PICK",
+  "cover_accent": "SHOCKING",
+  "beats": [
+   {
+    "title": "NEW ELECTION TWIST",
+    "accent": "TWIST",
+    "query": "US election news",
+    "en": "US President Donald Trump has revealed a surprising pick for the next election. He's backing two candidates to run together in 2028.",
+    "ml": "US President Donald Trump, 2028 le election il JD Vance, Marco Rubio enna candidatikal support cheyyunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Trump speaking",
+    "en": "But actually, Trump hasn't specified who should lead the ticket. JD Vance and Marco Rubio are the two candidates he's supporting.",
+    "ml": "Pinne, Trump ticket ilethu aarambichilla, JD Vance, Marco Rubio enna candidatikal anu support cheyyunnu."
+   },
+   {
+    "title": "WHO ARE THEY",
+    "accent": "THEY",
+    "query": "JD Vance and Marco Rubio",
+    "en": "So, who are JD Vance and Marco Rubio? They're two prominent figures in US politics.",
+    "ml": "JD Vance, Marco Rubio ivaan aaraanu, US politics ile ullavaraanu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students watching news",
+    "en": "This development is significant for young Indians who follow international politics. It may impact global relationships and policies.",
+    "ml": "International politics follow cheyyunna young Indians inu, ithu important aanu, global relationships, policies ine impact cheyyum."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "iPhone with news app",
+    "en": "So, stay informed about global events and their potential implications. It's essential to know what's happening around the world.",
+    "ml": "Global events, athine potential implications ine about stay informed aanu, loke ullathu aaraanu, ithu important aanu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

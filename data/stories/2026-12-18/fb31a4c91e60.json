@@ -1,0 +1,95 @@
+{
+ "id": "fb31a4c91e60",
+ "created": "2026-12-18T03:21:32+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Deadline",
+ "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Avengers Doomsday Breaks Box Office Records",
+  "hook": "The latest Avengers movie is smashing box office records worldwide",
+  "what": "Avengers: Doomsday has earned over $101 million overseas and is doing well in India too. The movie has sold a huge number of tickets in pre-sales and morning shows. It's getting a lot of attention from fans in India",
+  "why": "This matters to young Indians who are fans of the Avengers series and want to know how the movie is performing. They might be interested in watching the movie or following updates about it",
+  "tags": [
+   "Avengers",
+   "Doomsday",
+   "Box Office",
+   "Movies",
+   "Hollywood"
+  ]
+ },
+ "ml": {
+  "headline": "അവാഞ്ചേഴ്‌സ്: എൻഡ്‌ഗെയിം ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു",
+  "hook": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു",
+  "what": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം 101 ദശലക്ഷം ഡോളർ വിദേശ ബോക്‌സ് ഓഫീസിൽ സമ്പാദിച്ചു. ഇന്ത്യയിലും നല്ല പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. പ്രീ-സേലുകളിലും മോർണിംഗ് ഷോകളിലും ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിച്ചു. ഇന്ത്യയിലെ ആരാധകരിൽ വലിയ തല്പരത ജനിപ്പിച്ചു",
+  "why": "അവാഞ്ചേഴ്‌സ് പരമ്പരയുടെ ആരാധകരായ ഇന്ത്യൻ യുവാക്കൾക്ക് ഇത് പ്രസക്തമാണ്. ചിത്രത്തിന്റെ പ്രകടനം അറിയാൻ താൽപ്പര്യമുണ്ടാകും. ചിത്രം കാണാൻ താൽപ്പര്യമുണ്ടാകും",
+  "tags": [
+   "അവാഞ്ചേഴ്സ്",
+   "ഡൂംസ്ഡേ",
+   "ബോക്സ് ഓഫീസ്",
+   "സിനിമ",
+   "ഹോളിവുഡ്"
+  ],
+  "say": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം എന്ന സിനിമ ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു. 101 ദശലക്ഷം ഡോളർ വിദേശ ബോക്‌സ് ഓഫീസിൽ സമ്പാദിച്ചു. ഇന്ത്യയിലും നല്ല പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. പ്രീ-സേലുകളിലും മോർണിംഗ് ഷോകളിലും ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിച്ചു. ഇത് ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രസക്തമാണ്. കാരണം, അവാഞ്ചേഴ്‌സ് പരമ്പരയുടെ ആരാധകരാണ് അവർ. ചിത്രത്തിന്റെ പ്രകടനം അറിയാൻ താൽപ്പര്യമുണ്ടാകും. ചിത്രം കാണാൻ താൽപ്പര്യമുണ്ടാകും.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "Doomsday",
+   "Box Office",
+   "Movies",
+   "Hollywood"
+  ]
+ },
+ "beats": {
+  "cover": "AVENGERS BREAKS RECORDS",
+  "cover_accent": "BREAKS",
+  "beats": [
+   {
+    "title": "BOX OFFICE SMASH",
+    "accent": "SMASH",
+    "query": "box office counter",
+    "en": "The latest Avengers movie is smashing box office records worldwide. It's earned over $101 million overseas.",
+    "ml": "Avengers: Doomsday, box office records smashing cheyyunnu. Overseas il $101 million vare ayi."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial coastline",
+    "en": "But actually, it's not just overseas, the movie is doing well in India too.",
+    "ml": "Pinne, actually, India ilum valare nannayittundu."
+   },
+   {
+    "title": "TICKET SALES",
+    "accent": "SALES",
+    "query": "students buying tickets",
+    "en": "The movie has sold a huge number of tickets in pre-sales and morning shows.",
+    "ml": "Pre-sales, morning shows il ticket sales valare adikam ayi."
+   },
+   {
+    "title": "FAN ATTENTION",
+    "accent": "ATTENTION",
+    "query": "fans taking selfies",
+    "en": "It's getting a lot of attention from fans in India.",
+    "ml": "India ile fans il ninnakk valare attention undu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "iPhone with Avengers wallpaper",
+    "en": "This matters to young Indians who are fans of the Avengers series and want to know how the movie is performing.",
+    "ml": "Avengers series ile fans aya young Indians ine, movie ine performance arinjittund, avashyam ariyikkum."
+   },
+   {
+    "title": "WHAT NEXT",
+    "accent": "NEXT",
+    "query": "app with movie updates",
+    "en": "They might be interested in watching the movie or following updates about it.",
+    "ml": "Movie kanditt, updates follow cheyyan avashyam undakum."
+   }
+  ],
+  "ml_ok": false
+ }
+}
