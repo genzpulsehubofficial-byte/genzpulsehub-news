@@ -3,12 +3,12 @@
  "counts": {
   "en": {
    "youtube": 1,
-   "facebook": 3
+   "facebook": 5
   },
   "ml": {
    "youtube": 1,
-   "instagram": 3,
-   "facebook": 3
+   "instagram": 4,
+   "facebook": 5
   }
  },
  "pause": {
