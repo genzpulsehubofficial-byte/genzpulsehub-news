@@ -1,5 +1,85 @@
 [
  {
+  "id": "35be62eb49c5",
+  "created": "2026-12-17T20:49:27+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "The Indian Express",
+  "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQmlnQ1YwemtFTTBhaEJBQVNoZE43dGNLS05CYWlxUjd5ZWszTFRxRWRXUWZfV3pqR0Z0MlB4b2s1U0hLaHNtZnc4S3V3RzdmQVB5N2hzaHlDWkhqa1A3Rjl2ZDFoOUF5bURzdFlCb1VSSVhTVENDZzNWdTVyRWt5UHZmV0Q0UmJNUjZJa2tqUm02eTBBemJwb2dsX3g2SWhuemZzZXNta1RPV05WOGhpbTNDUDlZWXZLOHFRRmFnaDA3SVRzekFtU29HWENBLS04YUFWM1lyaTQ2MkZmVmlSaDE5SWgwdElpeDV0RGZsSQ?oc=5",
+  "headline": "Avengers: Doomsday hits Rs 118 cr, gets mixed reviews",
+  "hook": "Superhero fans, the latest Marvel release is already breaking records and sparking debate.",
+  "what": "The new Marvel film \"Avengers: Doomsday\" earned roughly Rs 118 crore by 8 pm on its opening day. Critics called it action‑packed but hard to follow, and some labeled it the worst Marvel movie. Mahesh Babu’s son described it as “mid”.",
+  "why": "The strong earnings show high teen interest in superhero cinema, but the mixed critical response suggests you might want to check reviews before deciding to watch.",
+  "tags": [
+   "movies",
+   "marvel",
+   "boxoffice",
+   "reviews",
+   "teen"
+  ],
+  "beats": {
+   "cover": "AVENGERS BREAKS RECORDS?",
+   "cover_accent": "RECORDS",
+   "beats": [
+    {
+     "title": "SUPERHERO RECORDS?",
+     "accent": "RECORDS",
+     "query": "movie theater crowd",
+     "en": "Did you know Avengers: Doomsday earned Rs 118 crore by 8 pm on its opening day?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, Avengers: Doomsday 8 pm വരെ ആദ്യദിവസം Rs 118 crore നേടി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "movie critics panel",
+     "en": "But actually, critics say it’s action‑packed yet confusing, calling it the worst Marvel film.",
+     "ml": "പക്ഷേ, വിമർശകർ പറയുന്നത്, ആക്ഷൻ നിറഞ്ഞതാണെങ്കിലും മനസ്സിലാക്കാൻ ബുദ്ധിമുട്ടാണ്, ഇതിനെ ഏറ്റവും മോശം Marvel സിനിമ എന്നു വിളിക്കുന്നു."
+    },
+    {
+     "title": "CRITIC REACTIONS",
+     "accent": "CRITIC",
+     "query": "review headlines",
+     "en": "Some reviewers praised the stunts, while others slammed the plot for being hard to follow.",
+     "ml": "ചില വിമർശകർ സ്റ്റണ്ടുകൾക്ക് പ്രശംസ നൽകി, മറ്റുള്ളവർ കഥയെ അന്ധമായി പോകുന്നതായി വിമർശിച്ചു."
+    },
+    {
+     "title": "MID REACTION",
+     "accent": "MID",
+     "query": "Mahesh Babu son interview",
+     "en": "Even Mahesh Babu’s son called the film ‘mid’, adding to the buzz.",
+     "ml": "Mahesh Babuയുടെ മകൻ പോലും ഈ സിനിമയെ ‘mid’ എന്ന് വിളിച്ചു, ചർച്ചയെ കൂടുതൽ ചൂടാക്കി."
+    },
+    {
+     "title": "WHY WATCH?",
+     "accent": "WHY",
+     "query": "teenagers watching movies",
+     "en": "So, while the box office shows teens love superhero hype, the mixed reviews suggest you might want to read opinions before buying a ticket.",
+     "ml": "അതിനാൽ, ബോക്സ് ഓഫീസ് കാണിക്കുന്നത് ടീനേജുകൾക്ക് സൂപ്പർഹീറോ ഹിപ്പ് ഇഷ്ടമാണെന്ന്, പക്ഷേ മിശ്രമായ റിവ്യൂകൾ കാണിച്ച്, ടിക്കറ്റ് വാങ്ങുന്നതിന് മുമ്പ് റിവ്യൂകൾ നോക്കാൻ നല്ലത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "3a9aac0d2e21",
+  "created": "2026-12-17T20:52:15+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "Livemint",
+  "source_url": "https://www.livemint.com/money/personal-finance/gold-prices-today-in-ahmedabad-17-december-thursday-24k-22k-18k-gold-rates-in-jamnagar-surat-other-gujarat-ci-11797485108672.html",
+  "headline": "Gold Hits ₹1,26,310 Per 10 Grams In Ahmedabad After ₹1,770 Jump",
+  "hook": "Planning to buy gold? Ahmedabad prices just jumped ₹1,770 in a day.",
+  "what": "Gold prices in Ahmedabad went up by ₹1,770 on 17 December. The metal now costs ₹1,26,310 per 10 grams. The update also covers 24K, 22K and 18K rates in Gujarat cities like Surat and Jamnagar.",
+  "why": "Gold is a big part of Indian savings, gifting and wedding shopping, so price jumps affect family budgets. If you're planning a purchase, keep an eye on the daily rates first.",
+  "tags": [
+   "gold",
+   "gold rate",
+   "ahmedabad",
+   "gujarat",
+   "money"
+  ]
+ },
+ {
   "id": "bda31ed872b3",
   "created": "2026-12-17T19:12:05+05:30",
   "category": "entertainment",
@@ -2109,126 +2189,6 @@
      "query": "young voters smartphone",
      "en": "For you, this could mean new policies on jobs, education, and digital services.",
      "ml": "Ningalude pole young voters-ine, jobs, education, digital services pole puthiya policies kittan sadhyatha und."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "c8c581e0cd63",
-  "created": "2026-12-13T21:19:14+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/bihar/new-jdu-chief-has-to-protect-partys-ebc-vote-from-bjp-match-nitish-kumars-persona/article71810702.ece",
-  "headline": "Sanjay Kumar Jha Takes Over as New JD(U) Chief",
-  "hook": "A new leader steps up to handle a major political battle.",
-  "what": "Sanjay Kumar Jha is the new head of the JD(U). He must now stop the BJP from winning over Extremely Backward Class voters.",
-  "why": "This move is key to keeping the JD(U) relevant in the state's politics.",
-  "tags": [
-   "politics",
-   "JD(U)",
-   "BJP",
-   "Bihar"
-  ],
-  "beats": {
-   "cover": "NEW LEADER TAKES CHARGE",
-   "cover_accent": "LEADER",
-   "beats": [
-    {
-     "title": "NEW POLITICAL BATTLE",
-     "accent": "BATTLE",
-     "query": "political rally",
-     "en": "A new leader steps up to handle a major political battle. The stakes are high in this game of power.",
-     "ml": "Puthiya njettiyulla pradhana kayyil, oru puthiya netavu vannu thudangunnu. Valare pennungal undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "person in thought",
-     "en": "But actually, the JD(U) has a new chief, Sanjay Kumar Jha. He has a tough task ahead.",
-     "ml": "Pinne, JD(U) yude puthiya pradhana kayyil, Sanjay Kumar Jha yae. Avanu valare kattukam undu."
-    },
-    {
-     "title": "THE CHALLENGE",
-     "accent": "CHALLENGE",
-     "query": "election campaign",
-     "en": "His main challenge is to stop the BJP from winning over Extremely Backward Class voters.",
-     "ml": "Avanu lude pradhana vilaasam, BJP yude Extremely Backward Class prathinidhiyalude vijayathode athipoliyae."
-    },
-    {
-     "title": "THE PLAN",
-     "accent": "PLAN",
-     "query": "strategy meeting",
-     "en": "Sanjay Kumar Jha must now strategize to keep the JD(U) relevant in the state's politics.",
-     "ml": "Sanjay Kumar Jha avanu JD(U) yude prasakthiyae rakshikkendi, njettiyulla rajyathil."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing politics",
-     "en": "This move is key to keeping the JD(U) relevant in the state's politics, and it affects the future of the party.",
-     "ml": "Ithu JD(U) yude prasakthiyae rakshikkan, rajyathile njettiyulla bhavishyathile kurichu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "601cbeeda4d1",
-  "created": "2026-12-13T21:20:00+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHFSaUxLQmJ5b2M2RGtSOU50ZVFJOGx1ZlI1SFMwQmFlbFNnNzZlekM3b1ZKazQzNTAzc0FabnliRHFRSHZTSFduTGIzT0VoSThYUWx4QlE1cFVQVnEyU2w4NGpUOXBUaS03YmM4aHR2anpDbm9CbDQ4R3RiT2hLSnNDUndjQjVi?oc=5",
-  "headline": "India vs Sri Lanka ODI",
-  "hook": "India faces Sri Lanka in the first ODI match",
-  "what": "Sri Lanka has invited India to bat in the 1st ODI. India has picked certain players for the match. The match is part of the India vs Sri Lanka series.",
-  "why": "This match is important for young Indian cricket fans as it's a significant series. They can follow the updates to stay informed about the game.",
-  "tags": [
-   "cricket",
-   "India",
-   "SriLanka",
-   "ODI"
-  ],
-  "beats": {
-   "cover": "CRICKET SERIES BEGINS",
-   "cover_accent": "CRICKET",
-   "beats": [
-    {
-     "title": "BIG MATCH TODAY",
-     "accent": "MATCH",
-     "query": "cricket stadium",
-     "en": "India is facing Sri Lanka in the first ODI match, a significant series for young cricket fans. The series has just begun.",
-     "ml": "India, Sri Lankayude addeham ODI matchil, chuttum, valare pradhana series aanu. Series thudangunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket team discussion",
-     "en": "But actually, Sri Lanka has invited India to bat in the 1st ODI. This move can change the game.",
-     "ml": "Pakshe, Sri Lanka, Indiaye battingiku aavashyapetta 1-ODI yil, aaraambechaal ariyathe, game thanniyathu."
-    },
-    {
-     "title": "TEAM SELECTION",
-     "accent": "SELECTION",
-     "query": "cricket players training",
-     "en": "India has picked certain players for the match, and this selection is crucial for the team's performance.",
-     "ml": "India, thalle chuttum playersine eduthu, selection valare pradhana aanu team performanceinu."
-    },
-    {
-     "title": "SERIES UPDATE",
-     "accent": "UPDATE",
-     "query": "sports news update",
-     "en": "The match is part of the India vs Sri Lanka series, and young fans can follow the updates to stay informed.",
-     "ml": "Match, India vs Sri Lanka seriesine bhagikanu, young fans update follow cheythu ariyikkam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching cricket",
-     "en": "This match is important for young Indian cricket fans as it's a significant series, and they can learn from the game.",
-     "ml": "Match, young Indian cricket fansine pradhanamaanu, valare series aanu, avar learn cheyyam."
     }
    ],
    "ml_ok": false

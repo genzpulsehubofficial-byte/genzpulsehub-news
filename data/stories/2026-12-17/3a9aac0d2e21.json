@@ -1,0 +1,45 @@
+{
+ "id": "3a9aac0d2e21",
+ "created": "2026-12-17T20:52:15+05:30",
+ "category": "money",
+ "region": "in",
+ "breaking": false,
+ "source": "Livemint",
+ "source_url": "https://www.livemint.com/money/personal-finance/gold-prices-today-in-ahmedabad-17-december-thursday-24k-22k-18k-gold-rates-in-jamnagar-surat-other-gujarat-ci-11797485108672.html",
+ "source_count": 2,
+ "provider": "openrouter",
+ "en": {
+  "headline": "Gold Hits ₹1,26,310 Per 10 Grams In Ahmedabad After ₹1,770 Jump",
+  "hook": "Planning to buy gold? Ahmedabad prices just jumped ₹1,770 in a day.",
+  "what": "Gold prices in Ahmedabad went up by ₹1,770 on 17 December. The metal now costs ₹1,26,310 per 10 grams. The update also covers 24K, 22K and 18K rates in Gujarat cities like Surat and Jamnagar.",
+  "why": "Gold is a big part of Indian savings, gifting and wedding shopping, so price jumps affect family budgets. If you're planning a purchase, keep an eye on the daily rates first.",
+  "tags": [
+   "gold",
+   "gold rate",
+   "ahmedabad",
+   "gujarat",
+   "money"
+  ]
+ },
+ "ml": {
+  "headline": "അഹമ്മദാബാദിൽ സ്വർണ്ണവില കുതിച്ചു: 10 ഗ്രാമിന് ₹1,26,310",
+  "hook": "സ്വർണ്ണം വാങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ? അഹമ്മദാബാദിൽ ഒരു ദിവസം കൊണ്ട് ₹1,770 വില കൂടി.",
+  "what": "ഡിസംബർ 17-ന് അഹമ്മദാബാദിൽ സ്വർണ്ണത്തിന്റെ വില ₹1,770 ഉയർന്നു. ഇപ്പോൾ 10 ഗ്രാം സ്വർണ്ണത്തിന് ₹1,26,310 ആണ് നിരക്ക്. സൂററ്റ്, ജാംനഗർ തുടങ്ങിയ ഗുജറാത്ത് നഗരങ്ങളിലെ 24K, 22K, 18K നിരക്കുകളും ഈ വാർത്തയിൽ ഉൾപ്പെടുന്നു.",
+  "why": "ഇന്ത്യൻ കുടുംബങ്ങളിൽ സമ്പാദ്യത്തിനും സമ്മാനത്തിനും വിവാഹ വാങ്ങലുകൾക്കും സ്വർണ്ണം വലിയ പങ്ക് വഹിക്കുന്നു, അതിനാൽ വിലക്കുതിപ്പ് കുടുംബങ്ങളുടെ ചെലവുകളെ ബാധിക്കും. വാങ്ങാൻ ഉദ്ദേശമുണ്ടെങ്കിൽ ദിവസേനയുള്ള നിരക്കുകൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "സ്വർണ്ണം",
+   "സ്വർണ്ണവില",
+   "അഹമ്മദാബാദ്",
+   "ഗുജറാത്ത്",
+   "പണം"
+  ],
+  "ok": true,
+  "tags_en": [
+   "gold",
+   "gold rate",
+   "ahmedabad",
+   "gujarat",
+   "money"
+  ]
+ }
+}
