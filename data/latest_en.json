@@ -1,5 +1,258 @@
 [
  {
+  "id": "4f3bbd9e49a7",
+  "created": "2026-12-17T23:34:30+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUm5pVEtYXzhBYWZubnV4ZmhLWlNKYTI5TXFBNFVMX2llaWQwMUJadXRjNjZ5X25rY1dJSm53YTJtZm9LVkpPbU10YlJQNUJNanlNckhfTEkxUG84WVJhVDFTX3EzLXFzbzZSbTZ1cU1VM05NSGNvNktYdUM5N2hQdk9IemNlQjZTQkc2cUJYNFFzd1hGTGlQMlhyMkZOdkNUVl9SQjI3VTdmRE5NZVJLeG5vOWxHWGZiUFpXbzlRQTBGVVQtNm96NmdUaWltM3M?oc=5",
+  "headline": "Three detained after attacking hospital staff in Wayanad",
+  "hook": "Violence in a hospital? Here's what happened in Wayanad.",
+  "what": "Police arrested three people for physically assaulting hospital staff and threatening the duty doctor at a Wayanad hospital. The incident took place inside the medical facility.",
+  "why": "Safety in medical centres matters for everyone, especially students who may need treatment. Report any harassment to authorities and promote respectful behavior.",
+  "tags": [
+   "Wayanad",
+   "HospitalSafety",
+   "Arrests",
+   "India"
+  ],
+  "beats": {
+   "cover": "WHY ATTACK A HOSPITAL?",
+   "cover_accent": "ATTACK",
+   "beats": [
+    {
+     "title": "HOSPITAL UNDER ATTACK?",
+     "accent": "ATTACK",
+     "query": "hospital corridor night",
+     "en": "Violence inside a hospital? That's exactly what just happened in Wayanad, Kerala.",
+     "ml": "ആശുപത്രിക്കുള്ളിൽ അക്രമം? അതു തന്നെയാണ് വയനാട്ടിൽ സംഭവിച്ചത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Kerala hospital building",
+     "en": "But actually, the people attacked weren't patients. They were the staff who care for them, right inside the medical facility.",
+     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, ആക്രമിക്കപ്പെട്ടവർ രോഗികളല്ല. അവരെ പരിചരിക്കുന്ന staff ആണ്, ആശുപത്രിക്കുള്ളിൽ തന്നെ."
+    },
+    {
+     "title": "WHAT HAPPENED INSIDE",
+     "accent": "INSIDE",
+     "query": "hospital staff argument",
+     "en": "Three people physically assaulted the hospital staff. They even threatened the duty doctor on shift.",
+     "ml": "3 പേർ ആശുപത്രി staff-നെ ശാരീരികമായി ആക്രമിച്ചു. duty doctor-നെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്തു."
+    },
+    {
+     "title": "POLICE ACT FAST",
+     "accent": "FAST",
+     "query": "police arrest suspect",
+     "en": "Police stepped in quickly. All three were detained for the assault.",
+     "ml": "പോലീസ് ഉടനെ ഇടപെട്ടു. ആക്രമണത്തിൽ ഉൾപ്പെട്ട 3 പേരെയും കസ്റ്റഡിയിലെടുത്തു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students hospital waiting",
+     "en": "Hospitals keep us safe at our weakest moments. If the staff there aren't safe, students who need treatment aren't either.",
+     "ml": "നമ്മൾ ഏറ്റവും ദുർബലരാകുമ്പോൾ നമ്മെ സംരക്ഷിക്കുന്നത് ആശുപത്രികളാണ്. അവിടുത്തെ staff സുരക്ഷിതരല്ലെങ്കിൽ, ചികിത്സ തേടുന്ന students ഉൾപ്പെടെ ആരും സുരക്ഷിതരല്ല."
+    },
+    {
+     "title": "SPEAK UP, STAY SAFE",
+     "accent": "SPEAK",
+     "query": "student phone call",
+     "en": "See harassment in a hospital? Report it to the authorities. Respect is what keeps hospitals safe for everyone.",
+     "ml": "ആശുപത്രിയിൽ ഉപദ്രവം കാണുന്നുവോ? അധികൃതരെ അറിയിക്കൂ. പരസ്പര ബഹുമാനമാണ് ആശുപത്രികളെ എല്ലാവർക്കും സുരക്ഷിതമാക്കുന്നത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "0b8eeaf369c4",
+  "created": "2026-12-17T23:38:38+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
+  "headline": "PM Modi Welcome Event Cancelled",
+  "hook": "A ceremony planned for the Prime Minister's return has been called off",
+  "what": "The Prime Minister is set to arrive at the IGI airport after a tour of four nations. A welcome ceremony was planned but has been cancelled. The tour saw India signing trade deals with several countries.",
+  "why": "The cancellation is due to a tragic incident in Bengal. Young Indians should be aware of current events that affect the nation.",
+  "tags": [
+   "PM Visit",
+   "Trade Deals",
+   "Bengal Tragedy"
+  ],
+  "beats": {
+   "cover": "WELCOME CEREMONY CANCELLED",
+   "cover_accent": "CANCELLED",
+   "beats": [
+    {
+     "title": "BIG WELCOME PLANNED",
+     "accent": "WELCOME",
+     "query": "airport arrival ceremony",
+     "en": "A grand ceremony was planned to welcome Prime Minister Modi back home. He's returning after a tour of 4 nations.",
+     "ml": "Prime Minister Modi yethra 4 rashtrangalude tour inte return cheyyunnu, avalkku swagatham ceremony ayirunnu plan cheythirunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cancelled event board",
+     "en": "But actually, the welcome ceremony has been called off. This decision was made due to a tragic incident in Bengal.",
+     "ml": "Pakshe, swagatham ceremony cancel cheythitundu, Bengal ile ullathu oru daurbhagya prasangathal alpam."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "Bengal news footage",
+     "en": "The Prime Minister's tour saw India signing trade deals with several countries. This is a significant achievement for our nation.",
+     "ml": "Prime Minister yude tour ile India ulla rashtrangal odethu trade deals sign cheythu, ithu deshathe ullathu oru mahatvapoorna sidhanam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students watching news",
+     "en": "As young Indians, it's essential to stay aware of current events that affect our nation. This helps us understand the bigger picture.",
+     "ml": "Namukke young Indians ennu, deshathe ullathu varttamana prasangangal ullathu arinjikkunnathu avashyam, ithu namkku deshathe ullathu vazhikku oru big picture manassilakkan anayathu."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "UPI news app",
+     "en": "Stay updated with the latest news and events through reputable sources. This will help you make informed decisions.",
+     "ml": "Reputable sources ulla latest news um varttamana prasangangal um UPI news app ulla update aakkunnu, ithu nammal informed decisions edukkunnu anayathu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "139ebb22bc19",
+  "created": "2026-12-17T23:39:19+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Hindustan Times",
+  "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdnRnUmVXSVlQUS13LW1BLV9rdlp5OUUyMVZsSWJOUUdoTThDbVExVXZGWFFPNUNCd215cGxnaGNfc3c4N2xRYTdwaXhrbzRYZk9ha3M0M2hHd0RpQlJaYzdNSHctQXh5QnlsLTJpemlrZ0I3LTYtRWgzcWZneFBTdzhsanM4ZER6YWZJbkxnZHFyc0M0dm9IN3lrZkItWWJzUUc4b3dabjhwRkI3TzEzNWpveVg4YmVnay1BV2p3d3JXRWJpMEtjODVBamRfclg0Z2Fpc2FxVHZGZW41M3E0VnZ1dWFKRXozd1hhbkQzUVBnVlAtXzNJbUFET2ZkRzVpclVJckp0bGdGTVZfVEpNQ1hnekVHelNKTGt0aHdsTVPSAaYCQVVfeXFMUHFHTzNTRVdEQm5QaS0wcTR2ZHFISms5UVpQVTZ3dmtMQWQ4OHZxWmdHTGZTZW9KVWxTVjFjWjRXT1JDT28wNFVwSV9wVFdjckJkVk96OVBJTWdTeUZ6d04wVEtSN1VUVjk3dlZoOXFoMnBuNk9ZQjU3Vy0zRVFHLTc1Y1IxTC1obzYtQWlwX2tnSmNLZHpwYVpVdjRWMk9ZaEtTeXdrUTRNT2NFX0hHNXNVWml2Y3VIc1pOajd3Wm1ySFpJVWFJSVREaXRZdk5RVnJkcjRzYzFyTU9VeWRvaG1KTzh3VU1lMzAwNXdtZ0Rhbmd0QVFWem5WeU1VdUdUTnd1NkF2blBZX0ZPc3F1Z1MzVmk5SVg5aGQxOGZCMXJBMjNpZWt3?oc=5",
+  "headline": "Avengers Doomsday Off To Strong Start",
+  "hook": "Marvel heroes take box office by storm despite mixed reviews",
+  "what": "The new Avengers movie has released and is performing well at the box office. It has seen a massive start in India, with a significant number of tickets sold. The film's pre-sales have also broken records in China.",
+  "why": "This matters to young Indians who are fans of the Marvel franchise and want to stay updated on the latest movies. They can catch the film in theaters now.",
+  "tags": [
+   "Avengers",
+   "Marvel",
+   "Movies",
+   "Box Office"
+  ],
+  "beats": {
+   "cover": "AVENGERS BOX OFFICE STORM",
+   "cover_accent": "BOX",
+   "beats": [
+    {
+     "title": "MARVEL HEROES RISE",
+     "accent": "HEROES",
+     "query": "Marvel heroes clips",
+     "en": "The new Avengers movie is taking the box office by storm, despite mixed reviews. It's a massive hit among fans!",
+     "ml": "Marvel heroes, box office il ethra valareyum, mixed reviews undayirikkum. Fans ikkede ethra hit aayirikkunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "movie tickets selling",
+     "en": "But actually, the film's success isn't a surprise, given its massive pre-sales in India and China. Tickets are selling out fast!",
+     "ml": "Pakshe, actually, film ithine success surprise alla, India, China ile pre-sales undayirikkunnu. Tickets ethra fast aayirikkunnu!"
+    },
+    {
+     "title": "RECORD BREAKING SALES",
+     "accent": "RECORD",
+     "query": "box office records",
+     "en": "The film's pre-sales have broken records in China, and it's seeing a massive start in India, with a significant number of tickets sold.",
+     "ml": "Film ile pre-sales China ile records break cheythittundu, India ile um ethra start aayirikkunnu, tickets ethra number undu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians watching movie",
+     "en": "This matters to young Indians who are fans of the Marvel franchise and want to stay updated on the latest movies.",
+     "ml": "Young Indians Marvel franchise ile fans aayal, latest movies ile update aayakkam undengil, ithu matter todu."
+    },
+    {
+     "title": "CATCH IT NOW",
+     "accent": "NOW",
+     "query": "movie theater",
+     "en": "They can catch the film in theaters now and be a part of the Marvel universe.",
+     "ml": "Theater il now film kanekkam, Marvel universe ile bhagavallabhavum undakkam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "355dfd62eabc",
+  "created": "2026-12-17T23:40:32+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1rZ21kbzBZcHFfZHdhSU9KOG5vS1lfQkZfVm5PQzVWdDJuc3NMSHQ3RnpSZEFkUndod211dHpnaWhiQ0dRdGFmUndGcHo1M3hHdHdKTjN2WTRCRzdIWTV6aXFESmEtdHRIV2JzdE52aFptcTBTYnh4RkZySV82ZlQtNHk3SXprZUo1UFZmWWtGcGM5MHlsNXBwY01KenRsUzBjOXF5VndNNXhmSWFfU2RxVkpyNU1SVGkw?oc=5",
+  "headline": "Sabarimala Crowds Surge",
+  "hook": "Thousands throng Sabarimala, putting police to the test",
+  "what": "The number of pilgrims visiting Sabarimala has increased significantly, resulting in long queues. Police are working to manage the crowds. The situation is challenging for authorities",
+  "why": "This affects young Indians who plan to visit Sabarimala, as they should be prepared for large crowds and potential delays. It's essential to follow police instructions to ensure a safe and smooth experience",
+  "tags": [
+   "Sabarimala",
+   "pilgrimage",
+   "crowd control",
+   "Kerala"
+  ],
+  "beats": {
+   "cover": "SABARIMALA CROWDS SURGE",
+   "cover_accent": "SURGE",
+   "beats": [
+    {
+     "title": "WHAT'S HAPPENING",
+     "accent": "HAPPENING",
+     "query": "crowded temple",
+     "en": "Thousands of pilgrims are thronging Sabarimala, resulting in long queues. The situation is challenging for authorities.",
+     "ml": "Sabarimala-yil aayirangalude oru thirakku, valiya queue undakkiyirikkunnu. Adhikarikale santhoshamilla."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "police crowd control",
+     "en": "But actually, police are working hard to manage the crowds and ensure a safe experience for all pilgrims.",
+     "ml": "Pinne, police adhikarikar marunnu, janaakkoodi theerchaariyikkunnu, ellavarke ummakkum oru surakshitha anubhavam undaakkunnathu."
+    },
+    {
+     "title": "THE CHALLENGE",
+     "accent": "CHALLENGE",
+     "query": "long queues",
+     "en": "The significant increase in pilgrims has led to long queues, making it a challenge for authorities to manage.",
+     "ml": "Yaatrakkarudeyude koodiyattam koodi, valiya queue undakkiyirikkunnu, adhikarikarke oru viliyaadavum aayittundu."
+    },
+    {
+     "title": "WHAT TO EXPECT",
+     "accent": "EXPECT",
+     "query": "students planning trip",
+     "en": "If you're planning to visit Sabarimala, be prepared for large crowds and potential delays.",
+     "ml": "Ningal Sabarimala-yil pooyakkuvolliyirikkunnil engane, valiya janaakkoodi ummakkum kaalathom undaakkunnathu, ningal tayaarikkuvolli."
+    },
+    {
+     "title": "STAY SAFE",
+     "accent": "SAFE",
+     "query": "police instructions",
+     "en": "To ensure a safe and smooth experience, it's essential to follow police instructions and guidelines.",
+     "ml": "Surakshitha anubhavam undaakkan oru nirapadya anubhavam, police nirdeshangalum margadarshakalum pazhthirikkunnathu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians traveling",
+     "en": "This affects young Indians who plan to visit Sabarimala, so be aware and plan accordingly to have a safe and enjoyable experience.",
+     "ml": "Ithu young Indiansine Sabarimala-yil pooyakkuvolliyirikkunathinu bhaavamundu, ningal bodhamundu, yogyamayode pooyakkuvolli."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "d27d3977e424",
   "created": "2026-12-17T21:38:55+05:30",
   "category": "kerala",
@@ -1941,261 +2194,6 @@
      "query": "students career",
      "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
      "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "8d59920e7607",
-  "created": "2026-12-14T00:57:15+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-coal-mine-explosion-workers-trapped-updates/article71811647.ece",
-  "headline": "Explosion at Asansol coal mine kills two, traps others",
-  "hook": "A sudden blast left workers fighting for life in West Bengal.",
-  "what": "An explosion hit a coal mine near Asansol, West Bengal. Two miners died and several others are believed to be trapped. Rescue and relief teams are on site, but the exact number of trapped workers is still unknown.",
-  "why": "The incident underscores safety risks in mining jobs, urging young people to check workplace safety standards. Keep an eye on official updates.",
-  "tags": [
-   "Asansol",
-   "coalMine",
-   "explosion",
-   "rescue",
-   "WestBengal"
-  ],
-  "beats": {
-   "cover": "COAL MINE BLAST SHOCKS WEST BENGAL",
-   "cover_accent": "BLAST",
-   "beats": [
-    {
-     "title": "DEADLY BLAST?",
-     "accent": "BLAST",
-     "query": "coal mine explosion",
-     "en": "A sudden blast ripped through a coal mine near Asansol, West Bengal.",
-     "ml": "Asansol‑ലെ ഒരു കോൾ മൈനിൽ അപ്രതീക്ഷിതമായി ഒരു പൊട്ടിത്തെറിക്കൽ സംഭവിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "rescue workers",
-     "en": "But actually, two miners were killed and many more are still missing.",
-     "ml": "പക്ഷേ, രണ്ട് ഖനിക്കാർ മരിച്ചുവെന്ന് കണ്ടെത്തി, മറ്റ് ചിലർ ഇപ്പോഴും കുടുങ്ങിയിരിക്കാം."
-    },
-    {
-     "title": "RESCUE EFFORTS",
-     "accent": "RESCUE",
-     "query": "rescue team helicopter",
-     "en": "Rescue teams, including state police and the National Disaster Response Force, are on site searching for survivors.",
-     "ml": "സംസ്ഥാന പോലീസ്, നാഷണൽ ഡിസാസ്റ്റർ റെസ്പോൺസ് ഫോഴ്സ് എന്നിവരുടെ രക്ഷാ സംഘം സ്ഥലത്ത് എത്തി ജീവൻ രക്ഷിക്കാൻ തിരയുന്നു."
-    },
-    {
-     "title": "UNKNOWN NUMBERS",
-     "accent": "UNKNOWN",
-     "query": "workers trapped",
-     "en": "The exact number of trapped workers hasn't been confirmed yet.",
-     "ml": "എത്ര പേർ കുടുങ്ങിയിരിക്കുകയാണ് എന്ന് ഇപ്പോഴും സ്ഥിരീകരിച്ചിട്ടില്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young workers safety",
-     "en": "This tragedy highlights the safety risks in mining jobs, so you should always check a workplace’s safety standards.",
-     "ml": "ഇത് ഖനന ജോലികളിലെ സുരക്ഷാ അപകടങ്ങളെ കാണിക്കുന്നു, അതിനാൽ ജോലി തിരഞ്ഞെടുക്കുമ്പോൾ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പരിശോധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4f2a500d425c",
-  "created": "2026-12-14T00:57:47+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa2QyeEFBLXBsenRZck52QlFyRnVKSzJmMmJ5d0o1MjlzRnpqbjJwRjNJZmJNWC1oRWdyemR5MjQ0VHFwLWF0bUplZm9GYUM5cEVwTmZfSmpTb2hPcHUyOUxMUUZ3R1dIWERUZ0NLaTdYS0VNeEk4R1NRQkF2eWdMRjVmcmF1UWwtV0E4Z1Jkd2NSYjM3VE8zSDdlenFucWR6aUNENDN2ai1xbl9vSWVfTGRLcFA5OWc5MTR1TDh6ZUdxcEkyeWhQV1dJcHlha0xMWDNxVktWa2F6ekdoYm9JbjhGS1BPWjFYc0HSAfIBQVVfeXFMT0FaVzk2YUhOb3BTUTVqNWlvbGE4b3R2bmoxMGFQRlFxUXdpbk1fTzVkQmRUYWxEZ29qZEkxQW5NRXBvZWQxQzNtcEhFaXFPcmw4dTN0MTZWSFVsMU92aGhCRDhRR3N0M1h2R0REZGJWelVZZXhjaDlKWFVGT0o4N1NvRmVTYi1iOWo5TVlET0tldDJFSUhZOE1DVktCNng4WTNUYXFJM3JBekM1RUdlNnBEYVdxUnlzeGRoRXNOa2lxaWxBUGhsa0pLRDhzRGNRTDB0LW1mQkhFLTJkWVRsRXlaaFV0RDVWMUx1b1BHSTZlTkE?oc=5",
-  "headline": "Disha Patany addresses bizarre 'lesbian with no ribs' rumor on Koffee",
-  "hook": "The actress laughs off a wild rumor that went viral.",
-  "what": "In her first appearance on Karan Johar’s talk show, Disha Patani was asked about a claim that she is a lesbian and has no ribs. She called the rumor absurd and dismissed it. The episode also featured Tara Sutaria and Aditya Roy Kapur, with the host teasing Kapur about his dating life.",
-  "why": "It shows how public figures respond to baseless gossip, reminding young viewers to question sensational claims before sharing. Stay critical of unverified stories online.",
-  "tags": [
-   "entertainment",
-   "Bollywood",
-   "rumors",
-   "KoffeeWithKaran"
-  ],
-  "beats": {
-   "cover": "WILD RUMORS EXPOSED",
-   "cover_accent": "WILD",
-   "beats": [
-    {
-     "title": "WILD RUMOR SPREADS",
-     "accent": "WILD",
-     "query": "social media trending",
-     "en": "A bizarre rumor went viral about Disha Patani, claiming she's a lesbian and has no ribs. The actress was asked about it on Karan Johar's talk show.",
-     "ml": "Disha Pataniye kurichu vannathu oru asharya rumour, athu viral aayirunnu. Karan Joharude talk showil athu kurichu choidichu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Disha Patani laughing",
-     "en": "But actually, Disha Patani laughed off the rumor, calling it absurd and dismissing it.",
-     "ml": "Pakshe, Disha Patani athu rumourine hasyapichu, absurd ennu parayunnu, athu vishwasikkanilla."
-    },
-    {
-     "title": "HOW IT STARTED",
-     "accent": "STARTED",
-     "query": "Karan Johar talk show",
-     "en": "The rumor was discussed on Karan Johar's talk show, where Disha Patani appeared along with Tara Sutaria and Aditya Roy Kapur.",
-     "ml": "Rumour Karan Joharude talk showil silsaayirunnu, Disha Pataniye Tara Sutaria, Aditya Roy Kapurude koode aayirunnu."
-    },
-    {
-     "title": "WHAT WE LEARN",
-     "accent": "LEARN",
-     "query": "students discussing news",
-     "en": "This incident shows how public figures respond to baseless gossip, reminding us to question sensational claims before sharing.",
-     "ml": "Itha avasanam public figures baseless gossipine ethra respond cheyyunnu, unverified stories onlineine kurichu share cheyyathu munpe ningalku remind cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "person using iPhone",
-     "en": "So, it's crucial to stay critical of unverified stories online and not spread false information.",
-     "ml": "Angane, onlineile unverified storiesine kurichu, false information spread cheyyathu munpe ningalku critical aayi irikkuka."
-    },
-    {
-     "title": "STAY ALERT",
-     "accent": "ALERT",
-     "query": "warning sign online",
-     "en": "Let's be responsible and verify information before sharing it on social media.",
-     "ml": "Ningalku responsible aayi, social mediaile share cheyyunna munpe information verify cheyyanam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "a53e858f3d34",
-  "created": "2026-12-14T00:58:32+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-  "headline": "DC Group Cracks Megaspeed",
-  "hook": "A small DC team makes a big impact on chip smuggling",
-  "what": "A 60-person group in DC helped crack open Megaspeed, revealing a larger issue. The group's leader runs it like a startup. The chip-smuggling problem is bigger than expected.",
-  "why": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
-  "tags": [
-   "chip smuggling",
-   "Megaspeed",
-   "tech news"
-  ],
-  "beats": {
-   "cover": "CHIP SMUGGLING EXPOSED",
-   "cover_accent": "EXPOSED",
-   "beats": [
-    {
-     "title": "BIG IMPACT",
-     "accent": "IMPACT",
-     "query": "small team office",
-     "en": "A small team of 60 people in DC made a big impact on chip smuggling. They helped crack open Megaspeed, a major player in the game.",
-     "ml": "DC il 60 per ponnumanulla oru team, chip smuggling il valiya impact tharanju. Megaspeed enna perum playerine crack cheythu."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "chip smuggling news",
-     "en": "But actually, the chip-smuggling problem is bigger than expected. It's a larger issue that needs attention.",
-     "ml": "Pakshe, chip smuggling problem valiya than expected aanu. Valiya issue aanu, attention venam."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "chip smuggling process",
-     "en": "The group's leader runs it like a startup, which helped them crack open Megaspeed. They worked efficiently to reveal the truth.",
-     "ml": "Team leader startup pole ayi run cheyyunnu, Megaspeed crack cheythu. Truth reveal cheyyan efficient aanu work cheythu."
-    },
-    {
-     "title": "THE DISCOVERY",
-     "accent": "DISCOVERY",
-     "query": "chip smuggling evidence",
-     "en": "The discovery of Megaspeed's involvement in chip smuggling is a significant one. It shows the extent of the problem.",
-     "ml": "Megaspeed chip smuggling il involvement discover cheythathu valiya aanu. Problem ente extent kanikunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians concerned",
-     "en": "This discovery matters to young Indians as it shows the extent of the problem. They should be aware of the issue and its implications.",
-     "ml": "Young Indians ine discover valiya aanu. Problem ente extent, implications ente aware aavaranam."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "students using iPhone",
-     "en": "So, stay aware of the issue and its implications. Be informed and take necessary actions.",
-     "ml": "Aa, issue ente aware aavu. Informed aavu, necessary actions edukku."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "bc77986b6da8",
-  "created": "2026-12-13T21:18:49+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnZia0RvbFZtX1Q2djBpT0Q3YVZrTE5OM2dIa3FZeWRrcTZ3cDVfZjJhaEFDeU9oSzJPU1BvTUtMUDFUZWlhTFptMEx4XzB0a2l6UmU2RW5JTEJmT3ZjMnFsb0VLMndKdTZ5bmRMVEdNa1BFTkMySGdLWk9EdUdfSGNDNVppcUNOT29lRHd4SERzRl9hamthZ19wWGw3Uk9hcEk5VUFfUUtTR1gtS2NHTGMxeXRVRXdOcEJFSzJMeDJqMVdvVzI1VEF1ekpGSHpYN3loeTZyZ9IB3gFBVV95cUxQcEJCRUg1QU1iZEhoUldrVzJpYWJsNDk4bWRZMTRLSG1VNk1PWDY0NGxaTjNfNmhfay0xeXdUODd0eF81YlBoR2Z4a3lROFBUOVJGT19ZV0Zxb1FYamgzR0RoY01TZzdCLWxDZTNaQUtXZnc3MWtSMmtQeGZXUnZuT0ZlckpfdzdVQjZweXpubGhfU202RmtoS203VGVaa3FuelJNSEhJRlYyWFczeGxjZVd1TnBTU1F3ZkU4cm9RdkxRTkJ5TGd6cG9TRFZOSUpOQk1fWGRWSjgxd1JKWnc?oc=5",
-  "headline": "Bigg Boss Malayalam 8 Finale: Five Finalists Battle for ₹5 Million",
-  "hook": "Mohanlal chats with Shijin, Kadal Komban, Azif, Neha and Noby live.",
-  "what": "The grand finale of Bigg Boss Malayalam Season 8 featured the five remaining contestants—Shijin, Kadal Komban, Azif, Neha Fathima and Noby. Mohanlal interacted with them on stage as the winner’s trophy was presented.",
-  "why": "The show draws huge youth viewership, and the ₹5 million prize makes it a major talking point on social media. Fans can vote in polls to support their favorite contestant.",
-  "tags": [
-   "biggboss",
-   "malayalam",
-   "entertainment",
-   "tv",
-   "reality"
-  ],
-  "beats": {
-   "cover": "WHO WILL CLAIM 5 MILLION?",
-   "cover_accent": "5",
-   "beats": [
-    {
-     "title": "WHO WILL WIN?",
-     "accent": "WIN",
-     "query": "bigg boss stage",
-     "en": "Who will take home the ₹5 million prize in Bigg Boss Malayalam Season 8?",
-     "ml": "Bigg Boss Malayalam Season 8-ല്‍ ആര്‍ ₹5 മില്ല്യണ്‍ സമ്മാനം പിടിക്കും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "mohanlal backstage",
-     "en": "But actually, the drama isn’t just about the contestants – legendary actor Mohanlal is on stage, chatting live with each finalist.",
-     "ml": "പക്ഷേ, കഥയില്‍ മാത്രം മത്സരക്കാര്‍ ഇല്ല – ലെജന്‍ഡറി ആക്ടര്‍ മോഹന്‍ലാല്‍ സ്റ്റേജില്‍ ഇരുന്നു, ഓരോ ഫൈനലിസ്റ്റിനും ലൈവ് ചാറ്റ് ചെയ്യുന്നു."
-    },
-    {
-     "title": "THE FINALISTS",
-     "accent": "FINALISTS",
-     "query": "contestants walking",
-     "en": "The five finalists are Shijin, Kadal Komban, Azif, Neha Fathima and Noby, each with their own fan army.",
-     "ml": "പഞ്ചു ഫൈനലിസ്റ്റുകള്‍ ഷിജിന്‍, കടല്‍ കൊമ്പന്‍, അസിഫ്, നേഹാ ഫാത്തിമ, നോബി – ഓരോരുത്തരുടെയും സ്വന്തം ഫാന്‍ ആർമി ഉണ്ട്."
-    },
-    {
-     "title": "VOTE NOW",
-     "accent": "VOTE",
-     "query": "phone voting app",
-     "en": "Fans can vote through the BB app or UPI codes, pushing their favorite closer to the trophy.",
-     "ml": "ഫാന്‍മാര്‍ BB ആപ്പ് അല്ലെങ്കില്‍ UPI കോഡുകള്‍ ഉപയോഗിച്ച് വോട്ട് ചെയ്യാം, അവരുടെ പ്രിയന്‍ ട്രോഫി അടുത്തു കൊണ്ടുവരാന്‍."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching tv",
-     "en": "With a ₹5 million prize and massive social buzz, the finale shapes trends, memes, and even brand talks among Indian teens.",
-     "ml": "₹5 മില്ല്യണ്‍ സമ്മാനവും വന്‍ സോഷ്യല്‍ ബസ്‌യും കൊണ്ട്, ഫൈനലില്‍ ട്രെന്‍ഡുകള്‍, മീംസ്, ബ്രാന്‍ഡ് ചാറ്റുകള്‍ എല്ലാം ഇന്ത്യയിലെ ടെന്‍agers‑ന്‍ സ്വാധീനിക്കുന്നു."
     }
    ],
    "ml_ok": true

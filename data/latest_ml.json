@@ -1,5 +1,156 @@
 [
  {
+  "id": "4f3bbd9e49a7",
+  "created": "2026-12-17T23:34:30+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUm5pVEtYXzhBYWZubnV4ZmhLWlNKYTI5TXFBNFVMX2llaWQwMUJadXRjNjZ5X25rY1dJSm53YTJtZm9LVkpPbU10YlJQNUJNanlNckhfTEkxUG84WVJhVDFTX3EzLXFzbzZSbTZ1cU1VM05NSGNvNktYdUM5N2hQdk9IemNlQjZTQkc2cUJYNFFzd1hGTGlQMlhyMkZOdkNUVl9SQjI3VTdmRE5NZVJLeG5vOWxHWGZiUFpXbzlRQTBGVVQtNm96NmdUaWltM3M?oc=5",
+  "headline": "വയനാട് ആശുപത്രിയിൽ സ്റ്റാഫിനെ ആക്രമിച്ച 3 പേർ അറസ്റ്റു ചെയ്തു",
+  "hook": "ആശുപത്രിയിൽ ഹിംസ? വയനാടിലെ സംഭവം കേൾക്കൂ.",
+  "what": "പോലീസ് വയനാട് ഒരു ആശുപത്രിയിൽ സ്റ്റാഫിനെ ശാരീരികമായി ആക്രമിക്കുകയും ഡ്യൂട്ടി ഡോക്ടറിനെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്ത 3 ആളുകളെ അറസ്റ്റു ചെയ്തു. ആക്രമണം ആശുപത്രി പ്രവേശഭാഗത്ത് നടന്നു.",
+  "why": "മെഡിക്കൽ സ്ഥാപനങ്ങളിലെ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്, പ്രത്യേകിച്ച് വിദ്യാർത്ഥികൾക്ക്. ഇത്തരമൊരു ദുരുപയോഗം കണ്ടാൽ ഉടൻ പോലീസ് അറിയിക്കണം.",
+  "tags": [
+   "വയനാട്",
+   "ആശുപത്രി സുരക്ഷ",
+   "അറസ്റ്റുകൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "ആശുപത്രിയിൽ ഹിംസ? വയനാടിലെ സംഭവം കേൾക്കൂ. പോലീസ് വയനാട് ഒരു ആശുപത്രിയിൽ സ്റ്റാഫിനെ ശാരീരികമായി ആക്രമിക്കുകയും ഡ്യൂട്ടി ഡോക്ടറിനെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്ത 3 ആളുകളെ അറസ്റ്റു ചെയ്തു. ആക്രമണം ആശുപത്രി പ്രവേശഭാഗത്ത് നടന്നു. മെഡിക്കൽ സ്ഥാപനങ്ങളിലെ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്, പ്രത്യേകിച്ച് വിദ്യാർത്ഥികൾക്ക്. ഇത്തരമൊരു ദുരുപയോഗം കണ്ടാൽ ഉടൻ പോലീസ് അറിയിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Wayanad",
+   "HospitalSafety",
+   "Arrests",
+   "India"
+  ],
+  "beats": {
+   "cover": "WHY ATTACK A HOSPITAL?",
+   "cover_accent": "ATTACK",
+   "beats": [
+    {
+     "title": "HOSPITAL UNDER ATTACK?",
+     "accent": "ATTACK",
+     "query": "hospital corridor night",
+     "en": "Violence inside a hospital? That's exactly what just happened in Wayanad, Kerala.",
+     "ml": "ആശുപത്രിക്കുള്ളിൽ അക്രമം? അതു തന്നെയാണ് വയനാട്ടിൽ സംഭവിച്ചത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Kerala hospital building",
+     "en": "But actually, the people attacked weren't patients. They were the staff who care for them, right inside the medical facility.",
+     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, ആക്രമിക്കപ്പെട്ടവർ രോഗികളല്ല. അവരെ പരിചരിക്കുന്ന staff ആണ്, ആശുപത്രിക്കുള്ളിൽ തന്നെ."
+    },
+    {
+     "title": "WHAT HAPPENED INSIDE",
+     "accent": "INSIDE",
+     "query": "hospital staff argument",
+     "en": "Three people physically assaulted the hospital staff. They even threatened the duty doctor on shift.",
+     "ml": "3 പേർ ആശുപത്രി staff-നെ ശാരീരികമായി ആക്രമിച്ചു. duty doctor-നെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്തു."
+    },
+    {
+     "title": "POLICE ACT FAST",
+     "accent": "FAST",
+     "query": "police arrest suspect",
+     "en": "Police stepped in quickly. All three were detained for the assault.",
+     "ml": "പോലീസ് ഉടനെ ഇടപെട്ടു. ആക്രമണത്തിൽ ഉൾപ്പെട്ട 3 പേരെയും കസ്റ്റഡിയിലെടുത്തു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students hospital waiting",
+     "en": "Hospitals keep us safe at our weakest moments. If the staff there aren't safe, students who need treatment aren't either.",
+     "ml": "നമ്മൾ ഏറ്റവും ദുർബലരാകുമ്പോൾ നമ്മെ സംരക്ഷിക്കുന്നത് ആശുപത്രികളാണ്. അവിടുത്തെ staff സുരക്ഷിതരല്ലെങ്കിൽ, ചികിത്സ തേടുന്ന students ഉൾപ്പെടെ ആരും സുരക്ഷിതരല്ല."
+    },
+    {
+     "title": "SPEAK UP, STAY SAFE",
+     "accent": "SPEAK",
+     "query": "student phone call",
+     "en": "See harassment in a hospital? Report it to the authorities. Respect is what keeps hospitals safe for everyone.",
+     "ml": "ആശുപത്രിയിൽ ഉപദ്രവം കാണുന്നുവോ? അധികൃതരെ അറിയിക്കൂ. പരസ്പര ബഹുമാനമാണ് ആശുപത്രികളെ എല്ലാവർക്കും സുരക്ഷിതമാക്കുന്നത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "0b8eeaf369c4",
+  "created": "2026-12-17T23:38:38+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
+  "headline": "പ്രധാനമന്ത്രി മോദിയുടെ സ്വീകരണ ചടങ്ങ് റദ്ദാക്കി",
+  "hook": "പ്രധാനമന്ത്രിയുടെ തിരിച്ചെത്തിനുള്ള ചടങ്ങ് റദ്ദാക്കി",
+  "what": "4 രാജ്യങ്ങളുടെ പര്യടനത്തിന് ശേഷം ഐജിഐ വിമാനത്താവളത്തിൽ പ്രധാനമന്ത്രി എത്തിച്ചേരും. ഒരു സ്വീകരണ ചടങ്ങ് നടത്താൻ തീരുമാനിച്ചിരുന്നു, എന്നാൽ അത് റദ്ദാക്കി. പര്യടനത്തിൽ ഇന്ത്യ 10 രാജ്യങ്ങളുമായി വ്യാപാര കരാറുകൾ ഒപ്പിട്ടു.",
+  "why": "ബംഗാൾ ദുരന്തത്തെ തുടർന്നാണ് ചടങ്ങ് റദ്ദാക്കിയത്. രാജ്യത്തെ ബാധിക്കുന്ന സംഭവവികാസങ്ങളെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അറിയേണ്ടതുണ്ട്.",
+  "tags": [
+   "പ്രധാനമന്ത്രി സന്ദർശനം",
+   "വ്യാപാര കരാറുകൾ",
+   "ബംഗാൾ ദുരന്തം"
+  ],
+  "say": "പ്രധാനമന്ത്രി മോദി ഇപ്പോൾ നാല് രാജ്യങ്ങളുടെ പര്യടനത്തിൽ നിന്ന് തിരിച്ചെത്തുകയാണ്. ഐജിഐ വിമാനത്താവളത്തിൽ അദ്ദേഹത്തെ സ്വീകരിക്കാൻ ഒരു ചടങ്ങ് നടത്താൻ തീരുമാനിച്ചിരുന്നു. പക്ഷേ, ബംഗാൾ ദുരന്തത്തെ തുടർന്ന് അത് റദ്ദാക്കി. പര്യടനത്തിൽ ഇന്ത്യ മറ്റ് രാജ്യങ്ങളുമായി വ്യാപാര കരാറുകൾ ഒപ്പിട്ടു, ഇത് ഇന്ത്യയ്ക്ക് ഗുണം ചെയ്യും. ഇത്തരം സംഭവവികാസങ്ങളെക്കുറിച്ച് നമുക്ക് അറിയാം.",
+  "ok": true,
+  "tags_en": [
+   "PM Visit",
+   "Trade Deals",
+   "Bengal Tragedy"
+  ]
+ },
+ {
+  "id": "139ebb22bc19",
+  "created": "2026-12-17T23:39:19+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Hindustan Times",
+  "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdnRnUmVXSVlQUS13LW1BLV9rdlp5OUUyMVZsSWJOUUdoTThDbVExVXZGWFFPNUNCd215cGxnaGNfc3c4N2xRYTdwaXhrbzRYZk9ha3M0M2hHd0RpQlJaYzdNSHctQXh5QnlsLTJpemlrZ0I3LTYtRWgzcWZneFBTdzhsanM4ZER6YWZJbkxnZHFyc0M0dm9IN3lrZkItWWJzUUc4b3dabjhwRkI3TzEzNWpveVg4YmVnay1BV2p3d3JXRWJpMEtjODVBamRfclg0Z2Fpc2FxVHZGZW41M3E0VnZ1dWFKRXozd1hhbkQzUVBnVlAtXzNJbUFET2ZkRzVpclVJckp0bGdGTVZfVEpNQ1hnekVHelNKTGt0aHdsTVPSAaYCQVVfeXFMUHFHTzNTRVdEQm5QaS0wcTR2ZHFISms5UVpQVTZ3dmtMQWQ4OHZxWmdHTGZTZW9KVWxTVjFjWjRXT1JDT28wNFVwSV9wVFdjckJkVk96OVBJTWdTeUZ6d04wVEtSN1VUVjk3dlZoOXFoMnBuNk9ZQjU3Vy0zRVFHLTc1Y1IxTC1obzYtQWlwX2tnSmNLZHpwYVpVdjRWMk9ZaEtTeXdrUTRNT2NFX0hHNXNVWml2Y3VIc1pOajd3Wm1ySFpJVWFJSVREaXRZdk5RVnJkcjRzYzFyTU9VeWRvaG1KTzh3VU1lMzAwNXdtZ0Rhbmd0QVFWem5WeU1VdUdUTnd1NkF2blBZX0ZPc3F1Z1MzVmk5SVg5aGQxOGZCMXJBMjNpZWt3?oc=5",
+  "headline": "അവഞ്ചേഴ്സ് ഡൂംസ്ഡേ ശക്തമായ തുടക്കം കുറിച്ചു",
+  "hook": "മിക്സഡ് അവലോകനങ്ങളെ തോൽപ്പിച്ച് മാർവൽ ഹീറോകൾ ബോക്സ് ഓഫീസ് പിടിച്ചെടുത്തു",
+  "what": "പുതിയ അവഞ്ചേഴ്സ് സിനിമ ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുകയും ബോക്സ് ഓഫീസിൽ മികച്ച പ്രകടനം കാഴ്ചവയ്ക്കുകയും ചെയ്യുന്നു. ഇന്ത്യയിൽ ഗണ്യമായ എണ്ണം ടിക്കറ്റുകൾ വിറ്റഴിക്കപ്പെട്ടിട്ടുണ്ട്. ചൈനയിലെ പ്രീ-സെയിൽ റെക്കോർഡുകളും ഈ സിനിമ തകർത്തിരിക്കുന്നു.",
+  "why": "മാർവൽ ഫ്രാൻചൈസിയുടെ ആരാധകരായ യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രസക്തമാണ്, അവർക്ക് പുതിയ സിനിമകളെക്കുറിച്ച് അറിയേണ്ടതുണ്ട്. അവർക്ക് ഇപ്പോൾ തിയേറ്ററുകളിൽ സിനിമ കാണാം.",
+  "tags": [
+   "അവഞ്ചേഴ്സ്",
+   "മാർവൽ",
+   "സിനിമ",
+   "ബോക്സ് ഓഫീസ്"
+  ],
+  "say": "പുതിയ അവഞ്ചേഴ്സ് സിനിമ ഇറങ്ങിയിരിക്കുന്നു. ബോക്സ് ഓഫീസിൽ മികച്ച പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. ഇന്ത്യയിൽ ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിക്കപ്പെട്ടിട്ടുണ്ട്. ചൈനയിലെ പ്രീ-സെയിൽ റെക്കോർഡുകളും തകർന്നിരിക്കുന്നു. മാർവൽ ആരാധകർക്ക് ഇത് പ്രസക്തമാണ്. അവർക്ക് പുതിയ സിനിമകളെക്കുറിച്ച് അറിയേണ്ടതുണ്ട്. ഇപ്പോൾ തിയേറ്ററുകളിൽ സിനിമ കാണാം.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "Marvel",
+   "Movies",
+   "Box Office"
+  ]
+ },
+ {
+  "id": "355dfd62eabc",
+  "created": "2026-12-17T23:40:32+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1rZ21kbzBZcHFfZHdhSU9KOG5vS1lfQkZfVm5PQzVWdDJuc3NMSHQ3RnpSZEFkUndod211dHpnaWhiQ0dRdGFmUndGcHo1M3hHdHdKTjN2WTRCRzdIWTV6aXFESmEtdHRIV2JzdE52aFptcTBTYnh4RkZySV82ZlQtNHk3SXprZUo1UFZmWWtGcGM5MHlsNXBwY01KenRsUzBjOXF5VndNNXhmSWFfU2RxVkpyNU1SVGkw?oc=5",
+  "headline": "ശബരിമല തിരക്ക് വർദ്ധിച്ചു",
+  "hook": "ആയിരക്കണക്കിന് പേർ ശബരിമലയിൽ, പൊലീസ് അമർത്തുന്നത് പ്രയാസകരം",
+  "what": "ശബരിമല സന്ദർശിക്കുന്ന തീർത്ഥാടകരുടെ എണ്ണം ഗണ്യമായി വർദ്ധിച്ചതിനാൽ നീണ്ട ക്യൂകൾ ഉണ്ടായി. ജനക്കൂട്ടത്തെ കൈകാര്യം ചെയ്യാൻ പൊലീസ് പ്രവർത്തിക്കുന്നു. അധികാരികൾക്ക് സാഹചര്യം വെല്ലുവിളിയാണ്.",
+  "why": "ശബരിമല സന്ദർശിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഇത് സ്വാധീനം ചെലുത്തുന്നു, അവർക്ക് വലിയ ജനക്കൂട്ടത്തിനും സാധ്യമായ താമസത്തിനും തയ്യാറെടുക്കണം. സുരക്ഷിതവും സുഗമവുമായ അനുഭവത്തിനായി പൊലീസ് നിർദ്ദേശങ്ങൾ പാലിക്കേണ്ടത് പ്രധാനമാണ്.",
+  "tags": [
+   "ശബരിമല",
+   "തീർത്ഥാടനം",
+   "ജനക്കൂട്ട നിയന്ത്രണം",
+   "കേരളം"
+  ],
+  "say": "ശബരിമലയിൽ ഇപ്പോൾ വളരെ തിരക്ക്. ആയിരക്കണക്കിന് ആളുകൾ അവിടെയെത്തിയിരിക്കുന്നു. പൊലീസ് ജനക്കൂട്ടത്തെ കൈകാര്യം ചെയ്യാൻ ശ്രമിക്കുന്നു. എന്നാൽ അത് വളരെ പ്രയാസകരമാണ്. നിങ്ങൾക്ക് ശബരിമല സന്ദ൰ശിക്കാൻ താല്പര്യമുണ്ടെങ്കിൽ, വലിയ ജനക്കൂട്ടത്തിനും സാധ്യമായ താമസത്തിനും തയ്യാറെടുക്കണം. പൊലീസ് നിർദ്ദേശങ്ങൾ പാലിക്കുന്നത് സുരക്ഷിതവും സുഗമവുമായ അനുഭവത്തിനായി പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Sabarimala",
+   "pilgrimage",
+   "crowd control",
+   "Kerala"
+  ]
+ },
+ {
   "id": "d27d3977e424",
   "created": "2026-12-17T21:38:55+05:30",
   "category": "kerala",
@@ -1669,196 +1820,6 @@
      "query": "students career",
      "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
      "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "8d59920e7607",
-  "created": "2026-12-14T00:57:15+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/bengal-coal-mine-explosion-workers-trapped-updates/article71811647.ece",
-  "headline": "അസംസോൾ കൽക്കരി ഖനിയിൽ പൊട്ടിത്തെറി: രണ്ട് മരണം, പലരും കുടുങ്ങി",
-  "hook": "പെട്ടെന്നുണ്ടായ പൊട്ടിത്തെറിയിൽ ജീവനുവേണ്ടി പോരാടി ഖനിക്കാർ.",
-  "what": "പശ്ചിമ ബംഗാളിലെ അസംസോൾ സമീപത്തെ ഒരു കൽക്കരി ഖനിയിൽ പൊട്ടിത്തെറി സംഭവിച്ചു. അപകടത്തിൽ രണ്ട് തൊഴിലാളികൾ മരിച്ചു. നിരവധി പേർ അകത്ത് കുടുങ്ങിക്കിടക്കുന്നതായാണ് വിവരം. രക്ഷാപ്രവർത്തനങ്ങൾ ഊർജിതമാക്കിയിട്ടുണ്ടെങ്കിലും, എത്രപേർ കുടുങ്ങിക്കിടക്കുന്നു എന്ന് ഇതുവരെ വ്യക്തമായിട്ടില്ല.",
-  "why": "ഖനി ജോലികളിലെ സുരക്ഷാ വീഴ്ചകളാണ് ഇത്തരം അപകടങ്ങൾക്ക് കാരണം. ജോലി തിരഞ്ഞെടുക്കുമ്പോൾ സുരക്ഷാ മാനദണ്ഡങ്ങൾ ഉറപ്പുവരുത്തേണ്ടതിന്റെ ആവശ്യകത ഇത് ഓർമ്മിപ്പിക്കുന്നു. കൂടുതൽ വിവരങ്ങൾക്കായി ഔദ്യോഗിക അറിയിപ്പുകൾ ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "അസംസോൾ",
-   "ഖനി",
-   "പൊട്ടിത്തെറി",
-   "രക്ഷാപ്രവർത്തനം",
-   "പശ്ചിമബംഗാൾ"
-  ],
-  "say": "അസംസോളിലെ ഒരു coal mine-ൽ പൊട്ടിത്തെറി ഉണ്ടായി. രണ്ട് പേർ മരിച്ചു. ഇനിയും പലരും അകത്ത് കുടുങ്ങിക്കിടക്കുന്നുണ്ട്. രക്ഷാപ്രവർത്തനങ്ങൾ നടക്കുന്നുണ്ടെങ്കിലും, എത്രപേർ അവിടെയുണ്ടെന്ന് ഇപ്പോഴും അറിയില്ല. ഖനി ജോലികളിലെ safety പ്രശ്നങ്ങളാണ് ഇതിന് കാരണം. അതുകൊണ്ട് ജോലി തിരഞ്ഞെടുക്കുമ്പോൾ safety standards കൃത്യമാണോ എന്ന് നോക്കണം. കൂടുതൽ വിവരങ്ങൾക്കായി official updates ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Asansol",
-   "coalMine",
-   "explosion",
-   "rescue",
-   "WestBengal"
-  ],
-  "beats": {
-   "cover": "COAL MINE BLAST SHOCKS WEST BENGAL",
-   "cover_accent": "BLAST",
-   "beats": [
-    {
-     "title": "DEADLY BLAST?",
-     "accent": "BLAST",
-     "query": "coal mine explosion",
-     "en": "A sudden blast ripped through a coal mine near Asansol, West Bengal.",
-     "ml": "Asansol‑ലെ ഒരു കോൾ മൈനിൽ അപ്രതീക്ഷിതമായി ഒരു പൊട്ടിത്തെറിക്കൽ സംഭവിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "rescue workers",
-     "en": "But actually, two miners were killed and many more are still missing.",
-     "ml": "പക്ഷേ, രണ്ട് ഖനിക്കാർ മരിച്ചുവെന്ന് കണ്ടെത്തി, മറ്റ് ചിലർ ഇപ്പോഴും കുടുങ്ങിയിരിക്കാം."
-    },
-    {
-     "title": "RESCUE EFFORTS",
-     "accent": "RESCUE",
-     "query": "rescue team helicopter",
-     "en": "Rescue teams, including state police and the National Disaster Response Force, are on site searching for survivors.",
-     "ml": "സംസ്ഥാന പോലീസ്, നാഷണൽ ഡിസാസ്റ്റർ റെസ്പോൺസ് ഫോഴ്സ് എന്നിവരുടെ രക്ഷാ സംഘം സ്ഥലത്ത് എത്തി ജീവൻ രക്ഷിക്കാൻ തിരയുന്നു."
-    },
-    {
-     "title": "UNKNOWN NUMBERS",
-     "accent": "UNKNOWN",
-     "query": "workers trapped",
-     "en": "The exact number of trapped workers hasn't been confirmed yet.",
-     "ml": "എത്ര പേർ കുടുങ്ങിയിരിക്കുകയാണ് എന്ന് ഇപ്പോഴും സ്ഥിരീകരിച്ചിട്ടില്ല."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young workers safety",
-     "en": "This tragedy highlights the safety risks in mining jobs, so you should always check a workplace’s safety standards.",
-     "ml": "ഇത് ഖനന ജോലികളിലെ സുരക്ഷാ അപകടങ്ങളെ കാണിക്കുന്നു, അതിനാൽ ജോലി തിരഞ്ഞെടുക്കുമ്പോൾ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പരിശോധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4f2a500d425c",
-  "created": "2026-12-14T00:57:47+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa2QyeEFBLXBsenRZck52QlFyRnVKSzJmMmJ5d0o1MjlzRnpqbjJwRjNJZmJNWC1oRWdyemR5MjQ0VHFwLWF0bUplZm9GYUM5cEVwTmZfSmpTb2hPcHUyOUxMUUZ3R1dIWERUZ0NLaTdYS0VNeEk4R1NRQkF2eWdMRjVmcmF1UWwtV0E4Z1Jkd2NSYjM3VE8zSDdlenFucWR6aUNENDN2ai1xbl9vSWVfTGRLcFA5OWc5MTR1TDh6ZUdxcEkyeWhQV1dJcHlha0xMWDNxVktWa2F6ekdoYm9JbjhGS1BPWjFYc0HSAfIBQVVfeXFMT0FaVzk2YUhOb3BTUTVqNWlvbGE4b3R2bmoxMGFQRlFxUXdpbk1fTzVkQmRUYWxEZ29qZEkxQW5NRXBvZWQxQzNtcEhFaXFPcmw4dTN0MTZWSFVsMU92aGhCRDhRR3N0M1h2R0REZGJWelVZZXhjaDlKWFVGT0o4N1NvRmVTYi1iOWo5TVlET0tldDJFSUhZOE1DVktCNng4WTNUYXFJM3JBekM1RUdlNnBEYVdxUnlzeGRoRXNOa2lxaWxBUGhsa0pLRDhzRGNRTDB0LW1mQkhFLTJkWVRsRXlaaFV0RDVWMUx1b1BHSTZlTkE?oc=5",
-  "headline": "ദിഷാ പതനി 'ലെസ്ബിയന്‍ ഇല്ല, റിബ്‌സ് ഇല്ല' എന്ന വിചിത്ര ഗോസിപ്പിന് മറുപടി കൊടുത്തു",
-  "hook": "ദിഷാ പതനിക്കെതിരെയുള്ള വിചിത്ര ഗോസിപ്പിന് അവൾ മറുപടി നൽകി.",
-  "what": "കർൺ ജോഹറിന്റെ ഷോയിൽ ആദ്യമായി പ്രത്യക്ഷപ്പെട്ട ദിഷാ പതനി, തനിക്ക് ലെസ്ബിയന്‍ ആണെന്നും റിബ്‌സ് ഇല്ലെന്നും പറയുന്ന ഗോസിപ്പിനെ കുറിച്ച് ചോദ്യം ചെയ്യപ്പെട്ടു. അത് അർത്ഥശൂന്യമാണെന്ന് അവൾ പറഞ്ഞു. എപ്പിസോഡിൽ താര സുതാര്യ, അഡിത്യ റോയ് കപൂർ എന്നിവരും ഉണ്ടായിരുന്നു. ഹോസ്റ്റ് കരൺ ജോഹറിന്റെ ഡേറ്റിംഗ് ജീവിതത്തെക്കുറിച്ച് തമാശ ചെയ്തു.",
-  "why": "പബ്ലിക് വ്യക്തികൾ അനാവശ്യ ഗോസിപ്പുകൾക്ക് എങ്ങനെ പ്രതികരിക്കുന്നു എന്നത് കാണിക്കുന്നതിനാൽ, യുവാക്കൾക്ക് അപ്രമിത വാർത്തകൾ പങ്കിടുന്നതിന് മുമ്പ് പരിശോധിക്കേണ്ടതുണ്ട്.",
-  "tags": [
-   "വിനോദം",
-   "ബോളിവുഡ്",
-   "ഗോസിപ്പ്",
-   "കാഫീവിത്ത്കറൺ"
-  ],
-  "say": "ദിഷാ പതനിക്കെതിരെയുള്ള വിചിത്ര ഗോസിപ്പിന് അവൾ മറുപടി നൽകി. കർൺ ജോഹറിന്റെ ഷോയിൽ ആദ്യമായി പ്രത്യക്ഷപ്പെട്ട അവൾ. തനിക്ക് ലെസ്ബിയന്‍ ആണെന്നും റിബ്‌സ് ഇല്ലെന്നും പറയുന്ന ഗോസിപ്പിനെ കുറിച്ച് ചോദ്യം ചെയ്തു. അത് അർത്ഥശൂന്യമാണെന്ന് അവൾ പറഞ്ഞു. താര സുതാര്യ, അഡിത്യ റോയ് കപൂർ എന്നിവരും ഉണ്ടായിരുന്നു. കരൺ ജോഹറിന്റെ ഡേറ്റിംഗ് ജീവിതത്തെക്കുറിച്ച് തമാശ ചെയ്തു. അതുകൊണ്ട്, നമുക്ക് അപ്രമിത വാർത്തകൾ പങ്കിടുന്നതിന് മുമ്പ് പരിശോധിക്കേണ്ടതുണ്ട്.",
-  "ok": true,
-  "tags_en": [
-   "entertainment",
-   "Bollywood",
-   "rumors",
-   "KoffeeWithKaran"
-  ]
- },
- {
-  "id": "a53e858f3d34",
-  "created": "2026-12-14T00:58:32+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-  "headline": "ഡിസി ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കുന്നു",
-  "hook": "ഒരു ചെറിയ ഡിസി ടീം ചിപ്പ് കള്ളക്കടത്തിൽ വലിയ സ്വാധീനം ചെലുത്തുന്നു",
-  "what": "ഡിസിയിലെ 60 പേർ അടങ്ങുന്ന ഒരു ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കാൻ സഹായിച്ചു, ഒരു വലിയ പ്രശ്നം വെളിപ്പെടുത്തി. ഗ്രൂപ്പിന്റെ നേതാവ് അത് ഒരു സ്റ്റാർട്ടപ്പിനെപ്പോലെ പ്രവർത്തിപ്പിക്കുന്നു. ചിപ്പ് കള്ളക്കടത്ത് പ്രശ്നം പ്രതീക്ഷിച്ചതിനേക്കാൾ വലുതാണ്.",
-  "why": "ഈ കണ്ടെത്തൽ യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്, ഇത് പ്രശ്നത്തിന്റെ വ്യാപ്തി കാണിക്കുന്നു. അവർ ഈ പ്രശ്നത്തെക്കുറിച്ചും അതിന്റെ അനന്തരഫലങ്ങളെക്കുറിച്ചും ബോധവാന്മാരായിരിക്കണം.",
-  "tags": [
-   "ചിപ്പ് കള്ളക്കടത്ത്",
-   "മെഗാസ്പീഡ്",
-   "ടെക്ക് വാർത്ത"
-  ],
-  "say": "ഡിസി ഗ്രൂപ്പ് മെഗാസ്പീഡ് തുറക്കുന്നു. ഇത് എങ്ങനെ സംഭവിച്ചു. ഒരു ചെറിയ ഡിസി ടീം ചിപ്പ് കള്ളക്കടത്തിൽ വലിയ സ്വാധീനം ചെലുത്തി. 60 പേർ അടങ്ങുന്ന ഗ്രൂപ്പ്, ഒരു സ്റ്റാർട്ടപ്പിനെപ്പോലെ പ്രവർത്തിക്കുന്നു. ചിപ്പ് കള്ളക്കടത്ത് പ്രശ്നം, പ്രതീക്ഷിച്ചതിനേക്കാൾ വലുതാണ്. യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രധാനമാണ്. ഈ പ്രശ്നത്തെക്കുറിച്ചും അതിന്റെ അനന്തരഫലങ്ങളെക്കുറിച്ചും ബോധവാന്മാരായിരിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "chip smuggling",
-   "Megaspeed",
-   "tech news"
-  ]
- },
- {
-  "id": "bc77986b6da8",
-  "created": "2026-12-13T21:18:49+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnZia0RvbFZtX1Q2djBpT0Q3YVZrTE5OM2dIa3FZeWRrcTZ3cDVfZjJhaEFDeU9oSzJPU1BvTUtMUDFUZWlhTFptMEx4XzB0a2l6UmU2RW5JTEJmT3ZjMnFsb0VLMndKdTZ5bmRMVEdNa1BFTkMySGdLWk9EdUdfSGNDNVppcUNOT29lRHd4SERzRl9hamthZ19wWGw3Uk9hcEk5VUFfUUtTR1gtS2NHTGMxeXRVRXdOcEJFSzJMeDJqMVdvVzI1VEF1ekpGSHpYN3loeTZyZ9IB3gFBVV95cUxQcEJCRUg1QU1iZEhoUldrVzJpYWJsNDk4bWRZMTRLSG1VNk1PWDY0NGxaTjNfNmhfay0xeXdUODd0eF81YlBoR2Z4a3lROFBUOVJGT19ZV0Zxb1FYamgzR0RoY01TZzdCLWxDZTNaQUtXZnc3MWtSMmtQeGZXUnZuT0ZlckpfdzdVQjZweXpubGhfU202RmtoS203VGVaa3FuelJNSEhJRlYyWFczeGxjZVd1TnBTU1F3ZkU4cm9RdkxRTkJ5TGd6cG9TRFZOSUpOQk1fWGRWSjgxd1JKWnc?oc=5",
-  "headline": "ബിഗ് ബോസ് മലയാളം സീസൺ 8 ഫൈനലിൽ അഞ്ച് മത്സരകർക്ക് ₹5 മില്യൺ സമ്മാനം",
-  "hook": "മോഹൻലാൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്നിവരോടൊപ്പം ലൈവിൽ ചാറ്റ് ചെയ്തു.",
-  "what": "ബിഗ് ബോസ് മലയാളം സീസൺ 8ന്റെ ഗ്രാൻഡ് ഫൈനലിൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്ന അഞ്ച് മത്സരകർ പങ്കെടുത്തു. മോഹൻലാൽ അവരുമായി സ്റ്റേജിൽ ഇടപെട്ടു, വിജയിക്കാരന്‍ ട്രോഫി നൽകി.",
-  "why": "യുവജനങ്ങൾ ഈ റിയാലിറ്റി ഷോയിൽ വലിയ താൽപ്പര്യം കാണിക്കുന്നു, ₹5 മില്യൺ രൂപയുടെ സമ്മാനം സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു. ആരാധകർ പോൾ വഴി തങ്ങളുടെ പ്രിയപ്പെട്ടവരെ പിന്തുണയ്ക്കാം.",
-  "tags": [
-   "biggboss",
-   "malayalam",
-   "entertainment",
-   "tv",
-   "reality"
-  ],
-  "say": "മോഹൻലാൽ ഷിജിൻ, കടൽ കൊമ്പൻ, അസീഫ്, നെഹാ ഫാത്തിമ, നോബി എന്നിവരോടൊപ്പം ലൈവിൽ ചാറ്റ് ചെയ്തു. ഇന്ന് ബിഗ് ബോസ് മലയാളം സീസൺ 8ന്റെ ഗ്രാൻഡ് ഫൈനലിൽ ഈ അഞ്ച് മത്സരകർ സ്റ്റേജിൽ എത്തിയിട്ടുണ്ട്. മോഹൻലാൽ അവരുമായി ഇടപെട്ടു, വിജയിക്കാരന്‍ ട്രോഫി നൽകി. സമ്മാനമായി ₹5 മില്യൺ രൂപം. യുവജനങ്ങൾ ഈ ഷോയിൽ വലിയ താൽപ്പര്യം കാണിക്കുന്നു, സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു. ആരാധകർ പോൾ വഴി തങ്ങളുടെ പ്രിയപ്പെട്ടവരെ പിന്തുണയ്ക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "biggboss",
-   "malayalam",
-   "entertainment",
-   "tv",
-   "reality"
-  ],
-  "beats": {
-   "cover": "WHO WILL CLAIM 5 MILLION?",
-   "cover_accent": "5",
-   "beats": [
-    {
-     "title": "WHO WILL WIN?",
-     "accent": "WIN",
-     "query": "bigg boss stage",
-     "en": "Who will take home the ₹5 million prize in Bigg Boss Malayalam Season 8?",
-     "ml": "Bigg Boss Malayalam Season 8-ല്‍ ആര്‍ ₹5 മില്ല്യണ്‍ സമ്മാനം പിടിക്കും?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "mohanlal backstage",
-     "en": "But actually, the drama isn’t just about the contestants – legendary actor Mohanlal is on stage, chatting live with each finalist.",
-     "ml": "പക്ഷേ, കഥയില്‍ മാത്രം മത്സരക്കാര്‍ ഇല്ല – ലെജന്‍ഡറി ആക്ടര്‍ മോഹന്‍ലാല്‍ സ്റ്റേജില്‍ ഇരുന്നു, ഓരോ ഫൈനലിസ്റ്റിനും ലൈവ് ചാറ്റ് ചെയ്യുന്നു."
-    },
-    {
-     "title": "THE FINALISTS",
-     "accent": "FINALISTS",
-     "query": "contestants walking",
-     "en": "The five finalists are Shijin, Kadal Komban, Azif, Neha Fathima and Noby, each with their own fan army.",
-     "ml": "പഞ്ചു ഫൈനലിസ്റ്റുകള്‍ ഷിജിന്‍, കടല്‍ കൊമ്പന്‍, അസിഫ്, നേഹാ ഫാത്തിമ, നോബി – ഓരോരുത്തരുടെയും സ്വന്തം ഫാന്‍ ആർമി ഉണ്ട്."
-    },
-    {
-     "title": "VOTE NOW",
-     "accent": "VOTE",
-     "query": "phone voting app",
-     "en": "Fans can vote through the BB app or UPI codes, pushing their favorite closer to the trophy.",
-     "ml": "ഫാന്‍മാര്‍ BB ആപ്പ് അല്ലെങ്കില്‍ UPI കോഡുകള്‍ ഉപയോഗിച്ച് വോട്ട് ചെയ്യാം, അവരുടെ പ്രിയന്‍ ട്രോഫി അടുത്തു കൊണ്ടുവരാന്‍."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching tv",
-     "en": "With a ₹5 million prize and massive social buzz, the finale shapes trends, memes, and even brand talks among Indian teens.",
-     "ml": "₹5 മില്ല്യണ്‍ സമ്മാനവും വന്‍ സോഷ്യല്‍ ബസ്‌യും കൊണ്ട്, ഫൈനലില്‍ ട്രെന്‍ഡുകള്‍, മീംസ്, ബ്രാന്‍ഡ് ചാറ്റുകള്‍ എല്ലാം ഇന്ത്യയിലെ ടെന്‍agers‑ന്‍ സ്വാധീനിക്കുന്നു."
     }
    ],
    "ml_ok": true

@@ -1,0 +1,92 @@
+{
+ "id": "4f3bbd9e49a7",
+ "created": "2026-12-17T23:34:30+05:30",
+ "category": "health",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUm5pVEtYXzhBYWZubnV4ZmhLWlNKYTI5TXFBNFVMX2llaWQwMUJadXRjNjZ5X25rY1dJSm53YTJtZm9LVkpPbU10YlJQNUJNanlNckhfTEkxUG84WVJhVDFTX3EzLXFzbzZSbTZ1cU1VM05NSGNvNktYdUM5N2hQdk9IemNlQjZTQkc2cUJYNFFzd1hGTGlQMlhyMkZOdkNUVl9SQjI3VTdmRE5NZVJLeG5vOWxHWGZiUFpXbzlRQTBGVVQtNm96NmdUaWltM3M?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Three detained after attacking hospital staff in Wayanad",
+  "hook": "Violence in a hospital? Here's what happened in Wayanad.",
+  "what": "Police arrested three people for physically assaulting hospital staff and threatening the duty doctor at a Wayanad hospital. The incident took place inside the medical facility.",
+  "why": "Safety in medical centres matters for everyone, especially students who may need treatment. Report any harassment to authorities and promote respectful behavior.",
+  "tags": [
+   "Wayanad",
+   "HospitalSafety",
+   "Arrests",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "വയനാട് ആശുപത്രിയിൽ സ്റ്റാഫിനെ ആക്രമിച്ച 3 പേർ അറസ്റ്റു ചെയ്തു",
+  "hook": "ആശുപത്രിയിൽ ഹിംസ? വയനാടിലെ സംഭവം കേൾക്കൂ.",
+  "what": "പോലീസ് വയനാട് ഒരു ആശുപത്രിയിൽ സ്റ്റാഫിനെ ശാരീരികമായി ആക്രമിക്കുകയും ഡ്യൂട്ടി ഡോക്ടറിനെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്ത 3 ആളുകളെ അറസ്റ്റു ചെയ്തു. ആക്രമണം ആശുപത്രി പ്രവേശഭാഗത്ത് നടന്നു.",
+  "why": "മെഡിക്കൽ സ്ഥാപനങ്ങളിലെ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്, പ്രത്യേകിച്ച് വിദ്യാർത്ഥികൾക്ക്. ഇത്തരമൊരു ദുരുപയോഗം കണ്ടാൽ ഉടൻ പോലീസ് അറിയിക്കണം.",
+  "tags": [
+   "വയനാട്",
+   "ആശുപത്രി സുരക്ഷ",
+   "അറസ്റ്റുകൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "ആശുപത്രിയിൽ ഹിംസ? വയനാടിലെ സംഭവം കേൾക്കൂ. പോലീസ് വയനാട് ഒരു ആശുപത്രിയിൽ സ്റ്റാഫിനെ ശാരീരികമായി ആക്രമിക്കുകയും ഡ്യൂട്ടി ഡോക്ടറിനെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്ത 3 ആളുകളെ അറസ്റ്റു ചെയ്തു. ആക്രമണം ആശുപത്രി പ്രവേശഭാഗത്ത് നടന്നു. മെഡിക്കൽ സ്ഥാപനങ്ങളിലെ സുരക്ഷ എല്ലാവർക്കും പ്രധാനമാണ്, പ്രത്യേകിച്ച് വിദ്യാർത്ഥികൾക്ക്. ഇത്തരമൊരു ദുരുപയോഗം കണ്ടാൽ ഉടൻ പോലീസ് അറിയിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Wayanad",
+   "HospitalSafety",
+   "Arrests",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "WHY ATTACK A HOSPITAL?",
+  "cover_accent": "ATTACK",
+  "beats": [
+   {
+    "title": "HOSPITAL UNDER ATTACK?",
+    "accent": "ATTACK",
+    "query": "hospital corridor night",
+    "en": "Violence inside a hospital? That's exactly what just happened in Wayanad, Kerala.",
+    "ml": "ആശുപത്രിക്കുള്ളിൽ അക്രമം? അതു തന്നെയാണ് വയനാട്ടിൽ സംഭവിച്ചത്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Kerala hospital building",
+    "en": "But actually, the people attacked weren't patients. They were the staff who care for them, right inside the medical facility.",
+    "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, ആക്രമിക്കപ്പെട്ടവർ രോഗികളല്ല. അവരെ പരിചരിക്കുന്ന staff ആണ്, ആശുപത്രിക്കുള്ളിൽ തന്നെ."
+   },
+   {
+    "title": "WHAT HAPPENED INSIDE",
+    "accent": "INSIDE",
+    "query": "hospital staff argument",
+    "en": "Three people physically assaulted the hospital staff. They even threatened the duty doctor on shift.",
+    "ml": "3 പേർ ആശുപത്രി staff-നെ ശാരീരികമായി ആക്രമിച്ചു. duty doctor-നെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്തു."
+   },
+   {
+    "title": "POLICE ACT FAST",
+    "accent": "FAST",
+    "query": "police arrest suspect",
+    "en": "Police stepped in quickly. All three were detained for the assault.",
+    "ml": "പോലീസ് ഉടനെ ഇടപെട്ടു. ആക്രമണത്തിൽ ഉൾപ്പെട്ട 3 പേരെയും കസ്റ്റഡിയിലെടുത്തു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students hospital waiting",
+    "en": "Hospitals keep us safe at our weakest moments. If the staff there aren't safe, students who need treatment aren't either.",
+    "ml": "നമ്മൾ ഏറ്റവും ദുർബലരാകുമ്പോൾ നമ്മെ സംരക്ഷിക്കുന്നത് ആശുപത്രികളാണ്. അവിടുത്തെ staff സുരക്ഷിതരല്ലെങ്കിൽ, ചികിത്സ തേടുന്ന students ഉൾപ്പെടെ ആരും സുരക്ഷിതരല്ല."
+   },
+   {
+    "title": "SPEAK UP, STAY SAFE",
+    "accent": "SPEAK",
+    "query": "student phone call",
+    "en": "See harassment in a hospital? Report it to the authorities. Respect is what keeps hospitals safe for everyone.",
+    "ml": "ആശുപത്രിയിൽ ഉപദ്രവം കാണുന്നുവോ? അധികൃതരെ അറിയിക്കൂ. പരസ്പര ബഹുമാനമാണ് ആശുപത്രികളെ എല്ലാവർക്കും സുരക്ഷിതമാക്കുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}
