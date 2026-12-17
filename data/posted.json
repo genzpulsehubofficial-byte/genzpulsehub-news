@@ -1565,21 +1565,21 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:29062522050115866"
+  },
+  "fb31a4c91e60": {
+   "at": "2026-12-17 21:59",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1500475422021750"
+  },
+  "1a57e42c0816": {
+   "at": "2026-12-17 22:00",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18174994192506538",
+   "facebook": "fb:994821967043181"
   }
  },
  "ml": {
-  "a6f6272f9cbb": {
-   "at": "2026-11-25 07:25",
-   "youtube": "https://youtube.com/shorts/JSFS30qAMX0",
-   "instagram": "ig:18083031776391163",
-   "facebook": "fb:1502717335081095"
-  },
-  "80416fa55f1e": {
-   "at": "2026-11-25 08:30",
-   "youtube": "https://youtube.com/shorts/DL9yfxAjIBQ",
-   "instagram": "ig:17949971028085770",
-   "facebook": "fb:1840940110443773"
-  },
   "ccb5bc005329": {
    "at": "2026-11-25 13:09",
    "youtube": "https://youtube.com/shorts/1omNtb_EaMs",
@@ -3367,6 +3367,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:17932851096436448",
    "facebook": "fb:1118345281285960"
+  },
+  "fb31a4c91e60": {
+   "at": "2026-12-17 22:01",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17925134091540234",
+   "facebook": "fb:1200387745864715"
+  },
+  "1a57e42c0816": {
+   "at": "2026-12-17 22:02",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:17899352658615893",
+   "facebook": "fb:2178391576093399"
   }
  }
 }
