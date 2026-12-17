@@ -1,0 +1,88 @@
+{
+ "id": "0d9098c0c98f",
+ "created": "2026-12-17T09:55:52+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Gadgets 360",
+ "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDAyU1NGRlo3M0hUbkFvMHdwOHVxQk9wT3lkNVRpXzl1VERBbFZTUTdNUFh0RjBlU2t4YjVaYnlHX3ppUkRCdVlQR0NteFYyRGt2NFFIRE5DXzFENmpfenBlSEgxc3FpcTRSTEpvbmdoNVJFREpQLTd5VWFrb0lhdjJQTTl2WXY1UGIzaV9hTU12bDJUQjJyT1FtaERqSGJTcUNCNWplQ1ZYRUVNczQyV0JoTl91cWE5MTJiZzdxbHFiMGJPdTJIVjR5QTVNSDltdks0UUU0NzNrZnY4dDhWQkJnTWtTaTh3aHktS9IB8gFBVV95cUxQUjMwYTZmdXZPQmx2T21DUE11Q3UwZUJrenFjSi1zQVFUWWIzeDRMNkxhcENBbEg1VUdWUzdBelVWWFF1cEYtYkRmOHBDUXM2OGUzVWJlcTNWNDdmVGFzeE1EaDM1bW90blBfaTRQMlVyeXNCM051V2M4VERSaHRZSWpxTmhLelVUZGFSd256TWRLd2tiRE9EZXpCeEkzSFZJcm41aWxQaWgwbURJMGRlMFhtaWt1OHRlUzhrSlJsdnROSHdQTk5TT0JidDdsbG9RVW8tVjE2NjJfMXNsVkhBT2JLNE9jWWxnNXJTM2FLeWlkdw?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "New OTT Shows Drop This Week: Ramayana, Call Me Bae 2",
+  "hook": "Stream fresh series and movies from Dec 14‑19.",
+  "what": "This week’s OTT lineup features the mythological series Ramayana, the second season of Call Me Bae, and the sequel Chor Nikal Ke Bhaga 2, among other releases.",
+  "why": "These titles add variety for Gen Z viewers looking for new content; check your favorite streaming apps to catch them.",
+  "tags": [
+   "OTT",
+   "new releases",
+   "Ramayana",
+   "CallMeBae",
+   "ChorNikalKeBhaga"
+  ]
+ },
+ "ml": {
+  "headline": "ഈ ആഴ്ച പുതിയ OTT ഷോകൾ: രാമായണം, Call Me Bae സീസൺ 2",
+  "hook": "ഡിസംബർ 14‑19 വരെ പുതിയ സീരീസുകളും സിനിമകളും സ്‌ട്രീം ചെയ്യൂ.",
+  "what": "ഈ ആഴ്ചയുടെ OTT ഷെഡ്യൂളിൽ രാമായണം, Call Me Baeയുടെ രണ്ടാം സീസൺ, Chor Nikal Ke Bhaga 2 എന്നിവയും മറ്റ് റിലീസുകളും ഉൾപ്പെടുന്നു.",
+  "why": "പുതിയ കണ്ടന്റ് തേടുന്ന ജെൻ Z-ക്കാർക്ക് ഇവ മികച്ച തിരഞ്ഞെടുപ്പാണ്; നിങ്ങളുടെ സ്‌ട്രിമിംഗ് ആപ്പുകളിൽ പരിശോധിക്കുക.",
+  "tags": [
+   "OTT",
+   "new releases",
+   "Ramayana",
+   "CallMeBae",
+   "ChorNikalKeBhaga"
+  ],
+  "say": "ഡിസംബർ 14‑19 വരെ പുതിയ സീരീസുകളും സിനിമകളും സ്‌ട്രീം ചെയ്യൂ. ഈ ആഴ്ച OTT‑ൽ രാമായണം, Call Me Baeയുടെ രണ്ടാം സീസൺ, Chor Nikal Ke Bhaga 2 എന്നിവയും മറ്റു റിലീസുകളും വരുന്നു. പുതിയ കണ്ടന്റ് വേണമെന്നു ആഗ്രഹിക്കുന്ന ജെൻ Z-ക്കാർക്ക് ഇത് മികച്ച തിരഞ്ഞെടുപ്പാണ്; നിങ്ങളുടെ സ്‌ട്രിമിംഗ് ആപ്പുകളിൽ പരിശോധിക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "OTT",
+   "new releases",
+   "Ramayana",
+   "CallMeBae",
+   "ChorNikalKeBhaga"
+  ]
+ },
+ "beats": {
+  "cover": "NEW OTT BINGES THIS WEEK!",
+  "cover_accent": "OTT",
+  "beats": [
+   {
+    "title": "WHAT'S NEW?",
+    "accent": "NEW",
+    "query": "streaming apps",
+    "en": "From Dec 14 to 19, fresh series and movies are landing on your favorite OTT platforms.",
+    "ml": "Dec 14‑19 വരെ, പുതിയ സീരീസുകളും സിനിമകളും നിങ്ങളുടെ പ്രിയ OTT ആപ്പുകളിൽ വരുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "mythology drama",
+    "en": "It’s not just another drama – the epic Ramayana is back, re‑imagined for today’s audience.",
+    "ml": "ഇത് സാധാരണ ഡ്രാമാ അല്ല – മഹാകാവ്യമായ രാമായണം, ഇന്നത്തെ യുവാക്കൾക്കായി പുതുക്കി കൊണ്ടുവന്നതാണ്."
+   },
+   {
+    "title": "THE LINEUP",
+    "accent": "LINEUP",
+    "query": "young couple series",
+    "en": "Alongside Ramayana, we get Call Me Bae 2 and the thriller Chor Nikal Ke Bhaga 2.",
+    "ml": "റാമായണത്തിന് പുറമേ, Call Me Bae 2, Chor Nikal Ke Bhaga 2 എന്ന ത്രില്ലർ എന്നിവയും."
+   },
+   {
+    "title": "HOW TO WATCH",
+    "accent": "WATCH",
+    "query": "phone streaming",
+    "en": "Open your iPhone or Android, launch the streaming app, and hit play – all free with your existing subscription.",
+    "ml": "iPhone അല്ലെങ്കിൽ Android തുറന്ന്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പ് തുറക്കൂ, പ്ലേ ബട്ടൺ അമർത്തൂ – സബ്സ്ക്രിപ്ഷൻ ഉള്ളവർക്ക് സൗജന്യമായി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers laughing",
+    "en": "These shows give Gen Z fresh stories to binge, chat about, and share on socials.",
+    "ml": "Gen Z‑ക്കായി പുതിയ കഥകൾ, ബിംജ് ചെയ്യാൻ, സോഷ്യലുകളിൽ ഷെയർ ചെയ്യാൻ, ചർച്ച ചെയ്യാൻ ഇവ സഹായിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

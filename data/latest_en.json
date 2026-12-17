@@ -1,5 +1,85 @@
 [
  {
+  "id": "0d9098c0c98f",
+  "created": "2026-12-17T09:55:52+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Gadgets 360",
+  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDAyU1NGRlo3M0hUbkFvMHdwOHVxQk9wT3lkNVRpXzl1VERBbFZTUTdNUFh0RjBlU2t4YjVaYnlHX3ppUkRCdVlQR0NteFYyRGt2NFFIRE5DXzFENmpfenBlSEgxc3FpcTRSTEpvbmdoNVJFREpQLTd5VWFrb0lhdjJQTTl2WXY1UGIzaV9hTU12bDJUQjJyT1FtaERqSGJTcUNCNWplQ1ZYRUVNczQyV0JoTl91cWE5MTJiZzdxbHFiMGJPdTJIVjR5QTVNSDltdks0UUU0NzNrZnY4dDhWQkJnTWtTaTh3aHktS9IB8gFBVV95cUxQUjMwYTZmdXZPQmx2T21DUE11Q3UwZUJrenFjSi1zQVFUWWIzeDRMNkxhcENBbEg1VUdWUzdBelVWWFF1cEYtYkRmOHBDUXM2OGUzVWJlcTNWNDdmVGFzeE1EaDM1bW90blBfaTRQMlVyeXNCM051V2M4VERSaHRZSWpxTmhLelVUZGFSd256TWRLd2tiRE9EZXpCeEkzSFZJcm41aWxQaWgwbURJMGRlMFhtaWt1OHRlUzhrSlJsdnROSHdQTk5TT0JidDdsbG9RVW8tVjE2NjJfMXNsVkhBT2JLNE9jWWxnNXJTM2FLeWlkdw?oc=5",
+  "headline": "New OTT Shows Drop This Week: Ramayana, Call Me Bae 2",
+  "hook": "Stream fresh series and movies from Dec 14‑19.",
+  "what": "This week’s OTT lineup features the mythological series Ramayana, the second season of Call Me Bae, and the sequel Chor Nikal Ke Bhaga 2, among other releases.",
+  "why": "These titles add variety for Gen Z viewers looking for new content; check your favorite streaming apps to catch them.",
+  "tags": [
+   "OTT",
+   "new releases",
+   "Ramayana",
+   "CallMeBae",
+   "ChorNikalKeBhaga"
+  ],
+  "beats": {
+   "cover": "NEW OTT BINGES THIS WEEK!",
+   "cover_accent": "OTT",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "streaming apps",
+     "en": "From Dec 14 to 19, fresh series and movies are landing on your favorite OTT platforms.",
+     "ml": "Dec 14‑19 വരെ, പുതിയ സീരീസുകളും സിനിമകളും നിങ്ങളുടെ പ്രിയ OTT ആപ്പുകളിൽ വരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mythology drama",
+     "en": "It’s not just another drama – the epic Ramayana is back, re‑imagined for today’s audience.",
+     "ml": "ഇത് സാധാരണ ഡ്രാമാ അല്ല – മഹാകാവ്യമായ രാമായണം, ഇന്നത്തെ യുവാക്കൾക്കായി പുതുക്കി കൊണ്ടുവന്നതാണ്."
+    },
+    {
+     "title": "THE LINEUP",
+     "accent": "LINEUP",
+     "query": "young couple series",
+     "en": "Alongside Ramayana, we get Call Me Bae 2 and the thriller Chor Nikal Ke Bhaga 2.",
+     "ml": "റാമായണത്തിന് പുറമേ, Call Me Bae 2, Chor Nikal Ke Bhaga 2 എന്ന ത്രില്ലർ എന്നിവയും."
+    },
+    {
+     "title": "HOW TO WATCH",
+     "accent": "WATCH",
+     "query": "phone streaming",
+     "en": "Open your iPhone or Android, launch the streaming app, and hit play – all free with your existing subscription.",
+     "ml": "iPhone അല്ലെങ്കിൽ Android തുറന്ന്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പ് തുറക്കൂ, പ്ലേ ബട്ടൺ അമർത്തൂ – സബ്സ്ക്രിപ്ഷൻ ഉള്ളവർക്ക് സൗജന്യമായി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers laughing",
+     "en": "These shows give Gen Z fresh stories to binge, chat about, and share on socials.",
+     "ml": "Gen Z‑ക്കായി പുതിയ കഥകൾ, ബിംജ് ചെയ്യാൻ, സോഷ്യലുകളിൽ ഷെയർ ചെയ്യാൻ, ചർച്ച ചെയ്യാൻ ഇവ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "222884ff4382",
+  "created": "2026-12-17T09:57:37+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+  "headline": "Asansol coal mine blast: death toll reaches 18, rescue on",
+  "hook": "18 lives lost underground — families still waiting outside the mine.",
+  "what": "A methane explosion hit the Chinakuri No. 3 coal mine in Asansol. On Day 4 of the operation, the death toll has climbed to 18. Teams from multiple agencies are still carrying out rescue work as families wait in growing distress.",
+  "why": "The tragedy is a stark reminder of the dangers miners face at work. Follow official updates and avoid sharing unverified rescue claims online.",
+  "tags": [
+   "asansol",
+   "coalmine",
+   "methane",
+   "rescue",
+   "day4"
+  ]
+ },
+ {
   "id": "39ec83f58c94",
   "created": "2026-12-17T08:27:51+05:30",
   "category": "headlines",
@@ -2151,124 +2231,5 @@
    "Student Safety",
    "AntiRaggingAct"
   ]
- },
- {
-  "id": "11f033c5d076",
-  "created": "2026-12-13T14:53:27+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
-  "headline": "Sri Lankan President Dissanayake To Be 2027 Republic Day Chief Guest",
-  "hook": "A historic international invitation just dropped for Republic Day 2027.",
-  "what": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027, as the chief guest. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
-  "why": "It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
-  "tags": [
-   "RepublicDay",
-   "CurrentAffairs",
-   "SriLanka",
-   "IndiaNews"
-  ],
-  "beats": {
-   "cover": "HISTORIC REPUBLIC DAY GUEST",
-   "cover_accent": "HISTORIC",
-   "beats": [
-    {
-     "title": "A HISTORIC INVITATION",
-     "accent": "HISTORIC",
-     "query": "military parade marching",
-     "en": "A historic international invitation just dropped for Republic Day 2027. Who is taking centre stage in New Delhi?",
-     "ml": "2027-ലെ Republic Day ആഘോഷങ്ങളിലേക്ക് ഒരു ചരിത്രപരമായ ക്ഷണം എത്തിയിരിക്കുകയാണ്. ആരാണ് ഡൽഹിയിലെ പ്രധാന അതിഥിയായി എത്തുന്നത്?"
-    },
-    {
-     "title": "MEET THE GUEST",
-     "accent": "GUEST",
-     "query": "president speech podium",
-     "en": "Sri Lankan President Dissanayake will attend India's Republic Day celebrations on January 26, 2027. He will be the official chief guest.",
-     "ml": "ശ്രീലങ്കൻ President Dissanayake ആണ് 2027 January 26-ന് ഇന്ത്യയിലെത്തുന്നത്. Republic Day ആഘോഷങ്ങളിലെ chief guest അദ്ദേഹമായിരിക്കും."
-    },
-    {
-     "title": "A DIPLOMATIC FIRST",
-     "accent": "FIRST",
-     "query": "leaders shaking hands",
-     "en": "Here is the big surprise. This is the first time the Modi administration has extended this invitation to a South Asian leader.",
-     "ml": "എന്നാൽ ഇതിലൊരു വലിയ പ്രത്യേകതയുണ്ട്. Modi സർക്കാർ ഒരു South Asian നേതാവിനെ chief guest ആയി ക്ഷണിക്കുന്നത് ഇതാദ്യമായാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "diplomatic summit flags",
-     "en": "So, why did this happen? It highlights India's ongoing diplomatic focus on strengthening regional partnerships with its neighbors.",
-     "ml": "എന്തുകൊണ്ടാണ് ഈ ക്ഷണം ഇത്ര പ്രധാനമാകുന്നത്? അയൽരാജ്യങ്ങളുമായുള്ള ബന്ധം കൂടുതൽ ശക്തമാക്കാനുള്ള ഇന്ത്യയുടെ diplomatic ശ്രദ്ധയാണ് ഇതിലൂടെ വ്യക്തമാകുന്നത്."
-    },
-    {
-     "title": "LOOKING TO 2027",
-     "accent": "2027",
-     "query": "india gate celebration",
-     "en": "All eyes will be on January 26, 2027, as India welcomes Sri Lanka's leader for this historic event.",
-     "ml": "2027 January 26-ൽ നടക്കുന്ന ഈ ചരിത്രപരമായ ഒത്തുചേരലിലേക്ക് ഇനി എല്ലാവരും ഉറ്റുനോക്കുകയാണ്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "27768a8b2755",
-  "created": "2026-12-13T14:54:39+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-health-minister-urges-doctors-to-call-off-strike-pti9p5frkt3",
-  "headline": "Kerala Health Minister Urges Doctors To Call Off December 18 Strike",
-  "hook": "Medical postgraduates and senior residents in Kerala are urged to drop their planned strike.",
-  "what": "Kerala Health Minister K Muraleedharan has called on medical postgraduates and senior residents to cancel their strike scheduled for December 18. The minister gave an assurance that their demands regarding stipends will be resolved.",
-  "why": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
-  "tags": [
-   "Kerala",
-   "DoctorsStrike",
-   "HealthNews"
-  ],
-  "beats": {
-   "cover": "WILL DOCTORS STRIKE DEC 18?",
-   "cover_accent": "STRIKE",
-   "beats": [
-    {
-     "title": "HOSPITALS SHUTTING DOWN?",
-     "accent": "SHUTTING",
-     "query": "hospital corridor empty",
-     "en": "Kerala was bracing for a major hospital crisis scheduled for December 18.",
-     "ml": "ഡിസംബർ 18-ന് കേരളത്തിലെ ആശുപത്രികളെ ബാധിക്കുന്ന ഒരു വലിയ സമരം നടക്കാൻ പോകുകയായിരുന്നു."
-    },
-    {
-     "title": "WHO IS PROTESTING?",
-     "accent": "PROTESTING",
-     "query": "young doctors group",
-     "en": "Medical postgraduates and senior residents had planned to go on strike over their stipend demands.",
-     "ml": "മെഡിക്കൽ postgraduates-ഉം senior residents-ഉം ആണ് stipend ആവശ്യങ്ങൾ ഉന്നയിച്ച് strike ചെയ്യാൻ തീരുമാനിച്ചത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "press conference microphone",
-     "en": "Kerala Health Minister K Muraleedharan has now urged the doctors to cancel the strike.",
-     "ml": "എന്നാൽ ഡിസംബർ 18-ലെ strike പിൻവലിക്കാൻ കേരള ആരോഗ്യമന്ത്രി K Muraleedharan ഇപ്പോൾ ആവശ്യപ്പെട്ടിരിക്കുകയാണ്."
-    },
-    {
-     "title": "AN ASSURANCE GIVEN",
-     "accent": "ASSURANCE",
-     "query": "agreement handshake official",
-     "en": "The minister gave a firm assurance that their demands regarding stipends will be resolved.",
-     "ml": "അവരുടെ stipend സംബന്ധിച്ച ആവശ്യങ്ങൾ പരിഹരിക്കാമെന്ന് മന്ത്രി ഉറപ്പ് നൽകിയിട്ടുണ്ട്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "medical students hospital",
-     "en": "Medical students and resident doctors should track upcoming updates to see how the stipend discussions conclude.",
-     "ml": "ഈ stipend ചർച്ചകൾ എങ്ങനെ അവസാനിക്കുമെന്ന് അറിയാൻ മെഡിക്കൽ വിദ്യാർത്ഥികളും resident ഡോക്ടർമാരും വരുന്ന updates ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
  }
 ]
