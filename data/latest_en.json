@@ -1,5 +1,73 @@
 [
  {
+  "id": "d27d3977e424",
+  "created": "2026-12-17T21:38:55+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/bribe-for-levelling-land-village-officer-assistant-caught-red-handed-with-40-000-in-kochi-c4dg16mx",
+  "headline": "Village officials nabbed with ₹40,000 bribe in Kochi",
+  "hook": "Two local officers were caught demanding cash to smooth land.",
+  "what": "Vigilance officers in Kochi intercepted a village officer and his assistant while they tried to obtain money for land leveling. The authorities seized ₹40,000 and a vehicle from the office.",
+  "why": "Shows that corruption can affect local services; youths should report any bribery attempts to authorities.",
+  "tags": [
+   "Kerala",
+   "corruption",
+   "vigilance",
+   "land",
+   "youth"
+  ],
+  "beats": {
+   "cover": "KOCHI BRIBE BUSTED!",
+   "cover_accent": "BRIBE",
+   "beats": [
+    {
+     "title": "BRIBE HIDDEN?",
+     "accent": "BRIBE",
+     "query": "village office",
+     "en": "Did you know a simple land request in Kochi turned into a ₹40,000 bribe?",
+     "ml": "Kochi‑il land request simple aayirunnu, pakshe ₹40,000 bribe aayi maari."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "police raid",
+     "en": "But actually, vigilance officers caught the officials red‑handed.",
+     "ml": "Pakshe, vigilance officers avare red‑handed aayi pakarnu."
+    },
+    {
+     "title": "THE STING",
+     "accent": "STING",
+     "query": "handshake cash",
+     "en": "They intercepted a village officer and his assistant trying to get cash for land leveling.",
+     "ml": "Village officerum assistantum land levelinginu cash venam ennu intercept cheythu."
+    },
+    {
+     "title": "SEIZED ASSETS",
+     "accent": "SEIZED",
+     "query": "confiscated money car",
+     "en": "The team seized ₹40,000 in cash and even a vehicle from the office.",
+     "ml": "Team ₹40,000 cashum office‑il ninnum oru vehicle um confiscate cheythu."
+    },
+    {
+     "title": "LOCAL IMPACT",
+     "accent": "IMPACT",
+     "query": "community protest",
+     "en": "This shows how corruption can choke basic services that affect everyday life.",
+     "ml": "Ithu corruption local services block cheyyunnu enna proof aanu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "youth reporting",
+     "en": "If you see any bribery, report it – your voice can keep our towns clean.",
+     "ml": "Ningal oru bribe kandal, report cheyyuka – ningalude voice nammalude town clean aakkan sahayikkum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "35be62eb49c5",
   "created": "2026-12-17T20:49:27+05:30",
   "category": "entertainment",
@@ -2131,67 +2199,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "d070e690de42",
-  "created": "2026-12-13T21:18:58+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/nitish-kumar-proposes-sanjay-jhas-name-as-next-jd-u-chief-12457679#publisher=newsstand",
-  "headline": "Nitish Kumar names Sanjay Kumar Jha JDU chief",
-  "hook": "JDU gets a new leader as Sanjay Jha steps up.",
-  "what": "The Janata Dal (United) announced Sanjay Kumar Jha as its new head, succeeding Nitish Kumar. The appointment had been widely anticipated.",
-  "why": "The shift may influence the party's approach before upcoming elections; young voters should note any policy changes.",
-  "tags": [
-   "JDU",
-   "SanjayJha",
-   "NitishKumar",
-   "politics",
-   "India"
-  ],
-  "beats": {
-   "cover": "JDU'S SURPRISE LEADER REVEALED",
-   "cover_accent": "SURPRISE",
-   "beats": [
-    {
-     "title": "NEW JDU BOSS?",
-     "accent": "BOSS",
-     "query": "political rally crowd",
-     "en": "Who will steer the JDU after Nitish Kumar steps aside?",
-     "ml": "Nitish Kumar step back cheythu, JDU-ine puthiyath leader aaru?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "press conference handover",
-     "en": "It’s Sanjay Kumar Jha, the veteran strategist, who’s been chosen.",
-     "ml": "Vactual-ayi, Sanjay Kumar Jha, veteran strategist, aanu puthiyath chief."
-    },
-    {
-     "title": "JHA'S BACKGROUND",
-     "accent": "JHA",
-     "query": "senior politician portrait",
-     "en": "Jha has been a close confidant of Nitish, handling party affairs for years.",
-     "ml": "Jha, Nitish-ude close confidant, party-ude kaaryangal pala varsham handle cheythu."
-    },
-    {
-     "title": "ANTICIPATED SHIFT",
-     "accent": "SHIFT",
-     "query": "election campaign strategy",
-     "en": "His rise hints at a fresh strategy as elections loom.",
-     "ml": "Ivide, elections varunnath kond, puthiya strategy-ude sanketam aanu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young voters smartphone",
-     "en": "For you, this could mean new policies on jobs, education, and digital services.",
-     "ml": "Ningalude pole young voters-ine, jobs, education, digital services pole puthiya policies kittan sadhyatha und."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
