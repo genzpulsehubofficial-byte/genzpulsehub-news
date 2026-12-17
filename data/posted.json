@@ -3313,6 +3313,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1237596668600198"
+  },
+  "d27d3977e424": {
+   "at": "2026-12-17 17:08",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18167416174447327",
+   "facebook": "fb:1213354524543270"
   }
  }
 }
