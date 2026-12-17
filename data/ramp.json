@@ -1,17 +1,6 @@
 {
- "day": "2026-12-16",
- "counts": {
-  "en": {
-   "youtube": 2,
-   "facebook": 15,
-   "instagram": 5
-  },
-  "ml": {
-   "youtube": 2,
-   "instagram": 11,
-   "facebook": 17
-  }
- },
+ "day": "2026-12-17",
+ "counts": {},
  "pause": {
   "ml:facebook": 1796287890.7568457,
   "en:facebook": 1796304917.632334
