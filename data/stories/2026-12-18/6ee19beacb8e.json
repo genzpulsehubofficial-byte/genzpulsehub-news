@@ -1,0 +1,85 @@
+{
+ "id": "6ee19beacb8e",
+ "created": "2026-12-18T02:39:58+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Mercor Addresses Security Incident",
+  "hook": "A security incident sparks concern among Mercor customers",
+  "what": "Mercor's CEO has responded to allegations about the company's security after a competitor's claims were retracted. The allegations were made by an anonymous account. Some customers had paused their projects due to the incident.",
+  "why": "The incident matters to young Indians as it raises questions about data security and trust in tech companies. It's essential to be aware of such incidents and their impact on the tech industry.",
+  "tags": [
+   "Mercor",
+   "security",
+   "tech",
+   "startup"
+  ]
+ },
+ "ml": {
+  "headline": "മെർകോർ സുരക്ഷാ സംഭവത്തെ അഭിസംബോധന ചെയ്യുന്നു",
+  "hook": "ഒരു സുരക്ഷാ സംഭവം മെർകോറിന്റെ ഉപഭോക്താക്കളെ ആശങ്കയിലാക്കി",
+  "what": "ഒരു മത്സരക്കാരന്റെ അവകാശവാദങ്ങൾ പിൻവലിച്ചതിനെ തുടർന്ന് മെർകോറിന്റെ CEO കമ്പനിയുടെ ചൈനീസ് ബിസിനസ്സിനെ കുറിച്ചുള്ള ആരോപണങ്ങൾക്ക് മറുപടി നൽകി. അജ്ഞാത അക്കൗണ്ട് ആരോപണങ്ങൾ ഉന്നയിച്ചു. ചില ഉപഭോക്താക്കൾ സംഭവം കാരണം അവരുടെ പ്രോജക്റ്റുകൾ നിർത്തിവച്ചു.",
+  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ സംഭവം പ്രാധാന്യമർഹിക്കുന്നത് ഡേറ്റ സുരക്ഷയെയും ടെക്ക് കമ്പനികളിലെ വിശ്വാസത്തെയും കുറിച്ചുള്ള ചോദ്യങ്ങൾ ഉയർത്തുന്നതിനാൽ. ഇത്തരം സംഭവങ്ങളെയും അവയുടെ ആഘാതത്തെയും കുറിച്ച് അറിവുള്ളതായിരിക്കുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "മെർകോർ",
+   "സുരക്ഷ",
+   "ടെക്ക്",
+   "സ്റ്റാർട്ടപ്പ്"
+  ],
+  "say": "ഒരു സുരക്ഷാ സംഭവം മെർകോറിന്റെ ഉപഭോക്താക്കളെ ആശങ്കയിലാക്കി. എന്താണ് സംഭവിച്ചത്? മെർകോറിന്റെ CEO, കമ്പനിയുടെ ചൈനീസ് ബിസിനസ്സിനെ കുറിച്ചുള്ള ആരോപണങ്ങൾക്ക് മറുപടി നൽകി. അജ്ഞാത അക്കൗണ്ട് ആരോപണങ്ങൾ ഉന്നയിച്ചു, ചില ഉപഭോക്താക്കൾ അവരുടെ പ്രോജക്റ്റുകൾ നിർത്തിവച്ചു. ഏതുകൊണ്ട് ഇത് പ്രധാനമാണ്? ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ സംഭവം പ്രാധാന്യമർഹിക്കുന്നത് ഡേറ്റ സുരക്ഷയെയും ടെക്ക് കമ്പനികളിലെ വിശ്വാസത്തെയും കുറിച്ചുള്ള ചോദ്യങ്ങൾ ഉയർത്തുന്നതിനാൽ. ഇത്തരം സംഭവങ്ങളെയും അവയുടെ ആഘാതത്തെയും കുറിച്ച് അറിവുള്ളതായിരിക്കുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Mercor",
+   "security",
+   "tech",
+   "startup"
+  ]
+ },
+ "beats": {
+  "cover": "TECH SECURITY BREACH",
+  "cover_accent": "BREACH",
+  "beats": [
+   {
+    "title": "SECURITY INCIDENT",
+    "accent": "INCIDENT",
+    "query": "anonymous hacker",
+    "en": "A security incident has sparked concern among Mercor customers, but what really happened?",
+    "ml": "Mercor umma addehamanu, ennu orikkalum, athu shariyayittundo."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "CEO response",
+    "en": "But actually, the allegations were made by an anonymous account and were later retracted by a competitor.",
+    "ml": "Pakshe, athu oru anonymous account il ninnu vannu, pinne oru competitor avare retract cheythu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "paused projects",
+    "en": "Some customers had paused their projects due to the incident, raising concerns about data security.",
+    "ml": "Chilar customers avare project pause cheythu, data security umma sandeham undaku."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians using iPhone",
+    "en": "The incident matters to young Indians as it raises questions about trust in tech companies.",
+    "ml": "I incident young Indians umma matter aavunnu, tech companies il trust undakkanam ennu chodi."
+   },
+   {
+    "title": "STAY AWARE",
+    "accent": "AWARE",
+    "query": "UPI app security",
+    "en": "It's essential to be aware of such incidents and their impact on the tech industry.",
+    "ml": "Ippol thanne awareness undakkanam, tech industry umma impact ennu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

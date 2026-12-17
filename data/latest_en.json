@@ -1,5 +1,312 @@
 [
  {
+  "id": "832d6c89feeb",
+  "created": "2026-12-18T02:36:38+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/video-a-bow-and-a-saulte-as-pm-modi-meets-giorgia-meloni-in-brussels-12479663#publisher=newsstand",
+  "headline": "PM Modi greets Italy's Meloni in Brussels",
+  "hook": "World leaders caught on camera sharing a formal salute.",
+  "what": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni in Brussels. The two leaders exchanged a brief bow and salute during a public appearance.",
+  "why": "Such diplomatic meetings shape India’s global ties, influencing trade and travel opportunities for youth. Stay tuned for any policy updates that could affect study or work abroad.",
+  "tags": [
+   "Modi",
+   "Meloni",
+   "Brussels",
+   "Diplomacy",
+   "India"
+  ],
+  "beats": {
+   "cover": "INDIA‑ITALY DIPLOMACY IN ACTION",
+   "cover_accent": "DIPLOMACY",
+   "beats": [
+    {
+     "title": "WHO SAW THIS?",
+     "accent": "WHO",
+     "query": "world leaders",
+     "en": "Did you spot two world leaders sharing a formal salute in Brussels?",
+     "ml": "നിങ്ങൾ ബ്രസ്സൽസിൽ രണ്ട് ലോക നേതാക്കൾ ഒരു ഔപചാരിക സല്യൂട്ട് പങ്കിടുന്നത് കണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "political handshake",
+     "en": "But actually, it wasn’t a handshake – it was a brief bow and salute.",
+     "ml": "പക്ഷേ, അത് ഹാൻഡ്‌ഷേക്ക് അല്ല – ഒരു ചുരുങ്ങിയ വണക്കം, സല്യൂട്ട് ആയിരുന്നു."
+    },
+    {
+     "title": "MEETING DETAILS",
+     "accent": "MEETING",
+     "query": "Modi Meloni",
+     "en": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni on the EU’s Brussels stage.",
+     "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയിലെ പ്രധാനമന്ത്രി ജിയോർജിയ മെലോനി, യൂറോപ്യൻ യൂണിയന്റെ ബ്രസ്സൽസ് വേദിയിൽ കൂടിക്കാഴ്ച നടത്തി."
+    },
+    {
+     "title": "SYMBOLIC GESTURE",
+     "accent": "SYMBOLIC",
+     "query": "bow salute",
+     "en": "The two leaders exchanged a short bow and a crisp salute, a sign of mutual respect in diplomacy.",
+     "ml": "രണ്ട് നേതാക്കൾ ചുരുങ്ങിയ വണക്കം, കൃത്യമായ സല്യൂട്ട് നൽകി, ഇത് കൂട്ട്‌ബന്ധത്തിൽ പരസ്പര ബഹുമാനത്തിന്റെ അടയാളം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "youth travel",
+     "en": "Such meetings pave the way for trade deals and student exchange programmes, opening doors for Indian teens to study or work abroad.",
+     "ml": "ഇത്തരത്തിലുള്ള കൂടിക്കാഴ്ചകൾ വ്യാപാര കരാറുകളും വിദ്യാർത്ഥി എക്സ്ചേഞ്ച് പ്രോഗ്രാമുകളും സൃഷ്ടിക്കുന്നു, ഇന്ത്യയിലെ യുവാക്കൾക്ക് വിദേശത്ത് പഠിക്കാനും ജോലി ചെയ്യാനും പുതിയ വഴികൾ തുറക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "eb00cd32db44",
+  "created": "2026-12-18T02:37:26+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Filmfare",
+  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWdZOFJndG1SOG84Vm5zazI4WENsXzdzSzl6NUhqUF9EZkpRT3diRXgtWDVYWmZPZlpMdGJveGNFbjBMNDloWURHcDJvcHlrckZDdTR2ZE5rWXNQc1lVR0N6dGI1eWMxSVVDWWFFWkZNaHhfZEU0d9IBfkFVX3lxTE9ieW9McHQycFJqN2xGVWEyTDQxcHdONktjOEV4cEt3WHhEYWVNRWtzSThQWlZheVBrMFNsNzVNdkpPd3hYS1Bzb1h2QWl3ZTFkeGIza3RQRG5xNVQxa0pQWlJ4R0VpUnZQM1k5RkJ4cDBkTVFGQ2RLN0lubVdPQQ?oc=5",
+  "headline": "Stars Shine at Filmfare OTT Awards",
+  "hook": "Big wins and glamorous red carpet appearances at the Filmfare OTT Awards",
+  "what": "The Filmfare OTT Awards 2026 took place with several stars in attendance. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit. The event saw a glamorous red carpet walk by various celebrities.",
+  "why": "The awards recognize outstanding work in the OTT space, which is increasingly popular among young Indians. Fans can check out the full winners list to see who took home the coveted awards.",
+  "tags": [
+   "Filmfare",
+   "OTT Awards",
+   "Bollywood",
+   "Red Carpet"
+  ],
+  "beats": {
+   "cover": "STARS SHINE BRIGHT",
+   "cover_accent": "STARS",
+   "beats": [
+    {
+     "title": "BIG WINNERS",
+     "accent": "WINNERS",
+     "query": "red carpet arrivals",
+     "en": "The Filmfare OTT Awards 2026 saw big wins and glamorous red carpet appearances. Several stars were in attendance.",
+     "ml": "Filmfare OTT Awards 2026, perum azhakkamulla red carpet pradarshanangal, neritta nakshatrarkkum undu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "celebrities holding awards",
+     "en": "But actually, the awards recognize outstanding work in the OTT space. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit.",
+     "ml": "Pinne, OTT vyavasayatthe utsahamulla prathibhaye puraskarangal, Aryan Khan, Madhuri Dixit, pole ullavarkkum puraskarangal undu."
+    },
+    {
+     "title": "WHO WON",
+     "accent": "WON",
+     "query": "awards show audience",
+     "en": "The event saw a glamorous red carpet walk by various celebrities. Fans can check out the full winners list to see who took home the awards.",
+     "ml": "Ivanalla puraskarangal vannu, neritta celebrities um red carpet il walk cheythu, fansine full winners list kananam, avar ethu puraskarangal vannathe kananam."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians using iPhone",
+     "en": "The awards matter because the OTT space is increasingly popular among young Indians. It recognizes outstanding work in this space.",
+     "ml": "Young Indians, OTT space perum prasiddhamanu, ivalude puraskarangal, utsahamulla prathibhaye puraskarikkunnu, athu kolum."
+    },
+    {
+     "title": "CHECK IT OUT",
+     "accent": "OUT",
+     "query": "UPI payment on app",
+     "en": "So, check out the full winners list to see who won the coveted awards. You can watch your favorite shows on OTT platforms using the app.",
+     "ml": "Ningalkku full winners list kanan, avar ethu puraskarangal vannathe kananam, ningalde favourite shows OTT platforms il app il cheythu kandonnu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "42a7c629ad0d",
+  "created": "2026-12-18T02:38:10+05:30",
+  "category": "jobs",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
+  "headline": "Court Orders BMC To Match Job",
+  "hook": "Pharmacy graduate offered sweeper's post, court intervenes",
+  "what": "A pharmacy graduate was offered a sweeper's post by the BMC. The Bombay High Court has directed the BMC to appoint her to a suitable post. The appointment must be made within two weeks.",
+  "why": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
+  "tags": [
+   "job rights",
+   "education matters",
+   "career guidance"
+  ],
+  "beats": {
+   "cover": "SWEEPER OR PHARMACIST",
+   "cover_accent": "PHARMACIST",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "job interview hall",
+     "en": "A pharmacy graduate was offered a sweeper's post by the BMC. This is not what she expected after graduating.",
+     "ml": "BMC, pharmacy graduate sweeper post offer cheythu, athu avar expect cheythathu illa."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "court building exterior",
+     "en": "But actually, the Bombay High Court intervened in this matter. The court directed the BMC to appoint her to a suitable post.",
+     "ml": "Pakshe, Bombay High Court ithu matteril intervention cheythu, BMC avarke suitable postil appoint cheyyan direct cheythu."
+    },
+    {
+     "title": "THE RULING",
+     "accent": "RULING",
+     "query": "judge gavel down",
+     "en": "The appointment must be made within two weeks. This ruling shows that the court values educational qualifications.",
+     "ml": "Appointment 2 weeks akalam cheyyanam, enna court educational qualificationine value cheyyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students looking at iPhone",
+     "en": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
+     "ml": "Ithu important aanu, educational qualificationine thalli job allocation affect cheyyunnu, young Indians job apply cheyyum pothu avare adhikarangal arinjikkukayyaa."
+    },
+    {
+     "title": "YOUR RIGHTS",
+     "accent": "RIGHTS",
+     "query": "UPI payment on app",
+     "en": "As a young Indian, it's essential to know your rights when applying for jobs. You have the right to a job that matches your qualifications.",
+     "ml": "Ningal young Indian aanu, job apply cheyyum pothu adhikarangal arinjikkukayyaa, qualificationine thalli job avarkku right undu."
+    },
+    {
+     "title": "STAY AWARE",
+     "accent": "AWARE",
+     "query": "students in library",
+     "en": "Stay aware of your rights and the laws that protect you. This will help you make informed decisions when applying for jobs.",
+     "ml": "Adhikarangalum, ningal protect cheyyunna laws um arinjikkukayyaa, job apply cheyyum pothu informed decisions edukkum ithu sahayikkum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "d5bacaa91bb9",
+  "created": "2026-12-18T02:38:57+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0s4LU9kRG85bHRBRU5hYXlpdk5rSEd1cFd1NDJLRDI5SHFJZTFCaGtxZS1GdE1LQWdfYVlvS1N6ZVFRV0pYX2NqZWNlNXRvc01YeVpvWUhaQm5KUTcwZW41MHY2bUJQNzRPY3FXcEdfbjB2Zk5tbG4zQWtDanVwSXNlaHl5UlQ0SlJBazBaai01RGVQWjMzMU1JaGowZUswY3BQRU5lVXlsTVROV0tNREdnRGdMMmcyWXFBVGFjYzU4OHFlNm9CWUt1dTlQR3hsQ1o5NE1LSdIB3AFBVV95cUxQVk9nTVFMSmc0V3djZXJhOTAydGVzazhPa3BhVHY2ekNiLXlLZWw0TlBGSUlMRTd2elFwaWJyUGpydm9MZDBiT0o5T0hjNjF1Z1NtQnhydkZGMWoxZm41R0dUeTNwcm1wbXllYXp5dUtaVnVsU1VFZ3NnTkZBNkQ0R3FxeldwalpNeGM4LXB4SVdyUFFXd2NhOEktaEl1alYtWnQzeUE1bFVJenlpVWlSRUxOeHFmTmY4bDN6aUpyUk84RXhad3Jfdl8ydWtzMzJueXNKdzhfMkhIV2Y0?oc=5",
+  "headline": "Mahesh Babu's Son Reviews Avengers",
+  "hook": "A young celeb's honest take on the latest Avengers movie",
+  "what": "Mahesh Babu's son watched Avengers: Doomsday and shared his review. He gave the movie 2.5 stars. He expressed disappointment at waking up early for the film.",
+  "why": "The review is making waves online, giving young Indians a glimpse into the opinions of a celebrity kid. It's a reminder that everyone has their own take on the latest movies",
+  "tags": [
+   "Avengers",
+   "Movie Review",
+   "Celeb Kid",
+   "Entertainment"
+  ],
+  "beats": {
+   "cover": "YOUNG CELEB REVIEW",
+   "cover_accent": "REVIEW",
+   "beats": [
+    {
+     "title": "CELEB KID REVIEW",
+     "accent": "KID",
+     "query": "young boy watching movie",
+     "en": "A young celeb's honest take on the latest Avengers movie is making waves online. Mahesh Babu's son shared his review of Avengers: Doomsday.",
+     "ml": "Oru young celebinte honest take Avengers movie online il wave ularthiyirikkunnu. Mahesh Babu son Avengers: Doomsday review share cheythu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "movie rating on screen",
+     "en": "But actually, his review was not all positive, giving the movie 2.5 stars.",
+     "ml": "Pakshe actually, avarude review positive alla, movie 2.5 stars koduthu."
+    },
+    {
+     "title": "THE REVIEW",
+     "accent": "REVIEW",
+     "query": "boy waking up early",
+     "en": "He expressed disappointment at waking up early for the film, which is relatable to many.",
+     "ml": "Avar film kandappo early wake up cheythathu, athu manyarke relatable aanu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing movie",
+     "en": "The review is a reminder that everyone has their own take on the latest movies.",
+     "ml": "Review oru reminder aanu, ellenicke ulla take undu latest movies."
+    },
+    {
+     "title": "YOUR TAKE",
+     "accent": "TAKE",
+     "query": "young people watching movie",
+     "en": "So, what's your take on the latest Avengers movie?",
+     "ml": "Ente take enna latest Avengers movie?"
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "6ee19beacb8e",
+  "created": "2026-12-18T02:39:58+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "headline": "Mercor Addresses Security Incident",
+  "hook": "A security incident sparks concern among Mercor customers",
+  "what": "Mercor's CEO has responded to allegations about the company's security after a competitor's claims were retracted. The allegations were made by an anonymous account. Some customers had paused their projects due to the incident.",
+  "why": "The incident matters to young Indians as it raises questions about data security and trust in tech companies. It's essential to be aware of such incidents and their impact on the tech industry.",
+  "tags": [
+   "Mercor",
+   "security",
+   "tech",
+   "startup"
+  ],
+  "beats": {
+   "cover": "TECH SECURITY BREACH",
+   "cover_accent": "BREACH",
+   "beats": [
+    {
+     "title": "SECURITY INCIDENT",
+     "accent": "INCIDENT",
+     "query": "anonymous hacker",
+     "en": "A security incident has sparked concern among Mercor customers, but what really happened?",
+     "ml": "Mercor umma addehamanu, ennu orikkalum, athu shariyayittundo."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "CEO response",
+     "en": "But actually, the allegations were made by an anonymous account and were later retracted by a competitor.",
+     "ml": "Pakshe, athu oru anonymous account il ninnu vannu, pinne oru competitor avare retract cheythu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "paused projects",
+     "en": "Some customers had paused their projects due to the incident, raising concerns about data security.",
+     "ml": "Chilar customers avare project pause cheythu, data security umma sandeham undaku."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians using iPhone",
+     "en": "The incident matters to young Indians as it raises questions about trust in tech companies.",
+     "ml": "I incident young Indians umma matter aavunnu, tech companies il trust undakkanam ennu chodi."
+    },
+    {
+     "title": "STAY AWARE",
+     "accent": "AWARE",
+     "query": "UPI app security",
+     "en": "It's essential to be aware of such incidents and their impact on the tech industry.",
+     "ml": "Ippol thanne awareness undakkanam, tech industry umma impact ennu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "4f3bbd9e49a7",
   "created": "2026-12-17T23:34:30+05:30",
   "category": "health",
@@ -1869,331 +2176,6 @@
      "query": "fans watching TV",
      "en": "It shows how a single call can swing a game, reminding fans to know the rules.",
      "ml": "ഒരു തീരുമാനമാത്രം ഗെയിം മാറ്റാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു, അതിനാൽ ഫാൻമാർ നിയമങ്ങൾ അറിയണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "374356fddf07",
-  "created": "2026-12-14T15:20:10+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Esquire India",
-  "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmM3a3Nhby05VTUyVGhaeHZxOFo3NzRYQ212bFpkUWN6MGJ2enBKUDZXYnF3d2lkaEUxZkZPcE1GUTdLcDQweVcyNGt1OF96WWh3bUxJd0RCMTVGVVRWVGhtQnF0MEJETXNVdlhXU0lkeEhWdERYUmZ4Y01taFpQQkdSbjhqMkEzOUZKWGNDV0FEZVNnbXJaU3JWNjM2U3lES0prY2ZuQUhYdk1lYnhiQkR4eWh3Y2dpUXJsd21ZelBGOXNyLWMzalNmdmNDNkI1c05mVjdDUVdrVk5OQzQ1Ti1WM3JhaXR1ZjRJaEtzeURrdFZXT1lv0gGEAkFVX3lxTE5pX3l3cjluV2ItODVJcTl3UGp0eGdHcF91ZmlBTHo4X2JOOVN2dy1lTGVvS0otVENEaFJySnRDOTVlWHdYWEE2VWhWaUEwdG5pelVyUjZPTm5ucWtSNVlub0ZadUl6RUZoQnFsTGhVTlFMd3RjcERhaGtfajhUbjZ6dGd6RkNQajZpRW9HdU81c2c0NnZLU0dMdGFfOS12OTZ3ZUVKcEp3MndZRUtfSXdSTWdfUWIzcmRVb2Nzb1NFNFRCLU81NnFwd2M4M0tjVjJHcXp0STlsc0MwY1o2VDdnM0txeEtjeHVhSmZTWk96S0tmU3NRLTVOX1dtYWdiWmxaTmJT?oc=5",
-  "headline": "9 Fresh OTT Titles Drop This Week on Prime Video and JioHotstar",
-  "hook": "Binge‑watch the latest releases without missing a beat.",
-  "what": "From Dec 14 to Dec 20, nine new series and movies become available across platforms like Prime Video and JioHotstar. The lineup also includes titles on other streaming services.",
-  "why": "Staying updated helps teens find fresh content for weekend marathons and discover new genres.",
-  "tags": [
-   "OTT",
-   "newreleases",
-   "PrimeVideo",
-   "JioHotstar",
-   "binge"
-  ],
-  "beats": {
-   "cover": "9 NEW OTT DROPS THIS WEEK!",
-   "cover_accent": "NEW",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "young streaming",
-     "en": "Nine brand‑new shows and movies are landing this week.",
-     "ml": "ഈ ആഴ്ച ഒമ്പത് പുതിയ ഷോകളും സിനിമകളും വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised teen",
-     "en": "But it’s not just Prime Video – JioHotstar and other apps are joining the party.",
-     "ml": "പക്ഷേ, ഇത് പ്രൈം വീഡിയോ മാത്രം അല്ല – ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് ആപ്പുകളും ഇതിൽ ചേരുന്നു."
-    },
-    {
-     "title": "DEC 14‑20",
-     "accent": "DEC",
-     "query": "calendar dates",
-     "en": "From December 14 to December 20, the fresh titles go live.",
-     "ml": "ഡിസംബർ 14 മുതൽ 20 വരെ, ഈ പുതിയ ടൈറ്റിലുകൾ ഓൺലൈനിൽ കാണാം."
-    },
-    {
-     "title": "WHAT'S AVAILABLE?",
-     "accent": "AVAILABLE",
-     "query": "streaming thumbnails",
-     "en": "Series, movies, and even some hidden‑gem genres drop across Prime, JioHotstar and more.",
-     "ml": "സീരീസ്, സിനിമകൾ, ചില മറഞ്ഞ ജെൻറുകൾ – പ്രൈം, ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് പ്ലാറ്റ്ഫോംമുകളിൽ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen binge",
-     "en": "Stay ahead of the crowd, binge‑watch the weekend, and discover your next favorite genre.",
-     "ml": "മറ്റുള്ളവരെക്കാൾ മുൻപിൽ നിൽക്കൂ, വാരാന്ത്യത്തിൽ ബിംജ്‑വാച്ച് ചെയ്യൂ, പുതിയ ജെൻറുകൾ കണ്ടെത്തൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "ea5ddff01e9d",
-  "created": "2026-12-14T15:20:18+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Reuters",
-  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-  "headline": "IndiGo scraps 287 flights after Microsoft Azure glitch",
-  "hook": "Thousands of travelers stuck as a cloud outage hits flights.",
-  "what": "IndiGo announced the cancellation of 287 scheduled flights, affecting about 51,000 passengers. The disruption stemmed from an outage in Microsoft’s Azure cloud services used by the airline.",
-  "why": "Young travelers should check alternate options or refunds, and the event highlights how tech failures can ripple into travel plans.",
-  "tags": [
-   "IndiGo",
-   "AzureOutage",
-   "FlightCancellations",
-   "Travel",
-   "TechGlitch"
-  ],
-  "beats": {
-   "cover": "FLIGHT CHAOS FROM CLOUD GLITCH",
-   "cover_accent": "CLOUD",
-   "beats": [
-    {
-     "title": "WHY FLIGHTS VANISHED?",
-     "accent": "FLIGHTS",
-     "query": "airport board",
-     "en": "Ever wondered why a whole airline can suddenly lose dozens of flights?",
-     "ml": "നിങ്ങൾ ഒരുദിവസം മുഴുവൻ വിമാനങ്ങൾ അപ്രത്യക്ഷമാകുന്നത് എന്തുകൊണ്ടാണെന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cloud data center",
-     "en": "It wasn’t a pilot strike or bad weather – it was a Microsoft Azure outage.",
-     "ml": "പൈലറ്റ് സ്ട്രൈക്ക് അല്ല, മോശം കാലാവസ്ഥയും അല്ല – മൈക്രോസോഫ്റ്റ് ആസ്യൂർ ഡൗൺ ആയതായിരുന്നു കാരണം."
-    },
-    {
-     "title": "CLOUD OUTAGE",
-     "accent": "OUTAGE",
-     "query": "server error",
-     "en": "IndiGo relies on Azure’s cloud to manage bookings, schedules, and check‑ins.",
-     "ml": "IndiGoയുടെ ബുക്കിംഗ്, ഷെഡ്യൂൾ, ചെക്ക്‑ഇൻ എല്ലാം ആസ്യൂറിന്റെ ക്ലൗഡിൽ ആശ്രയിക്കുന്നു."
-    },
-    {
-     "title": "FLIGHT CANCELLATIONS",
-     "accent": "CANCELLATIONS",
-     "query": "empty gate",
-     "en": "When Azure went down, the airline couldn’t access its system, forcing it to cancel 287 flights and affect about 51,000 passengers.",
-     "ml": "ക്ലൗഡ് തകരാറിലായപ്പോൾ, സിസ്റ്റം ആക്സസ് ചെയ്യാൻ കഴിയാതെ 287 വിമാനങ്ങളും 51,000 യാത്രക്കാരും റദ്ദാക്കി."
-    },
-    {
-     "title": "WHAT TO DO",
-     "accent": "DO",
-     "query": "young traveler",
-     "en": "If you’re booked, check the airline app or UPI for refunds, and look for alternate trains or buses.",
-     "ml": "നിങ്ങൾ ബുക്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, ആപ്പിലോ UPIയിലോ റീഫണ്ട് പരിശോധിക്കുക, ട്രെയിൻ അല്ലെങ്കിൽ ബസ് പോലുള്ള മറ്റ് മാർഗങ്ങൾ നോക്കുക."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students travel",
-     "en": "A single tech glitch can ruin your plans, so always have a backup and stay updated.",
-     "ml": "ഒരു ടെക്ക് ഗ്ലിച്ച് നിങ്ങളുടെ പ്ലാനുകൾ തകർക്കാം, അതിനാൽ ബാക്കപ്പ് പ്ലാൻ ഉണ്ടാക്കുക, അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "add4bd5f85ac",
-  "created": "2026-12-14T15:23:25+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/supreme-court-notice-to-kerala-judge-over-bail-in-mercedes-crash-case-12461071#publisher=newsstand",
-  "headline": "Supreme Court issues notice to Kerala judge over Mercedes bail",
-  "hook": "A senior judge faces court scrutiny after his son's car crash.",
-  "what": "The Supreme Court sent a notice to a Kerala High Court judge about his bail application in a Mercedes crash case. The vehicle is registered to the judge, but police say it was driven by his minor son.",
-  "why": "It shows that even high‑ranking officials are answerable to the law, reminding young people to obey traffic rules.",
-  "tags": [
-   "Kerala",
-   "SupremeCourt",
-   "LegalNews",
-   "TrafficSafety"
-  ],
-  "beats": {
-   "cover": "WHEN A JUDGE DRIVES A MERCEDES",
-   "cover_accent": "DRIVES",
-   "beats": [
-    {
-     "title": "MERCEDES MYSTERY?",
-     "accent": "MYSTERY",
-     "query": "Mercedes crash",
-     "en": "A senior Kerala judge’s son crashed a Mercedes—who’s really behind the wheel?",
-     "ml": "ഒരു സീനിയർ കേരള ജഡ്ജിയുടെ മകൻ മെർസിഡീസ് കാർ തകർത്ത്—വാസ്തവത്തിൽ ആരാണ് ഡ്രൈവ് ചെയ്തതെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court notice",
-     "en": "But actually, the Supreme Court has sent a notice to the judge himself over the bail plea.",
-     "ml": "പക്ഷേ, സൂപ്രീം കോടതി ജഡ്ജിക്ക് തന്നെ ബെയിൽ അപേക്ഷയെക്കുറിച്ച് നോട്ടീസ് അയച്ചിട്ടുണ്ട്."
-    },
-    {
-     "title": "JUDGE'S BAIL",
-     "accent": "BAIL",
-     "query": "high court judge",
-     "en": "The judge filed for bail, claiming the car is registered to him, not his son.",
-     "ml": "ജഡ്ജി ബെയിലിനായി അപേക്ഷിച്ചു, കാർ അദ്ദേഹത്തിന്റെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്, മകന്റെ പേരല്ലെന്ന്."
-    },
-    {
-     "title": "MINOR DRIVER",
-     "accent": "MINOR",
-     "query": "teen driver",
-     "en": "Police say the driver was his minor son, making the case more serious.",
-     "ml": "പോലീസ് പറയുന്നു ഡ്രൈവർ അദ്ദേഹത്തിന്റെ മൈനർ മകനാണ്, അതിനാൽ കേസ് കൂടുതൽ ഗൗരവം."
-    },
-    {
-     "title": "LAW ABOVE ALL",
-     "accent": "LAW",
-     "query": "court building",
-     "en": "The Supreme Court’s move signals that even high‑ranking officials aren’t above the law.",
-     "ml": "സൂപ്രീം കോടതിയുടെ ഈ നടപടി, ഉയർന്ന സ്ഥാനങ്ങളിലുള്ളവരും നിയമത്തിന് മീതെ നിൽക്കില്ലെന്ന് കാണിക്കുന്നു."
-    },
-    {
-     "title": "YOUR SAFETY",
-     "accent": "SAFETY",
-     "query": "teenagers road",
-     "en": "So remember, no matter who you are, obey traffic rules—your life and future depend on it.",
-     "ml": "അതിനാൽ, ആരാണെങ്കിലും, ട്രാഫിക് നിയമങ്ങൾ പാലിക്കുക—നിങ്ങളുടെ ജീവിതവും ഭാവിയും അതിൽ ആശ്രയിക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4147265f26b0",
-  "created": "2026-12-14T00:55:48+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY19qWjRvYmd1WXRPMnNnejd1Y1NrS19qNjVVbHJjd2dvaUdWU1B6U2t1bF9xaDV1R1hWS2tua3ZEdDhvdk9tSUNFX1NVZjdPbjVUbG5kczVuVXZVMHRUSm5GMGVDMmxJckNrZnFGcUREVzNJR2ZzNkswaVJpRHN5RFNmYmlvT3N3?oc=5",
-  "headline": "Idupu Kayitham sees near ₹10 cr worldwide by Day 3",
-  "hook": "Box office spikes as the film draws teen buzz.",
-  "what": "The Telugu drama ‘Idupu Kayitham’ recorded a sharp rise on its second day, with a 97.3% increase, pushing its global earnings close to ₹10 crore. By the third day the collection continued to climb.",
-  "why": "Strong box‑office numbers signal growing interest among young audiences; fans can catch the movie in theatres before slots fill up.",
-  "tags": [
-   "IdupuKayitham",
-   "BoxOffice",
-   "TeluguCinema",
-   "TeenMovies",
-   "India"
-  ],
-  "beats": {
-   "cover": "TEEN DRAMA HITS ₹10 CR",
-   "cover_accent": "DRAMA",
-   "beats": [
-    {
-     "title": "CAN IT REACH?",
-     "accent": "REACH",
-     "query": "teen cinema crowd",
-     "en": "Can a Telugu teen drama really pull in almost ₹10 crore worldwide in just three days?",
-     "ml": "oru Telugu teen drama nūru crore rupees worldwide moonu divasilāye kittān sādhyamāṇo?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "box office graph",
-     "en": "But actually, the numbers jumped 97.3 % on day two, catapulting the film toward that milestone.",
-     "ml": "pakshe, nīṅṅaḷ kāṇunna rekhakaḷ day two il 97.3 % uṇṭāyi, cinemāyi aa milestone nekkāyi veḷuthiyirikkunnu."
-    },
-    {
-     "title": "DAY ONE START",
-     "accent": "START",
-     "query": "movie premiere crowd",
-     "en": "Day one opened modestly, laying the groundwork in theatres across India and overseas.",
-     "ml": "Day one modest āyi thurannu, India um abroad‑um cinema hallukalil bhūmika set cheythu."
-    },
-    {
-     "title": "DAY TWO SURGE",
-     "accent": "SURGE",
-     "query": "audience reaction social media",
-     "en": "Teen fans flooded social media, driving a 97.3 % surge in ticket sales on the second day.",
-     "ml": "teen fans social media‑il flood cheythu, day two il ticket sales 97.3 % surge kāṇiccu."
-    },
-    {
-     "title": "DAY THREE CLIMB",
-     "accent": "CLIMB",
-     "query": "box office numbers rising",
-     "en": "By day three, the worldwide total nudged close to ₹10 crore, keeping the buzz alive.",
-     "ml": "day three vare worldwide total ₹10 crore nekkāyi varunnu, buzz alive āyi."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young audience cinema",
-     "en": "That means more seats are filling fast—grab your tickets now before the show sells out.",
-     "ml": "athukondu, seats veḷi veḷi fill āyi varunnu—ippo ticket book cheyyuka, show sell out āka munpu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "0c19a4d647c6",
-  "created": "2026-12-14T00:56:59+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/done-in-just-9-months-ex-envoy-on-why-india-canada-trade-deal-is-historic-12459201#publisher=newsstand",
-  "headline": "India-Canada Trade Deal Finalized in 9 Months",
-  "hook": "A historic pact could unlock 34 vital minerals for India.",
-  "what": "Former diplomat Vikas Swarup said the agreement, sealed in just nine months, is historic. Canada holds 34 critical minerals that India needs.",
-  "why": "Access to these minerals can boost India's tech and green energy sectors, so youngsters should watch for new opportunities.",
-  "tags": [
-   "IndiaCanada",
-   "trade",
-   "criticalminerals",
-   "youth",
-   "opportunity"
-  ],
-  "beats": {
-   "cover": "CANADA MINERALS UNLOCKED",
-   "cover_accent": "MINERALS",
-   "beats": [
-    {
-     "title": "WHAT'S THE DEAL?",
-     "accent": "DEAL",
-     "query": "handshake agreement",
-     "en": "A trade pact between India and Canada was sealed in just nine months.",
-     "ml": "India-Canada ഇടപാട് വെറും ഒന്‍പത് മാസത്തില്‍ ഒപ്പിട്ടു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "clock fast",
-     "en": "But actually, it’s not just any deal – it opens access to 34 critical minerals that India desperately needs.",
-     "ml": "പക്ഷേ, ഇത് സാധാരണ കരാറല്ല – ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 പ്രധാന ഖനിജങ്ങളിലേക്ക് പ്രവേശനം തുറക്കുന്നു."
-    },
-    {
-     "title": "34 VITAL MINERALS",
-     "accent": "VITAL",
-     "query": "mineral mine",
-     "en": "Canada holds 34 minerals essential for tech, batteries and green energy, from lithium to rare earths.",
-     "ml": "കാനഡില്‍ ലിഥിയം, റെര്‍ എര്‍ത്ത് തുടങ്ങിയ 34 പ്രധാന ഖനിജങ്ങള്‍ ഉണ്ട്, ടെക്, ബാറ്ററി, ഗ്രീന്‍ എനര്‍ജി എന്നിവയ്ക്ക് അനിവാര്യമായവ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young tech",
-     "en": "These resources can power India’s smartphones, electric cars and renewable projects, creating jobs for the next generation.",
-     "ml": "ഈ ഖനിജങ്ങള്‍ ഇന്ത്യയുടെ സ്മാര്‍ട്ട്‌ഫോണ്‍, ഇ‑കാര്‍, പുതുക്കാവുന്ന ഊര്‍ജ്ജം എന്നിവയ്ക്ക് ഊര്‍ജം നല്‍കും, പുതിയ തലമുറയ്ക്ക് ജോലികള്‍ സൃഷ്ടിക്കും."
-    },
-    {
-     "title": "YOUR FUTURE",
-     "accent": "FUTURE",
-     "query": "students career",
-     "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
-     "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
     }
    ],
    "ml_ok": true

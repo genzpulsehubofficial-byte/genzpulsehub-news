@@ -1,5 +1,177 @@
 [
  {
+  "id": "832d6c89feeb",
+  "created": "2026-12-18T02:36:38+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/video-a-bow-and-a-saulte-as-pm-modi-meets-giorgia-meloni-in-brussels-12479663#publisher=newsstand",
+  "headline": "പ്രധാനമന്ത്രി മോഡി ബ്രസ്സല്സിൽ മെലോണിയെ അഭിവാദ്യം ചെയ്തു",
+  "hook": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു.",
+  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി എന്നിവരെ ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ഒരു ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി.",
+  "why": "ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. ഏതെങ്കിലും നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "മോഡി",
+   "മെലോണി",
+   "ബ്രസ്സല്സ്",
+   "കൂട്ടുകാഴ്ച",
+   "ഇന്ത്യ"
+  ],
+  "say": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു. പ്രധാനമന്ത്രി മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി. ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Modi",
+   "Meloni",
+   "Brussels",
+   "Diplomacy",
+   "India"
+  ],
+  "beats": {
+   "cover": "INDIA‑ITALY DIPLOMACY IN ACTION",
+   "cover_accent": "DIPLOMACY",
+   "beats": [
+    {
+     "title": "WHO SAW THIS?",
+     "accent": "WHO",
+     "query": "world leaders",
+     "en": "Did you spot two world leaders sharing a formal salute in Brussels?",
+     "ml": "നിങ്ങൾ ബ്രസ്സൽസിൽ രണ്ട് ലോക നേതാക്കൾ ഒരു ഔപചാരിക സല്യൂട്ട് പങ്കിടുന്നത് കണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "political handshake",
+     "en": "But actually, it wasn’t a handshake – it was a brief bow and salute.",
+     "ml": "പക്ഷേ, അത് ഹാൻഡ്‌ഷേക്ക് അല്ല – ഒരു ചുരുങ്ങിയ വണക്കം, സല്യൂട്ട് ആയിരുന്നു."
+    },
+    {
+     "title": "MEETING DETAILS",
+     "accent": "MEETING",
+     "query": "Modi Meloni",
+     "en": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni on the EU’s Brussels stage.",
+     "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയിലെ പ്രധാനമന്ത്രി ജിയോർജിയ മെലോനി, യൂറോപ്യൻ യൂണിയന്റെ ബ്രസ്സൽസ് വേദിയിൽ കൂടിക്കാഴ്ച നടത്തി."
+    },
+    {
+     "title": "SYMBOLIC GESTURE",
+     "accent": "SYMBOLIC",
+     "query": "bow salute",
+     "en": "The two leaders exchanged a short bow and a crisp salute, a sign of mutual respect in diplomacy.",
+     "ml": "രണ്ട് നേതാക്കൾ ചുരുങ്ങിയ വണക്കം, കൃത്യമായ സല്യൂട്ട് നൽകി, ഇത് കൂട്ട്‌ബന്ധത്തിൽ പരസ്പര ബഹുമാനത്തിന്റെ അടയാളം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "youth travel",
+     "en": "Such meetings pave the way for trade deals and student exchange programmes, opening doors for Indian teens to study or work abroad.",
+     "ml": "ഇത്തരത്തിലുള്ള കൂടിക്കാഴ്ചകൾ വ്യാപാര കരാറുകളും വിദ്യാർത്ഥി എക്സ്ചേഞ്ച് പ്രോഗ്രാമുകളും സൃഷ്ടിക്കുന്നു, ഇന്ത്യയിലെ യുവാക്കൾക്ക് വിദേശത്ത് പഠിക്കാനും ജോലി ചെയ്യാനും പുതിയ വഴികൾ തുറക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "eb00cd32db44",
+  "created": "2026-12-18T02:37:26+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Filmfare",
+  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWdZOFJndG1SOG84Vm5zazI4WENsXzdzSzl6NUhqUF9EZkpRT3diRXgtWDVYWmZPZlpMdGJveGNFbjBMNDloWURHcDJvcHlrckZDdTR2ZE5rWXNQc1lVR0N6dGI1eWMxSVVDWWFFWkZNaHhfZEU0d9IBfkFVX3lxTE9ieW9McHQycFJqN2xGVWEyTDQxcHdONktjOEV4cEt3WHhEYWVNRWtzSThQWlZheVBrMFNsNzVNdkpPd3hYS1Bzb1h2QWl3ZTFkeGIza3RQRG5xNVQxa0pQWlJ4R0VpUnZQM1k5RkJ4cDBkTVFGQ2RLN0lubVdPQQ?oc=5",
+  "headline": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ: താരങ്ങളുടെ ജയം",
+  "hook": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ താരങ്ങളുടെ വിജയവും റെഡ് കാർപെറ്റിലെ പ്രത്യക്ഷപ്പെടൽക്കളും",
+  "what": "2026-ൽ നടന്ന ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് തുടങ്ങിയ പ്രശസ്ത വ്യക്തികൾ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ നിരവധി സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു.",
+  "why": "ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കുന്നതിനായി അവാർഡുകൾ നൽകുന്നു, ഇത് യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. പ്രേക്ഷകർക്ക് എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
+  "tags": [
+   "ഫിലിംഫെയർ",
+   "ഒടിടി അവാർഡുകൾ",
+   "ബോളിവുഡ്",
+   "റെഡ് കാർപെറ്റ്"
+  ],
+  "say": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ 2026-ൽ നടന്നു. നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് എന്നിവർ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു. ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കാൻ അവാർഡുകൾ നൽകുന്നു. യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Filmfare",
+   "OTT Awards",
+   "Bollywood",
+   "Red Carpet"
+  ]
+ },
+ {
+  "id": "42a7c629ad0d",
+  "created": "2026-12-18T02:38:10+05:30",
+  "category": "jobs",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
+  "headline": "കോടതി ബിഎംസിയോട് യോഗ്യതയ്ക്ക് അനുസരിച്ച് ജോലി നൽകാൻ നിർദ്ദേശിച്ചു",
+  "hook": "ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചതിൽ കോടതി ഇടപെടുന്നു.",
+  "what": "ബിഎംസി ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചു. ബോംബെ ഹൈക്കോടതി ബിഎംസിയോട് 2 ആഴ്ചയ്ക്കുള്ളിൽ അവരെ യോഗ്യതയുള്ള ഒരു ജോലിക്ക് നിയമിക്കാൻ നിർദ്ദേശിച്ചു.",
+  "why": "വിദ്യാഭ്യാസ യോഗ്യതയ്ക്കനുസരിച്ച് ജോലികൾ നൽകുന്നത് സംബന്ധിച്ച് ഈ കാര്യം പ്രധാനമാണ്. ജോലികൾക്ക് അപേക്ഷിക്കുമ്പോൾ യുവ ഇന്ത്യക്കാർ തങ്ങളുടെ അവകാശങ്ങൾ അറിഞ്ഞിരിക്കണം.",
+  "tags": [
+   "ജോലി അവകാശങ്ങൾ",
+   "വിദ്യാഭ്യാസം പ്രധാനം",
+   "കരിയർ മാർഗ്ഗനിർദ്ദേശം"
+  ],
+  "say": "ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചതിൽ കോടതി ഇടപെട്ടു. ബിഎംസി ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചു. ബോംബെ ഹൈക്കോടതി ബിഎംസിയോട് 2 ആഴ്ചയ്ക്കുള്ളിൽ അവരെ യോഗ്യതയുള്ള ഒരു ജോലിക്ക് നിയമിക്കാൻ നിർദ്ദേശിച്ചു. വിദ്യാഭ്യാസ യോഗ്യതയ്ക്കനുസരിച്ച് ജോലികൾ നൽകുന്നത് സംബന്ധിച്ച് ഈ കാര്യം പ്രധാനമാണ്. ജോലികൾക്ക് അപേക്ഷിക്കുമ്പോൾ യുവ ഇന്ത്യക്കാർ തങ്ങളുടെ അവകാശങ്ങൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "job rights",
+   "education matters",
+   "career guidance"
+  ]
+ },
+ {
+  "id": "d5bacaa91bb9",
+  "created": "2026-12-18T02:38:57+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0s4LU9kRG85bHRBRU5hYXlpdk5rSEd1cFd1NDJLRDI5SHFJZTFCaGtxZS1GdE1LQWdfYVlvS1N6ZVFRV0pYX2NqZWNlNXRvc01YeVpvWUhaQm5KUTcwZW41MHY2bUJQNzRPY3FXcEdfbjB2Zk5tbG4zQWtDanVwSXNlaHl5UlQ0SlJBazBaai01RGVQWjMzMU1JaGowZUswY3BQRU5lVXlsTVROV0tNREdnRGdMMmcyWXFBVGFjYzU4OHFlNm9CWUt1dTlQR3hsQ1o5NE1LSdIB3AFBVV95cUxQVk9nTVFMSmc0V3djZXJhOTAydGVzazhPa3BhVHY2ekNiLXlLZWw0TlBGSUlMRTd2elFwaWJyUGpydm9MZDBiT0o5T0hjNjF1Z1NtQnhydkZGMWoxZm41R0dUeTNwcm1wbXllYXp5dUtaVnVsU1VFZ3NnTkZBNkQ0R3FxeldwalpNeGM4LXB4SVdyUFFXd2NhOEktaEl1alYtWnQzeUE1bFVJenlpVWlSRUxOeHFmTmY4bDN6aUpyUk84RXhad3Jfdl8ydWtzMzJueXNKdzhfMkhIV2Y0?oc=5",
+  "headline": "മഹേഷ് ബാബുവിന്റെ മകൻ അവലോകനം ചെയ്യുന്നു അവെഞ്ചേഴ്സ്",
+  "hook": "ഒരു പ്രശസ്ത കുട്ടിയുടെ ആകർഷകമായ അഭിപ്രായം ഏറ്റവും പുതിയ അവെഞ്ചേഴ്സ് സിനിമയെക്കുറിച്ച്",
+  "what": "മഹേഷ് ബാബുവിന്റെ മകൻ അവെഞ്ചേഴ്സ്: എന്തുകൊണ്ട് ഡൂംസ്ഡേ കാണണം. സിനിമയ്ക്ക് 2.5 നക്ഷത്രങ്ങൾ നൽകി. ചിത്രത്തിനായി അദ്ദേഹം അകലെ എഴുന്നേറ്റതിൽ നിരാശനായി",
+  "why": "അഭിപ്രായം ഓൺലൈനിൽ ചർച്ച ചെയ്യപ്പെടുന്നു. ഒരു പ്രശസ്ത കുട്ടിയുടെ അഭിപ്രായത്തെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് ഒരു കാഴ്ചപ്പാട് നൽകുന്നു. ഓരോരുത്തരുടേയും പുതിയ സിനിമകളെക്കുറിച്ചുള്ള അഭിപ്രായം വ്യത്യസ്തമാണ്",
+  "tags": [
+   "അവെഞ്ചേഴ്സ്",
+   "സിനിമാ അവലോകനം",
+   "പ്രശസ്ത കുട്ടി",
+   "വിനോദം"
+  ],
+  "say": "മഹേഷ് ബാബുവിന്റെ മകൻ, അവെഞ്ചേഴ്സ് സിനിമ കണ്ടു. സിനിമയ്ക്ക് 2.5 നക്ഷത്രങ്ങൾ നൽകി. എന്തുകൊണ്ട് ഡൂംസ്ഡേ കാണണം. അവെഞ്ചേഴ്സ് സിനിമയെക്കുറിച്ച് അദ്ദേഹത്തിന്റെ അഭിപ്രായം ഓൺലൈനിൽ ചർച്ച ചെയ്യപ്പെടുന്നു. യുവ ഇന്ത്യക്കാർക്ക് ഒരു കാഴ്ചപ്പാട് നൽകുന്നു. ഓരോരുത്തരുടേയും പുതിയ സിനിമകളെക്കുറിച്ചുള്ള അഭിപ്രായം വ്യത്യസ്തമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "Movie Review",
+   "Celeb Kid",
+   "Entertainment"
+  ]
+ },
+ {
+  "id": "6ee19beacb8e",
+  "created": "2026-12-18T02:39:58+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "headline": "മെർകോർ സുരക്ഷാ സംഭവത്തെ അഭിസംബോധന ചെയ്യുന്നു",
+  "hook": "ഒരു സുരക്ഷാ സംഭവം മെർകോറിന്റെ ഉപഭോക്താക്കളെ ആശങ്കയിലാക്കി",
+  "what": "ഒരു മത്സരക്കാരന്റെ അവകാശവാദങ്ങൾ പിൻവലിച്ചതിനെ തുടർന്ന് മെർകോറിന്റെ CEO കമ്പനിയുടെ ചൈനീസ് ബിസിനസ്സിനെ കുറിച്ചുള്ള ആരോപണങ്ങൾക്ക് മറുപടി നൽകി. അജ്ഞാത അക്കൗണ്ട് ആരോപണങ്ങൾ ഉന്നയിച്ചു. ചില ഉപഭോക്താക്കൾ സംഭവം കാരണം അവരുടെ പ്രോജക്റ്റുകൾ നിർത്തിവച്ചു.",
+  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ സംഭവം പ്രാധാന്യമർഹിക്കുന്നത് ഡേറ്റ സുരക്ഷയെയും ടെക്ക് കമ്പനികളിലെ വിശ്വാസത്തെയും കുറിച്ചുള്ള ചോദ്യങ്ങൾ ഉയർത്തുന്നതിനാൽ. ഇത്തരം സംഭവങ്ങളെയും അവയുടെ ആഘാതത്തെയും കുറിച്ച് അറിവുള്ളതായിരിക്കുന്നത് പ്രധാനമാണ്.",
+  "tags": [
+   "മെർകോർ",
+   "സുരക്ഷ",
+   "ടെക്ക്",
+   "സ്റ്റാർട്ടപ്പ്"
+  ],
+  "say": "ഒരു സുരക്ഷാ സംഭവം മെർകോറിന്റെ ഉപഭോക്താക്കളെ ആശങ്കയിലാക്കി. എന്താണ് സംഭവിച്ചത്? മെർകോറിന്റെ CEO, കമ്പനിയുടെ ചൈനീസ് ബിസിനസ്സിനെ കുറിച്ചുള്ള ആരോപണങ്ങൾക്ക് മറുപടി നൽകി. അജ്ഞാത അക്കൗണ്ട് ആരോപണങ്ങൾ ഉന്നയിച്ചു, ചില ഉപഭോക്താക്കൾ അവരുടെ പ്രോജക്റ്റുകൾ നിർത്തിവച്ചു. ഏതുകൊണ്ട് ഇത് പ്രധാനമാണ്? ഇന്ത്യൻ യുവാക്കൾക്ക് ഈ സംഭവം പ്രാധാന്യമർഹിക്കുന്നത് ഡേറ്റ സുരക്ഷയെയും ടെക്ക് കമ്പനികളിലെ വിശ്വാസത്തെയും കുറിച്ചുള്ള ചോദ്യങ്ങൾ ഉയർത്തുന്നതിനാൽ. ഇത്തരം സംഭവങ്ങളെയും അവയുടെ ആഘാതത്തെയും കുറിച്ച് അറിവുള്ളതായിരിക്കുന്നത് പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Mercor",
+   "security",
+   "tech",
+   "startup"
+  ]
+ },
+ {
   "id": "4f3bbd9e49a7",
   "created": "2026-12-17T23:34:30+05:30",
   "category": "health",
@@ -1500,326 +1672,6 @@
      "query": "fans watching TV",
      "en": "It shows how a single call can swing a game, reminding fans to know the rules.",
      "ml": "ഒരു തീരുമാനമാത്രം ഗെയിം മാറ്റാൻ കഴിയുമെന്ന് ഇത് കാണിക്കുന്നു, അതിനാൽ ഫാൻമാർ നിയമങ്ങൾ അറിയണം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "374356fddf07",
-  "created": "2026-12-14T15:20:10+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Esquire India",
-  "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmM3a3Nhby05VTUyVGhaeHZxOFo3NzRYQ212bFpkUWN6MGJ2enBKUDZXYnF3d2lkaEUxZkZPcE1GUTdLcDQweVcyNGt1OF96WWh3bUxJd0RCMTVGVVRWVGhtQnF0MEJETXNVdlhXU0lkeEhWdERYUmZ4Y01taFpQQkdSbjhqMkEzOUZKWGNDV0FEZVNnbXJaU3JWNjM2U3lES0prY2ZuQUhYdk1lYnhiQkR4eWh3Y2dpUXJsd21ZelBGOXNyLWMzalNmdmNDNkI1c05mVjdDUVdrVk5OQzQ1Ti1WM3JhaXR1ZjRJaEtzeURrdFZXT1lv0gGEAkFVX3lxTE5pX3l3cjluV2ItODVJcTl3UGp0eGdHcF91ZmlBTHo4X2JOOVN2dy1lTGVvS0otVENEaFJySnRDOTVlWHdYWEE2VWhWaUEwdG5pelVyUjZPTm5ucWtSNVlub0ZadUl6RUZoQnFsTGhVTlFMd3RjcERhaGtfajhUbjZ6dGd6RkNQajZpRW9HdU81c2c0NnZLU0dMdGFfOS12OTZ3ZUVKcEp3MndZRUtfSXdSTWdfUWIzcmRVb2Nzb1NFNFRCLU81NnFwd2M4M0tjVjJHcXp0STlsc0MwY1o2VDdnM0txeEtjeHVhSmZTWk96S0tmU3NRLTVOX1dtYWdiWmxaTmJT?oc=5",
-  "headline": "ഈ ആഴ്ച Prime Video, JioHoster-ൽ 9 പുതിയ OTT ശീർഷകങ്ങൾ",
-  "hook": "വാരാന്ത്യത്തിൽ പുതിയ ഷോകൾ കൊണ്ട് സമയം ചെലവഴിക്കൂ.",
-  "what": "ഡിസംബർ 14‑20 വരെ, Prime Video, JioHoster എന്നിവയിൽ ഒമ്പത് പുതിയ സീരീസ്, സിനിമകൾ ലഭ്യമാണ്. മറ്റ് OTT പ്ലാറ്റ്ഫോംമുകളിലും ചില ശീർഷകങ്ങൾ വരുന്നു.",
-  "why": "പുതിയ കണ്ടന്റ് അറിയുന്നത് വാരാന്ത്യത്തിൽ ബിംജ്-വാച്ചിംഗ് പ്ലാനുകൾക്ക് സഹായകരമാണ്.",
-  "tags": [
-   "OTT",
-   "പുതിയ റിലീസ്",
-   "PrimeVideo",
-   "JioHotstar",
-   "ബിംജ്"
-  ],
-  "say": "വാരാന്ത്യത്തിൽ പുതിയ ഷോകൾ കൊണ്ട് സമയം ചെലവഴിക്കൂ. ഡിസംബർ 14‑20 വരെ Prime Video, JioHoster-ൽ ഒമ്പത് പുതിയ സീരീസ്, സിനിമകൾ വരുന്നു. മറ്റ് OTT പ്ലാറ്റ്ഫോംമുകളിലും ചില ശീർഷകങ്ങൾ കാണാം. പുതിയ കണ്ടന്റ് അറിയുമ്പോൾ, വാരാന്ത്യത്തിൽ ബിംജ്-വാച്ചിംഗ് പ്ലാനുകൾക്ക് സഹായം ലഭിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "OTT",
-   "newreleases",
-   "PrimeVideo",
-   "JioHotstar",
-   "binge"
-  ],
-  "beats": {
-   "cover": "9 NEW OTT DROPS THIS WEEK!",
-   "cover_accent": "NEW",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "young streaming",
-     "en": "Nine brand‑new shows and movies are landing this week.",
-     "ml": "ഈ ആഴ്ച ഒമ്പത് പുതിയ ഷോകളും സിനിമകളും വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised teen",
-     "en": "But it’s not just Prime Video – JioHotstar and other apps are joining the party.",
-     "ml": "പക്ഷേ, ഇത് പ്രൈം വീഡിയോ മാത്രം അല്ല – ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് ആപ്പുകളും ഇതിൽ ചേരുന്നു."
-    },
-    {
-     "title": "DEC 14‑20",
-     "accent": "DEC",
-     "query": "calendar dates",
-     "en": "From December 14 to December 20, the fresh titles go live.",
-     "ml": "ഡിസംബർ 14 മുതൽ 20 വരെ, ഈ പുതിയ ടൈറ്റിലുകൾ ഓൺലൈനിൽ കാണാം."
-    },
-    {
-     "title": "WHAT'S AVAILABLE?",
-     "accent": "AVAILABLE",
-     "query": "streaming thumbnails",
-     "en": "Series, movies, and even some hidden‑gem genres drop across Prime, JioHotstar and more.",
-     "ml": "സീരീസ്, സിനിമകൾ, ചില മറഞ്ഞ ജെൻറുകൾ – പ്രൈം, ജിയോ ഹോട്ട്‌സ്റ്റാർ, മറ്റ് പ്ലാറ്റ്ഫോംമുകളിൽ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teen binge",
-     "en": "Stay ahead of the crowd, binge‑watch the weekend, and discover your next favorite genre.",
-     "ml": "മറ്റുള്ളവരെക്കാൾ മുൻപിൽ നിൽക്കൂ, വാരാന്ത്യത്തിൽ ബിംജ്‑വാച്ച് ചെയ്യൂ, പുതിയ ജെൻറുകൾ കണ്ടെത്തൂ."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "ea5ddff01e9d",
-  "created": "2026-12-14T15:20:18+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Reuters",
-  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-  "headline": "IndiGo-ന് 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, Microsoft Azure തകരാറു",
-  "hook": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി.",
-  "what": "IndiGo 287 വിമാനങ്ങള്‍ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. ഇതിന്റെ കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്.",
-  "why": "യാത്രാ പദ്ധതികള്‍ മാറ്റാന്‍ അല്ലെങ്കില്‍ റീഫണ്ട് നേടാന്‍ യുവ യാത്രികര്‍ ശ്രദ്ധിക്കണം. ടെക് പ്രശ്നങ്ങള്‍ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് ഇത് കാണിക്കുന്നു.",
-  "tags": [
-   "IndiGo",
-   "AzureOutage",
-   "FlightCancel",
-   "Travel",
-   "Tech"
-  ],
-  "say": "ക്ലൗഡ് തകരാറു മൂലം ആയിരക്കണക്കിന് യാത്രക്കാർ കുടുങ്ങി. IndiGo 287 വിമാനങ്ങൾ റദ്ദാക്കി, ഏകദേശം 51,000 യാത്രക്കാരെ ബാധിച്ചു. കാരണം Microsoft Azure ക്ലൗഡ് സേവനത്തിലെ തകരാറാണ്. യാത്രാ പദ്ധതികൾ മാറ്റാൻ അല്ലെങ്കിൽ റീഫണ്ട് നേടാൻ യുവ യാത്രികർ ശ്രദ്ധിക്കണം. ഇതു ടെക് പ്രശ്നങ്ങൾ നമ്മുടെ യാത്രയെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് കാണിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "IndiGo",
-   "AzureOutage",
-   "FlightCancellations",
-   "Travel",
-   "TechGlitch"
-  ],
-  "beats": {
-   "cover": "FLIGHT CHAOS FROM CLOUD GLITCH",
-   "cover_accent": "CLOUD",
-   "beats": [
-    {
-     "title": "WHY FLIGHTS VANISHED?",
-     "accent": "FLIGHTS",
-     "query": "airport board",
-     "en": "Ever wondered why a whole airline can suddenly lose dozens of flights?",
-     "ml": "നിങ്ങൾ ഒരുദിവസം മുഴുവൻ വിമാനങ്ങൾ അപ്രത്യക്ഷമാകുന്നത് എന്തുകൊണ്ടാണെന്ന് ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cloud data center",
-     "en": "It wasn’t a pilot strike or bad weather – it was a Microsoft Azure outage.",
-     "ml": "പൈലറ്റ് സ്ട്രൈക്ക് അല്ല, മോശം കാലാവസ്ഥയും അല്ല – മൈക്രോസോഫ്റ്റ് ആസ്യൂർ ഡൗൺ ആയതായിരുന്നു കാരണം."
-    },
-    {
-     "title": "CLOUD OUTAGE",
-     "accent": "OUTAGE",
-     "query": "server error",
-     "en": "IndiGo relies on Azure’s cloud to manage bookings, schedules, and check‑ins.",
-     "ml": "IndiGoയുടെ ബുക്കിംഗ്, ഷെഡ്യൂൾ, ചെക്ക്‑ഇൻ എല്ലാം ആസ്യൂറിന്റെ ക്ലൗഡിൽ ആശ്രയിക്കുന്നു."
-    },
-    {
-     "title": "FLIGHT CANCELLATIONS",
-     "accent": "CANCELLATIONS",
-     "query": "empty gate",
-     "en": "When Azure went down, the airline couldn’t access its system, forcing it to cancel 287 flights and affect about 51,000 passengers.",
-     "ml": "ക്ലൗഡ് തകരാറിലായപ്പോൾ, സിസ്റ്റം ആക്സസ് ചെയ്യാൻ കഴിയാതെ 287 വിമാനങ്ങളും 51,000 യാത്രക്കാരും റദ്ദാക്കി."
-    },
-    {
-     "title": "WHAT TO DO",
-     "accent": "DO",
-     "query": "young traveler",
-     "en": "If you’re booked, check the airline app or UPI for refunds, and look for alternate trains or buses.",
-     "ml": "നിങ്ങൾ ബുക്ക് ചെയ്തിട്ടുണ്ടെങ്കിൽ, ആപ്പിലോ UPIയിലോ റീഫണ്ട് പരിശോധിക്കുക, ട്രെയിൻ അല്ലെങ്കിൽ ബസ് പോലുള്ള മറ്റ് മാർഗങ്ങൾ നോക്കുക."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students travel",
-     "en": "A single tech glitch can ruin your plans, so always have a backup and stay updated.",
-     "ml": "ഒരു ടെക്ക് ഗ്ലിച്ച് നിങ്ങളുടെ പ്ലാനുകൾ തകർക്കാം, അതിനാൽ ബാക്കപ്പ് പ്ലാൻ ഉണ്ടാക്കുക, അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "add4bd5f85ac",
-  "created": "2026-12-14T15:23:25+05:30",
-  "category": "kerala",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/supreme-court-notice-to-kerala-judge-over-bail-in-mercedes-crash-case-12461071#publisher=newsstand",
-  "headline": "സുപ്രീംകോടതി കേരള ജഡ്ജിക്ക് Mercedes കേസ് നോട്ട്‌സ്",
-  "hook": "മുതിർന്ന ജഡ്ജിയുടെ മകന്റെ കാർ അപകടം, കോടതി ചോദ്യം.",
-  "what": "സുപ്രീംകോടതി കേരള ഹൈക്കോടതിയുടെ ജഡ്ജിക്ക് Mercedes കാർയുടെ ബെയിലിനെക്കുറിച്ച് നോട്ട്‌സ് അയച്ചു. ആ കാർ ജഡ്ജിയുടെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്, പക്ഷേ പോലീസ് പറയുന്നു അത് അവന്റെ ചെറുപ്പക്കാരനായ മകൻ ഓടിച്ചതാണ്.",
-  "why": "ഇത് നിയമം എല്ലാവർക്കും ബാധകമാണെന്ന് കാണിക്കുന്നു, യുവാക്കൾക്ക് ട്രാഫിക് നിയമങ്ങൾ പാലിക്കാൻ പ്രേരിപ്പിക്കുന്നു.",
-  "tags": [
-   "കേരളം",
-   "നിയമം",
-   "ട്രാഫിക്",
-   "മേഴ്സിഡസ്"
-  ],
-  "say": "മുതിർന്ന ജഡ്ജിയുടെ മകന്റെ കാർ അപകടം, കോടതി ചോദ്യം. സുപ്രീംകോടതി കേരള ഹൈക്കോടതിയുടെ ജഡ്ജിക്ക് Mercedes കാർയുടെ ബെയിലിനെക്കുറിച്ച് നോട്ട്‌സ് അയച്ചു. ആ കാർ ജഡ്ജിയുടെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്. പക്ഷേ പോലീസ് പറയുന്നു അത് അവന്റെ ചെറുപ്പക്കാരനായ മകൻ ഓടിച്ചതാണ്. ഇതിലൂടെ നിയമം എല്ലാവർക്കും ബാധകമാണെന്ന് കാണിക്കുന്നു. യുവാക്കൾ ട്രാഫിക് നിയമങ്ങൾ പാലിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "SupremeCourt",
-   "LegalNews",
-   "TrafficSafety"
-  ],
-  "beats": {
-   "cover": "WHEN A JUDGE DRIVES A MERCEDES",
-   "cover_accent": "DRIVES",
-   "beats": [
-    {
-     "title": "MERCEDES MYSTERY?",
-     "accent": "MYSTERY",
-     "query": "Mercedes crash",
-     "en": "A senior Kerala judge’s son crashed a Mercedes—who’s really behind the wheel?",
-     "ml": "ഒരു സീനിയർ കേരള ജഡ്ജിയുടെ മകൻ മെർസിഡീസ് കാർ തകർത്ത്—വാസ്തവത്തിൽ ആരാണ് ഡ്രൈവ് ചെയ്തതെന്ന്?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "court notice",
-     "en": "But actually, the Supreme Court has sent a notice to the judge himself over the bail plea.",
-     "ml": "പക്ഷേ, സൂപ്രീം കോടതി ജഡ്ജിക്ക് തന്നെ ബെയിൽ അപേക്ഷയെക്കുറിച്ച് നോട്ടീസ് അയച്ചിട്ടുണ്ട്."
-    },
-    {
-     "title": "JUDGE'S BAIL",
-     "accent": "BAIL",
-     "query": "high court judge",
-     "en": "The judge filed for bail, claiming the car is registered to him, not his son.",
-     "ml": "ജഡ്ജി ബെയിലിനായി അപേക്ഷിച്ചു, കാർ അദ്ദേഹത്തിന്റെ പേരിലാണ് രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത്, മകന്റെ പേരല്ലെന്ന്."
-    },
-    {
-     "title": "MINOR DRIVER",
-     "accent": "MINOR",
-     "query": "teen driver",
-     "en": "Police say the driver was his minor son, making the case more serious.",
-     "ml": "പോലീസ് പറയുന്നു ഡ്രൈവർ അദ്ദേഹത്തിന്റെ മൈനർ മകനാണ്, അതിനാൽ കേസ് കൂടുതൽ ഗൗരവം."
-    },
-    {
-     "title": "LAW ABOVE ALL",
-     "accent": "LAW",
-     "query": "court building",
-     "en": "The Supreme Court’s move signals that even high‑ranking officials aren’t above the law.",
-     "ml": "സൂപ്രീം കോടതിയുടെ ഈ നടപടി, ഉയർന്ന സ്ഥാനങ്ങളിലുള്ളവരും നിയമത്തിന് മീതെ നിൽക്കില്ലെന്ന് കാണിക്കുന്നു."
-    },
-    {
-     "title": "YOUR SAFETY",
-     "accent": "SAFETY",
-     "query": "teenagers road",
-     "en": "So remember, no matter who you are, obey traffic rules—your life and future depend on it.",
-     "ml": "അതിനാൽ, ആരാണെങ്കിലും, ട്രാഫിക് നിയമങ്ങൾ പാലിക്കുക—നിങ്ങളുടെ ജീവിതവും ഭാവിയും അതിൽ ആശ്രയിക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "4147265f26b0",
-  "created": "2026-12-14T00:55:48+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY19qWjRvYmd1WXRPMnNnejd1Y1NrS19qNjVVbHJjd2dvaUdWU1B6U2t1bF9xaDV1R1hWS2tua3ZEdDhvdk9tSUNFX1NVZjdPbjVUbG5kczVuVXZVMHRUSm5GMGVDMmxJckNrZnFGcUREVzNJR2ZzNkswaVJpRHN5RFNmYmlvT3N3?oc=5",
-  "headline": "3 ദിവസം കൊണ്ട് ₹10 കോടി നേടി 'Idupu Kayitham'",
-  "hook": "Box office-ൽ കുതിപ്പ് തുടർന്ന് Telugu ചിത്രം; ആവേശത്തിൽ പ്രേക്ഷകർ.",
-  "what": "Telugu ഡ്രാമ ചിത്രമായ 'Idupu Kayitham' രണ്ടാം ദിനം കളക്ഷനിൽ 97.3% വളർച്ച നേടി. ആഗോളതലത്തിൽ ചിത്രം ₹10 കോടിയോളം നേടിയിട്ടുണ്ട്. മൂന്നാം ദിവസവും മികച്ച വരുമാനമാണ് ചിത്രം സ്വന്തമാക്കുന്നത്.",
-  "why": "യുവപ്രേക്ഷകർക്കിടയിൽ സിനിമയ്ക്ക് വലിയ സ്വീകാര്യതയാണ് ലഭിക്കുന്നത്. ചിത്രം കാണാൻ താല്പര്യമുള്ളവർ തിയേറ്ററുകളിൽ തിരക്കേറും മുൻപ് തന്നെ കാണാൻ ശ്രമിക്കുക.",
-  "tags": [
-   "IdupuKayitham",
-   "BoxOffice",
-   "Telugu",
-   "Teen",
-   "India"
-  ],
-  "say": "Box office-ൽ തരംഗമായി ഒരു Telugu ചിത്രം. 'Idupu Kayitham' എന്ന സിനിമ, വെറും 3 ദിവസം കൊണ്ട് ₹10 കോടിയോളം രൂപയാണ് നേടിയത്. രണ്ടാം ദിവസം തന്നെ കളക്ഷനിൽ 97.3% വളർച്ചയാണ് സിനിമ സ്വന്തമാക്കിയത്. മൂന്നാം ദിവസവും കളക്ഷൻ ഉയർന്നുതന്നെ നിൽക്കുകയാണ്. സിനിമ കാണാൻ താല്പര്യമുണ്ടെങ്കിൽ, തിയേറ്ററുകൾ നിറയും മുൻപ് തന്നെ പോയി കണ്ടോളൂ.",
-  "ok": true,
-  "tags_en": [
-   "IdupuKayitham",
-   "BoxOffice",
-   "TeluguCinema",
-   "TeenMovies",
-   "India"
-  ]
- },
- {
-  "id": "0c19a4d647c6",
-  "created": "2026-12-14T00:56:59+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/done-in-just-9-months-ex-envoy-on-why-india-canada-trade-deal-is-historic-12459201#publisher=newsstand",
-  "headline": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ 9 മാസത്തിൽ പൂർത്തിയായി",
-  "hook": "34 പ്രധാന ഖനിജങ്ങൾക്കുള്ള ചരിത്രപരമായ കരാർ, ഇന്ത്യക്ക് പുതിയ സാധ്യതകൾ.",
-  "what": "മുൻ ദൂതനായ വികാസ് സ്വരൂപ് പറഞ്ഞു, ഒമ്പത് മാസത്തിനുള്ളിൽ ഒപ്പുവെച്ച ഈ കരാർ ചരിത്രപരമാണ്. കാനഡയിൽ ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 നിർണായക ഖനിജങ്ങൾ ഉണ്ട്.",
-  "why": "ഈ ഖനിജങ്ങൾ ഇന്ത്യയുടെ ടെക്, ഹരിത ഊർജ മേഖലകൾക്ക് സഹായകരമാകും; യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾക്കായി ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "IndiaCanada",
-   "വ്യാപാരം",
-   "ക്രിട്ടിക്കൽമിനറലുകൾ",
-   "യുവാക്കൾ",
-   "അവസരം"
-  ],
-  "say": "34 പ്രധാന ഖനിജങ്ങൾക്കുള്ള ചരിത്രപരമായ കരാർ, ഇന്ത്യക്ക് പുതിയ സാധ്യതകൾ. മുൻ ദൂതനായ വികാസ് സ്വരൂപ് പറഞ്ഞു, ഒമ്പത് മാസത്തിനുള്ളിൽ ഒപ്പുവെച്ച ഈ കരാർ ചരിത്രപരമാണ്. കാനഡയിൽ ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 നിർണായക ഖനിജങ്ങൾ ഉണ്ട്. ഈ ഖനിജങ്ങൾ ഇന്ത്യയുടെ ടെക്, ഹരിത ഊർജ മേഖലകൾക്ക് സഹായകരമാകും. യുവാക്കൾക്ക് പുതിയ അവസരങ്ങൾക്കായി ഇത് ശ്രദ്ധിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "IndiaCanada",
-   "trade",
-   "criticalminerals",
-   "youth",
-   "opportunity"
-  ],
-  "beats": {
-   "cover": "CANADA MINERALS UNLOCKED",
-   "cover_accent": "MINERALS",
-   "beats": [
-    {
-     "title": "WHAT'S THE DEAL?",
-     "accent": "DEAL",
-     "query": "handshake agreement",
-     "en": "A trade pact between India and Canada was sealed in just nine months.",
-     "ml": "India-Canada ഇടപാട് വെറും ഒന്‍പത് മാസത്തില്‍ ഒപ്പിട്ടു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "clock fast",
-     "en": "But actually, it’s not just any deal – it opens access to 34 critical minerals that India desperately needs.",
-     "ml": "പക്ഷേ, ഇത് സാധാരണ കരാറല്ല – ഇന്ത്യക്ക് ആവശ്യമുള്ള 34 പ്രധാന ഖനിജങ്ങളിലേക്ക് പ്രവേശനം തുറക്കുന്നു."
-    },
-    {
-     "title": "34 VITAL MINERALS",
-     "accent": "VITAL",
-     "query": "mineral mine",
-     "en": "Canada holds 34 minerals essential for tech, batteries and green energy, from lithium to rare earths.",
-     "ml": "കാനഡില്‍ ലിഥിയം, റെര്‍ എര്‍ത്ത് തുടങ്ങിയ 34 പ്രധാന ഖനിജങ്ങള്‍ ഉണ്ട്, ടെക്, ബാറ്ററി, ഗ്രീന്‍ എനര്‍ജി എന്നിവയ്ക്ക് അനിവാര്യമായവ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young tech",
-     "en": "These resources can power India’s smartphones, electric cars and renewable projects, creating jobs for the next generation.",
-     "ml": "ഈ ഖനിജങ്ങള്‍ ഇന്ത്യയുടെ സ്മാര്‍ട്ട്‌ഫോണ്‍, ഇ‑കാര്‍, പുതുക്കാവുന്ന ഊര്‍ജ്ജം എന്നിവയ്ക്ക് ഊര്‍ജം നല്‍കും, പുതിയ തലമുറയ്ക്ക് ജോലികള്‍ സൃഷ്ടിക്കും."
-    },
-    {
-     "title": "YOUR FUTURE",
-     "accent": "FUTURE",
-     "query": "students career",
-     "en": "So keep an eye on this deal – it could mean new internships, startups and UPI‑powered innovations for you.",
-     "ml": "അതിനാല്‍ ഈ കരാറിനെ ശ്രദ്ധിക്കുക – ഇത് നിങ്ങള്‍ക്ക് പുതിയ ഇന്റേണ്‍ഷിപ്പ്, സ്റ്റാര്‍ട്ടപ്പ്, UPI‑പവര്‍ഡ് നവീകരണങ്ങള്‍ എന്നിവയുടെ അവസരം നല്‍കും."
     }
    ],
    "ml_ok": true

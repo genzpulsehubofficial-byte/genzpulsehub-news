@@ -1,0 +1,89 @@
+{
+ "id": "42a7c629ad0d",
+ "created": "2026-12-18T02:38:10+05:30",
+ "category": "jobs",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Court Orders BMC To Match Job",
+  "hook": "Pharmacy graduate offered sweeper's post, court intervenes",
+  "what": "A pharmacy graduate was offered a sweeper's post by the BMC. The Bombay High Court has directed the BMC to appoint her to a suitable post. The appointment must be made within two weeks.",
+  "why": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
+  "tags": [
+   "job rights",
+   "education matters",
+   "career guidance"
+  ]
+ },
+ "ml": {
+  "headline": "കോടതി ബിഎംസിയോട് യോഗ്യതയ്ക്ക് അനുസരിച്ച് ജോലി നൽകാൻ നിർദ്ദേശിച്ചു",
+  "hook": "ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചതിൽ കോടതി ഇടപെടുന്നു.",
+  "what": "ബിഎംസി ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചു. ബോംബെ ഹൈക്കോടതി ബിഎംസിയോട് 2 ആഴ്ചയ്ക്കുള്ളിൽ അവരെ യോഗ്യതയുള്ള ഒരു ജോലിക്ക് നിയമിക്കാൻ നിർദ്ദേശിച്ചു.",
+  "why": "വിദ്യാഭ്യാസ യോഗ്യതയ്ക്കനുസരിച്ച് ജോലികൾ നൽകുന്നത് സംബന്ധിച്ച് ഈ കാര്യം പ്രധാനമാണ്. ജോലികൾക്ക് അപേക്ഷിക്കുമ്പോൾ യുവ ഇന്ത്യക്കാർ തങ്ങളുടെ അവകാശങ്ങൾ അറിഞ്ഞിരിക്കണം.",
+  "tags": [
+   "ജോലി അവകാശങ്ങൾ",
+   "വിദ്യാഭ്യാസം പ്രധാനം",
+   "കരിയർ മാർഗ്ഗനിർദ്ദേശം"
+  ],
+  "say": "ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചതിൽ കോടതി ഇടപെട്ടു. ബിഎംസി ഒരു ഫാർമസി ബിരുദധാരിയെ വൃത്തിയാളി ജോലിക്ക് നിയമിച്ചു. ബോംബെ ഹൈക്കോടതി ബിഎംസിയോട് 2 ആഴ്ചയ്ക്കുള്ളിൽ അവരെ യോഗ്യതയുള്ള ഒരു ജോലിക്ക് നിയമിക്കാൻ നിർദ്ദേശിച്ചു. വിദ്യാഭ്യാസ യോഗ്യതയ്ക്കനുസരിച്ച് ജോലികൾ നൽകുന്നത് സംബന്ധിച്ച് ഈ കാര്യം പ്രധാനമാണ്. ജോലികൾക്ക് അപേക്ഷിക്കുമ്പോൾ യുവ ഇന്ത്യക്കാർ തങ്ങളുടെ അവകാശങ്ങൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "job rights",
+   "education matters",
+   "career guidance"
+  ]
+ },
+ "beats": {
+  "cover": "SWEEPER OR PHARMACIST",
+  "cover_accent": "PHARMACIST",
+  "beats": [
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "job interview hall",
+    "en": "A pharmacy graduate was offered a sweeper's post by the BMC. This is not what she expected after graduating.",
+    "ml": "BMC, pharmacy graduate sweeper post offer cheythu, athu avar expect cheythathu illa."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "court building exterior",
+    "en": "But actually, the Bombay High Court intervened in this matter. The court directed the BMC to appoint her to a suitable post.",
+    "ml": "Pakshe, Bombay High Court ithu matteril intervention cheythu, BMC avarke suitable postil appoint cheyyan direct cheythu."
+   },
+   {
+    "title": "THE RULING",
+    "accent": "RULING",
+    "query": "judge gavel down",
+    "en": "The appointment must be made within two weeks. This ruling shows that the court values educational qualifications.",
+    "ml": "Appointment 2 weeks akalam cheyyanam, enna court educational qualificationine value cheyyunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students looking at iPhone",
+    "en": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
+    "ml": "Ithu important aanu, educational qualificationine thalli job allocation affect cheyyunnu, young Indians job apply cheyyum pothu avare adhikarangal arinjikkukayyaa."
+   },
+   {
+    "title": "YOUR RIGHTS",
+    "accent": "RIGHTS",
+    "query": "UPI payment on app",
+    "en": "As a young Indian, it's essential to know your rights when applying for jobs. You have the right to a job that matches your qualifications.",
+    "ml": "Ningal young Indian aanu, job apply cheyyum pothu adhikarangal arinjikkukayyaa, qualificationine thalli job avarkku right undu."
+   },
+   {
+    "title": "STAY AWARE",
+    "accent": "AWARE",
+    "query": "students in library",
+    "en": "Stay aware of your rights and the laws that protect you. This will help you make informed decisions when applying for jobs.",
+    "ml": "Adhikarangalum, ningal protect cheyyunna laws um arinjikkukayyaa, job apply cheyyum pothu informed decisions edukkum ithu sahayikkum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

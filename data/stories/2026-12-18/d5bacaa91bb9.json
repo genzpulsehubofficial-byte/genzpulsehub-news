@@ -1,0 +1,85 @@
+{
+ "id": "d5bacaa91bb9",
+ "created": "2026-12-18T02:38:57+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0s4LU9kRG85bHRBRU5hYXlpdk5rSEd1cFd1NDJLRDI5SHFJZTFCaGtxZS1GdE1LQWdfYVlvS1N6ZVFRV0pYX2NqZWNlNXRvc01YeVpvWUhaQm5KUTcwZW41MHY2bUJQNzRPY3FXcEdfbjB2Zk5tbG4zQWtDanVwSXNlaHl5UlQ0SlJBazBaai01RGVQWjMzMU1JaGowZUswY3BQRU5lVXlsTVROV0tNREdnRGdMMmcyWXFBVGFjYzU4OHFlNm9CWUt1dTlQR3hsQ1o5NE1LSdIB3AFBVV95cUxQVk9nTVFMSmc0V3djZXJhOTAydGVzazhPa3BhVHY2ekNiLXlLZWw0TlBGSUlMRTd2elFwaWJyUGpydm9MZDBiT0o5T0hjNjF1Z1NtQnhydkZGMWoxZm41R0dUeTNwcm1wbXllYXp5dUtaVnVsU1VFZ3NnTkZBNkQ0R3FxeldwalpNeGM4LXB4SVdyUFFXd2NhOEktaEl1alYtWnQzeUE1bFVJenlpVWlSRUxOeHFmTmY4bDN6aUpyUk84RXhad3Jfdl8ydWtzMzJueXNKdzhfMkhIV2Y0?oc=5",
+ "source_count": 2,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Mahesh Babu's Son Reviews Avengers",
+  "hook": "A young celeb's honest take on the latest Avengers movie",
+  "what": "Mahesh Babu's son watched Avengers: Doomsday and shared his review. He gave the movie 2.5 stars. He expressed disappointment at waking up early for the film.",
+  "why": "The review is making waves online, giving young Indians a glimpse into the opinions of a celebrity kid. It's a reminder that everyone has their own take on the latest movies",
+  "tags": [
+   "Avengers",
+   "Movie Review",
+   "Celeb Kid",
+   "Entertainment"
+  ]
+ },
+ "ml": {
+  "headline": "മഹേഷ് ബാബുവിന്റെ മകൻ അവലോകനം ചെയ്യുന്നു അവെഞ്ചേഴ്സ്",
+  "hook": "ഒരു പ്രശസ്ത കുട്ടിയുടെ ആകർഷകമായ അഭിപ്രായം ഏറ്റവും പുതിയ അവെഞ്ചേഴ്സ് സിനിമയെക്കുറിച്ച്",
+  "what": "മഹേഷ് ബാബുവിന്റെ മകൻ അവെഞ്ചേഴ്സ്: എന്തുകൊണ്ട് ഡൂംസ്ഡേ കാണണം. സിനിമയ്ക്ക് 2.5 നക്ഷത്രങ്ങൾ നൽകി. ചിത്രത്തിനായി അദ്ദേഹം അകലെ എഴുന്നേറ്റതിൽ നിരാശനായി",
+  "why": "അഭിപ്രായം ഓൺലൈനിൽ ചർച്ച ചെയ്യപ്പെടുന്നു. ഒരു പ്രശസ്ത കുട്ടിയുടെ അഭിപ്രായത്തെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് ഒരു കാഴ്ചപ്പാട് നൽകുന്നു. ഓരോരുത്തരുടേയും പുതിയ സിനിമകളെക്കുറിച്ചുള്ള അഭിപ്രായം വ്യത്യസ്തമാണ്",
+  "tags": [
+   "അവെഞ്ചേഴ്സ്",
+   "സിനിമാ അവലോകനം",
+   "പ്രശസ്ത കുട്ടി",
+   "വിനോദം"
+  ],
+  "say": "മഹേഷ് ബാബുവിന്റെ മകൻ, അവെഞ്ചേഴ്സ് സിനിമ കണ്ടു. സിനിമയ്ക്ക് 2.5 നക്ഷത്രങ്ങൾ നൽകി. എന്തുകൊണ്ട് ഡൂംസ്ഡേ കാണണം. അവെഞ്ചേഴ്സ് സിനിമയെക്കുറിച്ച് അദ്ദേഹത്തിന്റെ അഭിപ്രായം ഓൺലൈനിൽ ചർച്ച ചെയ്യപ്പെടുന്നു. യുവ ഇന്ത്യക്കാർക്ക് ഒരു കാഴ്ചപ്പാട് നൽകുന്നു. ഓരോരുത്തരുടേയും പുതിയ സിനിമകളെക്കുറിച്ചുള്ള അഭിപ്രായം വ്യത്യസ്തമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "Movie Review",
+   "Celeb Kid",
+   "Entertainment"
+  ]
+ },
+ "beats": {
+  "cover": "YOUNG CELEB REVIEW",
+  "cover_accent": "REVIEW",
+  "beats": [
+   {
+    "title": "CELEB KID REVIEW",
+    "accent": "KID",
+    "query": "young boy watching movie",
+    "en": "A young celeb's honest take on the latest Avengers movie is making waves online. Mahesh Babu's son shared his review of Avengers: Doomsday.",
+    "ml": "Oru young celebinte honest take Avengers movie online il wave ularthiyirikkunnu. Mahesh Babu son Avengers: Doomsday review share cheythu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "movie rating on screen",
+    "en": "But actually, his review was not all positive, giving the movie 2.5 stars.",
+    "ml": "Pakshe actually, avarude review positive alla, movie 2.5 stars koduthu."
+   },
+   {
+    "title": "THE REVIEW",
+    "accent": "REVIEW",
+    "query": "boy waking up early",
+    "en": "He expressed disappointment at waking up early for the film, which is relatable to many.",
+    "ml": "Avar film kandappo early wake up cheythathu, athu manyarke relatable aanu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing movie",
+    "en": "The review is a reminder that everyone has their own take on the latest movies.",
+    "ml": "Review oru reminder aanu, ellenicke ulla take undu latest movies."
+   },
+   {
+    "title": "YOUR TAKE",
+    "accent": "TAKE",
+    "query": "young people watching movie",
+    "en": "So, what's your take on the latest Avengers movie?",
+    "ml": "Ente take enna latest Avengers movie?"
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "832d6c89feeb",
+ "created": "2026-12-18T02:36:38+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/world-news/video-a-bow-and-a-saulte-as-pm-modi-meets-giorgia-meloni-in-brussels-12479663#publisher=newsstand",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "PM Modi greets Italy's Meloni in Brussels",
+  "hook": "World leaders caught on camera sharing a formal salute.",
+  "what": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni in Brussels. The two leaders exchanged a brief bow and salute during a public appearance.",
+  "why": "Such diplomatic meetings shape India’s global ties, influencing trade and travel opportunities for youth. Stay tuned for any policy updates that could affect study or work abroad.",
+  "tags": [
+   "Modi",
+   "Meloni",
+   "Brussels",
+   "Diplomacy",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "പ്രധാനമന്ത്രി മോഡി ബ്രസ്സല്സിൽ മെലോണിയെ അഭിവാദ്യം ചെയ്തു",
+  "hook": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു.",
+  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി എന്നിവരെ ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ഒരു ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി.",
+  "why": "ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. ഏതെങ്കിലും നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "മോഡി",
+   "മെലോണി",
+   "ബ്രസ്സല്സ്",
+   "കൂട്ടുകാഴ്ച",
+   "ഇന്ത്യ"
+  ],
+  "say": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു. പ്രധാനമന്ത്രി മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി. ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Modi",
+   "Meloni",
+   "Brussels",
+   "Diplomacy",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA‑ITALY DIPLOMACY IN ACTION",
+  "cover_accent": "DIPLOMACY",
+  "beats": [
+   {
+    "title": "WHO SAW THIS?",
+    "accent": "WHO",
+    "query": "world leaders",
+    "en": "Did you spot two world leaders sharing a formal salute in Brussels?",
+    "ml": "നിങ്ങൾ ബ്രസ്സൽസിൽ രണ്ട് ലോക നേതാക്കൾ ഒരു ഔപചാരിക സല്യൂട്ട് പങ്കിടുന്നത് കണ്ടോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "political handshake",
+    "en": "But actually, it wasn’t a handshake – it was a brief bow and salute.",
+    "ml": "പക്ഷേ, അത് ഹാൻഡ്‌ഷേക്ക് അല്ല – ഒരു ചുരുങ്ങിയ വണക്കം, സല്യൂട്ട് ആയിരുന്നു."
+   },
+   {
+    "title": "MEETING DETAILS",
+    "accent": "MEETING",
+    "query": "Modi Meloni",
+    "en": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni on the EU’s Brussels stage.",
+    "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയിലെ പ്രധാനമന്ത്രി ജിയോർജിയ മെലോനി, യൂറോപ്യൻ യൂണിയന്റെ ബ്രസ്സൽസ് വേദിയിൽ കൂടിക്കാഴ്ച നടത്തി."
+   },
+   {
+    "title": "SYMBOLIC GESTURE",
+    "accent": "SYMBOLIC",
+    "query": "bow salute",
+    "en": "The two leaders exchanged a short bow and a crisp salute, a sign of mutual respect in diplomacy.",
+    "ml": "രണ്ട് നേതാക്കൾ ചുരുങ്ങിയ വണക്കം, കൃത്യമായ സല്യൂട്ട് നൽകി, ഇത് കൂട്ട്‌ബന്ധത്തിൽ പരസ്പര ബഹുമാനത്തിന്റെ അടയാളം."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "youth travel",
+    "en": "Such meetings pave the way for trade deals and student exchange programmes, opening doors for Indian teens to study or work abroad.",
+    "ml": "ഇത്തരത്തിലുള്ള കൂടിക്കാഴ്ചകൾ വ്യാപാര കരാറുകളും വിദ്യാർത്ഥി എക്സ്ചേഞ്ച് പ്രോഗ്രാമുകളും സൃഷ്ടിക്കുന്നു, ഇന്ത്യയിലെ യുവാക്കൾക്ക് വിദേശത്ത് പഠിക്കാനും ജോലി ചെയ്യാനും പുതിയ വഴികൾ തുറക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

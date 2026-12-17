@@ -1,0 +1,85 @@
+{
+ "id": "eb00cd32db44",
+ "created": "2026-12-18T02:37:26+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Filmfare",
+ "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWdZOFJndG1SOG84Vm5zazI4WENsXzdzSzl6NUhqUF9EZkpRT3diRXgtWDVYWmZPZlpMdGJveGNFbjBMNDloWURHcDJvcHlrckZDdTR2ZE5rWXNQc1lVR0N6dGI1eWMxSVVDWWFFWkZNaHhfZEU0d9IBfkFVX3lxTE9ieW9McHQycFJqN2xGVWEyTDQxcHdONktjOEV4cEt3WHhEYWVNRWtzSThQWlZheVBrMFNsNzVNdkpPd3hYS1Bzb1h2QWl3ZTFkeGIza3RQRG5xNVQxa0pQWlJ4R0VpUnZQM1k5RkJ4cDBkTVFGQ2RLN0lubVdPQQ?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Stars Shine at Filmfare OTT Awards",
+  "hook": "Big wins and glamorous red carpet appearances at the Filmfare OTT Awards",
+  "what": "The Filmfare OTT Awards 2026 took place with several stars in attendance. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit. The event saw a glamorous red carpet walk by various celebrities.",
+  "why": "The awards recognize outstanding work in the OTT space, which is increasingly popular among young Indians. Fans can check out the full winners list to see who took home the coveted awards.",
+  "tags": [
+   "Filmfare",
+   "OTT Awards",
+   "Bollywood",
+   "Red Carpet"
+  ]
+ },
+ "ml": {
+  "headline": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ: താരങ്ങളുടെ ജയം",
+  "hook": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ താരങ്ങളുടെ വിജയവും റെഡ് കാർപെറ്റിലെ പ്രത്യക്ഷപ്പെടൽക്കളും",
+  "what": "2026-ൽ നടന്ന ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് തുടങ്ങിയ പ്രശസ്ത വ്യക്തികൾ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ നിരവധി സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു.",
+  "why": "ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കുന്നതിനായി അവാർഡുകൾ നൽകുന്നു, ഇത് യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. പ്രേക്ഷകർക്ക് എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
+  "tags": [
+   "ഫിലിംഫെയർ",
+   "ഒടിടി അവാർഡുകൾ",
+   "ബോളിവുഡ്",
+   "റെഡ് കാർപെറ്റ്"
+  ],
+  "say": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ 2026-ൽ നടന്നു. നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് എന്നിവർ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു. ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കാൻ അവാർഡുകൾ നൽകുന്നു. യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "Filmfare",
+   "OTT Awards",
+   "Bollywood",
+   "Red Carpet"
+  ]
+ },
+ "beats": {
+  "cover": "STARS SHINE BRIGHT",
+  "cover_accent": "STARS",
+  "beats": [
+   {
+    "title": "BIG WINNERS",
+    "accent": "WINNERS",
+    "query": "red carpet arrivals",
+    "en": "The Filmfare OTT Awards 2026 saw big wins and glamorous red carpet appearances. Several stars were in attendance.",
+    "ml": "Filmfare OTT Awards 2026, perum azhakkamulla red carpet pradarshanangal, neritta nakshatrarkkum undu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "celebrities holding awards",
+    "en": "But actually, the awards recognize outstanding work in the OTT space. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit.",
+    "ml": "Pinne, OTT vyavasayatthe utsahamulla prathibhaye puraskarangal, Aryan Khan, Madhuri Dixit, pole ullavarkkum puraskarangal undu."
+   },
+   {
+    "title": "WHO WON",
+    "accent": "WON",
+    "query": "awards show audience",
+    "en": "The event saw a glamorous red carpet walk by various celebrities. Fans can check out the full winners list to see who took home the awards.",
+    "ml": "Ivanalla puraskarangal vannu, neritta celebrities um red carpet il walk cheythu, fansine full winners list kananam, avar ethu puraskarangal vannathe kananam."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians using iPhone",
+    "en": "The awards matter because the OTT space is increasingly popular among young Indians. It recognizes outstanding work in this space.",
+    "ml": "Young Indians, OTT space perum prasiddhamanu, ivalude puraskarangal, utsahamulla prathibhaye puraskarikkunnu, athu kolum."
+   },
+   {
+    "title": "CHECK IT OUT",
+    "accent": "OUT",
+    "query": "UPI payment on app",
+    "en": "So, check out the full winners list to see who won the coveted awards. You can watch your favorite shows on OTT platforms using the app.",
+    "ml": "Ningalkku full winners list kanan, avar ethu puraskarangal vannathe kananam, ningalde favourite shows OTT platforms il app il cheythu kandonnu."
+   }
+  ],
+  "ml_ok": false
+ }
+}
