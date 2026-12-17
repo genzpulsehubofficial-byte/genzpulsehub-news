@@ -1,0 +1,46 @@
+{
+ "id": "ab3983373de4",
+ "created": "2026-12-17T19:12:19+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/hooliganism-ed-takes-mobile-phone-after-finding-nothing-in-raid-says-cpms-kk-ragesh-vgj67wfz",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "ED raid in Kannur ends with only a phone seized",
+  "hook": "A lengthy anti-corruption raid turned up just a mobile phone.",
+  "what": "The Enforcement Directorate carried out a several‑hour raid in Kannur, Kerala, linked to plans for an Argentina football team and Lionel Messi's visit. The agency said it found no incriminating material and took away only a mobile phone.",
+  "why": "Such raids raise questions about the use of investigative powers, which can affect public trust. Stay updated on local political developments.",
+  "tags": [
+   "Kerala",
+   "EDraid",
+   "politics",
+   "Messi",
+   "Kannur"
+  ]
+ },
+ "ml": {
+  "headline": "ED റെയ്ഡ് കണ്ണൂരിൽ; കിട്ടിയത് ഒരു മൊബൈൽ ഫോൺ മാത്രം!",
+  "hook": "മണിക്കൂറുകളോളം നീണ്ടുനിന്ന പരിശോധന, പക്ഷേ അവസാനം കിട്ടിയത് വെറുമൊരു മൊബൈൽ ഫോൺ മാത്രം.",
+  "what": "കേരളത്തിലെ കണ്ണൂരിൽ Argentina ഫുട്ബോൾ ടീമും Lionel Messi-യും സന്ദർശിച്ചതുമായി ബന്ധപ്പെട്ട് ED റെയ്ഡ് നടത്തി. എന്നാൽ പരിശോധനയിൽ പ്രത്യേകമായി ഒന്നും കണ്ടെത്താനായില്ല, ഒരു മൊബൈൽ ഫോൺ മാത്രമാണ് എടുത്തത്.",
+  "why": "ഇത്തരത്തിലുള്ള റെയ്ഡുകൾ അധികാരം ദുരുപയോഗം ചെയ്യുന്നു എന്ന സംശയങ്ങൾക്കും പൊതുജന വിശ്വാസം കുറയാനും കാരണമായേക്കാം. സംസ്ഥാന രാഷ്ട്രീയത്തിലെ ഇത്തരം മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "കേരളം",
+   "EDറെയ്ഡ്",
+   "രാഷ്ട്രീയം",
+   "മെസ്സി",
+   "കണ്ണൂർ"
+  ],
+  "say": "മണിക്കൂറുകളോളം നീണ്ടുനിന്ന പരിശോധന. ഒടുവിൽ കിട്ടിയത് വെറുമൊരു മൊബൈൽ ഫോൺ മാത്രം! കണ്ണൂരിൽ Argentina ഫുട്ബോൾ ടീമും Lionel Messi-യും വന്നതുമായി ബന്ധപ്പെട്ട് ED റെയ്ഡ് നടത്തിയിരുന്നു. പക്ഷേ, പരിശോധനയിൽ ഒന്നും കിട്ടിയില്ല. ഒരു മൊബൈൽ ഫോൺ മാത്രമാണ് എടുത്തത്. ഇത്തരം റെയ്ഡുകൾ അധികാരം ദുരുപയോഗം ചെയ്യുന്നു എന്ന സംശയങ്ങൾക്കും ജനങ്ങൾക്കിടയിൽ വിശ്വാസം കുറയാനും കാരണമായേക്കാം. രാഷ്ട്രീയത്തിലെ ഇത്തരം കാര്യങ്ങൾ നമ്മൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "EDraid",
+   "politics",
+   "Messi",
+   "Kannur"
+  ]
+ }
+}

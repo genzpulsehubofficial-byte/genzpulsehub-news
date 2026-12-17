@@ -1,5 +1,110 @@
 [
  {
+  "id": "bda31ed872b3",
+  "created": "2026-12-17T19:12:05+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Mashable India",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYld6TTdwUlZIXzhVb2MxY3FMUXROMmQ0dnZMVE9yQjlkR3pMS2N1VmN4LWFucHFYUnQ5ekJRSnB1a2w0M2RHMXVKMFYzTzJwaHd5MlRvZmduOEJHVGdIRUpBOUh4WUdWSk1NWGluUGVraGh3dXpqS3ZIMWJOZUFHQ2M2bU1vMUNKb3Y3MFQwQXR2TW1JNG1vUkRXNGFQckRCSXZac3ZFWjdvMkc1YWhkRTlfSGgtaXZVSXRmWjFsNFIyaGJxdzVld3pIbU43b1U1VHJHTi1tMk8?oc=5",
+  "headline": "ഈ ആഴ്ച നാല് പുതിയ OTT ഷോകൾ",
+  "hook": "മിഥ്യാ കഥകളിൽ നിന്ന് ആക്ഷൻ വരെ, സ്ട്രീം ചെയ്യാൻ തയ്യാറാവൂ.",
+  "what": "Ramayana, Call Me Bae 2, Doomsday Avengers, O.M: Operation Mole എന്നിവ ഡിസംബർ 17‑20 വരെ OTT പ്ലാറ്റ്ഫോംമുകളിൽ പുറത്തിറങ്ങും. ഇതിൽ പുരാണം, റൊമാൻസ് കോമഡി സീക്വൽ, സൂപ്പർഹീറോ ആക്ഷൻ, സ്പൈ ഡ്രാമ ഉൾപ്പെടുന്നു.",
+  "why": "വൈവിധ്യമാർന്ന ജനറുകൾക്ക് പുതിയ ബിംജിംഗ് ഓപ്ഷനുകൾ ലഭിക്കുന്നു. നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പിൽ ഇവ ചേർക്കൂ.",
+  "tags": [
+   "OTT",
+   "പുതിയറിലീസ്",
+   "സ്റ്റ്രീമിംഗ്",
+   "ജനറേഷൻZ",
+   "ബിംജ്"
+  ],
+  "say": "മിഥ്യാ കഥകളിൽ നിന്ന് ആക്ഷൻ വരെ, സ്ട്രീം ചെയ്യാൻ തയ്യാറാവൂ. Ramayana, Call Me Bae 2, Doomsday Avengers, O.M: Operation Mole എന്നിവ ഡിസംബർ 17‑20 വരെ OTT പ്ലാറ്റ്ഫോംമുകളിൽ പുറത്തിറങ്ങും. ഇതിൽ പുരാണം, റൊമാൻസ് കോമഡി സീക്വൽ, സൂപ്പർഹീറോ ആക്ഷൻ, സ്പൈ ഡ്രാമ ഉൾപ്പെടുന്നു. വൈവിധ്യമാർന്ന ജനറുകൾക്ക് പുതിയ ബിംജിംഗ് ഓപ്ഷനുകൾ ലഭിക്കുന്നു. നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പിൽ ഇവ ചേർക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "OTT",
+   "newreleases",
+   "streaming",
+   "GenZ",
+   "binge"
+  ],
+  "beats": {
+   "cover": "THIS WEEK'S OTT BLAST",
+   "cover_accent": "OTT",
+   "beats": [
+    {
+     "title": "WHAT'S DROPPING?",
+     "accent": "WHAT'S",
+     "query": "streaming icons",
+     "en": "Four brand‑new OTT series drop this week.",
+     "ml": "ഈ ആഴ്ച നാല് പുതിയ OTT സീരീസ് വരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mythology epic",
+     "en": "First, a fresh take on the ancient Ramayana.",
+     "ml": "ആദ്യമായി, പുരാതന രാമായണത്തെ ആധുനികമായി പുനർവ്യാഖ്യാനിക്കുന്ന ഒരു സീരീസ്."
+    },
+    {
+     "title": "ROM‑COM RETURN",
+     "accent": "ROM‑COM",
+     "query": "couple laughing",
+     "en": "Next, Call Me Bae 2 returns with a cheeky rom‑com sequel.",
+     "ml": "പിന്നെ, Call Me Bae 2 കൊണ്ടുവരുന്ന ചലച്ചിത്രം പോലെ രസകരമായ റോമാൻസ്‑കോമഡി സീക്വൽ."
+    },
+    {
+     "title": "SUPERHERO SHOWDOWN",
+     "accent": "SUPERHERO",
+     "query": "city explosion",
+     "en": "Then, Doomsday Avengers brings high‑octane superhero action.",
+     "ml": "തുടർന്ന്, Doomsday Avengers എന്നത് ഉയർന്ന ആക്ഷൻ സൂപ്പർഹീറോ കഥയാണ്."
+    },
+    {
+     "title": "SPY DRAMA ALERT",
+     "accent": "SPY",
+     "query": "silhouette spy",
+     "en": "Finally, O.M: Operation Mole serves a gritty spy drama.",
+     "ml": "അവസാനമായി, O.M: Operation Mole എന്നത് കടുത്ത സ്പൈ ഡ്രാമയാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching",
+     "en": "All four give Gen Z fresh binge‑watch options, so add them to your watchlist now.",
+     "ml": "ഇവയെല്ലാം ജെന്‍റെ‑Z‑ക്ക് വിവിധ ജാനറുകളിൽ പുതിയ ബിംജി‑വാച്ച് ഓപ്ഷനുകൾ നൽകുന്നു, അതിനാൽ നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പ് തുറന്ന് വാച്ച്ലിസ്റ്റിൽ ചേർക്കൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ab3983373de4",
+  "created": "2026-12-17T19:12:19+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/hooliganism-ed-takes-mobile-phone-after-finding-nothing-in-raid-says-cpms-kk-ragesh-vgj67wfz",
+  "headline": "ED റെയ്ഡ് കണ്ണൂരിൽ; കിട്ടിയത് ഒരു മൊബൈൽ ഫോൺ മാത്രം!",
+  "hook": "മണിക്കൂറുകളോളം നീണ്ടുനിന്ന പരിശോധന, പക്ഷേ അവസാനം കിട്ടിയത് വെറുമൊരു മൊബൈൽ ഫോൺ മാത്രം.",
+  "what": "കേരളത്തിലെ കണ്ണൂരിൽ Argentina ഫുട്ബോൾ ടീമും Lionel Messi-യും സന്ദർശിച്ചതുമായി ബന്ധപ്പെട്ട് ED റെയ്ഡ് നടത്തി. എന്നാൽ പരിശോധനയിൽ പ്രത്യേകമായി ഒന്നും കണ്ടെത്താനായില്ല, ഒരു മൊബൈൽ ഫോൺ മാത്രമാണ് എടുത്തത്.",
+  "why": "ഇത്തരത്തിലുള്ള റെയ്ഡുകൾ അധികാരം ദുരുപയോഗം ചെയ്യുന്നു എന്ന സംശയങ്ങൾക്കും പൊതുജന വിശ്വാസം കുറയാനും കാരണമായേക്കാം. സംസ്ഥാന രാഷ്ട്രീയത്തിലെ ഇത്തരം മാറ്റങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "കേരളം",
+   "EDറെയ്ഡ്",
+   "രാഷ്ട്രീയം",
+   "മെസ്സി",
+   "കണ്ണൂർ"
+  ],
+  "say": "മണിക്കൂറുകളോളം നീണ്ടുനിന്ന പരിശോധന. ഒടുവിൽ കിട്ടിയത് വെറുമൊരു മൊബൈൽ ഫോൺ മാത്രം! കണ്ണൂരിൽ Argentina ഫുട്ബോൾ ടീമും Lionel Messi-യും വന്നതുമായി ബന്ധപ്പെട്ട് ED റെയ്ഡ് നടത്തിയിരുന്നു. പക്ഷേ, പരിശോധനയിൽ ഒന്നും കിട്ടിയില്ല. ഒരു മൊബൈൽ ഫോൺ മാത്രമാണ് എടുത്തത്. ഇത്തരം റെയ്ഡുകൾ അധികാരം ദുരുപയോഗം ചെയ്യുന്നു എന്ന സംശയങ്ങൾക്കും ജനങ്ങൾക്കിടയിൽ വിശ്വാസം കുറയാനും കാരണമായേക്കാം. രാഷ്ട്രീയത്തിലെ ഇത്തരം കാര്യങ്ങൾ നമ്മൾ അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "EDraid",
+   "politics",
+   "Messi",
+   "Kannur"
+  ]
+ },
+ {
   "id": "0d9098c0c98f",
   "created": "2026-12-17T09:55:52+05:30",
   "category": "entertainment",
@@ -1712,58 +1817,6 @@
    "India",
    "SriLanka",
    "ODI"
-  ]
- },
- {
-  "id": "6410f094e7b0",
-  "created": "2026-12-13T21:20:57+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSXJFR3JLTlRMYnd5LThKZDB6dXdDTkI4clJHLU5hQWF1NGFmUlpBMmtlaGpORXUxRGVxMEl6OE1Hc2ZBS3hERDJmaU5XSjlLdDlTNGF4eVA4bHptRzdKR01SVFFCZm9nQU03b0pUYldkek8tRk83VjhkSkZsYXotZ1FkSy0xNzN6N2pPVWNCQTlOSm9IamxrY1JFakMyZmYtbm83RnZZSnNfVnRPby1KQm81SXRiSVhIWVd1NGp6U3hIOVhwQkQtZkxlYVRzNlJsMVRYZWNWdldlaWRJcUZlNzhQalk3ZGtHbTRn?oc=5",
-  "headline": "സിനിമ നിയമപരമായ ബുദ്ധിമുട്ടിലേക്ക്",
-  "hook": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു.",
-  "what": "ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ രണ്ട് സിനിമാ ചെയ്ഞ്ഞെടുപ്പുകൾക്കെതിരായി വിധിച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയുടെ പ്രദർശനത്തെക്കുറിച്ചാണ് ഇത്. ഈ വിധി സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു.",
-  "why": "ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
-  "tags": [
-   "സിനിമ",
-   "സിനിമകൾ",
-   "ഓസ്‌ട്രേലിയ",
-   "നിയമപരമായ കാര്യങ്ങൾ"
-  ],
-  "say": "ഓസ്‌ട്രേലിയയിൽ ഒരു സിനിമയുടെ പ്രദർശനം നിർത്തിവച്ചു. ദ കേരള സ്റ്റോറി എന്ന സിനിമയാണ് ചർച്ചയിൽ. ഓസ്‌ട്രേലിയയിലെ ഒരു ട്രിബ്യൂണൽ ഇതിനെക്കുറിച്ച് വിധിച്ചു. സിനിമയ്ക്ക് നിയമപരമായ ബുദ്ധിമുട്ട് സൃഷ്ടിച്ചു. ഗ്ലോബൽ സിനിമയിൽ താൽപ്പര്യമുള്ള യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനപ്പെട്ടതാണ്. സിനിമാ പ്രദർശനങ്ങളെ ചുറ്റിപ്പറ്റിയുള്ള നിയമപരമായ കാര്യങ്ങൾ മനസ്സിലാക്കുന്നതിന്റെ പ്രാധാന്യം ഇത് എടുത്തുകാണിക്കുന്നു.",
-  "ok": true,
-  "tags_en": [
-   "cinema",
-   "movies",
-   "Australia",
-   "legal issues"
-  ]
- },
- {
-  "id": "bec21f78fb12",
-  "created": "2026-12-13T21:21:41+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2ktUUJHTWRmRW9yNWdZNTB1dmwwNDlxTFl1dlVGa2YyMElNWmYwbzMtNEhKRktsaVYtcWYyNEh6ZGtCVE5uQUhLT29ib2FtR2szTGk3T3VVUVdIOC1Bc3d1MGJFX1YzdVZPS2FFckRJTzF3aExaRDNZelMtbjladWpxUUcxVV9ZSllFQ3ZtMlJiWkJVWHM2VGN4bUdxLWtvVkhmVURzWnlkbTE0a2lRRHF3eHYtanZWclNrbFRqTlB5X2ZPYnVLYktoX2dORTdtYWprQW92bExhdw?oc=5",
-  "headline": "MBBS വിദ്യാർത്ഥിയെ മർദ്ദിക്കുന്നു",
-  "hook": "കൊച്ചിയിൽ രാഗിംഗിന്റെ ഒരു ഞെട്ടുപിടിച്ച സംഭവം",
-  "what": "കൊച്ചിയിലെ ഒരു MBBS വിദ്യാർത്ഥിയെ മുതിർന്നവർ മർദ്ദിച്ചു. കേരളത്തിൽ Anti-Ragging Act പാസാക്കിയ അതേ ദിവസം തന്നെയാണ് സംഭവം നടന്നത്. വിദ്യാർത്ഥി മുതിർന്നവരുടെ രാഗിംഗിന് ഇരയായി.",
-  "why": "വിദ്യാർത്ഥികളുടെ സുരക്ഷ ഉറപ്പുവരുത്താൻ രാഗിംഗ് നിയമങ്ങൾ കഠിനമായി നടപ്പിലാക്കേണ്ടതിന്റെ ആവശ്യകത ഈ സംഭവം എടുത്തുകാണിക്കുന്നു. ഇന്ത്യൻ യുവാക്കൾക്ക് അവരുടെ അവകാശങ്ങളെക്കുറിച്ചും അവരെ സംരക്ഷിക്കുന്ന നിയമങ്ങളെക്കുറിച്ചും അറിവുണ്ടായിരിക്കണം.",
-  "tags": [
-   "രാഗിംഗ്",
-   "കേരളം",
-   "വിദ്യാർത്ഥി സുരക്ഷ",
-   "AntiRaggingAct"
-  ],
-  "say": "കൊച്ചിയിൽ ഒരു ദുരന്തം. ഒരു MBBS വിദ്യാർത്ഥിയെ മുതിർന്നവർ മർദ്ദിച്ചു. കേരളത്തിൽ Anti-Ragging Act പാസാക്കിയ അതേ ദിവസം തന്നെയാണ് ഇത് നടന്നത്. ഇത് വളരെ ദുഃഖകരമാണ്. വിദ്യാർത്ഥികളുടെ സുരക്ഷ ഉറപ്പുവരുത്താൻ, രാഗിംഗ് നിയമങ്ങൾ കഠിനമായി നടപ്പിലാക്കണം. നമ്മുടെ അവകാശങ്ങളും നിയമങ്ങളും നമുക്ക് അറിയാം.",
-  "ok": true,
-  "tags_en": [
-   "Ragging",
-   "Kerala",
-   "Student Safety",
-   "AntiRaggingAct"
   ]
  }
 ]

@@ -1,0 +1,95 @@
+{
+ "id": "bda31ed872b3",
+ "created": "2026-12-17T19:12:05+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Mashable India",
+ "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYld6TTdwUlZIXzhVb2MxY3FMUXROMmQ0dnZMVE9yQjlkR3pMS2N1VmN4LWFucHFYUnQ5ekJRSnB1a2w0M2RHMXVKMFYzTzJwaHd5MlRvZmduOEJHVGdIRUpBOUh4WUdWSk1NWGluUGVraGh3dXpqS3ZIMWJOZUFHQ2M2bU1vMUNKb3Y3MFQwQXR2TW1JNG1vUkRXNGFQckRCSXZac3ZFWjdvMkc1YWhkRTlfSGgtaXZVSXRmWjFsNFIyaGJxdzVld3pIbU43b1U1VHJHTi1tMk8?oc=5",
+ "source_count": 4,
+ "provider": "groq",
+ "en": {
+  "headline": "Four New OTT Shows Drop This Week",
+  "hook": "Stream the latest releases from mythic epics to action thrillers.",
+  "what": "Ramayana, Call Me Bae 2, Doomsday Avengers and O.M: Operation Mole are set to premiere on OTT platforms between December 17 and 20. The titles cover mythology, a romance‑comedy sequel, superhero action and spy drama.",
+  "why": "These releases give Gen Z fresh binge‑watch options across genres. Check your favorite streaming app and add them to your watchlist.",
+  "tags": [
+   "OTT",
+   "newreleases",
+   "streaming",
+   "GenZ",
+   "binge"
+  ]
+ },
+ "ml": {
+  "headline": "ഈ ആഴ്ച നാല് പുതിയ OTT ഷോകൾ",
+  "hook": "മിഥ്യാ കഥകളിൽ നിന്ന് ആക്ഷൻ വരെ, സ്ട്രീം ചെയ്യാൻ തയ്യാറാവൂ.",
+  "what": "Ramayana, Call Me Bae 2, Doomsday Avengers, O.M: Operation Mole എന്നിവ ഡിസംബർ 17‑20 വരെ OTT പ്ലാറ്റ്ഫോംമുകളിൽ പുറത്തിറങ്ങും. ഇതിൽ പുരാണം, റൊമാൻസ് കോമഡി സീക്വൽ, സൂപ്പർഹീറോ ആക്ഷൻ, സ്പൈ ഡ്രാമ ഉൾപ്പെടുന്നു.",
+  "why": "വൈവിധ്യമാർന്ന ജനറുകൾക്ക് പുതിയ ബിംജിംഗ് ഓപ്ഷനുകൾ ലഭിക്കുന്നു. നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പിൽ ഇവ ചേർക്കൂ.",
+  "tags": [
+   "OTT",
+   "പുതിയറിലീസ്",
+   "സ്റ്റ്രീമിംഗ്",
+   "ജനറേഷൻZ",
+   "ബിംജ്"
+  ],
+  "say": "മിഥ്യാ കഥകളിൽ നിന്ന് ആക്ഷൻ വരെ, സ്ട്രീം ചെയ്യാൻ തയ്യാറാവൂ. Ramayana, Call Me Bae 2, Doomsday Avengers, O.M: Operation Mole എന്നിവ ഡിസംബർ 17‑20 വരെ OTT പ്ലാറ്റ്ഫോംമുകളിൽ പുറത്തിറങ്ങും. ഇതിൽ പുരാണം, റൊമാൻസ് കോമഡി സീക്വൽ, സൂപ്പർഹീറോ ആക്ഷൻ, സ്പൈ ഡ്രാമ ഉൾപ്പെടുന്നു. വൈവിധ്യമാർന്ന ജനറുകൾക്ക് പുതിയ ബിംജിംഗ് ഓപ്ഷനുകൾ ലഭിക്കുന്നു. നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പിൽ ഇവ ചേർക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "OTT",
+   "newreleases",
+   "streaming",
+   "GenZ",
+   "binge"
+  ]
+ },
+ "beats": {
+  "cover": "THIS WEEK'S OTT BLAST",
+  "cover_accent": "OTT",
+  "beats": [
+   {
+    "title": "WHAT'S DROPPING?",
+    "accent": "WHAT'S",
+    "query": "streaming icons",
+    "en": "Four brand‑new OTT series drop this week.",
+    "ml": "ഈ ആഴ്ച നാല് പുതിയ OTT സീരീസ് വരുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "mythology epic",
+    "en": "First, a fresh take on the ancient Ramayana.",
+    "ml": "ആദ്യമായി, പുരാതന രാമായണത്തെ ആധുനികമായി പുനർവ്യാഖ്യാനിക്കുന്ന ഒരു സീരീസ്."
+   },
+   {
+    "title": "ROM‑COM RETURN",
+    "accent": "ROM‑COM",
+    "query": "couple laughing",
+    "en": "Next, Call Me Bae 2 returns with a cheeky rom‑com sequel.",
+    "ml": "പിന്നെ, Call Me Bae 2 കൊണ്ടുവരുന്ന ചലച്ചിത്രം പോലെ രസകരമായ റോമാൻസ്‑കോമഡി സീക്വൽ."
+   },
+   {
+    "title": "SUPERHERO SHOWDOWN",
+    "accent": "SUPERHERO",
+    "query": "city explosion",
+    "en": "Then, Doomsday Avengers brings high‑octane superhero action.",
+    "ml": "തുടർന്ന്, Doomsday Avengers എന്നത് ഉയർന്ന ആക്ഷൻ സൂപ്പർഹീറോ കഥയാണ്."
+   },
+   {
+    "title": "SPY DRAMA ALERT",
+    "accent": "SPY",
+    "query": "silhouette spy",
+    "en": "Finally, O.M: Operation Mole serves a gritty spy drama.",
+    "ml": "അവസാനമായി, O.M: Operation Mole എന്നത് കടുത്ത സ്പൈ ഡ്രാമയാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching",
+    "en": "All four give Gen Z fresh binge‑watch options, so add them to your watchlist now.",
+    "ml": "ഇവയെല്ലാം ജെന്‍റെ‑Z‑ക്ക് വിവിധ ജാനറുകളിൽ പുതിയ ബിംജി‑വാച്ച് ഓപ്ഷനുകൾ നൽകുന്നു, അതിനാൽ നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പ് തുറന്ന് വാച്ച്ലിസ്റ്റിൽ ചേർക്കൂ."
+   }
+  ],
+  "ml_ok": true
+ }
+}
