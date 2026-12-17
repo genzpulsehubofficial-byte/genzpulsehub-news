@@ -1,5 +1,305 @@
 [
  {
+  "id": "94c76ff7ded6",
+  "created": "2026-12-18T03:58:34+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+  "headline": "Coal mine blast in West Bengal kills 36, directors fled",
+  "hook": "A deadly mine blast leaves dozens dead and owners on the run.",
+  "what": "An explosion at the Chinakuri coal mine in West Bengal killed 36 people after rescuers recovered 18 more bodies. Police have issued lookout notices for two directors of the private firm that ran the mine, who have gone missing.",
+  "why": "The tragedy highlights safety concerns in mining and the need for accountability. Teens should stay informed about workplace safety and demand stricter regulations.",
+  "tags": [
+   "WestBengal",
+   "MineAccident",
+   "Safety",
+   "IndiaNews"
+  ],
+  "beats": {
+   "cover": "MINE BLAST KILLS 36",
+   "cover_accent": "BLAST",
+   "beats": [
+    {
+     "title": "DEADLY MINE BLAST",
+     "accent": "BLAST",
+     "query": "coal mine explosion",
+     "en": "A deadly mine blast in West Bengal has left 36 people dead. The explosion occurred at the Chinakuri coal mine.",
+     "ml": "West Bengal ile Chinakuri coal mine ile 36 perummarum marichu. Mine blast aayirunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "police investigation",
+     "en": "But actually, this tragedy is not just an accident, it's also a story of negligence and lack of accountability.",
+     "ml": "Pakshe, ithu oru accident alle, athu pole oru negligence um, accountability illatha katha aanu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "rescue operations",
+     "en": "Rescuers recovered 18 more bodies, bringing the total death toll to 36. The owners of the mine are now on the run.",
+     "ml": "Rescue team 18 shavakal koode, marananum 36 aakki. Mine uyarthavukal ippol ethraanu."
+    },
+    {
+     "title": "WHO IS RESPONSIBLE",
+     "accent": "RESPONSIBLE",
+     "query": "wanted notices",
+     "en": "Police have issued lookout notices for two directors of the private firm that ran the mine.",
+     "ml": "Police 2 director markum lookout notice iddhi. Ithu private firm aayirunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students in classroom",
+     "en": "This tragedy highlights the need for stricter safety regulations and accountability in workplaces. As teens, you should stay informed and demand better.",
+     "ml": "Ithu safety regulations um, accountability um, workplace ile shaikshikkuka. Ningalude demand better, informed aakka."
+    },
+    {
+     "title": "STAY INFORMED",
+     "accent": "INFORMED",
+     "query": "news on iPhone",
+     "en": "Stay updated on such incidents and remember, your voice matters in creating a safer work environment.",
+     "ml": "Ithu pole ulla incidents e updated aakkuka, ningalude voice matters, safer work environment undaakka."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "4f4af68c2f6d",
+  "created": "2026-12-18T03:59:22+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/i-have-nothing-to-hide-trump-after-us-congress-overrides-his-veto-to-epstein-bill-12480367#publisher=newsstand",
+  "headline": "Trump Veto Overturned",
+  "hook": "US President's veto overturned by Congress in a surprise move",
+  "what": "The US Congress has overturned President Trump's veto on a bill related to Jeffrey Epstein's files. This move will force the release of these files. The bill is about a late sex offender's case.",
+  "why": "This development matters because it shows Congress's power to override the President's decisions. Young Indians can take note of how different countries' governments work.",
+  "tags": [
+   "US Congress",
+   "Veto",
+   "Epstein",
+   "Trump"
+  ],
+  "beats": {
+   "cover": "TRUMP VETO OVERTURNED",
+   "cover_accent": "TRUMP",
+   "beats": [
+    {
+     "title": "US POWER STRUGGLE",
+     "accent": "POWER",
+     "query": "US Congress building",
+     "en": "Can the US President's decisions be overturned? It seems unlikely, but...",
+     "ml": "US Presidentinte nirnnayangal overruled cheyyanam, engane? Sanshayikamaya oru karyam, pinne..."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Congress in session",
+     "en": "But actually, the US Congress has the power to override the President's veto.",
+     "ml": "Pinne, actually, US Congressku Presidentinte veto overruled cheyyan sthiti undu."
+    },
+    {
+     "title": "WHAT HAPPENED",
+     "accent": "HAPPENED",
+     "query": "Jeffrey Epstein news",
+     "en": "The Congress overturned President Trump's veto on a bill related to Jeffrey Epstein's files.",
+     "ml": "Jeffrey Epsteinnu sambandichathu oru billine Trumpinte veto Congress overruled cheythu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing politics",
+     "en": "This development matters because it shows Congress's power to override the President's decisions.",
+     "ml": "Ithu importantly, Presidentinte nirnnayangal overruled cheyyan Congressine sthiti kaanichu tharannu."
+    },
+    {
+     "title": "YOU SHOULD KNOW",
+     "accent": "KNOW",
+     "query": "Indian students watching news",
+     "en": "Young Indians can take note of how different countries' governments work.",
+     "ml": "Indiayile youngstrs, vibhinnna deshangale governmente engane pravarthatte, avo nokkanam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "2d3c2052e851",
+  "created": "2026-12-18T04:00:10+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "ESPN India",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlpnamEzU3o2dG5jX29mNklUZk42czlaeGZMaHlnRGZrbHdaUjNWQ2NfZkp0SXM4LW1OaVZlb202ZGptdTdzaVd0WXNtYlB6Zm5CbF91cnVwMTFSUG96RktCbHdCU3ZxcUlsb295V2xoRm4wb2txd0RXQXNzNF9nRTJqUGZUNE41X1dvdUR4ZHFlcEVoTk01VEdjRUJkcmFWeTJSR1JFRjdVVXEy?oc=5",
+  "headline": "Pakistan Women Tour West Indies",
+  "hook": "Big cricket match happening now in Roseau",
+  "what": "The Pakistan Women's team is touring the West Indies, playing a day-night ODI match. The match is taking place in Roseau. This is the second ODI match of the tour.",
+  "why": "Young Indian cricket fans can follow the match for exciting updates. The tour is a significant event in the women's cricket calendar.",
+  "tags": [
+   "cricket",
+   "women in sports",
+   "Pakistan tour",
+   "West Indies cricket"
+  ],
+  "beats": {
+   "cover": "CRICKET MATCH ALERT",
+   "cover_accent": "MATCH",
+   "beats": [
+    {
+     "title": "BIG CRICKET MATCH",
+     "accent": "CRICKET",
+     "query": "cricket stadium",
+     "en": "A big cricket match is happening now in Roseau. The Pakistan Women's team is taking on the West Indies.",
+     "ml": "Roseau il, oru valiya cricket match nadannu. Pakistan Women's team West Indies ine ariyikkunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "day-night cricket",
+     "en": "But actually, this is not just any match, it's a day-night ODI match.",
+     "ml": "Pakshe, ithu oru day-night ODI match anu."
+    },
+    {
+     "title": "TOUR DETAILS",
+     "accent": "TOUR",
+     "query": "cricket tour schedule",
+     "en": "This is the second ODI match of the Pakistan Women's team tour of the West Indies.",
+     "ml": "Ithu Pakistan Women's team ine West Indies tour ile ulle 2nd ODI match anu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young cricket fans",
+     "en": "So, why does it matter to you? Young Indian cricket fans can follow the match for exciting updates.",
+     "ml": "Ningalude vyaktimaakunna, engane ithu pradhaanam? Young Indian cricket fans, match ile ullu exciting updates ine follow cheyyam."
+    },
+    {
+     "title": "FOLLOW THE ACTION",
+     "accent": "ACTION",
+     "query": "live cricket score",
+     "en": "The tour is a significant event in the women's cricket calendar, so stay tuned for more updates.",
+     "ml": "Tour women's cricket calendar ile ullu oru pradhaanam aanu, aanitto more updates ine ningal follow cheyyam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "511fb1fdf8bc",
+  "created": "2026-12-18T04:01:02+05:30",
+  "category": "money",
+  "breaking": false,
+  "source": "ET Auto",
+  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORS1tVWxDUTdBM3dkTzJSV0NrVzNtMVNSRHRGX2JnMmdjbkR1ZGEwY3g0Q0c3eTdtX2hSWWxWX2VsOTRCS0JTZmNmUk9zbFNZV0cwcjJLZE9JLXN5MTJtWXBTbE5lR0FGQnlMdmR0NXNrSDQ5bHJxeWlQTjNGWENoMF9xNmpUdDVZRzNES3pXLUZiaXZCanRDNVY5d3c3Uk9MUndqeUtnc2FYejJUT3pmNlVUQTJlejNZb1pOdGJnSDRBZ212QXhXYmd6eDIydFhzbzg5NzNlR0JsRWQ5SFHSAeMBQVVfeXFMTURYMmZMX1g3cTdCVERGcllsUVhOUDRtWjlta1FHNmpkTFRlbEpYWk1XNnpLck9rRlc4UDhsbWxCY0l6SkljREFGb1FRTE1MUl9GeU5pUmxzejhGZTFXYkFhdXNxWlNyWnJicEFXcGRNMllLM1hjMTlJVU5WOTFWRUdJaUVkdnQxZnZiWnRJcExjYzUyWXJKd2pVS2lHVGRRN1U5SDlobkdDUDhtOVg0NDU0OW1PeFMtR2lPRkNTUUFQUkJIYnBsUjVIUkVkSWVxdzBLenBsdnNVU21TbHA3WklLblE?oc=5",
+  "headline": "Car Prices Going Up",
+  "hook": "Get ready to pay more for your dream car",
+  "what": "Tata Motors is increasing prices of its cars and SUVs. The price hike will start from January 2027. Other car companies are also planning to increase their prices.",
+  "why": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
+  "tags": [
+   "car prices",
+   "price hike",
+   "Tata Motors",
+   "new year"
+  ],
+  "beats": {
+   "cover": "CAR PRICES SURGE",
+   "cover_accent": "SURGE",
+   "beats": [
+    {
+     "title": "DREAM CAR",
+     "accent": "DREAM",
+     "query": "young person looking car",
+     "en": "Get ready to pay more for your dream car. Car prices are going up!",
+     "ml": "Ningalude dream car vangi, adhikam panam kettanam. Car vila adhikam panam varanam."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "Tata Motors logo",
+     "en": "But actually, it's not just a rumour. Tata Motors is increasing prices of its cars and SUVs.",
+     "ml": "Pakshe, ithu oru rumour alla. Tata Motors athuude car, SUV vila adhikam panam vekkanam."
+    },
+    {
+     "title": "WHEN IT HAPPENS",
+     "accent": "HAPPENS",
+     "query": "calendar flip January 2027",
+     "en": "The price hike will start from January 2027. So, be prepared for the increased cost.",
+     "ml": "Adhikam panam January 2027 munbu aarambikkanam. Ningal adhikam costine ullathu rakshakanam."
+    },
+    {
+     "title": "OTHERS FOLLOW",
+     "accent": "FOLLOW",
+     "query": "other car company logos",
+     "en": "Other car companies are also planning to increase their prices. It's not just Tata Motors.",
+     "ml": "Mashu car companykalum adhikam panam vekkanam enna plan chayyunnu. Ithu Tata Motors alle alla."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young Indians looking at car prices",
+     "en": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
+     "ml": "Ithu adhikam panam young Indiansine prabhavikkum. Car vangi ennathu plan chayyunnathu, adhikam costine ullathu rakshakanam."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "709080538622",
+  "created": "2026-12-18T04:01:57+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "NBC 5 Chicago",
+  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
+  "headline": "Big Movies Hit Theaters",
+  "hook": "Two highly anticipated films are now out",
+  "what": "Avengers: Doomsday and Dune: Part 3 have been released. Theaters are expecting a huge turnout for these movies. Advance sales have already crossed a significant milestone",
+  "why": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters",
+  "tags": [
+   "Avengers",
+   "Dune",
+   "movies",
+   "box office"
+  ],
+  "beats": {
+   "cover": "BIG MOVIES RELEASED",
+   "cover_accent": "BIG",
+   "beats": [
+    {
+     "title": "NEW MOVIES OUT",
+     "accent": "NEW",
+     "query": "movie posters",
+     "en": "Two highly anticipated films are now out in theaters. Avengers: Doomsday and Dune: Part 3 have finally been released.",
+     "ml": "2 വലിയ ചിത്രങ്ങൾ ഇപ്പോൾ തിയേറ്ററുകളിൽ എത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ പുറത്തിറങ്ങിയിരിക്കുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "theater ticket counter",
+     "en": "But actually, the excitement around these movies is huge. Theaters are expecting a huge turnout for these movies.",
+     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, ഈ സിനിമകളെ ചുറ്റിപ്പറ്റിയുള്ള ഉറച്ച പ്രതീക്ഷകൾ വലുതാണ്. ഈ സിനിമകൾക്കായി തിയേറ്ററുകൾ ഒരു വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു."
+    },
+    {
+     "title": "ADVANCE SALES",
+     "accent": "SALES",
+     "query": "online ticket booking",
+     "en": "Advance sales have already crossed a significant milestone, showing the high demand for these movies.",
+     "ml": "മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു, ഈ സിനിമകൾക്കായുള്ള ഉയർന്ന ആവശ്യകത കാണിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young viewers in theater",
+     "en": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters.",
+     "ml": "ഈ സിനിമകൾ വളരെ പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്, ഈ സിനിമകളുടെ പ്രകടനം ആരാധകരും സിനിമാ വ്യവസായവും ശ്രദ്ധാപൂർവ്വം നിരീക്ഷിക്കും. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "852c610b08a5",
   "created": "2026-12-18T03:18:52+05:30",
   "category": "tech",
@@ -1860,291 +2160,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "52f06d5ffa9a",
-  "created": "2026-12-16T20:55:37+05:30",
-  "category": "money",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/india-eu-sign-historic-fta-during-pm-modi-belgium-visit-mother-of-all-deals-free-trade-agreement-101797433928781.html",
-  "headline": "India and EU seal historic free‑trade pact",
-  "hook": "A new trade deal could affect prices of gadgets you buy",
-  "what": "India and the European Union signed a free‑trade agreement during Prime Minister Modi’s visit to Belgium. The ceremony was attended by EU leaders Antonio Costa and Ursula von der Leyen.",
-  "why": "The pact may lower import costs and expand market access, potentially impacting prices of consumer goods and job opportunities. Keep an eye on how it influences the products you use.",
-  "tags": [
-   "IndiaEU",
-   "FreeTrade",
-   "YouthEconomy",
-   "GlobalMarket"
-  ],
-  "beats": {
-   "cover": "TRADE DEAL ALERT",
-   "cover_accent": "ALERT",
-   "beats": [
-    {
-     "title": "GADGET PRICES",
-     "accent": "PRICES",
-     "query": "gadgets store",
-     "en": "A new trade deal could affect the prices of gadgets you buy. This is because of a historic agreement between two major economies.",
-     "ml": "Ningal vangum gadget-ine price affect cheyyum, India, EU-yude historic agreement-karanam."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "EU India flags",
-     "en": "But actually, this deal is between India and the European Union, signed during Prime Minister Modi's visit to Belgium.",
-     "ml": "Pakshe, India, EU-yude deal-anu, Prime Minister Modi-yude Belgium yathra-kalam sign cheythatu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "Belgium ceremony",
-     "en": "The ceremony was attended by EU leaders Antonio Costa and Ursula von der Leyen, marking a new era in trade relations.",
-     "ml": "EU leaders Antonio Costa, Ursula von der Leyen-um ceremony-il attend cheythu, trade relation-il new era mark cheythu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "import export graph",
-     "en": "The pact may lower import costs and expand market access, potentially impacting prices of consumer goods.",
-     "ml": "Import cost reduce cheyyum, market access expand cheyyum, consumer goods price-il impact cheyyum ennathu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using gadgets",
-     "en": "So, keep an eye on how it influences the products you use, from gadgets to other consumer goods.",
-     "ml": "Ningal use cheyyunna products-il, gadgets-muthal consumer goods-vare, influence cheyyum ennathu kazhinju."
-    },
-    {
-     "title": "NEXT STEPS",
-     "accent": "STEPS",
-     "query": "job market graph",
-     "en": "This deal could also impact job opportunities, so stay informed about the developments.",
-     "ml": "Job opportunity-il impact cheyyum, ennathu, developments kazhinju, informed-aa irikku."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "9a48e34e00cf",
-  "created": "2026-12-16T20:56:27+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Indian Express",
-  "source_url": "https://indianexpress.com/article/india/mother-of-all-deals-india-eu-sign-mega-trade-deal-in-brussels-11008808/",
-  "headline": "India EU Sign Mega Trade Deal",
-  "hook": "India and EU just made a massive trade agreement",
-  "what": "India and the EU have signed a major trade deal in Brussels. This deal is expected to have significant implications. The agreement was finalized after negotiations.",
-  "why": "This trade deal matters to young Indians as it can impact the country's economy and their future opportunities. They should be aware of such developments to understand the global landscape.",
-  "tags": [
-   "India",
-   "EU",
-   "Trade",
-   "Deal",
-   "Economy"
-  ],
-  "beats": {
-   "cover": "INDIA EU MEGA DEAL",
-   "cover_accent": "MEGA",
-   "beats": [
-    {
-     "title": "BIG TRADE DEAL",
-     "accent": "BIG",
-     "query": "european union building",
-     "en": "India and the EU just made a massive trade agreement, but what does it mean?",
-     "ml": "India um EU um valiya trade agreement ine, athu enna artham?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "negotiation table",
-     "en": "But actually, this deal was finalized after intense negotiations in Brussels.",
-     "ml": "Pakshe, athu Brussels ile negotiations ayi final aayi."
-    },
-    {
-     "title": "WHAT IS IT",
-     "accent": "IT",
-     "query": "trade agreement documents",
-     "en": "This deal is expected to have significant implications for India's economy.",
-     "ml": "India ye economy ye significant implications undakum enna deal aanu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "global trade animation",
-     "en": "The agreement will impact trade between India and the EU, changing the global landscape.",
-     "ml": "India um EU um ayi trade ine global landscape ine maati vidum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing news",
-     "en": "This trade deal matters to young Indians as it can impact their future opportunities.",
-     "ml": "India ye yuva pidhi ye future opportunities ine impact cheyyum enna deal aanu, avare awareness undayirikku."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "iPhone news app",
-     "en": "So, stay updated to understand the global landscape and its implications.",
-     "ml": "Aa reason al, global landscape um implications um manassilakku, update aayi irikkuk."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "eead7eaa25c3",
-  "created": "2026-12-16T20:57:03+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/milma-rs-10-milk-price-hike-kerala-fodder-subsidy-lopfto6a",
-  "headline": "Milk Price Hike Proposed",
-  "hook": "Get ready to pay more for milk in Kerala",
-  "what": "Milma has proposed a price hike for milk in Kerala. The company has also suggested an alternative plan. This plan includes a subsidy for dairy farmers if the price hike is not approved.",
-  "why": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala. Young Indians should be aware of the potential changes in the dairy industry.",
-  "tags": [
-   "milk price",
-   "Kerala news",
-   "dairy farmers"
-  ],
-  "beats": {
-   "cover": "MILK PRICE SHOCK",
-   "cover_accent": "SHOCK",
-   "beats": [
-    {
-     "title": "MILK PRICE HIKE",
-     "accent": "HIKE",
-     "query": "milk packets shop",
-     "en": "Get ready to pay more for milk in Kerala. Milma has proposed a price hike for milk.",
-     "ml": "Keralathile paalinte vilambara, Milma paalinte vilavilakku aavashyapetta undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "dairy farmer field",
-     "en": "But actually, the company has also suggested an alternative plan to support dairy farmers.",
-     "ml": "Ennaal, company oru alternative planum dairy farmersine support cheyyanundu."
-    },
-    {
-     "title": "THE ALTERNATIVE",
-     "accent": "ALTERNATIVE",
-     "query": "dairy farm cows",
-     "en": "This plan includes a subsidy for dairy farmers if the price hike is not approved.",
-     "ml": "Price hike approve cheythillaengil dairy farmersine subsidy undu, ennathu planil undu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students drinking milk",
-     "en": "The proposed price hike and alternative plan may affect milk prices and dairy farmers in Kerala.",
-     "ml": "Vilavilakku, alternative plan Keralathile paalinte vilavum dairy farmersine prabhavam cheythu."
-    },
-    {
-     "title": "YOU AND MILK",
-     "accent": "YOU",
-     "query": "young girl drinking milk",
-     "en": "Young Indians should be aware of the potential changes in the dairy industry.",
-     "ml": "Young Indians paaludayogikkunna dairy industryle ullathu marupadiyum arinjukkenda."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "news on iPhone",
-     "en": "Stay informed about the latest updates on the milk price hike proposal.",
-     "ml": "Paalinte vilavilakku proposalude latest updates arinjukkenda, informed aakkam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "49ff3bed49bc",
-  "created": "2026-12-16T20:57:51+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Gadgets360",
-  "source_url": "https://www.gadgets360.com/apps/news/apple-music-selfie-sing-feature-rolls-out-to-select-iphones-with-ios-27-3-12473181",
-  "headline": "Apple Music Intros Selfie Sing",
-  "hook": "Sing your heart out with Apple Music's new feature",
-  "what": "Apple Music has introduced a feature called Selfie Sing, which displays song lyrics while recording performances. This feature is available on certain iPhone models. It allows users to record themselves singing along to their favorite songs.",
-  "why": "This feature matters to young music lovers as it provides a new way to engage with their favorite songs. Users can try out this feature to create fun music videos.",
-  "tags": [
-   "Apple Music",
-   "iPhone",
-   "Selfie Sing",
-   "Music"
-  ]
- },
- {
-  "id": "4d53a89e599e",
-  "created": "2026-12-16T20:58:40+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdk9BbFNQTlBVVTREdFNOYkplR2JzSnM5QXVtOE1iVVNKREhGSU5LMC1FZDNKZUNMeVYyWVk0aDlpRmNzcDZERV84cmJDZWQ1OHhRQzV1QTNKNDdFMUVCZzVyeGc2NGxlQkczQThjZGtNXzFxRjdINTI5d0NNdXZxQ0VDbU9yckpkVVhTYWVGZlNQUTNXMWI1NVhrWC00MFYzUmxoRDNSMA?oc=5",
-  "headline": "L&T Chairman Emeritus Passes Away",
-  "hook": "A legendary business leader is no more",
-  "what": "AM Naik, Chairman Emeritus of Larsen & Toubro, has passed away in Mumbai at the age of 84. He leaves behind a legacy of six decades. He was a veteran of the company.",
-  "why": "This news is significant as it marks the end of an era for one of India's leading business figures. Young Indians can learn from his long and illustrious career",
-  "tags": [
-   "Larsen & Toubro",
-   "Business Leader",
-   "Legacy"
-  ],
-  "beats": {
-   "cover": "BUSINESS LEGEND PASSES AWAY",
-   "cover_accent": "LEGEND",
-   "beats": [
-    {
-     "title": "WHO WAS AM NAIK",
-     "accent": "NAIK",
-     "query": "business leader portrait",
-     "en": "A legendary business leader is no more, AM Naik, Chairman Emeritus of Larsen & Toubro has passed away. He was 84 years old.",
-     "ml": "Oru legendary business leader ine, AM Naik, Larsen & Toubro Chairman Emeritus, 84 aayussinte pradhanam, Mumbaiyil nidhanamayyithu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "L&T company footage",
-     "en": "But actually, his legacy spans six decades, a veteran of the company he led.",
-     "ml": "Pinne, athu thanne, avarude legacy 6 dasakangalilpeechedulla, companyte veteran aayirunnu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "Mumbai cityscape",
-     "en": "He passed away in Mumbai, leaving behind a remarkable career.",
-     "ml": "Mumbaiyil avare nidhanamayyithu, ashakarayamaya career orma undaakki."
-    },
-    {
-     "title": "HIS LEGACY",
-     "accent": "LEGACY",
-     "query": "L&T construction site",
-     "en": "AM Naik's legacy is one of leadership and dedication, inspiring generations to come.",
-     "ml": "AM Naikude legacy leadershipum dedicationum aanu, varthamanangalum prerna edukkum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in discussion",
-     "en": "This news is significant as it marks the end of an era for one of India's leading business figures, a lesson for young Indians.",
-     "ml": "Itha samacharam mahatvapoornam aanu, Indiayle leading business figuresile oru yugathinte avasananu, young Indiansine ullathu oru padam."
-    },
-    {
-     "title": "LESSON FOR US",
-     "accent": "US",
-     "query": "young Indians working",
-     "en": "Young Indians can learn from his long and illustrious career, a true inspiration.",
-     "ml": "Young Indians avarude valiya careeril ninnu padikkam, oru yathartha prerna."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]

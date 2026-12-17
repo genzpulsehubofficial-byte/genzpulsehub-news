@@ -1,0 +1,78 @@
+{
+ "id": "709080538622",
+ "created": "2026-12-18T04:01:57+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "NBC 5 Chicago",
+ "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Big Movies Hit Theaters",
+  "hook": "Two highly anticipated films are now out",
+  "what": "Avengers: Doomsday and Dune: Part 3 have been released. Theaters are expecting a huge turnout for these movies. Advance sales have already crossed a significant milestone",
+  "why": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters",
+  "tags": [
+   "Avengers",
+   "Dune",
+   "movies",
+   "box office"
+  ]
+ },
+ "ml": {
+  "headline": "വലിയ സിനിമകൾ തിയേറ്ററുകളിൽ",
+  "hook": "രണ്ട് പ്രതീക്ഷിക്കപ്പെടുന്ന ചിത്രങ്ങൾ ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുന്നു.",
+  "what": "Avengers: Doomsday ഉം Dune: Part 3 ഉം ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുന്നു. തിയേറ്ററുകൾ ഈ സിനിമകൾക്കായി വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു. മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു.",
+  "why": "ഈ സിനിമകൾ വളരെയധികം പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്. ഇവയുടെ പ്രകടനം ആരാധകർക്കും സിനിമാ വ്യവസായത്തിനും പ്രധാനമാണ്. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം.",
+  "tags": [
+   "Avengers",
+   "Dune",
+   "സിനിമ",
+   "box office"
+  ],
+  "say": "രണ്ട് പ്രതീക്ഷിക്കപ്പെടുന്ന സിനിമകൾ ഇപ്പോൾ തിയേറ്ററുകളിലെത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ ആണ് അവ. തിയേറ്ററുകൾ വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു. കാരണം, ഇവ വളരെയധികം പ്രതീക്ഷിക്കപ്പെടുന്ന സിനിമകളാണ്. യുവാക്കൾക്ക് ഇവ കാണാൻ തിയേറ്ററുകളിൽ എത്താം.",
+  "ok": true,
+  "tags_en": [
+   "Avengers",
+   "Dune",
+   "movies",
+   "box office"
+  ]
+ },
+ "beats": {
+  "cover": "BIG MOVIES RELEASED",
+  "cover_accent": "BIG",
+  "beats": [
+   {
+    "title": "NEW MOVIES OUT",
+    "accent": "NEW",
+    "query": "movie posters",
+    "en": "Two highly anticipated films are now out in theaters. Avengers: Doomsday and Dune: Part 3 have finally been released.",
+    "ml": "2 വലിയ ചിത്രങ്ങൾ ഇപ്പോൾ തിയേറ്ററുകളിൽ എത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ പുറത്തിറങ്ങിയിരിക്കുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "theater ticket counter",
+    "en": "But actually, the excitement around these movies is huge. Theaters are expecting a huge turnout for these movies.",
+    "ml": "പക്ഷേ യാഥാർത്ഥ്യം, ഈ സിനിമകളെ ചുറ്റിപ്പറ്റിയുള്ള ഉറച്ച പ്രതീക്ഷകൾ വലുതാണ്. ഈ സിനിമകൾക്കായി തിയേറ്ററുകൾ ഒരു വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു."
+   },
+   {
+    "title": "ADVANCE SALES",
+    "accent": "SALES",
+    "query": "online ticket booking",
+    "en": "Advance sales have already crossed a significant milestone, showing the high demand for these movies.",
+    "ml": "മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു, ഈ സിനിമകൾക്കായുള്ള ഉയർന്ന ആവശ്യകത കാണിക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young viewers in theater",
+    "en": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters.",
+    "ml": "ഈ സിനിമകൾ വളരെ പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്, ഈ സിനിമകളുടെ പ്രകടനം ആരാധകരും സിനിമാ വ്യവസായവും ശ്രദ്ധാപൂർവ്വം നിരീക്ഷിക്കും. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

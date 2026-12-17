@@ -1,0 +1,92 @@
+{
+ "id": "94c76ff7ded6",
+ "created": "2026-12-18T03:58:34+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Coal mine blast in West Bengal kills 36, directors fled",
+  "hook": "A deadly mine blast leaves dozens dead and owners on the run.",
+  "what": "An explosion at the Chinakuri coal mine in West Bengal killed 36 people after rescuers recovered 18 more bodies. Police have issued lookout notices for two directors of the private firm that ran the mine, who have gone missing.",
+  "why": "The tragedy highlights safety concerns in mining and the need for accountability. Teens should stay informed about workplace safety and demand stricter regulations.",
+  "tags": [
+   "WestBengal",
+   "MineAccident",
+   "Safety",
+   "IndiaNews"
+  ]
+ },
+ "ml": {
+  "headline": "പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ച് 36 പേർ മരണം",
+  "hook": "പലരും മരിച്ച ഖനി ദുരന്തം, ഉടമകൾ രക്ഷപ്പെട്ടു",
+  "what": "പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ചു, 18 കൂടുതൽ ശവദേഹങ്ങൾ കണ്ടെത്തി, മരണസംഖ്യ 36 ആയി. ഖനി നടത്തിപ്പുകാരുടെ രണ്ട് ഡയറക്ടർമാർ അഭാവത്തിൽ ആയതിനാൽ, പോലീസ് അവരെ തിരയാൻ നോട്ട് പുറപ്പെടുവിച്ചു.",
+  "why": "ഈ സംഭവത്തിൽ ഖനി സുരക്ഷയുടെ പ്രശ്നം വ്യക്തമാകുന്നു, ഉത്തരവാദിത്വം ആവശ്യമാണ്. യുവാക്കൾ ജോലി സുരക്ഷയും നിയമപരമായ നിയന്ത്രണങ്ങളും കുറിച്ച് അറിവ് വർദ്ധിപ്പിക്കണം.",
+  "tags": [
+   "പശ്ചിമബംഗാൾ",
+   "ഖനി ദുരന്തം",
+   "സുരക്ഷ",
+   "ഇന്ത്യാ വാർത്ത"
+  ],
+  "say": "പലരും മരിച്ച ഖനി ദുരന്തം, ഉടമകൾ രക്ഷപ്പെട്ടു. പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ചു. 18 കൂടുതൽ ശവദേഹങ്ങൾ കണ്ടെത്തി, മരണസംഖ്യ 36 ആയി. ഖനി നടത്തിപ്പുകാരുടെ രണ്ട് ഡയറക്ടർമാർ അഭാവത്തിൽ ആയതിനാൽ, പോലീസ് അവരെ തിരയാൻ നോട്ട് പുറപ്പെടുവിച്ചു. ഇത് ഖനി സുരക്ഷയുടെ പ്രശ്നം കാണിക്കുന്നു. ഉത്തരവാദിത്വം ആവശ്യമാണ്. യുവാക്കൾ ജോലി സുരക്ഷയും നിയമപരമായ നിയന്ത്രണങ്ങളും കുറിച്ച് അറിവ് വർദ്ധിപ്പിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "WestBengal",
+   "MineAccident",
+   "Safety",
+   "IndiaNews"
+  ]
+ },
+ "beats": {
+  "cover": "MINE BLAST KILLS 36",
+  "cover_accent": "BLAST",
+  "beats": [
+   {
+    "title": "DEADLY MINE BLAST",
+    "accent": "BLAST",
+    "query": "coal mine explosion",
+    "en": "A deadly mine blast in West Bengal has left 36 people dead. The explosion occurred at the Chinakuri coal mine.",
+    "ml": "West Bengal ile Chinakuri coal mine ile 36 perummarum marichu. Mine blast aayirunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "police investigation",
+    "en": "But actually, this tragedy is not just an accident, it's also a story of negligence and lack of accountability.",
+    "ml": "Pakshe, ithu oru accident alle, athu pole oru negligence um, accountability illatha katha aanu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "rescue operations",
+    "en": "Rescuers recovered 18 more bodies, bringing the total death toll to 36. The owners of the mine are now on the run.",
+    "ml": "Rescue team 18 shavakal koode, marananum 36 aakki. Mine uyarthavukal ippol ethraanu."
+   },
+   {
+    "title": "WHO IS RESPONSIBLE",
+    "accent": "RESPONSIBLE",
+    "query": "wanted notices",
+    "en": "Police have issued lookout notices for two directors of the private firm that ran the mine.",
+    "ml": "Police 2 director markum lookout notice iddhi. Ithu private firm aayirunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students in classroom",
+    "en": "This tragedy highlights the need for stricter safety regulations and accountability in workplaces. As teens, you should stay informed and demand better.",
+    "ml": "Ithu safety regulations um, accountability um, workplace ile shaikshikkuka. Ningalude demand better, informed aakka."
+   },
+   {
+    "title": "STAY INFORMED",
+    "accent": "INFORMED",
+    "query": "news on iPhone",
+    "en": "Stay updated on such incidents and remember, your voice matters in creating a safer work environment.",
+    "ml": "Ithu pole ulla incidents e updated aakkuka, ningalude voice matters, safer work environment undaakka."
+   }
+  ],
+  "ml_ok": false
+ }
+}

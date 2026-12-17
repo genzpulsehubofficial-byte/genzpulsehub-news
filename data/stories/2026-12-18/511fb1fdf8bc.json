@@ -1,0 +1,85 @@
+{
+ "id": "511fb1fdf8bc",
+ "created": "2026-12-18T04:01:02+05:30",
+ "category": "money",
+ "region": "in",
+ "breaking": false,
+ "source": "ET Auto",
+ "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORS1tVWxDUTdBM3dkTzJSV0NrVzNtMVNSRHRGX2JnMmdjbkR1ZGEwY3g0Q0c3eTdtX2hSWWxWX2VsOTRCS0JTZmNmUk9zbFNZV0cwcjJLZE9JLXN5MTJtWXBTbE5lR0FGQnlMdmR0NXNrSDQ5bHJxeWlQTjNGWENoMF9xNmpUdDVZRzNES3pXLUZiaXZCanRDNVY5d3c3Uk9MUndqeUtnc2FYejJUT3pmNlVUQTJlejNZb1pOdGJnSDRBZ212QXhXYmd6eDIydFhzbzg5NzNlR0JsRWQ5SFHSAeMBQVVfeXFMTURYMmZMX1g3cTdCVERGcllsUVhOUDRtWjlta1FHNmpkTFRlbEpYWk1XNnpLck9rRlc4UDhsbWxCY0l6SkljREFGb1FRTE1MUl9GeU5pUmxzejhGZTFXYkFhdXNxWlNyWnJicEFXcGRNMllLM1hjMTlJVU5WOTFWRUdJaUVkdnQxZnZiWnRJcExjYzUyWXJKd2pVS2lHVGRRN1U5SDlobkdDUDhtOVg0NDU0OW1PeFMtR2lPRkNTUUFQUkJIYnBsUjVIUkVkSWVxdzBLenBsdnNVU21TbHA3WklLblE?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Car Prices Going Up",
+  "hook": "Get ready to pay more for your dream car",
+  "what": "Tata Motors is increasing prices of its cars and SUVs. The price hike will start from January 2027. Other car companies are also planning to increase their prices.",
+  "why": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
+  "tags": [
+   "car prices",
+   "price hike",
+   "Tata Motors",
+   "new year"
+  ]
+ },
+ "ml": {
+  "headline": "കാർ വില ഉയരും",
+  "hook": "പുതിയ വർഷത്തിൽ നിങ്ങളുടെ സ്വപ്നകാർ വാങ്ങാൻ കൂടുതൽ പണം ചെലവഴിക്കേണ്ടി വരും",
+  "what": "ടാറ്റാ മോട്ടോർസ് കാറുകളുടെയും എസ്യുവികളുടെയും വില ഉയർത്തുന്നു. വില ഉയർച്ച 2027 ജനുവരി മുതൽ ആരംഭിക്കും. മറ്റ് കാർ കമ്പനികളും തങ്ങളുടെ വില ഉയർത്താൻ ആലോചിക്കുന്നു.",
+  "why": "ഇത് കാർ വാങ്ങാൻ ആലോചിക്കുന്ന യുവ ഇന്ത്യാക്കാരെ ബാധിക്കും. അവർക്ക് വർദ്ധിച്ച ചെലവിന് തയ്യാറെടുക്കണം.",
+  "tags": [
+   "കാർ വില",
+   "വില ഉയർച്ച",
+   "ടാറ്റാ മോട്ടോർസ്",
+   "പുതുവത്സരം"
+  ],
+  "say": "നിങ്ങൾക്ക് പുതിയ കാർ വാങ്ങാൻ ആഗ്രഹമുണ്ടോ. അപ്പോ കാര്യങ്ങൾ കൂടുതൽ ബുദ്ധിമുട്ടാക്കും. ടാറ്റാ മോട്ടോർസ്, കാറുകളുടെയും എസ്യുവികളുടെയും വില ഉയർത്തുന്നു. 2027 ജനുവരി മുതൽ പുതിയ വിലകൾ ബാധകമാകും. മറ്റ് കാർ കമ്പനികളും ഇതേ പോലെ ചിന്തിക്കുന്നുണ്ട്. അതിനാൽ, നിങ്ങൾക്ക് കൂടുതൽ പണം ചെലവഴിക്കേണ്ടി വരും.",
+  "ok": true,
+  "tags_en": [
+   "car prices",
+   "price hike",
+   "Tata Motors",
+   "new year"
+  ]
+ },
+ "beats": {
+  "cover": "CAR PRICES SURGE",
+  "cover_accent": "SURGE",
+  "beats": [
+   {
+    "title": "DREAM CAR",
+    "accent": "DREAM",
+    "query": "young person looking car",
+    "en": "Get ready to pay more for your dream car. Car prices are going up!",
+    "ml": "Ningalude dream car vangi, adhikam panam kettanam. Car vila adhikam panam varanam."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "Tata Motors logo",
+    "en": "But actually, it's not just a rumour. Tata Motors is increasing prices of its cars and SUVs.",
+    "ml": "Pakshe, ithu oru rumour alla. Tata Motors athuude car, SUV vila adhikam panam vekkanam."
+   },
+   {
+    "title": "WHEN IT HAPPENS",
+    "accent": "HAPPENS",
+    "query": "calendar flip January 2027",
+    "en": "The price hike will start from January 2027. So, be prepared for the increased cost.",
+    "ml": "Adhikam panam January 2027 munbu aarambikkanam. Ningal adhikam costine ullathu rakshakanam."
+   },
+   {
+    "title": "OTHERS FOLLOW",
+    "accent": "FOLLOW",
+    "query": "other car company logos",
+    "en": "Other car companies are also planning to increase their prices. It's not just Tata Motors.",
+    "ml": "Mashu car companykalum adhikam panam vekkanam enna plan chayyunnu. Ithu Tata Motors alle alla."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young Indians looking at car prices",
+    "en": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
+    "ml": "Ithu adhikam panam young Indiansine prabhavikkum. Car vangi ennathu plan chayyunnathu, adhikam costine ullathu rakshakanam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

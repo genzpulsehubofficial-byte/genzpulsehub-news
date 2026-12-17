@@ -1,0 +1,85 @@
+{
+ "id": "4f4af68c2f6d",
+ "created": "2026-12-18T03:59:22+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/world-news/i-have-nothing-to-hide-trump-after-us-congress-overrides-his-veto-to-epstein-bill-12480367#publisher=newsstand",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Trump Veto Overturned",
+  "hook": "US President's veto overturned by Congress in a surprise move",
+  "what": "The US Congress has overturned President Trump's veto on a bill related to Jeffrey Epstein's files. This move will force the release of these files. The bill is about a late sex offender's case.",
+  "why": "This development matters because it shows Congress's power to override the President's decisions. Young Indians can take note of how different countries' governments work.",
+  "tags": [
+   "US Congress",
+   "Veto",
+   "Epstein",
+   "Trump"
+  ]
+ },
+ "ml": {
+  "headline": "ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി",
+  "hook": "അമേരിക്കൻ കോൺഗ്രസ് അസാധാരണമായി ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി",
+  "what": "ജെഫ്രി എപ്സ്റ്റീന്റെ കേസ് സംബന്ധിച്ച ബില്ലിൽ ട്രംപ് വിധിക്കുന്ന വീറ്റോ അമേരിക്കൻ കോൺഗ്രസ് റദ്ദാക്കി. ഈ നടപടി എപ്പോഴും വരുന്ന ഫയലുകളുടെ പുറത്തേക്കുള്ള പ്രവർത്തനത്തിലേക്ക് നയിക്കും.",
+  "why": "ഇത് പ്രസിഡന്റിന്റെ തീരുമാനങ്ങളെ മറികടക്കാൻ കോൺഗ്രസിന്റെ ശക്തിയെ കാണിക്കുന്നു. വ്യത്യസ്ത രാജ്യങ്ങളിലെ ഗവൺമെന്റുകൾ എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്ന് ഇന്ത്യൻ യുവാക്കൾക്ക് ശ്രദ്ധിക്കാം.",
+  "tags": [
+   "യുഎസ് കോൺഗ്രസ്",
+   "വീറ്റോ",
+   "എപ്സ്റ്റീൻ",
+   "ട്രംപ്"
+  ],
+  "say": "അമേരിക്കൻ കോൺഗ്രസ്, ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി. ജെഫ്രി എപ്സ്റ്റീന്റെ കേസ് സംബന്ധിച്ച ബില്ലിലായിരുന്നു ഈ വീറ്റോ. ഇത് എന്തുകൊണ്ട് പ്രധാനമാണ്? ഇത് പ്രസിഡന്റിന്റെ തീരുമാനങ്ങളെ മറികടക്കാൻ കോൺഗ്രസിന്റെ ശക്തി കാണിക്കുന്നു. വ്യത്യസ്ത രാജ്യങ്ങളിലെ ഗവൺമെന്റുകൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് ഇന്ത്യൻ യുവാക്കൾക്ക് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "US Congress",
+   "Veto",
+   "Epstein",
+   "Trump"
+  ]
+ },
+ "beats": {
+  "cover": "TRUMP VETO OVERTURNED",
+  "cover_accent": "TRUMP",
+  "beats": [
+   {
+    "title": "US POWER STRUGGLE",
+    "accent": "POWER",
+    "query": "US Congress building",
+    "en": "Can the US President's decisions be overturned? It seems unlikely, but...",
+    "ml": "US Presidentinte nirnnayangal overruled cheyyanam, engane? Sanshayikamaya oru karyam, pinne..."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Congress in session",
+    "en": "But actually, the US Congress has the power to override the President's veto.",
+    "ml": "Pinne, actually, US Congressku Presidentinte veto overruled cheyyan sthiti undu."
+   },
+   {
+    "title": "WHAT HAPPENED",
+    "accent": "HAPPENED",
+    "query": "Jeffrey Epstein news",
+    "en": "The Congress overturned President Trump's veto on a bill related to Jeffrey Epstein's files.",
+    "ml": "Jeffrey Epsteinnu sambandichathu oru billine Trumpinte veto Congress overruled cheythu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing politics",
+    "en": "This development matters because it shows Congress's power to override the President's decisions.",
+    "ml": "Ithu importantly, Presidentinte nirnnayangal overruled cheyyan Congressine sthiti kaanichu tharannu."
+   },
+   {
+    "title": "YOU SHOULD KNOW",
+    "accent": "KNOW",
+    "query": "Indian students watching news",
+    "en": "Young Indians can take note of how different countries' governments work.",
+    "ml": "Indiayile youngstrs, vibhinnna deshangale governmente engane pravarthatte, avo nokkanam."
+   }
+  ],
+  "ml_ok": false
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "2d3c2052e851",
+ "created": "2026-12-18T04:00:10+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "ESPN India",
+ "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlpnamEzU3o2dG5jX29mNklUZk42czlaeGZMaHlnRGZrbHdaUjNWQ2NfZkp0SXM4LW1OaVZlb202ZGptdTdzaVd0WXNtYlB6Zm5CbF91cnVwMTFSUG96RktCbHdCU3ZxcUlsb295V2xoRm4wb2txd0RXQXNzNF9nRTJqUGZUNE41X1dvdUR4ZHFlcEVoTk01VEdjRUJkcmFWeTJSR1JFRjdVVXEy?oc=5",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Pakistan Women Tour West Indies",
+  "hook": "Big cricket match happening now in Roseau",
+  "what": "The Pakistan Women's team is touring the West Indies, playing a day-night ODI match. The match is taking place in Roseau. This is the second ODI match of the tour.",
+  "why": "Young Indian cricket fans can follow the match for exciting updates. The tour is a significant event in the women's cricket calendar.",
+  "tags": [
+   "cricket",
+   "women in sports",
+   "Pakistan tour",
+   "West Indies cricket"
+  ]
+ },
+ "ml": {
+  "headline": "പാകിസ്താൻ വനിതാ ടീം വെസ്റ്റ് ഇൻഡീസ് പര്യടനം ചെയ്യുന്നു",
+  "hook": "റോസോയിൽ ഇപ്പോൾ തന്നെ ഒരു വലിയ ക്രിക്കറ്റ് മത്സരം നടക്കുന്നു",
+  "what": "പാകിസ്താൻ വനിതാ ടീം വെസ്റ്റ് ഇൻഡീസ് സന്ദർശിക്കുകയാണ്. അവർ ഒരു ദിവസ-രാത്രി ഏകദിന മത്സരം കളിക്കുന്നു. മത്സരം റോസോയിലാണ് നടക്കുന്നത്. ടൂറിന്റെ രണ്ടാമത്തെ ഏകദിന മത്സരമാണിത്.",
+  "why": "ഇന്ത്യൻ യുവ ക്രിക്കറ്റ് ആരാധകർക്ക് മത്സരം പിന്തുടരാം. വനിതാ ക്രിക്കറ്റ് കലണ്ടറിലെ ഒരു പ്രധാന ഇവന്റാണ് ടൂർ.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "വനിതാ ക്രിക്കറ്റ്",
+   "പാകിസ്താൻ ടൂർ",
+   "വെസ്റ്റ് ഇൻഡീസ് ക്രിക്കറ്റ്"
+  ],
+  "say": "പാകിസ്താൻ വനിതാ ക്രിക്കറ്റ് ടീം, വെസ്റ്റ് ഇൻഡീസ് സന്ദർശിക്കുന്നു. ഒരു ദിവസ-രാത്രി cricket മത്സരം കളിക്കും. റോസോയിലാണ് മത്സരം. ഇത് ടൂറിന്റെ രണ്ടാമത്തെ ഏകദിന മത്സരം. ഇന്ത്യൻ യുവ ക്രിക്കറ്റ് ആരാധകർക്ക്, മത്സരം പിന്തുടരാം. വനിതാ ക്രിക്കറ്റ് കലണ്ടറിലെ ഒരു പ്രധാന ഇവന്റ് ആണ് ഇത്.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "women in sports",
+   "Pakistan tour",
+   "West Indies cricket"
+  ]
+ },
+ "beats": {
+  "cover": "CRICKET MATCH ALERT",
+  "cover_accent": "MATCH",
+  "beats": [
+   {
+    "title": "BIG CRICKET MATCH",
+    "accent": "CRICKET",
+    "query": "cricket stadium",
+    "en": "A big cricket match is happening now in Roseau. The Pakistan Women's team is taking on the West Indies.",
+    "ml": "Roseau il, oru valiya cricket match nadannu. Pakistan Women's team West Indies ine ariyikkunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "day-night cricket",
+    "en": "But actually, this is not just any match, it's a day-night ODI match.",
+    "ml": "Pakshe, ithu oru day-night ODI match anu."
+   },
+   {
+    "title": "TOUR DETAILS",
+    "accent": "TOUR",
+    "query": "cricket tour schedule",
+    "en": "This is the second ODI match of the Pakistan Women's team tour of the West Indies.",
+    "ml": "Ithu Pakistan Women's team ine West Indies tour ile ulle 2nd ODI match anu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young cricket fans",
+    "en": "So, why does it matter to you? Young Indian cricket fans can follow the match for exciting updates.",
+    "ml": "Ningalude vyaktimaakunna, engane ithu pradhaanam? Young Indian cricket fans, match ile ullu exciting updates ine follow cheyyam."
+   },
+   {
+    "title": "FOLLOW THE ACTION",
+    "accent": "ACTION",
+    "query": "live cricket score",
+    "en": "The tour is a significant event in the women's cricket calendar, so stay tuned for more updates.",
+    "ml": "Tour women's cricket calendar ile ullu oru pradhaanam aanu, aanitto more updates ine ningal follow cheyyam."
+   }
+  ],
+  "ml_ok": false
+ }
+}
