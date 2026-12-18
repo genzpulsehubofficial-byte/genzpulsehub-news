@@ -1613,21 +1613,21 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18147466960715019",
    "facebook": "fb:1645190973590662"
+  },
+  "2a599c67c0f8": {
+   "at": "2026-12-18 00:03",
+   "youtube": "https://youtube.com/shorts/s6mcZ1LjFxM",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2218367468761590"
+  },
+  "4f4af68c2f6d": {
+   "at": "2026-12-18 00:04",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1909744373359630"
   }
  },
  "ml": {
-  "85c218e7067d": {
-   "at": "2026-11-26 04:46",
-   "youtube": "error: youtube 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number ",
-   "instagram": "ig:18377323258208583",
-   "facebook": "fb:1167559119509627"
-  },
-  "69900d515c99": {
-   "at": "2026-11-26 05:40",
-   "youtube": "https://youtube.com/shorts/8HnuvfmizJM",
-   "instagram": "ig:17971917600195751",
-   "facebook": "fb:1176808161577286"
-  },
   "c3cc92cd88b0": {
    "at": "2026-11-26 05:41",
    "youtube": "skipped (daily cap/pause)",
@@ -3415,6 +3415,18 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18127344716070679",
    "facebook": "fb:1820947132472333"
+  },
+  "2a599c67c0f8": {
+   "at": "2026-12-18 00:05",
+   "youtube": "https://youtube.com/shorts/0bNtNOBvlRc",
+   "instagram": "ig:18138088762778314",
+   "facebook": "fb:2172270983397360"
+  },
+  "4f4af68c2f6d": {
+   "at": "2026-12-18 00:06",
+   "youtube": "skipped (daily cap/pause)",
+   "instagram": "ig:18154358188539859",
+   "facebook": "fb:1686936036497432"
   }
  }
 }
