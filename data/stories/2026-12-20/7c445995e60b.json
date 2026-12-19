@@ -1,0 +1,85 @@
+{
+ "id": "7c445995e60b",
+ "created": "2026-12-20T03:24:39+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricbuzz",
+ "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1dnaFFsR2tDb2V0NmpyMWRZX29vbF95Vmd3X3hMRUhQVG1ld3FWNVF3dGlzSTgyVzdpdjRudUZxVHQza0FodDZEOGZvNHJyNHBkQkVleTZZaGhpcTl4T2VzTUF3LUEtLS1FQnpzbnBaaUdCSjdhNFhvUm1iQ0YyYU9waC1JbG9waUhKZjhBbzVSUmtvQ0dwXy1nU1NYMk0?oc=5",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "Abu Dhabi Knight Riders Face Gulf Giants In ILT20 Final",
+  "hook": "The ultimate showdown of the International League T20 is finally here.",
+  "what": "Abu Dhabi Knight Riders are competing against Gulf Giants in the final of the International League T20 2026. This 34th match of the tournament is taking place in Dubai on December 20th.",
+  "why": "Cricket fans can tune in to see which team lifts the championship trophy in this high-stakes clash.",
+  "tags": [
+   "cricket",
+   "ILT20",
+   "sports",
+   "Dubai"
+  ]
+ },
+ "ml": {
+  "headline": "ILT20 ഫൈനലിൽ അബുദാബി നൈറ്റ് റൈഡേഴ്സും ഗൾഫ് ജയന്റ്സും നേർക്കുനേർ",
+  "hook": "ഇന്റർനാഷണൽ ലീഗ് T20 കിരീടപ്പോരാട്ടത്തിന് ദുബായിൽ കളമൊരുങ്ങി.",
+  "what": "ഇന്റർനാഷണൽ ലീഗ് T20 2026 ഫൈനൽ പോരാട്ടത്തിൽ അബുദാബി നൈറ്റ് റൈഡേഴ്സും ഗൾഫ് ജയന്റ്സും ഏറ്റുമുട്ടുന്നു. ടൂർണമെന്റിലെ 34-ാമത് മത്സരമായ ഈ കലാശക്കളി ഡിസംബർ 20-ന് ദുബായിലാണ് നടക്കുന്നത്.",
+  "why": "ആവേശകരമായ ഈ ഫൈനൽ മത്സരത്തിലൂടെ ആരാണ് കിരീടം നേടുന്നതെന്ന് ക്രിക്കറ്റ് പ്രേമികൾക്ക് കണ്ടറിയാം.",
+  "tags": [
+   "cricket",
+   "ILT20",
+   "കായികം",
+   "ക്രിക്കറ്റ്"
+  ],
+  "say": "International League T20 കിരീടപ്പോരാട്ടത്തിന് Dubai-ൽ കളമൊരുങ്ങി. ILT20 2026 final-ൽ Abu Dhabi Knight Riders-ഉം, Gulf Giants-ഉം തമ്മിൽ ഏറ്റുമുട്ടുകയാണ്. ടൂർണമെന്റിലെ 34-ാമത് മത്സരമായ ഈ ഫൈനൽ, December 20-ന് Dubai-ലാണ് നടക്കുന്നത്. ആവേശകരമായ ഈ final മത്സരം കണ്ട്, ആരാണ് കിരീടം നേടുന്നതെന്ന് cricket പ്രേമികൾക്ക് അറിയാം.",
+  "ok": false,
+  "tags_en": [
+   "cricket",
+   "ILT20",
+   "sports",
+   "Dubai"
+  ]
+ },
+ "beats": {
+  "cover": "CRICKET FINAL HEAT IN DUBAI",
+  "cover_accent": "HEAT",
+  "beats": [
+   {
+    "title": "FINAL SHOWDOWN?",
+    "accent": "SHOWDOWN",
+    "query": "cricket stadium lights",
+    "en": "The International League T20 is gearing up for its biggest night.",
+    "ml": "International League T20-ന്റെ ഏറ്റവും വലിയ രാത്രി വരാൻ പോകുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "team logos Abu Dhabi Knight Riders",
+    "en": "It’s not just any game – it’s the 34th match of the tournament, and it’s being played in Dubai, not Abu Dhabi.",
+    "ml": "ഇത് സാധാരണ ഗെയിം അല്ല – ഇത് ടൂർണമെന്റിന്റെ 34‑ാം മത്സരമാണ്, കൂടാതെ അബു ദാബിയിലല്ല, ദുബായിലാണ്."
+   },
+   {
+    "title": "KNIGHTS VS GIANTS",
+    "accent": "KNIGHTS",
+    "query": "cricket players celebrating",
+    "en": "The Abu Dhabi Knight Riders will clash with the Gulf Giants for the championship trophy.",
+    "ml": "അബു ദാബി നൈറ്റ് റൈഡേഴ്സും ഗൾഫ് ജൈന്റ്സും ചാമ്പ്യൻഷിപ്പ് ട്രോഫി നേടാൻ ഏറ്റുമുട്ടും."
+   },
+   {
+    "title": "DEC 20 LIVE",
+    "accent": "DEC",
+    "query": "digital clock countdown",
+    "en": "Mark your calendars – the final is on December 20th, 2026, and you can watch it live.",
+    "ml": "തീയതി നോക്കൂ – ഡിസംബർ 20, 2026-ന് ഫൈനൽ ലൈവായി കാണാം."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching cricket on phone",
+    "en": "For Indian teens, this is the chance to see future stars and feel the adrenaline of a high‑stakes T20 final.",
+    "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്‌സിനായി, ഭാവി സ്റ്റാർസ് കാണാനും, ഉയർന്ന സമ്മർദ്ദമുള്ള T20 ഫൈനലിന്റെ ആവേശം അനുഭവിക്കാനും ഇതാണ് അവസരം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

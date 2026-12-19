@@ -1,5 +1,201 @@
 [
  {
+  "id": "7c445995e60b",
+  "created": "2026-12-20T03:24:39+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1dnaFFsR2tDb2V0NmpyMWRZX29vbF95Vmd3X3hMRUhQVG1ld3FWNVF3dGlzSTgyVzdpdjRudUZxVHQza0FodDZEOGZvNHJyNHBkQkVleTZZaGhpcTl4T2VzTUF3LUEtLS1FQnpzbnBaaUdCSjdhNFhvUm1iQ0YyYU9waC1JbG9waUhKZjhBbzVSUmtvQ0dwXy1nU1NYMk0?oc=5",
+  "headline": "Abu Dhabi Knight Riders Face Gulf Giants In ILT20 Final",
+  "hook": "The ultimate showdown of the International League T20 is finally here.",
+  "what": "Abu Dhabi Knight Riders are competing against Gulf Giants in the final of the International League T20 2026. This 34th match of the tournament is taking place in Dubai on December 20th.",
+  "why": "Cricket fans can tune in to see which team lifts the championship trophy in this high-stakes clash.",
+  "tags": [
+   "cricket",
+   "ILT20",
+   "sports",
+   "Dubai"
+  ],
+  "beats": {
+   "cover": "CRICKET FINAL HEAT IN DUBAI",
+   "cover_accent": "HEAT",
+   "beats": [
+    {
+     "title": "FINAL SHOWDOWN?",
+     "accent": "SHOWDOWN",
+     "query": "cricket stadium lights",
+     "en": "The International League T20 is gearing up for its biggest night.",
+     "ml": "International League T20-ന്റെ ഏറ്റവും വലിയ രാത്രി വരാൻ പോകുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "team logos Abu Dhabi Knight Riders",
+     "en": "It’s not just any game – it’s the 34th match of the tournament, and it’s being played in Dubai, not Abu Dhabi.",
+     "ml": "ഇത് സാധാരണ ഗെയിം അല്ല – ഇത് ടൂർണമെന്റിന്റെ 34‑ാം മത്സരമാണ്, കൂടാതെ അബു ദാബിയിലല്ല, ദുബായിലാണ്."
+    },
+    {
+     "title": "KNIGHTS VS GIANTS",
+     "accent": "KNIGHTS",
+     "query": "cricket players celebrating",
+     "en": "The Abu Dhabi Knight Riders will clash with the Gulf Giants for the championship trophy.",
+     "ml": "അബു ദാബി നൈറ്റ് റൈഡേഴ്സും ഗൾഫ് ജൈന്റ്സും ചാമ്പ്യൻഷിപ്പ് ട്രോഫി നേടാൻ ഏറ്റുമുട്ടും."
+    },
+    {
+     "title": "DEC 20 LIVE",
+     "accent": "DEC",
+     "query": "digital clock countdown",
+     "en": "Mark your calendars – the final is on December 20th, 2026, and you can watch it live.",
+     "ml": "തീയതി നോക്കൂ – ഡിസംബർ 20, 2026-ന് ഫൈനൽ ലൈവായി കാണാം."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching cricket on phone",
+     "en": "For Indian teens, this is the chance to see future stars and feel the adrenaline of a high‑stakes T20 final.",
+     "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്‌സിനായി, ഭാവി സ്റ്റാർസ് കാണാനും, ഉയർന്ന സമ്മർദ്ദമുള്ള T20 ഫൈനലിന്റെ ആവേശം അനുഭവിക്കാനും ഇതാണ് അവസരം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d47df603c900",
+  "created": "2026-12-20T03:25:05+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOal9HV0JUZTNMVVplTVgwZFlpOWlfbnJTWlI4b05WQWlSQXBvbmtpTEdZakRHeHBRc2cwX1pSRTlxbE5kcUxRb0ZYZTB4cG85Qk9FZzNkbmg1clViOVY1MlAtYXdYem1lRVZDSndUQ0dFSndUV1VPTVVzZDRCemRUbU5vWC1fcFZwMWR4dFZFS0N0RlB4NGlaZF9Ed3dOb0hySmw5c1VyNDFIckNVd1VWeHlROWE?oc=5",
+  "headline": "Gill, Kohli each score hundreds as India clinch series",
+  "hook": "Two big knocks seal India's series win.",
+  "what": "Shubman Gill and Virat Kohli both made centuries. Their knocks helped India secure the series victory.",
+  "why": "Young fans see the impact of big innings on team success. Keep following the matches to catch more exciting performances.",
+  "tags": [
+   "cricket",
+   "india",
+   "serieswin",
+   "gill",
+   "kohli"
+  ],
+  "beats": {
+   "cover": "TWO HUNDREDS, ONE SERIES WIN!",
+   "cover_accent": "HUNDREDS",
+   "beats": [
+    {
+     "title": "CAN ONE INNINGS?",
+     "accent": "ONE",
+     "query": "cricket stadium crowd",
+     "en": "Can a single innings change the fate of a series?",
+     "ml": "ഒരു innings സീരീസിന്റെ വിധി മാറ്റുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket batsman celebrating",
+     "en": "Actually, it took two centuries to seal the win.",
+     "ml": "വാസ്തവത്തിൽ, രണ്ട് centuries എടുത്തു ജയിക്കാൻ."
+    },
+    {
+     "title": "GILL'S CENTURY",
+     "accent": "GILL",
+     "query": "Shubman Gill batting",
+     "en": "Shubman Gill smashed a hundred, anchoring the chase.",
+     "ml": "Shubman Gill ഒരു hundred അടിച്ചു, ചേസിനെ സ്ഥിരമാക്കി."
+    },
+    {
+     "title": "KOHLI'S MASTERCLASS",
+     "accent": "KOHLI",
+     "query": "Virat Kohli century",
+     "en": "Virat Kohli followed with his own hundred, turning pressure into power.",
+     "ml": "Virat Kohli തന്റെ hundred കൊണ്ട് പ്രെഷർ പവർ ആക്കി."
+    },
+    {
+     "title": "INDIA WINS",
+     "accent": "WINS",
+     "query": "team celebrating victory",
+     "en": "Together, their knocks secured India's series victory.",
+     "ml": "അവരുടെ ഇരട്ട centuries കൊണ്ട് ഇന്ത്യ series ജയിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching cricket",
+     "en": "For young fans, big innings show how individual fire can lift the whole team.",
+     "ml": "യുവ ഫാൻമാർക്ക്, വലിയ innings ടീം മുഴുവൻ ഉയർത്തുന്നുവെന്ന് കാണിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "bf7e826993dd",
+  "created": "2026-12-20T03:25:12+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "headline": "Govt veto boosts NYC surveillance pricing ban",
+  "hook": "A New York governor’s move may protect your data privacy.",
+  "what": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing. The veto is being seen as a win for NYC’s ban on the practice. The city had already approved a separate ban on December 12.",
+  "why": "It shows how government actions can shape tech privacy rules, a reminder to stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
+  "tags": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ],
+  "beats": {
+   "cover": "NYC SURVEILLANCE PRICING BAN SURVIVES",
+   "cover_accent": "BAN",
+   "beats": [
+    {
+     "title": "YOUR DATA PRIVACY",
+     "accent": "DATA",
+     "query": "data streams",
+     "en": "Could a New York governor's move protect your data privacy?",
+     "ml": "ന്യൂയോർക്ക് ഗവർണററുടെ മുന്നേറ്റം നിങ്ങളുടെ ഡാറ്റ സ്വകാര്യത സംരക്ഷിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "veto newsroom",
+     "en": "But actually, the veto is a win for NYC's ban on surveillance pricing.",
+     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, വെക്ടോ NYC സർന്നൽ വിപണി നിരോധനയ്ക്ക് വിജയമാണ്."
+    },
+    {
+     "title": "GOVERNOR KATHY HOCHUL",
+     "accent": "KATHY",
+     "query": "governor press",
+     "en": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing.",
+     "ml": "ഗവർണറർ കതി ഹോകുൾ എന്ന നിയമവാർത്ത വെക്ടോ ചെയ്തു. അത് സർന്നൽ വിപണി പ്രവർത്തനത്തെ ബാധിച്ചിരുന്ന നിർദ്ദേശം ആകാമെന്നായിരുന്നു."
+    },
+    {
+     "title": "NYC ALREADY BANNED",
+     "accent": "NYC",
+     "query": "city ban",
+     "en": "New York City had already approved a separate ban on the practice on December 12.",
+     "ml": "NYC ഇതിനകം വെറും നിരോധനം അനുസരിച്ച് ഈ പ്രവർത്തനത്തിൽ നിരോധനം അംഗീകരിച്ചിരുന്നു, ഡിസംബർ 12."
+    },
+    {
+     "title": "VETO SEES A WIN",
+     "accent": "VETO",
+     "query": "victory celebration",
+     "en": "The veto is being seen as a win for NYC's ban.",
+     "ml": "ഈ വെക്ടോ NYC നിരോധനയ്ക്ക് വിജയമായി കാണപ്പെടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "WHY",
+     "query": "privacy policy",
+     "en": "It shows how government actions can shape tech privacy rules, so stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
+     "ml": "ഇത് സർക്കാർ പ്രവർത്തനങ്ങൾ സാങ്കേതിക സ്വകാര്യതാ നിയമങ്ങൾ രൂപപ്പെടുത്തുമെന്ന് കാണിക്കുന്നു. നിരീക്ഷണ നയങ്ങൾ ഡിജിറ്റൽ ജീവിതത്തെ ബാധിക്കാമെന്ന് ശ്രദ്ധിക്കുക. ഇന്ത്യയിൽ സമാന മുന്നേറ്റങ്ങൾ ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "2a599c67c0f8",
   "created": "2026-12-18T05:01:36+05:30",
   "category": "health",
@@ -1875,201 +2071,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "c4f2d1b1e4a5",
-  "created": "2026-12-16T23:33:52+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "The Guardian",
-  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU9rV3RSdTZRY1d2ajhNdlF1SDB6aWp1YWxSekpZRDlNV2VPY0FzdkNUelpBa1ZDSnA4RXBkR1FNaGM5LXczZy1KRlFyYm5TQURiU0k2cGMyYmZNbHZJSHJnNTRPU294VmkxMmlfUVVnOTlJYlRmZFlLN3RHYjhMQW5iTGUzM2d2WmRLZkw0M1JhUjlXdkZYNzFSTGtwRG96OGY4ZE56S0NCalk?oc=5",
-  "headline": "England Player Sold High",
-  "hook": "A young England cricketer breaks IPL price records",
-  "what": "Sonny Baker is now the most expensive England player in the IPL. He was bought by Delhi Capitals. The player's price surpassed previous records.",
-  "why": "This sale shows the growing value of young English talent in the Indian cricket league. It's an interesting development for cricket fans to follow.",
-  "tags": [
-   "IPL",
-   "cricket",
-   "England",
-   "Delhi Capitals"
-  ],
-  "beats": {
-   "cover": "IPL PRICE RECORDS SHATTERED",
-   "cover_accent": "RECORDS",
-   "beats": [
-    {
-     "title": "NEW IPL RECORD",
-     "accent": "RECORD",
-     "query": "cricket stadium auction",
-     "en": "A young England cricketer has broken IPL price records. Sonny Baker is now the most expensive England player in the IPL.",
-     "ml": "IPL le price record ttoodulla, Sonny Baker England le athe most expensive player aakki."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket player profile",
-     "en": "But actually, this is not just about one player, it's about the growing value of young English talent.",
-     "ml": "Pakshe, ithu oru playerne konduylla, young English talentne undakkunnathine konduylla."
-    },
-    {
-     "title": "WHO IS SONNY",
-     "accent": "SONNY",
-     "query": "cricketer in action",
-     "en": "Sonny Baker was bought by Delhi Capitals, surpassing previous records.",
-     "ml": "Sonny Bakerne Delhi Capitals vangi, munne ullathu record okke ttoodulla."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "cricket fans watching",
-     "en": "This sale shows the growing interest in young English players in the IPL.",
-     "ml": "Ithu young English playersine IPL le undakkunnathine valare oru bodham aakki."
-    },
-    {
-     "title": "FUTURE OF CRICKET",
-     "accent": "CRICKET",
-     "query": "cricket stadium crowd",
-     "en": "It's an interesting development for cricket fans to follow, and we can expect more exciting changes in the future.",
-     "ml": "Cricket fansine ithu pazhassi, future le ulla changes um exciting aakum."
-    },
-    {
-     "title": "WHAT NEXT",
-     "accent": "NEXT",
-     "query": "cricket news update",
-     "en": "So, what's next for Sonny Baker and the Delhi Capitals?",
-     "ml": "Sonny Bakerum, Delhi Capitals um, ippo what next?"
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "a85fa31c04b2",
-  "created": "2026-12-16T23:34:31+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWxVZUV2cjREaGJ2NU9jQ0hJQVNfU1JRQmhPLUowYjZmWDFMZDk3NTdjdmlORFZOZDhNdElyc1VkY1EzQ3d2VDF4Mkp6ZC0wZXVGMWk1aEl2UV9wQ0JuNjZuQ2RoV2U0UHByaVRMSjlveGhESm9DdVlxTGxRN1B5OE0teXByQ3FpYWJVRGl3alM2TEVWaXA2cQ?oc=5",
-  "headline": "India Levels Series",
-  "hook": "Rohit's big score helps India win the second ODI",
-  "what": "India played Sri Lanka in the second ODI and won. The match was closely contested. India's win tied the series at 1-1.",
-  "why": "This win is important for young Indian cricket fans as it shows the team's strength. Fans can follow the series for more exciting matches.",
-  "tags": [
-   "India",
-   "SriLanka",
-   "Cricket",
-   "ODI",
-   "Series"
-  ],
-  "beats": {
-   "cover": "CRICKET SERIES UPDATE",
-   "cover_accent": "CRICKET",
-   "beats": [
-    {
-     "title": "BIG WIN?",
-     "accent": "WIN",
-     "query": "cricket stadium",
-     "en": "India just won a big match against Sri Lanka, but what happened?",
-     "ml": "India Sri Lankaykku rajyam cheythu, ennal aavashyamundu?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket scoreboard",
-     "en": "But actually, the match was closely contested and India's win tied the series at 1-1.",
-     "ml": "Pakshe, actualy, match closely contested aayirunnu, India 1-1 aayirunnu series tie cheythu."
-    },
-    {
-     "title": "HOW IT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "cricket players running",
-     "en": "Rohit's big score helped India win the second ODI.",
-     "ml": "Rohit-ude big score India second ODI win cheythathu."
-    },
-    {
-     "title": "WHAT IT MEANS",
-     "accent": "MEANS",
-     "query": "young cricket fans",
-     "en": "This win is important for young Indian cricket fans as it shows the team's strength.",
-     "ml": "India team-ude strength kanichu, young Indian cricket fans-kku importance undu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "cricket fans cheering",
-     "en": "Fans can follow the series for more exciting matches.",
-     "ml": "Fans series follow cheythu, innum exciting matches kanum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "aa352af68582",
-  "created": "2026-12-16T23:35:13+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/suresh-gopi-slams-guruvayur-mla-for-sitting-mid-vande-mataram-nk-akbar-calls-it-political-stand-dsi21k2s",
-  "headline": "MLA Sitting During Vande Mataram Sparks Controversy",
-  "hook": "A politician's actions during the national song are making headlines",
-  "what": "An MLA sat during Vande Mataram in Guruvayoor, prompting criticism. The MLA cited a political stand for the action. A warning of legal action has been issued",
-  "why": "The incident has sparked a debate and young Indians should be aware of the importance of national symbols. It's essential to understand the significance of respecting the national song",
-  "tags": [
-   "Vande Mataram",
-   "National Song",
-   "Politician",
-   "Controversy"
-  ],
-  "beats": {
-   "cover": "NATIONAL ANTHEM CONTROVERSY",
-   "cover_accent": "ANTHEM",
-   "beats": [
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "politician sitting",
-     "en": "A politician's actions during the national song are making headlines. An MLA sat during Vande Mataram in Guruvayoor.",
-     "ml": "Oru rajyasthaniyude prathikriya, rashtragaanavum ayi headlines akki. Guruvayuril Vande Mataram enna paattu kayariyathu MLA."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "protest signs",
-     "en": "But actually, the MLA cited a political stand for the action, sparking a debate.",
-     "ml": "Pinne, MLA tannete oru rajyasthaniya stand vine, charcha tuddarthy."
-    },
-    {
-     "title": "THE REACTION",
-     "accent": "REACTION",
-     "query": "news headlines",
-     "en": "The incident has prompted criticism and a warning of legal action has been issued.",
-     "ml": "Samskaaravum, niyama poorna prathikriya varthikkunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students learning",
-     "en": "It's essential to understand the significance of respecting the national song.",
-     "ml": "Rashtragaanathinte mahatvam manassilakki, avashyam."
-    },
-    {
-     "title": "TO YOU",
-     "accent": "YOU",
-     "query": "young Indians",
-     "en": "Young Indians should be aware of the importance of national symbols.",
-     "ml": "Yuvavargal rashtriyachinangludae mahatvam arinjukku."
-    },
-    {
-     "title": "THE DEBATE",
-     "accent": "DEBATE",
-     "query": "public discussion",
-     "en": "The incident has sparked a debate on the importance of national symbols and respect.",
-     "ml": "Rashtriyachinangludae mahatvavum, bhaavavum chernna charcha tuddarnnu."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]

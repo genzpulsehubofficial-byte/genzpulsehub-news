@@ -1,0 +1,95 @@
+{
+ "id": "d47df603c900",
+ "created": "2026-12-20T03:25:05+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricinfo",
+ "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOal9HV0JUZTNMVVplTVgwZFlpOWlfbnJTWlI4b05WQWlSQXBvbmtpTEdZakRHeHBRc2cwX1pSRTlxbE5kcUxRb0ZYZTB4cG85Qk9FZzNkbmg1clViOVY1MlAtYXdYem1lRVZDSndUQ0dFSndUV1VPTVVzZDRCemRUbU5vWC1fcFZwMWR4dFZFS0N0RlB4NGlaZF9Ed3dOb0hySmw5c1VyNDFIckNVd1VWeHlROWE?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Gill, Kohli each score hundreds as India clinch series",
+  "hook": "Two big knocks seal India's series win.",
+  "what": "Shubman Gill and Virat Kohli both made centuries. Their knocks helped India secure the series victory.",
+  "why": "Young fans see the impact of big innings on team success. Keep following the matches to catch more exciting performances.",
+  "tags": [
+   "cricket",
+   "india",
+   "serieswin",
+   "gill",
+   "kohli"
+  ]
+ },
+ "ml": {
+  "headline": "Gill, Kohli ഇരുവരും സവറുകൾ നേടി, ഇന്ത്യ സീരീസ് ജയിച്ചു",
+  "hook": "രണ്ട് വലിയ ഷോട്ടുകൾ ഇന്ത്യയുടെ സീരീസ് വിജയം ഉറപ്പിച്ചു.",
+  "what": "ശുബ്മൻ ഗിൽ, വിരാട് കൊഹ്ലി ഇരുവരും സവറുകൾ നേടി. അവരുടെ പ്രകടനം ഇന്ത്യക്ക് സീരീസ് വിജയം ഉറപ്പിച്ചു.",
+  "why": "യുവാക്കൾക്ക് innings‑ൽ വലിയ സ്കോർ ടീം വിജയത്തിൽ എങ്ങനെ സഹായിക്കുന്നു എന്ന് കാണാം. കൂടുതൽ ആവേശകരമായ കളികൾക്കായി മത്സരങ്ങൾ പിന്തുടരൂ.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ഇന്ത്യ",
+   "സീരീസ്",
+   "Gill",
+   "Kohli"
+  ],
+  "say": "രണ്ട് വലിയ ഷോട്ടുകൾ, ഇന്ത്യയുടെ സീരീസ് വിജയം ഉറപ്പിച്ചു. ശുബ്മൻ ഗിലും വിരാട് കൊഹ്ലിയും സവറുകൾ നേടി. അവരുടെ ആക്രമണശൈലി ഇന്ത്യക്ക് സീരീസ് ജയിക്കാൻ സഹായിച്ചു. ഇത് കാണിക്കുന്നു, യുവാക്കൾക്ക് innings‑ൽ വലിയ സ്കോർ ടീം വിജയത്തിൽ എത്ര പ്രധാനമാണ്. കൂടുതൽ ആവേശം നിറഞ്ഞ ക്രിക്കറ്റ് ആസ്വദിക്കാൻ മത്സരങ്ങൾ പിന്തുടരൂ.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "india",
+   "serieswin",
+   "gill",
+   "kohli"
+  ]
+ },
+ "beats": {
+  "cover": "TWO HUNDREDS, ONE SERIES WIN!",
+  "cover_accent": "HUNDREDS",
+  "beats": [
+   {
+    "title": "CAN ONE INNINGS?",
+    "accent": "ONE",
+    "query": "cricket stadium crowd",
+    "en": "Can a single innings change the fate of a series?",
+    "ml": "ഒരു innings സീരീസിന്റെ വിധി മാറ്റുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cricket batsman celebrating",
+    "en": "Actually, it took two centuries to seal the win.",
+    "ml": "വാസ്തവത്തിൽ, രണ്ട് centuries എടുത്തു ജയിക്കാൻ."
+   },
+   {
+    "title": "GILL'S CENTURY",
+    "accent": "GILL",
+    "query": "Shubman Gill batting",
+    "en": "Shubman Gill smashed a hundred, anchoring the chase.",
+    "ml": "Shubman Gill ഒരു hundred അടിച്ചു, ചേസിനെ സ്ഥിരമാക്കി."
+   },
+   {
+    "title": "KOHLI'S MASTERCLASS",
+    "accent": "KOHLI",
+    "query": "Virat Kohli century",
+    "en": "Virat Kohli followed with his own hundred, turning pressure into power.",
+    "ml": "Virat Kohli തന്റെ hundred കൊണ്ട് പ്രെഷർ പവർ ആക്കി."
+   },
+   {
+    "title": "INDIA WINS",
+    "accent": "WINS",
+    "query": "team celebrating victory",
+    "en": "Together, their knocks secured India's series victory.",
+    "ml": "അവരുടെ ഇരട്ട centuries കൊണ്ട് ഇന്ത്യ series ജയിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching cricket",
+    "en": "For young fans, big innings show how individual fire can lift the whole team.",
+    "ml": "യുവ ഫാൻമാർക്ക്, വലിയ innings ടീം മുഴുവൻ ഉയർത്തുന്നുവെന്ന് കാണിക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

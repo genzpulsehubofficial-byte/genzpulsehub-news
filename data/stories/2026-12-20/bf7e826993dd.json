@@ -1,0 +1,95 @@
+{
+ "id": "bf7e826993dd",
+ "created": "2026-12-20T03:25:12+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Govt veto boosts NYC surveillance pricing ban",
+  "hook": "A New York governor’s move may protect your data privacy.",
+  "what": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing. The veto is being seen as a win for NYC’s ban on the practice. The city had already approved a separate ban on December 12.",
+  "why": "It shows how government actions can shape tech privacy rules, a reminder to stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
+  "tags": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ]
+ },
+ "ml": {
+  "headline": "ഗവൺറർ വെടോ NYC സർവെയിലൻസ് പ്രൈസിംഗ് നിരോധനം ശക്തിപ്പെടുത്തി",
+  "hook": "ന്യൂയോർക്കിലെ ഗവർണറുടെ തീരുമാനം നിങ്ങളുടെ ഡാറ്റാ പ്രൈവസി സംരക്ഷിക്കും.",
+  "what": "ഗവർണർ Kathy Hochul ഒരു പ്രമേയം വെടോ ചെയ്തു, അത് സർവെയിലൻസ് പ്രൈസിംഗ് ബാധിക്കുമെന്നു കരുതപ്പെടുന്നു. ഈ വെടോ NYC‑യുടെ നിരോധനത്തെ ശക്തിപ്പെടുത്തുന്നു. നഗരത്തിൽ ഡിസം 12‑ന് മറ്റൊരു നിരോധനം നടപ്പാക്കി.",
+  "why": "ഇത് സർക്കാർ ടെക് പ്രൈവസി നിയമങ്ങൾ എങ്ങനെ രൂപപ്പെടുത്തുന്നുവെന്ന് കാണിക്കുന്നു, ഡിജിറ്റൽ ജീവിതത്തിൽ ശ്രദ്ധിക്കേണ്ടതുണ്ട്. ഇന്ത്യയിൽ സമാനമായ മാറ്റങ്ങൾ വരുമോ എന്ന് നോക്കാം.",
+  "tags": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ],
+  "say": "ന്യൂയോർക്കിലെ ഗവർണറുടെ തീരുമാനം, നിങ്ങളുടെ ഡാറ്റാ പ്രൈവസി സംരക്ഷിക്കും. ഗവർണർ Kathy Hochul ഒരു പ്രമേയം വെടോ ചെയ്തു. അതു സർവെയിലൻസ് പ്രൈസിംഗ് നിർത്താൻ സഹായിക്കും. ഈ വെടോ NYC‑യുടെ നിരോധനത്തെ ശക്തിപ്പെടുത്തുന്നു. നഗരത്തിൽ ഡിസം 12‑ന് മറ്റൊരു നിരോധനം നടപ്പാക്കി. ഇത് സർക്കാർ ടെക് പ്രൈവസി നിയമങ്ങൾ എങ്ങനെ രൂപപ്പെടുത്തുന്നുവെന്ന് കാണിക്കുന്നു. ഡിജിറ്റൽ ജീവിതത്തിൽ നമ്മൾ ജാഗ്രത പാലിക്കണം. ഇന്ത്യയിൽ സമാനമായ മാറ്റങ്ങൾ വരുമോ, അതു നോക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ]
+ },
+ "beats": {
+  "cover": "NYC SURVEILLANCE PRICING BAN SURVIVES",
+  "cover_accent": "BAN",
+  "beats": [
+   {
+    "title": "YOUR DATA PRIVACY",
+    "accent": "DATA",
+    "query": "data streams",
+    "en": "Could a New York governor's move protect your data privacy?",
+    "ml": "ന്യൂയോർക്ക് ഗവർണററുടെ മുന്നേറ്റം നിങ്ങളുടെ ഡാറ്റ സ്വകാര്യത സംരക്ഷിക്കുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "veto newsroom",
+    "en": "But actually, the veto is a win for NYC's ban on surveillance pricing.",
+    "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, വെക്ടോ NYC സർന്നൽ വിപണി നിരോധനയ്ക്ക് വിജയമാണ്."
+   },
+   {
+    "title": "GOVERNOR KATHY HOCHUL",
+    "accent": "KATHY",
+    "query": "governor press",
+    "en": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing.",
+    "ml": "ഗവർണറർ കതി ഹോകുൾ എന്ന നിയമവാർത്ത വെക്ടോ ചെയ്തു. അത് സർന്നൽ വിപണി പ്രവർത്തനത്തെ ബാധിച്ചിരുന്ന നിർദ്ദേശം ആകാമെന്നായിരുന്നു."
+   },
+   {
+    "title": "NYC ALREADY BANNED",
+    "accent": "NYC",
+    "query": "city ban",
+    "en": "New York City had already approved a separate ban on the practice on December 12.",
+    "ml": "NYC ഇതിനകം വെറും നിരോധനം അനുസരിച്ച് ഈ പ്രവർത്തനത്തിൽ നിരോധനം അംഗീകരിച്ചിരുന്നു, ഡിസംബർ 12."
+   },
+   {
+    "title": "VETO SEES A WIN",
+    "accent": "VETO",
+    "query": "victory celebration",
+    "en": "The veto is being seen as a win for NYC's ban.",
+    "ml": "ഈ വെക്ടോ NYC നിരോധനയ്ക്ക് വിജയമായി കാണപ്പെടുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "WHY",
+    "query": "privacy policy",
+    "en": "It shows how government actions can shape tech privacy rules, so stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
+    "ml": "ഇത് സർക്കാർ പ്രവർത്തനങ്ങൾ സാങ്കേതിക സ്വകാര്യതാ നിയമങ്ങൾ രൂപപ്പെടുത്തുമെന്ന് കാണിക്കുന്നു. നിരീക്ഷണ നയങ്ങൾ ഡിജിറ്റൽ ജീവിതത്തെ ബാധിക്കാമെന്ന് ശ്രദ്ധിക്കുക. ഇന്ത്യയിൽ സമാന മുന്നേറ്റങ്ങൾ ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,5 +1,159 @@
 [
  {
+  "id": "d47df603c900",
+  "created": "2026-12-20T03:25:05+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOal9HV0JUZTNMVVplTVgwZFlpOWlfbnJTWlI4b05WQWlSQXBvbmtpTEdZakRHeHBRc2cwX1pSRTlxbE5kcUxRb0ZYZTB4cG85Qk9FZzNkbmg1clViOVY1MlAtYXdYem1lRVZDSndUQ0dFSndUV1VPTVVzZDRCemRUbU5vWC1fcFZwMWR4dFZFS0N0RlB4NGlaZF9Ed3dOb0hySmw5c1VyNDFIckNVd1VWeHlROWE?oc=5",
+  "headline": "Gill, Kohli ഇരുവരും സവറുകൾ നേടി, ഇന്ത്യ സീരീസ് ജയിച്ചു",
+  "hook": "രണ്ട് വലിയ ഷോട്ടുകൾ ഇന്ത്യയുടെ സീരീസ് വിജയം ഉറപ്പിച്ചു.",
+  "what": "ശുബ്മൻ ഗിൽ, വിരാട് കൊഹ്ലി ഇരുവരും സവറുകൾ നേടി. അവരുടെ പ്രകടനം ഇന്ത്യക്ക് സീരീസ് വിജയം ഉറപ്പിച്ചു.",
+  "why": "യുവാക്കൾക്ക് innings‑ൽ വലിയ സ്കോർ ടീം വിജയത്തിൽ എങ്ങനെ സഹായിക്കുന്നു എന്ന് കാണാം. കൂടുതൽ ആവേശകരമായ കളികൾക്കായി മത്സരങ്ങൾ പിന്തുടരൂ.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ഇന്ത്യ",
+   "സീരീസ്",
+   "Gill",
+   "Kohli"
+  ],
+  "say": "രണ്ട് വലിയ ഷോട്ടുകൾ, ഇന്ത്യയുടെ സീരീസ് വിജയം ഉറപ്പിച്ചു. ശുബ്മൻ ഗിലും വിരാട് കൊഹ്ലിയും സവറുകൾ നേടി. അവരുടെ ആക്രമണശൈലി ഇന്ത്യക്ക് സീരീസ് ജയിക്കാൻ സഹായിച്ചു. ഇത് കാണിക്കുന്നു, യുവാക്കൾക്ക് innings‑ൽ വലിയ സ്കോർ ടീം വിജയത്തിൽ എത്ര പ്രധാനമാണ്. കൂടുതൽ ആവേശം നിറഞ്ഞ ക്രിക്കറ്റ് ആസ്വദിക്കാൻ മത്സരങ്ങൾ പിന്തുടരൂ.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "india",
+   "serieswin",
+   "gill",
+   "kohli"
+  ],
+  "beats": {
+   "cover": "TWO HUNDREDS, ONE SERIES WIN!",
+   "cover_accent": "HUNDREDS",
+   "beats": [
+    {
+     "title": "CAN ONE INNINGS?",
+     "accent": "ONE",
+     "query": "cricket stadium crowd",
+     "en": "Can a single innings change the fate of a series?",
+     "ml": "ഒരു innings സീരീസിന്റെ വിധി മാറ്റുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket batsman celebrating",
+     "en": "Actually, it took two centuries to seal the win.",
+     "ml": "വാസ്തവത്തിൽ, രണ്ട് centuries എടുത്തു ജയിക്കാൻ."
+    },
+    {
+     "title": "GILL'S CENTURY",
+     "accent": "GILL",
+     "query": "Shubman Gill batting",
+     "en": "Shubman Gill smashed a hundred, anchoring the chase.",
+     "ml": "Shubman Gill ഒരു hundred അടിച്ചു, ചേസിനെ സ്ഥിരമാക്കി."
+    },
+    {
+     "title": "KOHLI'S MASTERCLASS",
+     "accent": "KOHLI",
+     "query": "Virat Kohli century",
+     "en": "Virat Kohli followed with his own hundred, turning pressure into power.",
+     "ml": "Virat Kohli തന്റെ hundred കൊണ്ട് പ്രെഷർ പവർ ആക്കി."
+    },
+    {
+     "title": "INDIA WINS",
+     "accent": "WINS",
+     "query": "team celebrating victory",
+     "en": "Together, their knocks secured India's series victory.",
+     "ml": "അവരുടെ ഇരട്ട centuries കൊണ്ട് ഇന്ത്യ series ജയിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching cricket",
+     "en": "For young fans, big innings show how individual fire can lift the whole team.",
+     "ml": "യുവ ഫാൻമാർക്ക്, വലിയ innings ടീം മുഴുവൻ ഉയർത്തുന്നുവെന്ന് കാണിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "bf7e826993dd",
+  "created": "2026-12-20T03:25:12+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "headline": "ഗവൺറർ വെടോ NYC സർവെയിലൻസ് പ്രൈസിംഗ് നിരോധനം ശക്തിപ്പെടുത്തി",
+  "hook": "ന്യൂയോർക്കിലെ ഗവർണറുടെ തീരുമാനം നിങ്ങളുടെ ഡാറ്റാ പ്രൈവസി സംരക്ഷിക്കും.",
+  "what": "ഗവർണർ Kathy Hochul ഒരു പ്രമേയം വെടോ ചെയ്തു, അത് സർവെയിലൻസ് പ്രൈസിംഗ് ബാധിക്കുമെന്നു കരുതപ്പെടുന്നു. ഈ വെടോ NYC‑യുടെ നിരോധനത്തെ ശക്തിപ്പെടുത്തുന്നു. നഗരത്തിൽ ഡിസം 12‑ന് മറ്റൊരു നിരോധനം നടപ്പാക്കി.",
+  "why": "ഇത് സർക്കാർ ടെക് പ്രൈവസി നിയമങ്ങൾ എങ്ങനെ രൂപപ്പെടുത്തുന്നുവെന്ന് കാണിക്കുന്നു, ഡിജിറ്റൽ ജീവിതത്തിൽ ശ്രദ്ധിക്കേണ്ടതുണ്ട്. ഇന്ത്യയിൽ സമാനമായ മാറ്റങ്ങൾ വരുമോ എന്ന് നോക്കാം.",
+  "tags": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ],
+  "say": "ന്യൂയോർക്കിലെ ഗവർണറുടെ തീരുമാനം, നിങ്ങളുടെ ഡാറ്റാ പ്രൈവസി സംരക്ഷിക്കും. ഗവർണർ Kathy Hochul ഒരു പ്രമേയം വെടോ ചെയ്തു. അതു സർവെയിലൻസ് പ്രൈസിംഗ് നിർത്താൻ സഹായിക്കും. ഈ വെടോ NYC‑യുടെ നിരോധനത്തെ ശക്തിപ്പെടുത്തുന്നു. നഗരത്തിൽ ഡിസം 12‑ന് മറ്റൊരു നിരോധനം നടപ്പാക്കി. ഇത് സർക്കാർ ടെക് പ്രൈവസി നിയമങ്ങൾ എങ്ങനെ രൂപപ്പെടുത്തുന്നുവെന്ന് കാണിക്കുന്നു. ഡിജിറ്റൽ ജീവിതത്തിൽ നമ്മൾ ജാഗ്രത പാലിക്കണം. ഇന്ത്യയിൽ സമാനമായ മാറ്റങ്ങൾ വരുമോ, അതു നോക്കാം.",
+  "ok": true,
+  "tags_en": [
+   "surveillance",
+   "privacy",
+   "NYC",
+   "policy",
+   "tech"
+  ],
+  "beats": {
+   "cover": "NYC SURVEILLANCE PRICING BAN SURVIVES",
+   "cover_accent": "BAN",
+   "beats": [
+    {
+     "title": "YOUR DATA PRIVACY",
+     "accent": "DATA",
+     "query": "data streams",
+     "en": "Could a New York governor's move protect your data privacy?",
+     "ml": "ന്യൂയോർക്ക് ഗവർണററുടെ മുന്നേറ്റം നിങ്ങളുടെ ഡാറ്റ സ്വകാര്യത സംരക്ഷിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "veto newsroom",
+     "en": "But actually, the veto is a win for NYC's ban on surveillance pricing.",
+     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, വെക്ടോ NYC സർന്നൽ വിപണി നിരോധനയ്ക്ക് വിജയമാണ്."
+    },
+    {
+     "title": "GOVERNOR KATHY HOCHUL",
+     "accent": "KATHY",
+     "query": "governor press",
+     "en": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing.",
+     "ml": "ഗവർണറർ കതി ഹോകുൾ എന്ന നിയമവാർത്ത വെക്ടോ ചെയ്തു. അത് സർന്നൽ വിപണി പ്രവർത്തനത്തെ ബാധിച്ചിരുന്ന നിർദ്ദേശം ആകാമെന്നായിരുന്നു."
+    },
+    {
+     "title": "NYC ALREADY BANNED",
+     "accent": "NYC",
+     "query": "city ban",
+     "en": "New York City had already approved a separate ban on the practice on December 12.",
+     "ml": "NYC ഇതിനകം വെറും നിരോധനം അനുസരിച്ച് ഈ പ്രവർത്തനത്തിൽ നിരോധനം അംഗീകരിച്ചിരുന്നു, ഡിസംബർ 12."
+    },
+    {
+     "title": "VETO SEES A WIN",
+     "accent": "VETO",
+     "query": "victory celebration",
+     "en": "The veto is being seen as a win for NYC's ban.",
+     "ml": "ഈ വെക്ടോ NYC നിരോധനയ്ക്ക് വിജയമായി കാണപ്പെടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "WHY",
+     "query": "privacy policy",
+     "en": "It shows how government actions can shape tech privacy rules, so stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
+     "ml": "ഇത് സർക്കാർ പ്രവർത്തനങ്ങൾ സാങ്കേതിക സ്വകാര്യതാ നിയമങ്ങൾ രൂപപ്പെടുത്തുമെന്ന് കാണിക്കുന്നു. നിരീക്ഷണ നയങ്ങൾ ഡിജിറ്റൽ ജീവിതത്തെ ബാധിക്കാമെന്ന് ശ്രദ്ധിക്കുക. ഇന്ത്യയിൽ സമാന മുന്നേറ്റങ്ങൾ ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "2a599c67c0f8",
   "created": "2026-12-18T05:01:36+05:30",
   "category": "health",
@@ -1445,60 +1599,6 @@
    "cricket",
    "England",
    "Delhi Capitals"
-  ]
- },
- {
-  "id": "a85fa31c04b2",
-  "created": "2026-12-16T23:34:31+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWxVZUV2cjREaGJ2NU9jQ0hJQVNfU1JRQmhPLUowYjZmWDFMZDk3NTdjdmlORFZOZDhNdElyc1VkY1EzQ3d2VDF4Mkp6ZC0wZXVGMWk1aEl2UV9wQ0JuNjZuQ2RoV2U0UHByaVRMSjlveGhESm9DdVlxTGxRN1B5OE0teXByQ3FpYWJVRGl3alM2TEVWaXA2cQ?oc=5",
-  "headline": "ഇന്ത്യ തുല്യതയിലേക്ക്",
-  "hook": "രോഹിത്തിന്റെ വലിയ സ്കോർ ഇന്ത്യയെ രണ്ടാം ഏകദിനത്തിൽ വിജയത്തിലെത്തിച്ചു",
-  "what": "ശ്രീലങ്കയ്ക്കെതിരെ ഇന്ത്യ രണ്ടാം ഏകദിനം കളിച്ചു, വിജയിച്ചു. മത്സരം അടുത്ത് നിൽക്കുന്നതായിരുന്നു. ഇന്ത്യയുടെ ഈ വിജയം പരമ്പര 1-1 നിലയിൽ തുല്യമാക്കി.",
-  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ആരാധകരുടെ വീക്ഷണത്തിൽ ഈ വിജയം പ്രധാനപ്പെട്ടതാണ്. കാരണം, ടീമിന്റെ ശക്തി ഇത് കാണിക്കുന്നു. കൂടുതൽ സിന്നാകുള്ള മത്സരങ്ങൾക്കായി ആരാധകർക്ക് പരമ്പര പിന്തുടരാം.",
-  "tags": [
-   "ഇന്ത്യ",
-   "ശ്രീലങ്ക",
-   "ക്രിക്കറ്റ്",
-   "ഏകദിന",
-   "പരമ്പര"
-  ],
-  "say": "ഇന്ത്യ, ശ്രീലങ്കയ്ക്കെതിരെ രണ്ടാം ഏകദിനത്തിൽ വിജയിച്ചു. രോഹിത്തിന്റെ മികച്ച ബാറ്റിംഗ്. ഇന്ത്യയ്ക്ക് ഈ വിജയം പ്രധാനപ്പെട്ടതാണ്. കാരണം, ടീമിന്റെ ശക്തി കാണിക്കുന്നു. ഇനിയുള്ള മത്സരങ്ങൾ സിന്നാകുള്ളതായിരിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "India",
-   "SriLanka",
-   "Cricket",
-   "ODI",
-   "Series"
-  ]
- },
- {
-  "id": "aa352af68582",
-  "created": "2026-12-16T23:35:13+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/suresh-gopi-slams-guruvayur-mla-for-sitting-mid-vande-mataram-nk-akbar-calls-it-political-stand-dsi21k2s",
-  "headline": "വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്ന എംഎൽഎ വിവാദമായി",
-  "hook": "ദേശീയഗാനം പാടുന്നപ്പോൾ ഒരു രാഷ്ട്രീയക്കാരന്റെ പ്രവർത്തനം ശ്രദ്ധേയമായി",
-  "what": "ഗുരുവായൂർ എംഎൽഎ വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്നു. ഇതിനെ വിമർശിച്ചു, രാഷ്ട്രീയ നിലപാട് എന്ന് പറഞ്ഞു. നിയമപരമായ നടപടി എടുക്കുമെന്ന് മുന്നറിയിപ്പ് നൽകി",
-  "why": "ഈ സംഭവം ഒരു ചർച്ചയ്ക്ക് കാരണമായി. ദേശീയ പ്രതീകങ്ങളുടെ പ്രാധാന്യം യുവ ഇന്ത്യക്കാർക്ക് അറിയാം. ദേശീയഗാനത്തോടുള്ള ബഹുമാനം മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്",
-  "tags": [
-   "വന്ദേ മാതരം",
-   "ദേശീയഗാനം",
-   "രാഷ്ട്രീയക്കാരൻ",
-   "വിവാദം"
-  ],
-  "say": "ഒരു രാഷ്ട്രീയക്കാരന്റെ പ്രവർത്തനം ശ്രദ്ധേയമായി. ഗുരുവായൂർ എംഎൽഎ, വന്ദേ മാതരം പാട്ട് കേൾക്കുമ്പോൾ ഇരിപ്പിലിരുന്നു. ഇതിനെ വിമർശിച്ചു. നിയമപരമായ നടപടി എടുക്കുമെന്ന് പറഞ്ഞു. ദേശീയ പ്രതീകങ്ങൾ, ദേശീയഗാനം എന്നിവയുടെ പ്രാധാന്യം യുവതലമുറയ്ക്ക് അറിയാം. ദേശീയഗാനത്തോടുള്ള ബഹുമാനം, മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Vande Mataram",
-   "National Song",
-   "Politician",
-   "Controversy"
   ]
  }
 ]
