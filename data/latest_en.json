@@ -1,5 +1,66 @@
 [
  {
+  "id": "d00d252e1146",
+  "created": "2026-12-21T05:06:01+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "CNN",
+  "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5",
+  "headline": "China reports first MERS cases in years, one fatality",
+  "hook": "A rare Middle East virus resurfaces in China, claiming a life.",
+  "what": "Three people were diagnosed with Middle East respiratory syndrome, the first cases since 2015. One patient died while the other two are receiving hospital care.",
+  "why": "The outbreak highlights the need for vigilance against emerging infections, especially for travelers and health‑aware teens.",
+  "tags": [
+   "MERS",
+   "China",
+   "health",
+   "virus",
+   "outbreak"
+  ],
+  "beats": {
+   "cover": "MERS RETURNS TO CHINA",
+   "cover_accent": "MERS",
+   "beats": [
+    {
+     "title": "RARE VIRUS BACK?",
+     "accent": "RARE",
+     "query": "virus lab",
+     "en": "Did you know a Middle East virus just showed up in China after years?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, മിഡിൽ ഈസ്റ്റ്‌ നിന്നുള്ള ഒരു virus വർഷങ്ങളായി ഇല്ലാതെ, ഇപ്പോൾ China‑ൽ വീണ്ടും പ്രത്യക്ഷമായി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "news desk",
+     "en": "But actually, it's not a new outbreak – it's the first MERS cases since 2015.",
+     "ml": "പക്ഷേ, ഇത് പുതിയ outbreak അല്ല – 2015‑ന് ശേഷം ആദ്യത്തെ MERS കേസുകളാണ്."
+    },
+    {
+     "title": "THREE CASES REPORTED",
+     "accent": "THREE",
+     "query": "hospital patients",
+     "en": "Three people have been diagnosed with MERS, and two are still in hospital care.",
+     "ml": "മൂന്ന് പേർ MERS ആയി സ്ഥിരീകരിക്കപ്പെട്ടു, അതിൽ രണ്ട് പേർ ഇപ്പോഴും hospital‑ൽ ചികിത്സയിൽ."
+    },
+    {
+     "title": "ONE DEATH CONFIRMED",
+     "accent": "DEATH",
+     "query": "candle memorial",
+     "en": "Sadly, one of the patients died, marking the first fatality in years.",
+     "ml": "ദുഃഖകരമായി, ഒരു രോഗി മരണമടഞ്ഞു, വർഷങ്ങളായി ആദ്യത്തെ death ആണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For traveling teens and health‑aware youth, staying alert to emerging infections can keep you safe.",
+     "ml": "യാത്ര ചെയ്യുന്ന teens‑ക്കും health‑aware യുവാക്കൾക്കും, emerging infections‑നെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുന്നത് safety‑ക്ക് സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "7c445995e60b",
   "created": "2026-12-20T03:24:39+05:30",
   "category": "sports",
@@ -2000,74 +2061,6 @@
      "query": "person reading phone",
      "en": "Keep an eye out for updates on this important appointment.",
      "ml": "ഈ നിയമനത്തെക്കുറിച്ചുള്ള പുതിയ വാർത്തകൾക്കായി കാത്തിരിക്കാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "6f9f1104b2e1",
-  "created": "2026-12-16T23:32:59+05:30",
-  "category": "trending",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html",
-  "headline": "EU Wine Prices to Drop in India After Trade Pact",
-  "hook": "Your next glass of European wine could cost less.",
-  "what": "India and the European Union signed a free trade agreement in Brussels, witnessed by Prime Minister Narendra Modi. The deal is slated to start being applied around 2027. It will lower tariffs on European wines entering India.",
-  "why": "Cheaper imports mean more affordable options for young consumers and restaurants. Keep an eye on wine selections and price tags as the agreement rolls out.",
-  "tags": [
-   "EUIndiaDeal",
-   "wine",
-   "pricecut",
-   "youngconsumers",
-   "FTA"
-  ],
-  "beats": {
-   "cover": "CHEAPER EUROPEAN WINE COMING?",
-   "cover_accent": "CHEAPER",
-   "beats": [
-    {
-     "title": "CHEAPER LUXURY DRINKS?",
-     "accent": "CHEAPER",
-     "query": "luxury wine glass",
-     "en": "Ever wondered if your favorite European wine could suddenly become cheaper?",
-     "ml": "നിങ്ങളുടെ ഫേവറിറ്റ് European wine പെട്ടെന്ന് വില കുറഞ്ഞാലോ? ചിന്തിച്ചിട്ടുണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "handshake business",
-     "en": "It's actually happening. India and the European Union just signed a major free trade agreement in Brussels.",
-     "ml": "അത് സംഭവിക്കാൻ പോവുകയാണ്. India-യും European Union-ഉം Brussels-ൽ വെച്ച് ഒരു free trade agreement ഒപ്പിട്ടു."
-    },
-    {
-     "title": "THE BIG DEAL",
-     "accent": "BIG",
-     "query": "PM Modi Brussels",
-     "en": "Witnessed by PM Narendra Modi, this deal will lower the tariffs on European wines entering India.",
-     "ml": "PM Narendra Modi സാക്ഷിയായ ഈ കരാർ വഴി, India-യിലേക്ക് വരുന്ന European wine-കളുടെ ടാക്സ് കുറയും."
-    },
-    {
-     "title": "WHEN DOES IT START?",
-     "accent": "WHEN",
-     "query": "calendar animation",
-     "en": "But you can't buy it tomorrow. The agreement is slated to start being applied around 2027.",
-     "ml": "പക്ഷേ ഇത് നാളെ മുതൽ തുടങ്ങില്ല. 2027 ഓടെ മാത്രമേ ഈ മാറ്റങ്ങൾ വരികയുള്ളൂ."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "fancy restaurant interior",
-     "en": "This means more affordable options for young consumers and restaurants across the country.",
-     "ml": "അതുകൊണ്ട് തന്നെ, യുവാക്കൾക്കും റെസ്റ്റോറന്റുകൾക്കും കുറഞ്ഞ വിലയിൽ കൂടുതൽ ഓപ്ഷനുകൾ ലഭിക്കും."
-    },
-    {
-     "title": "KEEP AN EYE",
-     "accent": "EYE",
-     "query": "price tag close up",
-     "en": "Keep an eye on those price tags as the agreement rolls out!",
-     "ml": "ഈ കരാർ നടപ്പിലാക്കുമ്പോൾ, പ്രൈസ് ടാഗുകളിൽ ഒന്ന് ശ്രദ്ധിക്കുമല്ലോ!"
     }
    ],
    "ml_ok": true

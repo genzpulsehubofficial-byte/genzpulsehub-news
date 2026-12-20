@@ -1,5 +1,75 @@
 [
  {
+  "id": "d00d252e1146",
+  "created": "2026-12-21T05:06:01+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "CNN",
+  "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5",
+  "headline": "ചൈനയിൽ 2015‑ന് ശേഷം ആദ്യ MERS കേസുകൾ, ഒരു മരണം",
+  "hook": "മിഡിൽ ഈസ്റ്റ് ശ്വാസകോശ രോഗം ചൈനയിൽ വീണ്ടും പ്രത്യക്ഷപ്പെട്ടു, ഒരു ജീവൻ നഷ്ടമായി.",
+  "what": "മിഡിൽ ഈസ്റ്റ് റെസ്പിറേറ്ററി സിന്ഡ്രോം (MERS) മൂലം മൂന്ന് പേർക്ക് രോഗനിർണ്ണയം ലഭിച്ചു; 2015‑ന് ശേഷം ഇതാണ് ആദ്യ സംഭവങ്ങൾ. ഒരു രോഗി മരിക്കുകയും, മറ്റു രണ്ട് പേർ ആശുപത്രിയിൽ ചികിത്സയിലുമാണ്.",
+  "why": "ഇത്തരത്തിലുള്ള വൈറസ് രോഗങ്ങൾക്കുള്ള ജാഗ്രതയ്ക്കാണ് പ്രധാന്യം, യാത്രക്കാരും, ആരോഗ്യത്തെക്കുറിച്ച് ശ്രദ്ധിക്കുന്ന യുവാക്കളും മുൻകരുതലുകൾ സ്വീകരിക്കണം.",
+  "tags": [
+   "MERS",
+   "China",
+   "ആരോഗ്യം",
+   "വൈറസ്",
+   "പ്രതിരോധം"
+  ],
+  "say": "മിഡിൽ ഈസ്റ്റ് ശ്വാസകോശ രോഗം ചൈനയിൽ വീണ്ടും പ്രത്യക്ഷപ്പെട്ടു, ഒരു ജീവൻ നഷ്ടമായി. MERS മൂലം മൂന്ന് പേർക്ക് രോഗം സ്ഥിരീകരിച്ചു; 2015‑ന് ശേഷം ഇതാണ് ആദ്യ സംഭവങ്ങൾ. ഒരു രോഗി മരിക്കുകയും, മറ്റു രണ്ട് പേർ ആശുപത്രിയിൽ ചികിത്സയിലുമാണ്. വൈറസ് രോഗങ്ങൾക്കെതിരെ ജാഗ്രത ആവശ്യമാണ്. യാത്രക്കാരും, ആരോഗ്യത്തെക്കുറിച്ച് ശ്രദ്ധിക്കുന്ന യുവാക്കളും മുൻകരുതലുകൾ എടുക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "MERS",
+   "China",
+   "health",
+   "virus",
+   "outbreak"
+  ],
+  "beats": {
+   "cover": "MERS RETURNS TO CHINA",
+   "cover_accent": "MERS",
+   "beats": [
+    {
+     "title": "RARE VIRUS BACK?",
+     "accent": "RARE",
+     "query": "virus lab",
+     "en": "Did you know a Middle East virus just showed up in China after years?",
+     "ml": "നിങ്ങൾക്ക് അറിയാമോ, മിഡിൽ ഈസ്റ്റ്‌ നിന്നുള്ള ഒരു virus വർഷങ്ങളായി ഇല്ലാതെ, ഇപ്പോൾ China‑ൽ വീണ്ടും പ്രത്യക്ഷമായി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "news desk",
+     "en": "But actually, it's not a new outbreak – it's the first MERS cases since 2015.",
+     "ml": "പക്ഷേ, ഇത് പുതിയ outbreak അല്ല – 2015‑ന് ശേഷം ആദ്യത്തെ MERS കേസുകളാണ്."
+    },
+    {
+     "title": "THREE CASES REPORTED",
+     "accent": "THREE",
+     "query": "hospital patients",
+     "en": "Three people have been diagnosed with MERS, and two are still in hospital care.",
+     "ml": "മൂന്ന് പേർ MERS ആയി സ്ഥിരീകരിക്കപ്പെട്ടു, അതിൽ രണ്ട് പേർ ഇപ്പോഴും hospital‑ൽ ചികിത്സയിൽ."
+    },
+    {
+     "title": "ONE DEATH CONFIRMED",
+     "accent": "DEATH",
+     "query": "candle memorial",
+     "en": "Sadly, one of the patients died, marking the first fatality in years.",
+     "ml": "ദുഃഖകരമായി, ഒരു രോഗി മരണമടഞ്ഞു, വർഷങ്ങളായി ആദ്യത്തെ death ആണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "For traveling teens and health‑aware youth, staying alert to emerging infections can keep you safe.",
+     "ml": "യാത്ര ചെയ്യുന്ന teens‑ക്കും health‑aware യുവാക്കൾക്കും, emerging infections‑നെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുന്നത് safety‑ക്ക് സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d47df603c900",
   "created": "2026-12-20T03:25:05+05:30",
   "category": "sports",
@@ -1574,31 +1644,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "c4f2d1b1e4a5",
-  "created": "2026-12-16T23:33:52+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "The Guardian",
-  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU9rV3RSdTZRY1d2ajhNdlF1SDB6aWp1YWxSekpZRDlNV2VPY0FzdkNUelpBa1ZDSnA4RXBkR1FNaGM5LXczZy1KRlFyYm5TQURiU0k2cGMyYmZNbHZJSHJnNTRPU294VmkxMmlfUVVnOTlJYlRmZFlLN3RHYjhMQW5iTGUzM2d2WmRLZkw0M1JhUjlXdkZYNzFSTGtwRG96OGY4ZE56S0NCalk?oc=5",
-  "headline": "ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം റെക്കോർഡ് വിലയ്ക്ക്",
-  "hook": "ഒരു യുവ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം ഐപിഎൽ വില റെക്കോർഡുകൾ തകർത്തു",
-  "what": "സോണി ബേക്കർ ഇപ്പോൾ ഐപിഎല്ലിലെ ഏറ്റവും ചെലവേറിയ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരമാണ്. ഡൽഹി ക്യാപിറ്റൽസ് അദ്ദേഹത്തെ വാങ്ങിച്ചു. കളിക്കാരന്റെ വിൽപ്പന മുമ്പത്തെ റെക്കോർഡുകളെ മറികടന്നു.",
-  "why": "ഇന്ത്യൻ ക്രിക്കറ്റ് ലീഗിൽ യുവ ഇംഗ്ലീഷ് പ്രതിഭകളുടെ വളർന്നുവരുന്ന മൂല്യം ഈ വിൽപ്പന കാണിക്കുന്നു. ക്രിക്കറ്റ് ആരാധകർക്ക് പിന്തുടരാൻ താൽപ്പര്യമുള്ള ഒരു വികസനമാണിത്.",
-  "tags": [
-   "ഐപിഎൽ",
-   "ക്രിക്കറ്റ്",
-   "ഇംഗ്ലണ്ട്",
-   "ഡൽഹി ക്യാപിറ്റൽസ്"
-  ],
-  "say": "ഒരു യുവ ഇംഗ്ലീഷ് ക്രിക്കറ്റ് താരം, സോണി ബേക്കർ. ഐപിഎൽ റെക്കോർഡ് വിലയ്ക്ക് വാങ്ങിച്ചു. ഡൽഹി ക്യാപിറ്റൽസിനാണ് അദ്ദേഹത്തെ വാങ്ങിയത്. ഇത് മുമ്പത്തെ എല്ലാ റെക്കോർഡുകളെയും മറികടക്കുന്നു. ഇന്ത്യൻ ക്രിക്കറ്റ് ലീഗിൽ യുവ ഇംഗ്ലീഷ് കളിക്കാരുടെ വില വർദ്ധിക്കുന്നതിന്റെ ഒരു ലക്ഷണമാണിത്. ക്രിക്കറ്റ് പ്രേമികൾക്ക് ഇത് ഒരു പുതിയ വികസനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "IPL",
-   "cricket",
-   "England",
-   "Delhi Capitals"
-  ]
  }
 ]
