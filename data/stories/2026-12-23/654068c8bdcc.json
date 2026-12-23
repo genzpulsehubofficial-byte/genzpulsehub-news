@@ -1,0 +1,88 @@
+{
+ "id": "654068c8bdcc",
+ "created": "2026-12-23T21:02:57+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "ESPN India",
+ "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXVodkNGTWhpak1ud3RPaWRWQV9KR2JWTVBHQ2dCWm83NFBoUXo5RXp2VjVxQ1BxdDhfVnBtLXhKdkJERi0tUlBqRy01eFFNamJCeFFTaUNvZEVVazlERzV3VnlXWjNiczhJVFVPbFFtM0JESjR5ajN1dGJ3MXVPUlFTaEFnSEZqd004eWt1TkNSVktaSjRXQUd3MjNzZW02NEhfV1g2ZTN6ZVhZSUhtSEtOODRSaExPZDBTRzlESkh2cjNvNDdWMVBBQVdBNGZ4ZEdLTTFzUHg?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "31st ISPL match set for Verna on Dec 23",
+  "hook": "Street cricket fans, mark your calendars for the next showdown.",
+  "what": "The Indian Street Premier League will host its 31st match, a day‑night game, at Verna on 23 December 2026. The event is part of the league’s ongoing season.",
+  "why": "Young cricket lovers can plan to watch or attend, keeping the street‑cricket vibe alive and connecting with fellow fans.",
+  "tags": [
+   "ISPL",
+   "cricket",
+   "Verna",
+   "streetSports",
+   "Dec2026"
+  ]
+ },
+ "ml": {
+  "headline": "31-ാം ISPL മത്സരം വെർണിൽ, 23 ഡിസംബർ",
+  "hook": "സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ആരാധകർ, അടുത്ത ഷോഡൗൺക്കായി കലണ്ടർ അടയാളപ്പെടുത്തൂ.",
+  "what": "Indian Street Premier League-ന്റെ 31-ാം മത്സരം, ഡേ‑നൈറ്റ് ഗെയിം, വെർണിൽ 23 ഡിസംബർ 2026‑ന് നടക്കും. ഈ ഇവന്റ് ലീഗിന്റെ സീസണിന്റെ ഭാഗമാണ്.",
+  "why": "യുവ ക്രിക്കറ്റ് പ്രേമികൾക്ക് കാണാനും പങ്കെടുക്കാനും പ്ലാൻ ചെയ്യാം, സ്റ്റ്രീറ്റ്‑ക്രിക്കറ്റ് ആവേശം തുടരാൻ.",
+  "tags": [
+   "ISPL",
+   "ക്രിക്കറ്റ്",
+   "വെർണ",
+   "സ്റ്റ്രീറ്റ് സ്പോർട്സ്",
+   "ഡിസംബർ2026"
+  ],
+  "say": "ഹേയ്, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ഫാൻമാർ! അടുത്ത ഷോഡൗൺ നിങ്ങളുടെ കലണ്ടറിൽ അടയാളപ്പെടുത്തൂ. 31-ാം ISPL മത്സരം വെർണിൽ, 23 ഡിസംബർ 2026‑ന് ഡേ‑നൈറ്റ് ഗെയിം ആയി നടക്കും. ഇത് Indian Street Premier League‑ന്റെ സീസൺ ഭാഗമാണ്. യുവ ക്രിക്കറ്റ് പ്രേമികൾക്ക് കാണാൻ, പങ്കെടുക്കാൻ പ്ലാൻ ചെയ്യാം. സ്റ്റ്രീറ്റ്‑ക്രിക്കറ്റ് ആവേശം തുടർന്നുകൊള്ളൂ!",
+  "ok": true,
+  "tags_en": [
+   "ISPL",
+   "cricket",
+   "Verna",
+   "streetSports",
+   "Dec2026"
+  ]
+ },
+ "beats": {
+  "cover": "VERNA'S NIGHT CRICKET SHOWDOWN",
+  "cover_accent": "NIGHT",
+  "beats": [
+   {
+    "title": "STREET CRICKET?",
+    "accent": "CRICKET",
+    "query": "street cricket",
+    "en": "Ever wondered if street cricket could fill a stadium?",
+    "ml": "നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ഒരു സ്റ്റേഡിയം നിറയ്ക്കുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "stadium lights",
+    "en": "But actually, the Indian Street Premier League is taking the game to Verna’s night lights.",
+    "ml": "പക്ഷേ, ISPL 31‑ാം മാച്ച് വെർണയിലെ ഡേ‑നൈറ്റ് ലൈറ്റുകളിൽ നടക്കുന്നു."
+   },
+   {
+    "title": "WHEN & WHERE",
+    "accent": "WHEN",
+    "query": "Verna stadium",
+    "en": "On December 23, 2026, the 31st match will be a day‑night showdown at Verna.",
+    "ml": "2026 ഡിസംബർ 23ന്, വെർണയിൽ 31‑ാം മാച്ച് ഡേ‑നൈറ്റ് ഷോഡൗൺ ആണ്."
+   },
+   {
+    "title": "WHY ATTEND?",
+    "accent": "WHY",
+    "query": "teenagers cheering",
+    "en": "Young fans can watch live, feel the street‑cricket vibe, and meet fellow enthusiasts.",
+    "ml": "യുവാക്കൾക്ക് ലൈവായി കാണാം, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് അന്തരീക്ഷം അനുഭവിക്കാം, മറ്റു ഫാൻസുമായി കൂടിക്കാഴ്ച്ച."
+   },
+   {
+    "title": "GET READY",
+    "accent": "READY",
+    "query": "tickets app",
+    "en": "Mark your calendar, grab tickets on the ISPL app, and bring your friends.",
+    "ml": "ക്യാലണ്ടറിൽ അടയാളപ്പെടുത്തൂ, ISPL ആപ്പിൽ ടിക്കറ്റ് എടുത്തു, സുഹൃത്തുക്കളെ കൊണ്ടുവരൂ."
+   }
+  ],
+  "ml_ok": true
+ }
+}

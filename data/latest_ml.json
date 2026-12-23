@@ -1,5 +1,215 @@
 [
  {
+  "id": "654068c8bdcc",
+  "created": "2026-12-23T21:02:57+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "ESPN India",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXVodkNGTWhpak1ud3RPaWRWQV9KR2JWTVBHQ2dCWm83NFBoUXo5RXp2VjVxQ1BxdDhfVnBtLXhKdkJERi0tUlBqRy01eFFNamJCeFFTaUNvZEVVazlERzV3VnlXWjNiczhJVFVPbFFtM0JESjR5ajN1dGJ3MXVPUlFTaEFnSEZqd004eWt1TkNSVktaSjRXQUd3MjNzZW02NEhfV1g2ZTN6ZVhZSUhtSEtOODRSaExPZDBTRzlESkh2cjNvNDdWMVBBQVdBNGZ4ZEdLTTFzUHg?oc=5",
+  "headline": "31-ാം ISPL മത്സരം വെർണിൽ, 23 ഡിസംബർ",
+  "hook": "സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ആരാധകർ, അടുത്ത ഷോഡൗൺക്കായി കലണ്ടർ അടയാളപ്പെടുത്തൂ.",
+  "what": "Indian Street Premier League-ന്റെ 31-ാം മത്സരം, ഡേ‑നൈറ്റ് ഗെയിം, വെർണിൽ 23 ഡിസംബർ 2026‑ന് നടക്കും. ഈ ഇവന്റ് ലീഗിന്റെ സീസണിന്റെ ഭാഗമാണ്.",
+  "why": "യുവ ക്രിക്കറ്റ് പ്രേമികൾക്ക് കാണാനും പങ്കെടുക്കാനും പ്ലാൻ ചെയ്യാം, സ്റ്റ്രീറ്റ്‑ക്രിക്കറ്റ് ആവേശം തുടരാൻ.",
+  "tags": [
+   "ISPL",
+   "ക്രിക്കറ്റ്",
+   "വെർണ",
+   "സ്റ്റ്രീറ്റ് സ്പോർട്സ്",
+   "ഡിസംബർ2026"
+  ],
+  "say": "ഹേയ്, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ഫാൻമാർ! അടുത്ത ഷോഡൗൺ നിങ്ങളുടെ കലണ്ടറിൽ അടയാളപ്പെടുത്തൂ. 31-ാം ISPL മത്സരം വെർണിൽ, 23 ഡിസംബർ 2026‑ന് ഡേ‑നൈറ്റ് ഗെയിം ആയി നടക്കും. ഇത് Indian Street Premier League‑ന്റെ സീസൺ ഭാഗമാണ്. യുവ ക്രിക്കറ്റ് പ്രേമികൾക്ക് കാണാൻ, പങ്കെടുക്കാൻ പ്ലാൻ ചെയ്യാം. സ്റ്റ്രീറ്റ്‑ക്രിക്കറ്റ് ആവേശം തുടർന്നുകൊള്ളൂ!",
+  "ok": true,
+  "tags_en": [
+   "ISPL",
+   "cricket",
+   "Verna",
+   "streetSports",
+   "Dec2026"
+  ],
+  "beats": {
+   "cover": "VERNA'S NIGHT CRICKET SHOWDOWN",
+   "cover_accent": "NIGHT",
+   "beats": [
+    {
+     "title": "STREET CRICKET?",
+     "accent": "CRICKET",
+     "query": "street cricket",
+     "en": "Ever wondered if street cricket could fill a stadium?",
+     "ml": "നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് ഒരു സ്റ്റേഡിയം നിറയ്ക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "stadium lights",
+     "en": "But actually, the Indian Street Premier League is taking the game to Verna’s night lights.",
+     "ml": "പക്ഷേ, ISPL 31‑ാം മാച്ച് വെർണയിലെ ഡേ‑നൈറ്റ് ലൈറ്റുകളിൽ നടക്കുന്നു."
+    },
+    {
+     "title": "WHEN & WHERE",
+     "accent": "WHEN",
+     "query": "Verna stadium",
+     "en": "On December 23, 2026, the 31st match will be a day‑night showdown at Verna.",
+     "ml": "2026 ഡിസംബർ 23ന്, വെർണയിൽ 31‑ാം മാച്ച് ഡേ‑നൈറ്റ് ഷോഡൗൺ ആണ്."
+    },
+    {
+     "title": "WHY ATTEND?",
+     "accent": "WHY",
+     "query": "teenagers cheering",
+     "en": "Young fans can watch live, feel the street‑cricket vibe, and meet fellow enthusiasts.",
+     "ml": "യുവാക്കൾക്ക് ലൈവായി കാണാം, സ്റ്റ്രീറ്റ് ക്രിക്കറ്റ് അന്തരീക്ഷം അനുഭവിക്കാം, മറ്റു ഫാൻസുമായി കൂടിക്കാഴ്ച്ച."
+    },
+    {
+     "title": "GET READY",
+     "accent": "READY",
+     "query": "tickets app",
+     "en": "Mark your calendar, grab tickets on the ISPL app, and bring your friends.",
+     "ml": "ക്യാലണ്ടറിൽ അടയാളപ്പെടുത്തൂ, ISPL ആപ്പിൽ ടിക്കറ്റ് എടുത്തു, സുഹൃത്തുക്കളെ കൊണ്ടുവരൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "fa376c472c88",
+  "created": "2026-12-23T21:03:04+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricket World",
+  "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzhuSVVtcmQzNHp0MDRwR25nMkg1d0tLSTR0M0N4TUlCRUlkYTBxT3Q5b2l5TDBteDRiejlYak1HZ2ZVUmt4QkE4bXFOSm5YN0JLX01pWF9WZER6NGEtbGJaWnA3SUJiamxFSWthUUdUUjJITDhPcTh6dF9JR3BnRGRoM3N2Zw?oc=5",
+  "headline": "ACME 154 സ്കോർ ചെയ്തു, Seven Rings Cement ചലിച്ചു",
+  "hook": "കുറഞ്ഞ സ്കോറുള്ള ത്രില്ലർ അവസാനിച്ചു",
+  "what": "ACME 154 റൺസ് നേടി. Zawad‑ന്റെ ആക്രമണം ശ്രദ്ധേയമായിരുന്നു. മത്സരം ACME‑യുടെ നിലപാട് ഉറപ്പിച്ചു.",
+  "why": "ക്രിക്കറ്റ് ആരാധകർ പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കണം, Live സ്കോറുകൾ പിന്തുടരുക.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "സ്പോർട്സ്",
+   "ലൈവ്‌സ്‌കോർ",
+   "യുവജനങ്ങൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "കുറഞ്ഞ സ്കോറുള്ള ത്രില്ലർ അവസാനിച്ചു. ACME 154 റൺസ് നേടി, Zawad‑ന്റെ ആക്രമണം ശ്രദ്ധേയമായിരുന്നു. ഇതോടെ ACME‑യുടെ നിലപാട് ഉറപ്പിച്ചു. ക്രിക്കറ്റ് ആരാധകർ പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കണം, Live സ്കോറുകൾ പിന്തുടരുക.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "sports",
+   "liveScore",
+   "youngFans",
+   "India"
+  ],
+  "beats": {
+   "cover": "WHY 154 WON THE MATCH?",
+   "cover_accent": "154",
+   "beats": [
+    {
+     "title": "LOW SCORE?",
+     "accent": "LOW",
+     "query": "cricket stadium night",
+     "en": "A low‑scoring thriller just wrapped up – who could have guessed a total of just 154 would decide the game?",
+     "ml": "ഒരു ലോ-സ്കോറിംഗ് ത്രില്ലർ ഇപ്പോൾ അവസാനിച്ചു – 154 മാത്രമുള്ള സ്കോർ ഗെയിം നിശ്ചയിക്കുമെന്ന് ആരും കരുതിയില്ല."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket scoreboard close-up",
+     "en": "But actually, ACME managed to hold their ground at 154, while Seven Rings Cement needed a rapid chase.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ ACME 154‑ൽ പിടിച്ചു നിൽക്കുകയും, സവൻ റിംഗ്സ് സിമെന്റ് വേഗത്തിലുള്ള ചേസിന് ശ്രമിക്കുകയും ചെയ്തു."
+    },
+    {
+     "title": "ZAWAD'S BLITZ",
+     "accent": "ZAWAD",
+     "query": "batsman hitting sixes",
+     "en": "Zawad sparked a blitz for Seven Rings Cement, hitting quick runs in a short spell.",
+     "ml": "സവൻ റിംഗ്സ് സിമെന്റിനായി Zawad ഒരു ബ്ലിറ്റ്സ് നടത്തി, ചുരുങ്ങിയ സമയത്ത് വേഗത്തിൽ റൺസ് നേടി."
+    },
+    {
+     "title": "ACME HOLDS",
+     "accent": "HOLDS",
+     "query": "team celebrating modest win",
+     "en": "In the end, ACME held their ground, defending 154 and securing a narrow win.",
+     "ml": "അവസാനത്തിൽ ACME 154‑നെ പ്രതിരോധിച്ച്, ചെറു വിജയം നേടി."
+    },
+    {
+     "title": "WATCH EMERGING",
+     "accent": "EMERGING",
+     "query": "young cricketer fans",
+     "en": "For cricket fans, spotting emerging talent like Zawad and following live scores keeps the excitement alive.",
+     "ml": "ക്രിക്കറ്റ് ആരാധകർക്ക് Zawad പോലുള്ള പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കുകയും, ലൈവ് സ്കോറുകൾ പിന്തുടരുകയും ചെയ്യുന്നത് ആവേശം വർദ്ധിപ്പിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f7264356f44e",
+  "created": "2026-12-23T21:11:43+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "The Guardian",
+  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA?oc=5",
+  "headline": "യുഎസില്‍ ക്ലേഡ് IB മോണ്‍കോപ്പക്‌സ് കേസുകള്‍ വര്‍ധിക്കുന്നു, CDC ആരോഗ്യ അറിവുരേഖ പുറത്തിറക്കി",
+  "hook": "യുഎസില്‍ മോണ്‍കോപ്പക്‌സ് കേസുകള്‍ വേഗത്തില്‍ വര്‍ധിക്കുന്നു, CDC മുന്നറിയിപ്പ് നല്‍കുന്നു.",
+  "what": "യുണൈറ്റഡ് സ്റ്റേറ്റ്സില്‍ ക്ലേഡ് IB മോണ്‍കോപ്പക്‌സ് കേസുകളുടെ എണ്ണം ഉയര്‍ന്നിട്ടുണ്ട്. CDC പ്രകാരം ഈ വൈറസിന്റെ വ്യാപനം രാജ്യവ്യാപകമായി വര്‍ധിക്കുന്നു, അതിനാല്‍ CDC ഒരു ആരോഗ്യ അറിവുരേഖ (fact sheet) പുറത്തിറക്കി.",
+  "why": "യുഎസ്‌ലെ ഈ രോഗവ്യാപനം ഇന്ത്യയിലെ യുവാക്കള്‍ക്ക് അറിയേണ്ടതായതിനാല്‍ CDCയുടെ അറിവുരേഖ പ്രധാനമാണ്.",
+  "tags": [
+   "മോൺകോക്സ്",
+   "CDC",
+   "ആരോഗ്യ അറിവുരേഖ",
+   "യുഎസി",
+   "ക്ലേഡ് ഐബി"
+  ],
+  "say": "യുഎസില്‍ മോണ്‍കോപ്പക്‌സ് കേസുകള്‍ വേഗത്തില്‍ വര്‍ധിക്കുന്നു, CDC മുന്നറിയിപ്പ് നല്‍കുന്നു. യു.എസ്‌ലെ ക്ലേഡ് IB മോണ്‍കോപ്പക്‌സ് കേസുകള്‍ കൂടുതലായി കാണപ്പെടുന്നു, CDC പറയുന്നു വൈറസ് രാജ്യവ്യാപകമായി പടരുകയാണ്. അതിനാല്‍ CDC ഒരു ആരോഗ്യ അറിവുരേഖ പുറത്തിറക്കി. ഇന്ത്യയിലെ യുവാക്കള്‍ക്ക് ഈ രോഗത്തെക്കുറിച്ച് അറിയാന്‍ ഈ Fact Sheet സഹായകരമാകും.",
+  "ok": true,
+  "tags_en": [
+   "mpox",
+   "cdc",
+   "health advisory",
+   "us",
+   "clade ib"
+  ],
+  "beats": {
+   "cover": "NEW MONKEYPOX CLONE SPREADING",
+   "cover_accent": "MONKEYPOX",
+   "beats": [
+    {
+     "title": "NEW MONKEYPOX SURGE?",
+     "accent": "MONKEYPOX",
+     "query": "news newsroom",
+     "en": "A new form of monkeypox is suddenly climbing in the United States.",
+     "ml": "US‑ലൊരു പുതിയ മോങ്കീപോക്സ് രൂപം വേഗത്തിൽ ഉയരുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "virus microscope",
+     "en": "It’s not the classic strain – it’s Clade Ib, a different genetic branch.",
+     "ml": "ഇത് പഴയതല്ല, ക്ലേഡ് Ib എന്ന പുതിയ ജീനറ്റിക് ശാഖയാണ്."
+    },
+    {
+     "title": "RISING CASES",
+     "accent": "RISING",
+     "query": "hospital patients",
+     "en": "The CDC reports a steady rise in Clade Ib cases across several states.",
+     "ml": "CDC പറയുന്നു, പല സംസ്ഥാനങ്ങളിലും കേസുകൾ തുടർച്ചയായി വർധിക്കുന്നു."
+    },
+    {
+     "title": "CDC ADVISORY",
+     "accent": "CDC",
+     "query": "CDC press conference",
+     "en": "Health officials have issued a nationwide advisory urging vigilance.",
+     "ml": "അതിനാൽ, CDC ഒരു ആരോഗ്യ ഉപദേശമൊരുക്കി, എല്ലാവരെയും ജാഗ്രത പാലിക്കാൻ അഭ്യർത്ഥിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers using phone",
+     "en": "Even though it’s in the US, the spread shows how fast viruses can travel, reminding us to stay informed and vaccinated.",
+     "ml": "ഇത് US‑ലാണെങ്കിലും, വൈറസുകൾ എത്ര വേഗം ചലിക്കുമെന്നു കാണിക്കുന്നു; അതിനാൽ നമുക്ക് വിവരങ്ങളോടെ, വാക്സിൻ എടുത്ത് സുരക്ഷിതരാകണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "982ab3554a0e",
   "created": "2026-12-23T13:22:57+05:30",
   "category": "sports",
@@ -1609,129 +1819,6 @@
    "arrears",
    "JPMorgan",
    "Morgan Stanley"
-  ]
- },
- {
-  "id": "a97704632a7f",
-  "created": "2026-12-17T07:50:13+05:30",
-  "category": "tech",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/google-agrees-to-pay-1-billion-will-let-schools-turn-off-ai-search-features-12475517#publisher=newsstand",
-  "headline": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്ക് AI തിരച്ചിൽ ഓഫാക്കും",
-  "hook": "വിദ്യാർത്ഥികൾക്ക് AI നിർദ്ദേശങ്ങളില്ലാതെ തിരയാം.",
-  "what": "ഗൂഗിൾ സ്കൂൾ കുട്ടികള്ക്കുള്ള ഡീഫോൾട്ട് AI തിരച്ചിൽ സവിശേഷതകൾ ഓഫാക്കാൻ തീരുമാനിച്ചു. സ്കൂളുകൾക്ക് ഈ ഫീച്ചർ ഓഫ് ചെയ്യാൻ കഴിയും.",
-  "why": "ഇത് അധ്യാപകർക്ക് വിദ്യാർത്ഥികളുടെ ഡിജിറ്റൽ പഠനം നിയന്ത്രിക്കാൻ സഹായിക്കും.",
-  "tags": [
-   "ഗൂഗിൾ",
-   "AI",
-   "വിദ്യാഭ്യാസം",
-   "വിദ്യാർത്ഥികൾ",
-   "ടെക്"
-  ],
-  "ok": true,
-  "tags_en": [
-   "Google",
-   "AI",
-   "Education",
-   "Students",
-   "Tech"
-  ]
- },
- {
-  "id": "5a1f9e8c9182",
-  "created": "2026-12-17T03:04:32+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Forbes",
-  "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEFMR2YwbG9TVmZFUHRaQkRqaGFhZUd2aUtWckpJeVpUVDBtZmV3ZGFFWm1aamhLNVU5ZklxOUtFN05MbnZOd2FOVWltclkxWnJZcGpyM0NVRmIzTlZJeXlpa1Y4MVQtb19pakt1Qm14NlFfWV9SNFJZMUN6RVp5bUFUcWVSc1RoZFZ4SUVkODJzTTBRMWJTZl81QkplaUJUNEY4WGlkbUtjelBKWjZTanNjUC1LV1FUWHhrcA?oc=5",
-  "headline": "Avengers: Doomsday-ക്കെതിരെ എല്ലാ critics-ഉം തിരിഞ്ഞിട്ടില്ലെന്ന് Forbes",
-  "hook": "പുതിയ MCU സിനിമയെ വിമർശകർ ഒന്നടങ്കം എതിർക്കുന്നുവെന്നാണ് fans കരുതുന്നത്, എന്നാൽ കാര്യങ്ങൾ അങ്ങനെയല്ല.",
-  "what": "IndieWire, The Verge, BBC, Variety തുടങ്ങിയവരുടെ Avengers: Doomsday reviews പുറത്തുവന്നു. സിനിമ 'ഗംഭീരമല്ല' എന്നതുമുതൽ 'കുറവുകളുണ്ടെങ്കിലും ആകർഷകമാണ്' എന്നതുവരെ വ്യത്യസ്ത അഭിപ്രായങ്ങളാണ് ഇവർ പങ്കുവെച്ചത്. വിമർശകരെല്ലാം ഒരേപോലെ negative ആണെന്ന ധാരണ തെറ്റാണെന്ന് Forbes വ്യക്തമാക്കുന്നു.",
-  "why": "Fans പറയുന്നത് മാത്രം വിശ്വസിക്കാതെ, യഥാർത്ഥ reviews വായിച്ചുനോക്കി സിനിമ കാണണോ എന്ന് തീരുമാനിക്കാം. സിനിമയെ കൃത്യമായി വിലയിരുത്താൻ ഇത് സഹായിക്കും.",
-  "tags": [
-   "Avengers",
-   "MCU",
-   "movieReviews",
-   "GenZ",
-   "entertainment"
-  ],
-  "say": "പുതിയ MCU സിനിമയെ വിമർശകർ ഒന്നടങ്കം തള്ളിപ്പറഞ്ഞെന്നാണ് കരുതിയതെങ്കിൽ, തെറ്റി! Avengers: Doomsday-ക്കെതിരെ എല്ലാ critics-ഉം തിരിഞ്ഞിട്ടില്ലെന്ന് Forbes വ്യക്തമാക്കുന്നു. IndieWire, The Verge, BBC, Variety തുടങ്ങിയവരുടെ reviews ഇപ്പോൾ പുറത്തുവന്നിട്ടുണ്ട്. സിനിമ അത്ര ഗംഭീരമല്ലെന്ന് ചിലർ പറയുമ്പോൾ, കുറവുകളുണ്ടെങ്കിലും കണ്ടിരിക്കാൻ നല്ലതാണെന്ന് മറ്റു ചിലർ പറയുന്നു. വിമർശകരെല്ലാം ഒരേപോലെ negative ആണെന്ന ധാരണ തെറ്റാണെന്നാണ് Forbes പറയുന്നത്. അതുകൊണ്ട് fans പറയുന്ന കേട്ടുകേൾവികൾ മാത്രം വിശ്വസിക്കാതെ, യഥാർത്ഥ reviews വായിച്ച് സിനിമ കാണണോ എന്ന് സ്വയം തീരുമാനിക്കൂ.",
-  "ok": true,
-  "tags_en": [
-   "Avengers",
-   "MCU",
-   "movieReviews",
-   "GenZ",
-   "entertainment"
-  ],
-  "beats": {
-   "cover": "NOT ALL CRITICS HATE IT",
-   "cover_accent": "HATE",
-   "beats": [
-    {
-     "title": "CRITICS HATE IT?",
-     "accent": "HATE",
-     "query": "movie theater crowd",
-     "en": "Fans are convinced every critic slammed Avengers: Doomsday.",
-     "ml": "Fans കരുതുന്നു എല്ലാ ക്രിട്ടിക്കുകളും Avengers: Doomsday നെ നിന്ദിച്ചു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "newspaper headlines",
-     "en": "But actually, reviews are far from unanimous.",
-     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, അവലോകനങ്ങൾ ഒരേപോലെയല്ല."
-    },
-    {
-     "title": "MIXED REVIEWS",
-     "accent": "MIXED",
-     "query": "media logos",
-     "en": "Outlets like IndieWire, The Verge, BBC and Variety called it disappointing, messy but diverting, and more.",
-     "ml": "IndieWire, The Verge, BBC, Variety പോലുള്ള മാധ്യമങ്ങൾ അത് ‘disappointing’, ‘messy but diverting’ എന്നിങ്ങനെ വിവരണം ചെയ്തു."
-    },
-    {
-     "title": "FORBES FACT",
-     "accent": "FORBES",
-     "query": "forbes logo",
-     "en": "Forbes notes the myth of a uniform critic backlash is simply wrong.",
-     "ml": "Forbes പറയുന്നു, എല്ലാ ക്രിട്ടിക്കുകളും ഒരേ രീതിയിൽ പ്രതികരിച്ചെന്ന ആശയം തെറ്റാണ്."
-    },
-    {
-     "title": "WATCH SMART",
-     "accent": "SMART",
-     "query": "teenagers watching",
-     "en": "So before you decide, read the actual reviews – you might find a film worth your time.",
-     "ml": "അതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് അവലോകനങ്ങൾ വായിക്കുക – നിങ്ങൾക്ക് സമയം ചെലവഴിക്കാൻ മൂല്യമുള്ള സിനിമ കണ്ടെത്താം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b0e01349c5fe",
-  "created": "2026-12-17T03:05:37+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpMczF5ZkR3MEdhRDlfRnF6WW82M1plek1mZU9tbWc4VlRMZDlfX01ONXhOWW53TmlzQ0pNdEZfUkNaT3JGZ0hXdXN4cngydlMyRnFFMURYY0NLU0FoUzE3VjZFWFJGMlEyMjJzYkIyUWZJdHRtNVg3NjFsZFNmS3RrbXFoUHZG?oc=5",
-  "headline": "Idupu Kayitham സാക്സസ്",
-  "hook": "പുതിയ സിനിമയ്ക്ക് ഗ്രാൻഡ് വിജയം, അഭിനേതാവിന് അഭിനന്ദനങ്ങൾ",
-  "what": "Idupu Kayitham സിനിമ ഗ്രാൻഡ് വിജയം കൈവരിച്ചു. ടീമിന് ഒരു പ്രശസ്ത നടന്റെ അഭിനന്ദനങ്ങൾ ലഭിച്ചു. ഈ സിനിമയുടെ വിജയം വിവിധ മാദ്ധ്യമങ്ങളിൽ ചർച്ച ചെയ്യപ്പെടുന്നു.",
-  "why": "Idupu Kayitham ന്റെ വിജയം യുവ ഇന്ത്യക്കാർക്ക് പ്രാധാന്യമുള്ളതാണ്. ഇത് പുതിയ സിനിമകളുടെ സാധ്യതകൾ കാണിക്കുന്നു. സിനിമ എന്തിനെക്കുറിച്ചാണെന്നും എന്തുകൊണ്ട് അത് ചർച്ച ചെയ്യപ്പെടുന്നുവെന്നും നമുക്ക് അറിയാം.",
-  "tags": [
-   "Idupu Kayitham",
-   "സിനിമ വിജയം",
-   "പുതിയ റിലീസ്",
-   "വിനോദം വാർത്ത"
-  ],
-  "say": "Idupu Kayitham എന്ന സിനിമ ഗ്രാൻഡ് വിജയം കൈവരിച്ചു. ഒരു പ്രശസ്ത നടൻ ഈ സിനിമയുടെ ടീമിനെ അഭിനന്ദിച്ചു. ഈ സിനിമയെ കുറിച്ച് എല്ലായിടത്തും സംസാരിക്കുന്നു. ഇത് യുവാക്കൾക്ക് പ്രാധാന്യമുള്ള ഒരു സിനിമയാണ്. പുതിയ സിനിമകൾക്ക് ഇത് ഒരു പ്രതീക്ഷയും നൽകുന്നു. സിനിമ എന്തിനെക്കുറിച്ചാണെന്ന്, എന്തുകൊണ്ട് ഇത് ഇപ്പോൾ എല്ലാവരുടെയും ചർച്ചയായിരിക്കുന്നുവെന്ന് നമുക്ക് പറയാം.",
-  "ok": true,
-  "tags_en": [
-   "Idupu Kayitham",
-   "movie success",
-   "new release",
-   "entertainment news"
   ]
  }
 ]

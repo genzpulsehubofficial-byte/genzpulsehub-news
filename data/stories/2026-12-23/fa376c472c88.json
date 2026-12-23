@@ -1,0 +1,88 @@
+{
+ "id": "fa376c472c88",
+ "created": "2026-12-23T21:03:04+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricket World",
+ "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzhuSVVtcmQzNHp0MDRwR25nMkg1d0tLSTR0M0N4TUlCRUlkYTBxT3Q5b2l5TDBteDRiejlYak1HZ2ZVUmt4QkE4bXFOSm5YN0JLX01pWF9WZER6NGEtbGJaWnA3SUJiamxFSWthUUdUUjJITDhPcTh6dF9JR3BnRGRoM3N2Zw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "ACME posts 154 as Seven Rings Cement chase",
+  "hook": "A low‑scoring thriller just wrapped up.",
+  "what": "ACME settled for 154 runs. Zawad delivered a rapid blitz for Seven Rings Cement. The match ended with ACME holding their ground.",
+  "why": "Cricket fans should watch emerging players like Zawad and stay updated with live scores for upcoming games.",
+  "tags": [
+   "cricket",
+   "sports",
+   "liveScore",
+   "youngFans",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "ACME 154 സ്കോർ ചെയ്തു, Seven Rings Cement ചലിച്ചു",
+  "hook": "കുറഞ്ഞ സ്കോറുള്ള ത്രില്ലർ അവസാനിച്ചു",
+  "what": "ACME 154 റൺസ് നേടി. Zawad‑ന്റെ ആക്രമണം ശ്രദ്ധേയമായിരുന്നു. മത്സരം ACME‑യുടെ നിലപാട് ഉറപ്പിച്ചു.",
+  "why": "ക്രിക്കറ്റ് ആരാധകർ പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കണം, Live സ്കോറുകൾ പിന്തുടരുക.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "സ്പോർട്സ്",
+   "ലൈവ്‌സ്‌കോർ",
+   "യുവജനങ്ങൾ",
+   "ഇന്ത്യ"
+  ],
+  "say": "കുറഞ്ഞ സ്കോറുള്ള ത്രില്ലർ അവസാനിച്ചു. ACME 154 റൺസ് നേടി, Zawad‑ന്റെ ആക്രമണം ശ്രദ്ധേയമായിരുന്നു. ഇതോടെ ACME‑യുടെ നിലപാട് ഉറപ്പിച്ചു. ക്രിക്കറ്റ് ആരാധകർ പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കണം, Live സ്കോറുകൾ പിന്തുടരുക.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "sports",
+   "liveScore",
+   "youngFans",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "WHY 154 WON THE MATCH?",
+  "cover_accent": "154",
+  "beats": [
+   {
+    "title": "LOW SCORE?",
+    "accent": "LOW",
+    "query": "cricket stadium night",
+    "en": "A low‑scoring thriller just wrapped up – who could have guessed a total of just 154 would decide the game?",
+    "ml": "ഒരു ലോ-സ്കോറിംഗ് ത്രില്ലർ ഇപ്പോൾ അവസാനിച്ചു – 154 മാത്രമുള്ള സ്കോർ ഗെയിം നിശ്ചയിക്കുമെന്ന് ആരും കരുതിയില്ല."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cricket scoreboard close-up",
+    "en": "But actually, ACME managed to hold their ground at 154, while Seven Rings Cement needed a rapid chase.",
+    "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ ACME 154‑ൽ പിടിച്ചു നിൽക്കുകയും, സവൻ റിംഗ്സ് സിമെന്റ് വേഗത്തിലുള്ള ചേസിന് ശ്രമിക്കുകയും ചെയ്തു."
+   },
+   {
+    "title": "ZAWAD'S BLITZ",
+    "accent": "ZAWAD",
+    "query": "batsman hitting sixes",
+    "en": "Zawad sparked a blitz for Seven Rings Cement, hitting quick runs in a short spell.",
+    "ml": "സവൻ റിംഗ്സ് സിമെന്റിനായി Zawad ഒരു ബ്ലിറ്റ്സ് നടത്തി, ചുരുങ്ങിയ സമയത്ത് വേഗത്തിൽ റൺസ് നേടി."
+   },
+   {
+    "title": "ACME HOLDS",
+    "accent": "HOLDS",
+    "query": "team celebrating modest win",
+    "en": "In the end, ACME held their ground, defending 154 and securing a narrow win.",
+    "ml": "അവസാനത്തിൽ ACME 154‑നെ പ്രതിരോധിച്ച്, ചെറു വിജയം നേടി."
+   },
+   {
+    "title": "WATCH EMERGING",
+    "accent": "EMERGING",
+    "query": "young cricketer fans",
+    "en": "For cricket fans, spotting emerging talent like Zawad and following live scores keeps the excitement alive.",
+    "ml": "ക്രിക്കറ്റ് ആരാധകർക്ക് Zawad പോലുള്ള പുതിയ താരങ്ങളെ ശ്രദ്ധിക്കുകയും, ലൈവ് സ്കോറുകൾ പിന്തുടരുകയും ചെയ്യുന്നത് ആവേശം വർദ്ധിപ്പിക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}
