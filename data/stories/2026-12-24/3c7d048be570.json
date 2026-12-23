@@ -1,0 +1,88 @@
+{
+ "id": "3c7d048be570",
+ "created": "2026-12-24T02:26:47+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Contagion Live",
+ "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEJzc0owUlVpYTJwTUVyMVZ1NzhpYW0tU3JCNWxiR3ZKSWcxTjAtR1VPdmRCcWgwNGNXcGVUZ0l6MnN0aWNHSUlEd3ptSU16eTZXZ09pTUNZaU53UmY0UEVHVDlhRmJEWWROeVVUQTJwd1NqZU1LUzVDcFB1T2d1d2tNNFNtYldLRkJxbzFaS3puTnM?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "US sees rise in domestic Clade Ib monkeypox",
+  "hook": "Monkeypox cases are increasing here, not coming from abroad.",
+  "what": "The CDC has released a health advisory about a growing number of Clade Ib monkeypox infections in the United States. These cases are being identified without any recent travel, pointing to local spread. Officials note that this strain is now the most common form in the country.",
+  "why": "Knowing about the outbreak helps you stay aware of worldwide health issues and follow basic safety steps. Keep updated through reliable sources and maintain good hygiene.",
+  "tags": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ]
+ },
+ "ml": {
+  "headline": "യു.എസ്.യിൽ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകൾ വർധിക്കുന്നു",
+  "hook": "മങ്കീപോക്സ്‌ ഇവിടെ തന്നെ പടരുകയാണ്, വിദേശം മുതൽ അല്ല.",
+  "what": "CDC യു.എസ്. മുഴുവൻ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകളുടെ വർധനവിനെക്കുറിച്ച് ഒരു ആരോഗ്യ ഉപദേശം പുറപ്പെടുവിച്ചു. രോഗികൾക്ക് യാത്രാ ചരിത്രം ഇല്ല, അതായത് നാട്ടിൽ തന്നെ പിടിച്ചുപറ്റി. ഇപ്പോൾ ഇത് രാജ്യത്ത് ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന തരമാണ്, എന്ന് ആരോഗ്യ വിദഗ്ധർ പറയുന്നു.",
+  "why": "ഇത്തരത്തിലുള്ള രോഗവ്യാപനം അറിയുന്നത് ലോകാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത വർധിപ്പിക്കും, അടിസ്ഥാന സുരക്ഷാ നടപടികൾ പാലിക്കാൻ സഹായിക്കും. വിശ്വസനീയ സ്രോതസ്സുകളിൽ നിന്ന് അപ്ഡേറ്റുകൾ ലഭിച്ച് ശുചിത്വം പാലിക്കുക.",
+  "tags": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ],
+  "say": "മങ്കീപോക്സ്‌ ഇവിടെ തന്നെ പടരുകയാണ്, വിദേശം മുതൽ അല്ല. CDC യു.എസ്. മുഴുവൻ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകളുടെ വർധനവിനെക്കുറിച്ച് ഒരു ആരോഗ്യ ഉപദേശം പുറപ്പെടുവിച്ചു. രോഗികൾക്ക് യാത്രാ ചരിത്രം ഇല്ല, അതായത് നാട്ടിൽ തന്നെ പിടിച്ചുപറ്റി. ഇപ്പോൾ ഇത് രാജ്യത്ത് ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന തരമാണ്, എന്ന് വിദഗ്ധർ പറയുന്നു. ഇത്തരത്തിലുള്ള രോഗവ്യാപനം അറിയുന്നത് ലോകാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത വർധിപ്പിക്കും, അടിസ്ഥാന സുരക്ഷാ നടപടികൾ പാലിക്കാൻ സഹായിക്കും. വിശ്വസനീയ സ്രോതസ്സുകളിൽ നിന്ന് അപ്ഡേറ്റുകൾ ലഭിച്ച് ശുചിത്വം പാലിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ]
+ },
+ "beats": {
+  "cover": "MONKEYPOX SPREADS LOCALLY",
+  "cover_accent": "SPREADS",
+  "beats": [
+   {
+    "title": "MONKEYPOX ON RISE",
+    "accent": "RISE",
+    "query": "disease graph",
+    "en": "Monkeypox cases are increasing in the US, but not from abroad. The CDC has released a health advisory about a growing number of infections.",
+    "ml": "US-il monkeypox cases poganikkunnu, athu abroad-il ninnu varanillallo. CDC health advisory ikuttiyirikkunnu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "aerial map",
+    "en": "These cases are being identified without any recent travel, pointing to local spread.",
+    "ml": "Recent travel illathathu kondu, local spread aayirikkunnu."
+   },
+   {
+    "title": "WHAT IS HAPPENING",
+    "accent": "HAPPENING",
+    "query": "medical lab",
+    "en": "The CDC notes that this strain, Clade Ib, is now the most common form in the country.",
+    "ml": "CDC Clade Ib strain US-il adhikam common aayirikkunnu."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students washing hands",
+    "en": "Knowing about the outbreak helps you stay aware of worldwide health issues and follow basic safety steps.",
+    "ml": "Outbreak ezhuthiyathu arinjikkal, worldwide health issuesine kalayikkukayum, basic safety stepsine pazhakkam kazhikkukayum."
+   },
+   {
+    "title": "STAY SAFE",
+    "accent": "SAFE",
+    "query": "person using UPI",
+    "en": "Keep updated through reliable sources and maintain good hygiene.",
+    "ml": "Reliable sources il update aayirikkatte, good hygiene maintain cheyyatte."
+   }
+  ],
+  "ml_ok": false
+ }
+}

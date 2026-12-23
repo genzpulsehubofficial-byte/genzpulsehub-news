@@ -1,0 +1,85 @@
+{
+ "id": "d58594a9ac70",
+ "created": "2026-12-24T02:24:53+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Everyday Health",
+ "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1NDZnFfTHJfRlZOTllSelNvdjJzb2hicWpLQlcyUENFN2UzTUY2UHZab0RNS3lJT3BXRVBqYmdZQ3FWMEFhNmJEay1jblhhSDQzdkYxdUtjbjBDN1VyNVBxcndRMmZ0STFMRzFxaWZoYTZkeVRSQkxVWmF6ZHY1dXBxQzZlamRHYnNwSm9XX1B4N0Rad1RlQW1BUl91aHVKSWhPdjdGN0hpTGxMLUN6d0Z0eEF2eVR5a2xuc3B2TV9nNFJfbGc5SXJHbw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Older women may offset early Alzheimer’s brain changes better than men",
+  "hook": "Your brain’s early warning signs could work differently for boys and girls.",
+  "what": "A recent study found that older women show greater ability to compensate for brain alterations linked to early Alzheimer’s compared to men. Researchers observed distinct patterns in early Alzheimer’s markers between the sexes.",
+  "why": "Knowing that brain changes differ by gender can guide future prevention approaches. Teens should stay informed about brain health and support ongoing research.",
+  "tags": [
+   "Alzheimer",
+   "BrainHealth",
+   "Women",
+   "Research"
+  ]
+ },
+ "ml": {
+  "headline": "വയോവൃദ്ധ സ്ത്രീകൾ ആൽസൈമർ പ്രാരംഭ മാറ്റങ്ങൾ പുരുഷന്മാരേക്കാൾ മികച്ച രീതിയിൽ കൈകാര്യം ചെയ്യുന്നു",
+  "hook": "മസ്തിഷ്കത്തിലെ ആദ്യ ലക്ഷണങ്ങൾ ലിംഗം അനുസരിച്ച് വ്യത്യാസപ്പെടാം.",
+  "what": "ഒരു പുതിയ പഠനത്തിൽ, വയോവൃദ്ധ സ്ത്രീകൾക്ക് ആൽസൈമറിന്റെ പ്രാരംഭ മാറ്റങ്ങളെ മറികടക്കാൻ കൂടുതൽ കഴിവുണ്ടെന്ന് കണ്ടെത്തി. പുരുഷന്മാരുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ, ഈ മാറ്റങ്ങളിലേക്കുള്ള പ്രതികരണം വ്യത്യസ്തമാണെന്ന് ഗവേഷകർ കണ്ടെത്തി.",
+  "why": "ലിംഗം അടിസ്ഥാനമാക്കിയുള്ള മസ്തിഷ്ക മാറ്റങ്ങൾ മനസ്സിലാക്കുന്നത് ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും. യുവാക്കൾക്ക് മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത പുലർത്തുകയും ഗവേഷണത്തെ പിന്തുണക്കുകയും ചെയ്യാം.",
+  "tags": [
+   "Alzheimer",
+   "മസ്തിഷ്കം",
+   "സ്ത്രീകൾ",
+   "ഗവേഷണം"
+  ],
+  "say": "മസ്തിഷ്കത്തിലെ ആദ്യ ലക്ഷണങ്ങൾ ലിംഗം അനുസരിച്ച് വ്യത്യാസപ്പെടാം. പുതിയ ഒരു പഠനത്തിൽ, വയോവൃദ്ധ സ്ത്രീകൾക്ക് ആൽസൈമറിന്റെ പ്രാരംഭ മാറ്റങ്ങളെ മറികടക്കാൻ കൂടുതൽ കഴിവുണ്ടെന്ന് കണ്ടെത്തി. പുരുഷന്മാരുമായി താരതമ്യം ചെയ്യുമ്പോൾ, ഈ മാറ്റങ്ങളിലേക്കുള്ള പ്രതികരണം വ്യത്യസ്തമാണെന്ന് ഗവേഷകർ പറഞ്ഞു. ലിംഗം അടിസ്ഥാനമാക്കിയുള്ള മസ്തിഷ്ക മാറ്റങ്ങൾ മനസ്സിലാക്കുന്നത്, ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും. യുവാക്കൾക്ക് മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത പുലർത്താനും, ഗവേഷണത്തെ പിന്തുണയ്ക്കാനും ആവശ്യമുണ്ട്.",
+  "ok": true,
+  "tags_en": [
+   "Alzheimer",
+   "BrainHealth",
+   "Women",
+   "Research"
+  ]
+ },
+ "beats": {
+  "cover": "GIRLS' BRAIN SUPERPOWER?",
+  "cover_accent": "SUPERPOWER",
+  "beats": [
+   {
+    "title": "BRAIN WARNING SIGNS?",
+    "accent": "WARNING",
+    "query": "brain MRI scan",
+    "en": "Did you know your brain’s early warning signs might work differently for boys and girls?",
+    "ml": "നിങ്ങളുടെ മസ്തിഷ്കത്തിലെ ആദ്യ മുന്നറിയിപ്പുകൾ, ആൺകുട്ടികളിലും പെൺകുട്ടികളിലും വ്യത്യസ്തമായി പ്രവർത്തിക്കാമെന്ന് നിങ്ങൾക്കറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "surprised teen",
+    "en": "But actually, older women seem to handle those early changes better than men.",
+    "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആ ആദ്യ മാറ്റങ്ങളെ പുരുഷന്മാരേക്കാൾ മെച്ചമായി കൈകാര്യം ചെയ്യുന്നു."
+   },
+   {
+    "title": "STUDY REVEALS",
+    "accent": "STUDY",
+    "query": "research lab",
+    "en": "A new study observed that older women have a greater ability to compensate for Alzheimer‑linked brain alterations.",
+    "ml": "ഒരു പുതിയ പഠനത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആൾസൈമർ ബന്ധമുള്ള മസ്തിഷ്ക മാറ്റങ്ങളെ കൂടുതൽ പരിഹരിക്കാൻ കഴിവുള്ളവരാണെന്ന് കണ്ടെത്തി."
+   },
+   {
+    "title": "GENDER DIFFERENCE",
+    "accent": "DIFFERENCE",
+    "query": "male female brain",
+    "en": "Researchers found distinct patterns in early Alzheimer’s markers between the sexes.",
+    "ml": "ഗവേഷകർ, പുരുഷ-സ്ത്രീകളിൽ ആൾസൈമറിന്റെ പ്രാരംഭ അടയാളങ്ങളിൽ വ്യക്തമായ വ്യത്യാസങ്ങൾ കാണിച്ചു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers studying",
+    "en": "Understanding these gender gaps can shape future prevention, so staying informed about brain health matters for you.",
+    "ml": "ഈ ലിംഗ വ്യത്യാസങ്ങൾ മനസ്സിലാക്കുന്നത് ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും, അതിനാൽ മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് അറിയുന്നത് നിങ്ങളുടെ jaoks പ്രധാനമാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

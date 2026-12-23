@@ -1,5 +1,197 @@
 [
  {
+  "id": "d58594a9ac70",
+  "created": "2026-12-24T02:24:53+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Everyday Health",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1NDZnFfTHJfRlZOTllSelNvdjJzb2hicWpLQlcyUENFN2UzTUY2UHZab0RNS3lJT3BXRVBqYmdZQ3FWMEFhNmJEay1jblhhSDQzdkYxdUtjbjBDN1VyNVBxcndRMmZ0STFMRzFxaWZoYTZkeVRSQkxVWmF6ZHY1dXBxQzZlamRHYnNwSm9XX1B4N0Rad1RlQW1BUl91aHVKSWhPdjdGN0hpTGxMLUN6d0Z0eEF2eVR5a2xuc3B2TV9nNFJfbGc5SXJHbw?oc=5",
+  "headline": "വയോവൃദ്ധ സ്ത്രീകൾ ആൽസൈമർ പ്രാരംഭ മാറ്റങ്ങൾ പുരുഷന്മാരേക്കാൾ മികച്ച രീതിയിൽ കൈകാര്യം ചെയ്യുന്നു",
+  "hook": "മസ്തിഷ്കത്തിലെ ആദ്യ ലക്ഷണങ്ങൾ ലിംഗം അനുസരിച്ച് വ്യത്യാസപ്പെടാം.",
+  "what": "ഒരു പുതിയ പഠനത്തിൽ, വയോവൃദ്ധ സ്ത്രീകൾക്ക് ആൽസൈമറിന്റെ പ്രാരംഭ മാറ്റങ്ങളെ മറികടക്കാൻ കൂടുതൽ കഴിവുണ്ടെന്ന് കണ്ടെത്തി. പുരുഷന്മാരുമായി താരതമ്യപ്പെടുത്തുമ്പോൾ, ഈ മാറ്റങ്ങളിലേക്കുള്ള പ്രതികരണം വ്യത്യസ്തമാണെന്ന് ഗവേഷകർ കണ്ടെത്തി.",
+  "why": "ലിംഗം അടിസ്ഥാനമാക്കിയുള്ള മസ്തിഷ്ക മാറ്റങ്ങൾ മനസ്സിലാക്കുന്നത് ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും. യുവാക്കൾക്ക് മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത പുലർത്തുകയും ഗവേഷണത്തെ പിന്തുണക്കുകയും ചെയ്യാം.",
+  "tags": [
+   "Alzheimer",
+   "മസ്തിഷ്കം",
+   "സ്ത്രീകൾ",
+   "ഗവേഷണം"
+  ],
+  "say": "മസ്തിഷ്കത്തിലെ ആദ്യ ലക്ഷണങ്ങൾ ലിംഗം അനുസരിച്ച് വ്യത്യാസപ്പെടാം. പുതിയ ഒരു പഠനത്തിൽ, വയോവൃദ്ധ സ്ത്രീകൾക്ക് ആൽസൈമറിന്റെ പ്രാരംഭ മാറ്റങ്ങളെ മറികടക്കാൻ കൂടുതൽ കഴിവുണ്ടെന്ന് കണ്ടെത്തി. പുരുഷന്മാരുമായി താരതമ്യം ചെയ്യുമ്പോൾ, ഈ മാറ്റങ്ങളിലേക്കുള്ള പ്രതികരണം വ്യത്യസ്തമാണെന്ന് ഗവേഷകർ പറഞ്ഞു. ലിംഗം അടിസ്ഥാനമാക്കിയുള്ള മസ്തിഷ്ക മാറ്റങ്ങൾ മനസ്സിലാക്കുന്നത്, ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും. യുവാക്കൾക്ക് മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത പുലർത്താനും, ഗവേഷണത്തെ പിന്തുണയ്ക്കാനും ആവശ്യമുണ്ട്.",
+  "ok": true,
+  "tags_en": [
+   "Alzheimer",
+   "BrainHealth",
+   "Women",
+   "Research"
+  ],
+  "beats": {
+   "cover": "GIRLS' BRAIN SUPERPOWER?",
+   "cover_accent": "SUPERPOWER",
+   "beats": [
+    {
+     "title": "BRAIN WARNING SIGNS?",
+     "accent": "WARNING",
+     "query": "brain MRI scan",
+     "en": "Did you know your brain’s early warning signs might work differently for boys and girls?",
+     "ml": "നിങ്ങളുടെ മസ്തിഷ്കത്തിലെ ആദ്യ മുന്നറിയിപ്പുകൾ, ആൺകുട്ടികളിലും പെൺകുട്ടികളിലും വ്യത്യസ്തമായി പ്രവർത്തിക്കാമെന്ന് നിങ്ങൾക്കറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, older women seem to handle those early changes better than men.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആ ആദ്യ മാറ്റങ്ങളെ പുരുഷന്മാരേക്കാൾ മെച്ചമായി കൈകാര്യം ചെയ്യുന്നു."
+    },
+    {
+     "title": "STUDY REVEALS",
+     "accent": "STUDY",
+     "query": "research lab",
+     "en": "A new study observed that older women have a greater ability to compensate for Alzheimer‑linked brain alterations.",
+     "ml": "ഒരു പുതിയ പഠനത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആൾസൈമർ ബന്ധമുള്ള മസ്തിഷ്ക മാറ്റങ്ങളെ കൂടുതൽ പരിഹരിക്കാൻ കഴിവുള്ളവരാണെന്ന് കണ്ടെത്തി."
+    },
+    {
+     "title": "GENDER DIFFERENCE",
+     "accent": "DIFFERENCE",
+     "query": "male female brain",
+     "en": "Researchers found distinct patterns in early Alzheimer’s markers between the sexes.",
+     "ml": "ഗവേഷകർ, പുരുഷ-സ്ത്രീകളിൽ ആൾസൈമറിന്റെ പ്രാരംഭ അടയാളങ്ങളിൽ വ്യക്തമായ വ്യത്യാസങ്ങൾ കാണിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers studying",
+     "en": "Understanding these gender gaps can shape future prevention, so staying informed about brain health matters for you.",
+     "ml": "ഈ ലിംഗ വ്യത്യാസങ്ങൾ മനസ്സിലാക്കുന്നത് ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും, അതിനാൽ മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് അറിയുന്നത് നിങ്ങളുടെ jaoks പ്രധാനമാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7b6a7178917a",
+  "created": "2026-12-24T02:24:58+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
+  "headline": "ചണ്ഡീഗഡ് തിരഞ്ഞെടുപ്പില്‍ 75% വോട്ട്, 15 പോയിന്റ് വര്‍ധന",
+  "hook": "ഈ തവണ മൂന്ന്‑പാദം മേല്‍ വോട്ടർ എത്തിയിട്ടുണ്ട്.",
+  "what": "ചണ്ഡീഗഡ് മുനിസിപ്പൽ കോർപ്പറേഷൻ തിരഞ്ഞെടുപ്പിന്റെ പ്രാഥമിക വോട്ട് പങ്കാളിത്തം 75.3% ആയി. 2021‑ലെ 60.8%‑നേക്കാൾ 15.5 ശതമാന പോയിന്റ് വർധിച്ചു.",
+  "why": "ഇത് സിവിക് പങ്കാളിത്തം ഉയർന്നതിന്റെ അടയാളമാണ്, യുവജനങ്ങൾ നഗര തീരുമാനങ്ങളിൽ സ്വാധീനം ചെലുത്താൻ വോട്ട് ചെയ്യണം.",
+  "tags": [
+   "ചണ്ഡീഗഡ്",
+   "വോട്ട്‌ടേൺഔട്ട്",
+   "തിരഞ്ഞെടുപ്പ്",
+   "യുവവോട്ട്"
+  ],
+  "say": "ഈ തവണ മൂന്ന്‑പാദം മേല്‍ വോട്ടർ എത്തിയിട്ടുണ്ട്. ചണ്ഡീഗഡ് മുനിസിപ്പൽ തിരഞ്ഞെടുപ്പിൽ 75.3% ആളുകൾ വോട്ട് ചെയ്തു. 2021‑ലെ 60.8%‑നേക്കാൾ 15.5 പോയിന്റ് വർധന. ഇത് സിവിക് പങ്കാളിത്തം ഉയർന്നതിന്റെ അടയാളം. യുവജനങ്ങൾ നഗര തീരുമാനങ്ങളിൽ സ്വാധീനം ചെലുത്താൻ വോട്ട് ചെയ്യണം.",
+  "ok": true,
+  "tags_en": [
+   "Chandigarh",
+   "VoterTurnout",
+   "Elections",
+   "YouthVote"
+  ],
+  "beats": {
+   "cover": "CHANDIGARH VOTE SURGE!",
+   "cover_accent": "SURGE",
+   "beats": [
+    {
+     "title": "VOTERS FLOOD?",
+     "accent": "FLOOD",
+     "query": "crowd voting booth",
+     "en": "Did you know over three‑quarters of Chandigarh’s residents voted this time?",
+     "ml": "നിങ്ങൾ അറിയാമോ, ഈ തവണ ചാൻഡിഗഡിലെ വോട്ടർമാരിൽ 75%‑ക്കു മുകളിലായി വോട്ട് ചെയ്തതെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "election stats chart",
+     "en": "Actually, the turnout hit 75.3%, a jump of 15.5 points from 2021.",
+     "ml": "വാസ്തവത്തിൽ, ടേൺഔട്ട് 75.3% ആയി, 2021‑ലെ 60.8%‑നെക്കാൾ 15.5 പോയിന്റ് ഉയർന്നു."
+    },
+    {
+     "title": "WHY THE SURGE?",
+     "accent": "SURGE",
+     "query": "young voters smartphone",
+     "en": "More people, especially youth, are using apps and social media to stay informed.",
+     "ml": "ഇപ്പോൾ യുവാക്കൾ ആപ്പുകളും സോഷ്യൽ മീഡിയയും ഉപയോഗിച്ച് തിരഞ്ഞെടുപ്പുകൾക്കുറിച്ച് അറിയുന്നു."
+    },
+    {
+     "title": "CIVIC POWER",
+     "accent": "POWER",
+     "query": "city council meeting",
+     "en": "Local elections decide who manages schools, roads, and parks in your neighbourhood.",
+     "ml": "പ്രാദേശിക തിരഞ്ഞെടുപ്പുകൾ നിങ്ങളുടെ സ്കൂളുകൾ, റോഡുകൾ, പാർക്കുകൾ എന്നിവയുടെ നിയന്ത്രണം തീരുമാനിക്കുന്നു."
+    },
+    {
+     "title": "YOUR VOICE",
+     "accent": "VOICE",
+     "query": "teenager voting",
+     "en": "Your vote can shape Chandigarh’s future, so start thinking about voting early.",
+     "ml": "നിങ്ങളുടെ വോട്ട് ചാൻഡിഗഡിന്റെ ഭാവി രൂപപ്പെടുത്തും, അതിനാൽ വോട്ടിംഗ് ചിന്തിക്കാൻ ഇപ്പോൾ തുടങ്ങൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7d2d7bf04609",
+  "created": "2026-12-24T02:26:41+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "headline": "Teslaയുടെ ആദ്യ Cybercab സ്വകാര്യ വാങ്ങുന്നവന് കൈമാറി",
+  "hook": "സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത ഡ്രൈവർലെസ് രണ്ട് സീറ്റുള്ള റൈഡ്‌ഷെയർ ഇപ്പോൾ പുറത്തിറങ്ങി.",
+  "what": "Teslaയുടെ ആദ്യ Cybercab, സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത രണ്ട് സീറ്റുള്ള robotaxi, ഒരു സ്വകാര്യ ഉപഭോക്താവിന് നൽകി. ഡെലിവറി ഫെഡറൽ സുരക്ഷാ പരിശോധന നടക്കുമ്പോൾ നടന്നു.",
+  "why": "ഇത് ഇന്ത്യയിലെ യുവാക്കൾക്ക് സ്വയം നിയന്ത്രിത ഗതാഗതം എപ്പോൾ വരും എന്ന് കാണിക്കുന്നു. പക്ഷേ സുരക്ഷാ നിയമങ്ങൾ പാലിക്കണം. ലോക്കൽ മാർക്കറ്റിൽ എത്തുന്നതിന് മുൻപ് നിയമപരമായ കാര്യങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "സ്വയംചാലിതം",
+   "ടെക്",
+   "സുരക്ഷ"
+  ],
+  "say": "സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത ഡ്രൈവർലെസ് രണ്ട് സീറ്റുള്ള റൈഡ്‌ഷെയർ ഇപ്പോൾ പുറത്തിറങ്ങി. Teslaയുടെ ആദ്യ Cybercab, സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത രണ്ട് സീറ്റുള്ള robotaxi, ഒരു സ്വകാര്യ ഉപഭോക്താവിന് നൽകി. ഡെലിവറി ഫെഡറൽ സുരക്ഷാ പരിശോധന നടക്കുമ്പോൾ നടന്നു. ഇത് ഇന്ത്യയിലെ യുവാക്കൾക്ക് സ്വയം നിയന്ത്രിത ഗതാഗതം എപ്പോൾ വരും എന്ന് കാണിക്കുന്നു. പക്ഷേ സുരക്ഷാ നിയമങ്ങൾ പാലിക്കണം. ലോക്കൽ മാർക്കറ്റിൽ എത്തുന്നതിന് മുൻപ് നിയമപരമായ കാര്യങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Tesla",
+   "robotaxi",
+   "autonomous",
+   "tech",
+   "safety"
+  ]
+ },
+ {
+  "id": "3c7d048be570",
+  "created": "2026-12-24T02:26:47+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Contagion Live",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEJzc0owUlVpYTJwTUVyMVZ1NzhpYW0tU3JCNWxiR3ZKSWcxTjAtR1VPdmRCcWgwNGNXcGVUZ0l6MnN0aWNHSUlEd3ptSU16eTZXZ09pTUNZaU53UmY0UEVHVDlhRmJEWWROeVVUQTJwd1NqZU1LUzVDcFB1T2d1d2tNNFNtYldLRkJxbzFaS3puTnM?oc=5",
+  "headline": "യു.എസ്.യിൽ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകൾ വർധിക്കുന്നു",
+  "hook": "മങ്കീപോക്സ്‌ ഇവിടെ തന്നെ പടരുകയാണ്, വിദേശം മുതൽ അല്ല.",
+  "what": "CDC യു.എസ്. മുഴുവൻ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകളുടെ വർധനവിനെക്കുറിച്ച് ഒരു ആരോഗ്യ ഉപദേശം പുറപ്പെടുവിച്ചു. രോഗികൾക്ക് യാത്രാ ചരിത്രം ഇല്ല, അതായത് നാട്ടിൽ തന്നെ പിടിച്ചുപറ്റി. ഇപ്പോൾ ഇത് രാജ്യത്ത് ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന തരമാണ്, എന്ന് ആരോഗ്യ വിദഗ്ധർ പറയുന്നു.",
+  "why": "ഇത്തരത്തിലുള്ള രോഗവ്യാപനം അറിയുന്നത് ലോകാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത വർധിപ്പിക്കും, അടിസ്ഥാന സുരക്ഷാ നടപടികൾ പാലിക്കാൻ സഹായിക്കും. വിശ്വസനീയ സ്രോതസ്സുകളിൽ നിന്ന് അപ്ഡേറ്റുകൾ ലഭിച്ച് ശുചിത്വം പാലിക്കുക.",
+  "tags": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ],
+  "say": "മങ്കീപോക്സ്‌ ഇവിടെ തന്നെ പടരുകയാണ്, വിദേശം മുതൽ അല്ല. CDC യു.എസ്. മുഴുവൻ ക്ലേഡ് Ib മങ്കീപോക്സ് കേസുകളുടെ വർധനവിനെക്കുറിച്ച് ഒരു ആരോഗ്യ ഉപദേശം പുറപ്പെടുവിച്ചു. രോഗികൾക്ക് യാത്രാ ചരിത്രം ഇല്ല, അതായത് നാട്ടിൽ തന്നെ പിടിച്ചുപറ്റി. ഇപ്പോൾ ഇത് രാജ്യത്ത് ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന തരമാണ്, എന്ന് വിദഗ്ധർ പറയുന്നു. ഇത്തരത്തിലുള്ള രോഗവ്യാപനം അറിയുന്നത് ലോകാരോഗ്യത്തെക്കുറിച്ച് ജാഗ്രത വർധിപ്പിക്കും, അടിസ്ഥാന സുരക്ഷാ നടപടികൾ പാലിക്കാൻ സഹായിക്കും. വിശ്വസനീയ സ്രോതസ്സുകളിൽ നിന്ന് അപ്ഡേറ്റുകൾ ലഭിച്ച് ശുചിത്വം പാലിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ]
+ },
+ {
   "id": "654068c8bdcc",
   "created": "2026-12-23T21:02:57+05:30",
   "category": "sports",
@@ -1667,158 +1859,6 @@
    "politics",
    "Messi",
    "Kannur"
-  ]
- },
- {
-  "id": "0d9098c0c98f",
-  "created": "2026-12-17T09:55:52+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Gadgets 360",
-  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDAyU1NGRlo3M0hUbkFvMHdwOHVxQk9wT3lkNVRpXzl1VERBbFZTUTdNUFh0RjBlU2t4YjVaYnlHX3ppUkRCdVlQR0NteFYyRGt2NFFIRE5DXzFENmpfenBlSEgxc3FpcTRSTEpvbmdoNVJFREpQLTd5VWFrb0lhdjJQTTl2WXY1UGIzaV9hTU12bDJUQjJyT1FtaERqSGJTcUNCNWplQ1ZYRUVNczQyV0JoTl91cWE5MTJiZzdxbHFiMGJPdTJIVjR5QTVNSDltdks0UUU0NzNrZnY4dDhWQkJnTWtTaTh3aHktS9IB8gFBVV95cUxQUjMwYTZmdXZPQmx2T21DUE11Q3UwZUJrenFjSi1zQVFUWWIzeDRMNkxhcENBbEg1VUdWUzdBelVWWFF1cEYtYkRmOHBDUXM2OGUzVWJlcTNWNDdmVGFzeE1EaDM1bW90blBfaTRQMlVyeXNCM051V2M4VERSaHRZSWpxTmhLelVUZGFSd256TWRLd2tiRE9EZXpCeEkzSFZJcm41aWxQaWgwbURJMGRlMFhtaWt1OHRlUzhrSlJsdnROSHdQTk5TT0JidDdsbG9RVW8tVjE2NjJfMXNsVkhBT2JLNE9jWWxnNXJTM2FLeWlkdw?oc=5",
-  "headline": "ഈ ആഴ്ച പുതിയ OTT ഷോകൾ: രാമായണം, Call Me Bae സീസൺ 2",
-  "hook": "ഡിസംബർ 14‑19 വരെ പുതിയ സീരീസുകളും സിനിമകളും സ്‌ട്രീം ചെയ്യൂ.",
-  "what": "ഈ ആഴ്ചയുടെ OTT ഷെഡ്യൂളിൽ രാമായണം, Call Me Baeയുടെ രണ്ടാം സീസൺ, Chor Nikal Ke Bhaga 2 എന്നിവയും മറ്റ് റിലീസുകളും ഉൾപ്പെടുന്നു.",
-  "why": "പുതിയ കണ്ടന്റ് തേടുന്ന ജെൻ Z-ക്കാർക്ക് ഇവ മികച്ച തിരഞ്ഞെടുപ്പാണ്; നിങ്ങളുടെ സ്‌ട്രിമിംഗ് ആപ്പുകളിൽ പരിശോധിക്കുക.",
-  "tags": [
-   "OTT",
-   "new releases",
-   "Ramayana",
-   "CallMeBae",
-   "ChorNikalKeBhaga"
-  ],
-  "say": "ഡിസംബർ 14‑19 വരെ പുതിയ സീരീസുകളും സിനിമകളും സ്‌ട്രീം ചെയ്യൂ. ഈ ആഴ്ച OTT‑ൽ രാമായണം, Call Me Baeയുടെ രണ്ടാം സീസൺ, Chor Nikal Ke Bhaga 2 എന്നിവയും മറ്റു റിലീസുകളും വരുന്നു. പുതിയ കണ്ടന്റ് വേണമെന്നു ആഗ്രഹിക്കുന്ന ജെൻ Z-ക്കാർക്ക് ഇത് മികച്ച തിരഞ്ഞെടുപ്പാണ്; നിങ്ങളുടെ സ്‌ട്രിമിംഗ് ആപ്പുകളിൽ പരിശോധിക്കൂ.",
-  "ok": true,
-  "tags_en": [
-   "OTT",
-   "new releases",
-   "Ramayana",
-   "CallMeBae",
-   "ChorNikalKeBhaga"
-  ],
-  "beats": {
-   "cover": "NEW OTT BINGES THIS WEEK!",
-   "cover_accent": "OTT",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "streaming apps",
-     "en": "From Dec 14 to 19, fresh series and movies are landing on your favorite OTT platforms.",
-     "ml": "Dec 14‑19 വരെ, പുതിയ സീരീസുകളും സിനിമകളും നിങ്ങളുടെ പ്രിയ OTT ആപ്പുകളിൽ വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "mythology drama",
-     "en": "It’s not just another drama – the epic Ramayana is back, re‑imagined for today’s audience.",
-     "ml": "ഇത് സാധാരണ ഡ്രാമാ അല്ല – മഹാകാവ്യമായ രാമായണം, ഇന്നത്തെ യുവാക്കൾക്കായി പുതുക്കി കൊണ്ടുവന്നതാണ്."
-    },
-    {
-     "title": "THE LINEUP",
-     "accent": "LINEUP",
-     "query": "young couple series",
-     "en": "Alongside Ramayana, we get Call Me Bae 2 and the thriller Chor Nikal Ke Bhaga 2.",
-     "ml": "റാമായണത്തിന് പുറമേ, Call Me Bae 2, Chor Nikal Ke Bhaga 2 എന്ന ത്രില്ലർ എന്നിവയും."
-    },
-    {
-     "title": "HOW TO WATCH",
-     "accent": "WATCH",
-     "query": "phone streaming",
-     "en": "Open your iPhone or Android, launch the streaming app, and hit play – all free with your existing subscription.",
-     "ml": "iPhone അല്ലെങ്കിൽ Android തുറന്ന്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പ് തുറക്കൂ, പ്ലേ ബട്ടൺ അമർത്തൂ – സബ്സ്ക്രിപ്ഷൻ ഉള്ളവർക്ക് സൗജന്യമായി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers laughing",
-     "en": "These shows give Gen Z fresh stories to binge, chat about, and share on socials.",
-     "ml": "Gen Z‑ക്കായി പുതിയ കഥകൾ, ബിംജ് ചെയ്യാൻ, സോഷ്യലുകളിൽ ഷെയർ ചെയ്യാൻ, ചർച്ച ചെയ്യാൻ ഇവ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "222884ff4382",
-  "created": "2026-12-17T09:57:37+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-  "headline": "അസൻസോൾ കൽക്കരി ഖനി സ്ഫോടനം: മരണസംഖ്യ 18 ആയി, രക്ഷാപ്രവർത്തനം തുടരുന്നു",
-  "hook": "ഭൂമിക്കടിയിലെ സ്ഫോടനത്തിൽ 18 പേർ മരിച്ചു — കുടുംബങ്ങൾ ഇപ്പോഴും ഖനിക്ക് പുറത്ത് കാത്തിരിക്കുന്നു.",
-  "what": "അസൻസോളിലെ ചിനാകുരി നമ്പർ 3 കൽക്കരി ഖനിയിൽ മീഥേൻ സ്ഫോടനമുണ്ടായി. രക്ഷാപ്രവർത്തനത്തിന്റെ നാലാം ദിവസം മരണസംഖ്യ 18 ആയി ഉയർന്നു. വിവിധ ഏജൻസികളിൽ നിന്നുള്ള സംഘങ്ങൾ ഇപ്പോഴും രക്ഷാപ്രവർത്തനം തുടരുന്നു; കുടുംബങ്ങൾ വലിയ ദുഃഖത്തിലാണ്.",
-  "why": "ഇത്തരം ദുരന്തങ്ങൾ ഖനിത്തൊഴിലാളികൾ ജോലിയിൽ നേരിടുന്ന അപകടങ്ങൾ ഓർമിപ്പിക്കുന്നു. ഔദ്യോഗിക അപ്ഡേറ്റുകൾ മാത്രം പിന്തുടരൂ; ഉറപ്പില്ലാത്ത വാർത്തകൾ ഷെയർ ചെയ്യരുത്.",
-  "tags": [
-   "അസൻസോൾ",
-   "കൽക്കരിഖനി",
-   "മീഥേൻ",
-   "രക്ഷാപ്രവർത്തനം",
-   "ദുരന്തം"
-  ],
-  "ok": true,
-  "tags_en": [
-   "asansol",
-   "coalmine",
-   "methane",
-   "rescue",
-   "day4"
-  ]
- },
- {
-  "id": "39ec83f58c94",
-  "created": "2026-12-17T08:27:51+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/oppn-india-bloc-to-push-for-debate-on-us-trade-deal-sir-101797450708129.html",
-  "headline": "വിരുദ്ധ ബ്ലോക്ക് യു.എസ് ട്രേഡ് ഉടമ്പടി, തിരഞ്ഞെടുപ്പ് പട്ടികയുടെ പരിശോധന ചർച്ച ചെയ്യാൻ ആവശ്യപ്പെടുന്നു",
-  "hook": "ശീതകാല സെഷനിൽ ട്രേഡ്, തിരഞ്ഞെടുപ്പ് പട്ടികകൾക്ക് ചൂടേറിയ ചർച്ചകൾ.",
-  "what": "ഇന്ത്യൻ നാഷണൽ ഡെവലപ്മെന്റൽ ഇൻക്ലൂസീവ് അലയൻസ് (INDIA) ബ്ലോക്ക് പാർട്ടികൾ, ഇന്ത്യ‑യു.എസ് ഇടക്കാല വ്യാപാര ഉടമ്പടി അന്തിമമാക്കലും, തിരഞ്ഞെടുപ്പ് rolls-ന്റെ സ്പെഷ്യൽ ഇൻറെൻസീവ് റിവിഷനും, ചീഫ് ഇലക്ഷൻ കമ്മീഷണർ ഗ്യാനേഷ് കുമാറിനുമുള്ള ചർച്ചയും ശീതകാല പാർലമെന്റ് സെഷനിൽ ആവശ്യപ്പെടാൻ സാധ്യതയുണ്ട്.",
-  "why": "ട്രേഡ് ഉടമ്പടി യുവജന തൊഴിലവസരങ്ങളും വിലകളും ബാധിക്കാം; തിരഞ്ഞെടുപ്പ് പട്ടികയിലെ മാറ്റം യുവാക്കളുടെ വോട്ട് അവകാശത്തെ നേരിട്ട് സ്വാധീനിക്കും. ചർച്ച നടക്കുമ്പോൾ വിവരങ്ങൾ അറിയുകയും നിങ്ങളുടെ അഭിപ്രായം പ്രകടിപ്പിക്കാൻ തയ്യാറാവുകയും ചെയ്യുക.",
-  "tags": [
-   "india",
-   "trade",
-   "elections",
-   "parliament",
-   "youth"
-  ],
-  "say": "ശീതകാല സെഷനിൽ ട്രേഡ്, തിരഞ്ഞെടുപ്പ് പട്ടികകൾക്ക് ചൂടേറിയ ചർച്ചകൾ. ഇന്ത്യൻ നാഷണൽ ഡെവലപ്മെന്റൽ ഇൻക്ലൂസീവ് അലയൻസ് (INDIA) ബ്ലോക്ക് പാർട്ടികൾ, ഇന്ത്യ‑യു.എസ് ഇടക്കാല വ്യാപാര ഉടമ്പടി അന്തിമമാക്കാൻ, തിരഞ്ഞെടുപ്പ് rolls-ന്റെ സ്പെഷ്യൽ ഇൻറെൻസീവ് റിവിഷൻ ചെയ്യാൻ, ചീഫ് ഇലക്ഷൻ കമ്മീഷണർ ഗ്യാനേഷ് കുമാറിനോട് ചർച്ച ചെയ്യാൻ ശീതകാല പാർലമെന്റ് സെഷനിൽ ആവശ്യപ്പെടാൻ സാധ്യതയുണ്ട്. ട്രേഡ് ഉടമ്പടി യുവജന തൊഴിലവസരങ്ങളും വിലകളും ബാധിക്കാം; തിരഞ്ഞെടുപ്പ് പട്ടികയിലെ മാറ്റം യുവാക്കളുടെ വോട്ട് അവകാശത്തെ നേരിട്ട് സ്വാധീനിക്കും. ചർച്ച നടക്കുമ്പോൾ വിവരങ്ങൾ അറിയുകയും നിങ്ങളുടെ അഭിപ്രായം പ്രകടിപ്പിക്കാൻ തയ്യാറാവുകയും ചെയ്യുക.",
-  "ok": true,
-  "tags_en": [
-   "india",
-   "trade",
-   "elections",
-   "parliament",
-   "youth"
-  ]
- },
- {
-  "id": "d34bd2152a4a",
-  "created": "2026-12-17T08:34:06+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
-  "headline": "എട്ടാം ശമ്പള കമ്മീഷൻ: വലിയ ബാങ്കുകൾ 23.55% വരെ വേതന വർദ്ധന പ്രവചിക്കുന്നു",
-  "hook": "അടുത്ത വലിയ ശമ്പള പരിഷ്കാരത്തെക്കുറിച്ച് രണ്ട് ആഗോള ബാങ്കുകൾ പറയുന്നത് രണ്ട് വ്യത്യസ്ത കണക്കുകളാണ്.",
-  "what": "എട്ടാം ശമ്പള കമ്മീഷനിലെ വേതന വർദ്ധനയെക്കുറിച്ച് രണ്ട് ആഗോള ബാങ്കുകൾ തങ്ങളുടെ കണക്കുകൾ പുറത്തിട്ടു. JPMorgan 23.55% വർദ്ധനയാണ് പ്രതീക്ഷിക്കുന്നത്; Morgan Stanley-യുടെ പ്രവചനം 10-20% ആണ്. രണ്ട് ബാങ്കുകളും വലിയ തുകയിലുള്ള കുടിശ്ശിക വേതനം വരുമെന്ന് കരുതുന്നു, അത് FY28, FY29 വർഷങ്ങളിലായി നൽകാം.",
-  "why": "വീട്ടിൽ ആരെങ്കിലും സർക്കാർ ജോലിക്കാരാണെങ്കിൽ, ഈ കണക്കുകൾ നാളത്തെ ശമ്പളത്തെ ബാധിച്ചേക്കാം. സർക്കാർ ജോലി ലക്ഷ്യമിടുന്നവർ കമ്മീഷന്റെ അന്തിമ തീരുമാനം ശ്രദ്ധിക്കണം.",
-  "tags": [
-   "ശമ്പള കമ്മീഷൻ",
-   "വേതന വർദ്ധന",
-   "സർക്കാർ ജോലി",
-   "കുടിശ്ശിക",
-   "ബാങ്ക് പ്രവചനം"
-  ],
-  "ok": true,
-  "tags_en": [
-   "8th Pay Commission",
-   "salary hike",
-   "arrears",
-   "JPMorgan",
-   "Morgan Stanley"
   ]
  }
 ]

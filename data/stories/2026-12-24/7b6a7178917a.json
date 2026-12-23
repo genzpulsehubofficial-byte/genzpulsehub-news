@@ -1,0 +1,85 @@
+{
+ "id": "7b6a7178917a",
+ "created": "2026-12-24T02:24:58+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Chandigarh polls see 75% turnout, 15 points jump",
+  "hook": "More than three‑quarters of voters turned up this time.",
+  "what": "The provisional turnout for the Chandigarh Municipal Corporation election was 75.3%. That is 15.5 percentage points higher than the 60.8% recorded in 2021.",
+  "why": "The surge shows rising civic engagement, urging young people to vote in local elections to shape their city.",
+  "tags": [
+   "Chandigarh",
+   "VoterTurnout",
+   "Elections",
+   "YouthVote"
+  ]
+ },
+ "ml": {
+  "headline": "ചണ്ഡീഗഡ് തിരഞ്ഞെടുപ്പില്‍ 75% വോട്ട്, 15 പോയിന്റ് വര്‍ധന",
+  "hook": "ഈ തവണ മൂന്ന്‑പാദം മേല്‍ വോട്ടർ എത്തിയിട്ടുണ്ട്.",
+  "what": "ചണ്ഡീഗഡ് മുനിസിപ്പൽ കോർപ്പറേഷൻ തിരഞ്ഞെടുപ്പിന്റെ പ്രാഥമിക വോട്ട് പങ്കാളിത്തം 75.3% ആയി. 2021‑ലെ 60.8%‑നേക്കാൾ 15.5 ശതമാന പോയിന്റ് വർധിച്ചു.",
+  "why": "ഇത് സിവിക് പങ്കാളിത്തം ഉയർന്നതിന്റെ അടയാളമാണ്, യുവജനങ്ങൾ നഗര തീരുമാനങ്ങളിൽ സ്വാധീനം ചെലുത്താൻ വോട്ട് ചെയ്യണം.",
+  "tags": [
+   "ചണ്ഡീഗഡ്",
+   "വോട്ട്‌ടേൺഔട്ട്",
+   "തിരഞ്ഞെടുപ്പ്",
+   "യുവവോട്ട്"
+  ],
+  "say": "ഈ തവണ മൂന്ന്‑പാദം മേല്‍ വോട്ടർ എത്തിയിട്ടുണ്ട്. ചണ്ഡീഗഡ് മുനിസിപ്പൽ തിരഞ്ഞെടുപ്പിൽ 75.3% ആളുകൾ വോട്ട് ചെയ്തു. 2021‑ലെ 60.8%‑നേക്കാൾ 15.5 പോയിന്റ് വർധന. ഇത് സിവിക് പങ്കാളിത്തം ഉയർന്നതിന്റെ അടയാളം. യുവജനങ്ങൾ നഗര തീരുമാനങ്ങളിൽ സ്വാധീനം ചെലുത്താൻ വോട്ട് ചെയ്യണം.",
+  "ok": true,
+  "tags_en": [
+   "Chandigarh",
+   "VoterTurnout",
+   "Elections",
+   "YouthVote"
+  ]
+ },
+ "beats": {
+  "cover": "CHANDIGARH VOTE SURGE!",
+  "cover_accent": "SURGE",
+  "beats": [
+   {
+    "title": "VOTERS FLOOD?",
+    "accent": "FLOOD",
+    "query": "crowd voting booth",
+    "en": "Did you know over three‑quarters of Chandigarh’s residents voted this time?",
+    "ml": "നിങ്ങൾ അറിയാമോ, ഈ തവണ ചാൻഡിഗഡിലെ വോട്ടർമാരിൽ 75%‑ക്കു മുകളിലായി വോട്ട് ചെയ്തതെന്ന്?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "election stats chart",
+    "en": "Actually, the turnout hit 75.3%, a jump of 15.5 points from 2021.",
+    "ml": "വാസ്തവത്തിൽ, ടേൺഔട്ട് 75.3% ആയി, 2021‑ലെ 60.8%‑നെക്കാൾ 15.5 പോയിന്റ് ഉയർന്നു."
+   },
+   {
+    "title": "WHY THE SURGE?",
+    "accent": "SURGE",
+    "query": "young voters smartphone",
+    "en": "More people, especially youth, are using apps and social media to stay informed.",
+    "ml": "ഇപ്പോൾ യുവാക്കൾ ആപ്പുകളും സോഷ്യൽ മീഡിയയും ഉപയോഗിച്ച് തിരഞ്ഞെടുപ്പുകൾക്കുറിച്ച് അറിയുന്നു."
+   },
+   {
+    "title": "CIVIC POWER",
+    "accent": "POWER",
+    "query": "city council meeting",
+    "en": "Local elections decide who manages schools, roads, and parks in your neighbourhood.",
+    "ml": "പ്രാദേശിക തിരഞ്ഞെടുപ്പുകൾ നിങ്ങളുടെ സ്കൂളുകൾ, റോഡുകൾ, പാർക്കുകൾ എന്നിവയുടെ നിയന്ത്രണം തീരുമാനിക്കുന്നു."
+   },
+   {
+    "title": "YOUR VOICE",
+    "accent": "VOICE",
+    "query": "teenager voting",
+    "en": "Your vote can shape Chandigarh’s future, so start thinking about voting early.",
+    "ml": "നിങ്ങളുടെ വോട്ട് ചാൻഡിഗഡിന്റെ ഭാവി രൂപപ്പെടുത്തും, അതിനാൽ വോട്ടിംഗ് ചിന്തിക്കാൻ ഇപ്പോൾ തുടങ്ങൂ."
+   }
+  ],
+  "ml_ok": true
+ }
+}

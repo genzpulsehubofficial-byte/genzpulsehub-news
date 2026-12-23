@@ -1,0 +1,95 @@
+{
+ "id": "7d2d7bf04609",
+ "created": "2026-12-24T02:26:41+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Tesla's first Cybercab reaches a private buyer",
+  "hook": "A driverless two‑seat rideshare just left the factory.",
+  "what": "Tesla handed over its inaugural Cybercab, a two‑seat robotaxi that runs without a steering wheel or pedals, to an individual owner. The delivery happens while a federal probe examines whether the model meets safety regulations.",
+  "why": "For Indian teens, it shows how autonomous transport could appear soon, but safety reviews may delay its arrival. Watch regulatory updates before expecting such rides locally.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "autonomous",
+   "tech",
+   "safety"
+  ]
+ },
+ "ml": {
+  "headline": "Teslaയുടെ ആദ്യ Cybercab സ്വകാര്യ വാങ്ങുന്നവന് കൈമാറി",
+  "hook": "സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത ഡ്രൈവർലെസ് രണ്ട് സീറ്റുള്ള റൈഡ്‌ഷെയർ ഇപ്പോൾ പുറത്തിറങ്ങി.",
+  "what": "Teslaയുടെ ആദ്യ Cybercab, സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത രണ്ട് സീറ്റുള്ള robotaxi, ഒരു സ്വകാര്യ ഉപഭോക്താവിന് നൽകി. ഡെലിവറി ഫെഡറൽ സുരക്ഷാ പരിശോധന നടക്കുമ്പോൾ നടന്നു.",
+  "why": "ഇത് ഇന്ത്യയിലെ യുവാക്കൾക്ക് സ്വയം നിയന്ത്രിത ഗതാഗതം എപ്പോൾ വരും എന്ന് കാണിക്കുന്നു. പക്ഷേ സുരക്ഷാ നിയമങ്ങൾ പാലിക്കണം. ലോക്കൽ മാർക്കറ്റിൽ എത്തുന്നതിന് മുൻപ് നിയമപരമായ കാര്യങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "സ്വയംചാലിതം",
+   "ടെക്",
+   "സുരക്ഷ"
+  ],
+  "say": "സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത ഡ്രൈവർലെസ് രണ്ട് സീറ്റുള്ള റൈഡ്‌ഷെയർ ഇപ്പോൾ പുറത്തിറങ്ങി. Teslaയുടെ ആദ്യ Cybercab, സ്റ്റിയറിംഗ് വീൽ, പെഡൽ ഇല്ലാത്ത രണ്ട് സീറ്റുള്ള robotaxi, ഒരു സ്വകാര്യ ഉപഭോക്താവിന് നൽകി. ഡെലിവറി ഫെഡറൽ സുരക്ഷാ പരിശോധന നടക്കുമ്പോൾ നടന്നു. ഇത് ഇന്ത്യയിലെ യുവാക്കൾക്ക് സ്വയം നിയന്ത്രിത ഗതാഗതം എപ്പോൾ വരും എന്ന് കാണിക്കുന്നു. പക്ഷേ സുരക്ഷാ നിയമങ്ങൾ പാലിക്കണം. ലോക്കൽ മാർക്കറ്റിൽ എത്തുന്നതിന് മുൻപ് നിയമപരമായ കാര്യങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Tesla",
+   "robotaxi",
+   "autonomous",
+   "tech",
+   "safety"
+  ]
+ },
+ "beats": {
+  "cover": "THE FIRST DRIVERLESS TAXI IS OUT",
+  "cover_accent": "DRIVERLESS",
+  "beats": [
+   {
+    "title": "DRIVERLESS TAXI?",
+    "accent": "DRIVERLESS",
+    "query": "robotaxi factory",
+    "en": "A driverless two‑seat rideshare just left Tesla’s factory.",
+    "ml": "Tesla factory-ൽ നിന്ന് ഒരു driverless രണ്ട് സീറ്റ് rideshare പുറത്തു പോയി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Tesla handover private",
+    "en": "But it wasn’t sold to a city – it went to a private individual.",
+    "ml": "പക്ഷേ, ഇത് ഒരു നഗരത്തിന് അല്ല, ഒരു private buyer‑ക്ക് തന്നെയായിരുന്നു."
+   },
+   {
+    "title": "WHAT IS CYBERCAB?",
+    "accent": "CYBERCAB",
+    "query": "Cybercab interior",
+    "en": "The Cybercab is a two‑seat robotaxi with no steering wheel, pedals or gear‑shift.",
+    "ml": "Cybercab രണ്ട് സീറ്റ് robotaxi ആണ്, steering wheel, pedals, gear‑shift ഒന്നുമില്ല."
+   },
+   {
+    "title": "FEDERAL PROBE",
+    "accent": "PROBE",
+    "query": "federal safety inspection",
+    "en": "A federal probe is now checking if the model meets U.S. safety rules.",
+    "ml": "ഇപ്പോൾ ഒരു federal probe ഈ മോഡൽ US safety regulations പാലിക്കുന്നോ എന്ന് പരിശോധിക്കുന്നു."
+   },
+   {
+    "title": "WHAT THIS MEANS",
+    "accent": "MEANS",
+    "query": "Indian teens app",
+    "en": "For Indian teens, it hints that driverless rides could appear soon, but regulations may push the launch back.",
+    "ml": "ഇന്ത്യൻ teens‑ക്ക്, driverless rides ഉടൻ വരാം എന്ന സൂചന, പക്ഷേ നിയമപരമായ പരിശോധനകൾ കാരണം ലോഞ്ച് വൈകാം."
+   },
+   {
+    "title": "STAY ALERT",
+    "accent": "ALERT",
+    "query": "young people news",
+    "en": "Keep an eye on regulatory updates – the next ride you book could be a Cybercab.",
+    "ml": "നിയമപരമായ updates‑നെ ശ്രദ്ധിക്കുക – അടുത്ത തവണ നിങ്ങൾ ബുക്ക് ചെയ്യുന്ന ride Cybercab ആകാം."
+   }
+  ],
+  "ml_ok": false
+ }
+}

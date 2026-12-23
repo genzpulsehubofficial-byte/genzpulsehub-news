@@ -1,5 +1,254 @@
 [
  {
+  "id": "d58594a9ac70",
+  "created": "2026-12-24T02:24:53+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Everyday Health",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1NDZnFfTHJfRlZOTllSelNvdjJzb2hicWpLQlcyUENFN2UzTUY2UHZab0RNS3lJT3BXRVBqYmdZQ3FWMEFhNmJEay1jblhhSDQzdkYxdUtjbjBDN1VyNVBxcndRMmZ0STFMRzFxaWZoYTZkeVRSQkxVWmF6ZHY1dXBxQzZlamRHYnNwSm9XX1B4N0Rad1RlQW1BUl91aHVKSWhPdjdGN0hpTGxMLUN6d0Z0eEF2eVR5a2xuc3B2TV9nNFJfbGc5SXJHbw?oc=5",
+  "headline": "Older women may offset early Alzheimer’s brain changes better than men",
+  "hook": "Your brain’s early warning signs could work differently for boys and girls.",
+  "what": "A recent study found that older women show greater ability to compensate for brain alterations linked to early Alzheimer’s compared to men. Researchers observed distinct patterns in early Alzheimer’s markers between the sexes.",
+  "why": "Knowing that brain changes differ by gender can guide future prevention approaches. Teens should stay informed about brain health and support ongoing research.",
+  "tags": [
+   "Alzheimer",
+   "BrainHealth",
+   "Women",
+   "Research"
+  ],
+  "beats": {
+   "cover": "GIRLS' BRAIN SUPERPOWER?",
+   "cover_accent": "SUPERPOWER",
+   "beats": [
+    {
+     "title": "BRAIN WARNING SIGNS?",
+     "accent": "WARNING",
+     "query": "brain MRI scan",
+     "en": "Did you know your brain’s early warning signs might work differently for boys and girls?",
+     "ml": "നിങ്ങളുടെ മസ്തിഷ്കത്തിലെ ആദ്യ മുന്നറിയിപ്പുകൾ, ആൺകുട്ടികളിലും പെൺകുട്ടികളിലും വ്യത്യസ്തമായി പ്രവർത്തിക്കാമെന്ന് നിങ്ങൾക്കറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, older women seem to handle those early changes better than men.",
+     "ml": "പക്ഷേ, യാഥാർത്ഥ്യത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആ ആദ്യ മാറ്റങ്ങളെ പുരുഷന്മാരേക്കാൾ മെച്ചമായി കൈകാര്യം ചെയ്യുന്നു."
+    },
+    {
+     "title": "STUDY REVEALS",
+     "accent": "STUDY",
+     "query": "research lab",
+     "en": "A new study observed that older women have a greater ability to compensate for Alzheimer‑linked brain alterations.",
+     "ml": "ഒരു പുതിയ പഠനത്തിൽ, വയസ്സേറിയ സ്ത്രീകൾ ആൾസൈമർ ബന്ധമുള്ള മസ്തിഷ്ക മാറ്റങ്ങളെ കൂടുതൽ പരിഹരിക്കാൻ കഴിവുള്ളവരാണെന്ന് കണ്ടെത്തി."
+    },
+    {
+     "title": "GENDER DIFFERENCE",
+     "accent": "DIFFERENCE",
+     "query": "male female brain",
+     "en": "Researchers found distinct patterns in early Alzheimer’s markers between the sexes.",
+     "ml": "ഗവേഷകർ, പുരുഷ-സ്ത്രീകളിൽ ആൾസൈമറിന്റെ പ്രാരംഭ അടയാളങ്ങളിൽ വ്യക്തമായ വ്യത്യാസങ്ങൾ കാണിച്ചു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers studying",
+     "en": "Understanding these gender gaps can shape future prevention, so staying informed about brain health matters for you.",
+     "ml": "ഈ ലിംഗ വ്യത്യാസങ്ങൾ മനസ്സിലാക്കുന്നത് ഭാവിയിലെ പ്രതിരോധ മാർഗങ്ങൾ രൂപപ്പെടുത്താൻ സഹായിക്കും, അതിനാൽ മസ്തിഷ്കാരോഗ്യത്തെക്കുറിച്ച് അറിയുന്നത് നിങ്ങളുടെ jaoks പ്രധാനമാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7b6a7178917a",
+  "created": "2026-12-24T02:24:58+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
+  "headline": "Chandigarh polls see 75% turnout, 15 points jump",
+  "hook": "More than three‑quarters of voters turned up this time.",
+  "what": "The provisional turnout for the Chandigarh Municipal Corporation election was 75.3%. That is 15.5 percentage points higher than the 60.8% recorded in 2021.",
+  "why": "The surge shows rising civic engagement, urging young people to vote in local elections to shape their city.",
+  "tags": [
+   "Chandigarh",
+   "VoterTurnout",
+   "Elections",
+   "YouthVote"
+  ],
+  "beats": {
+   "cover": "CHANDIGARH VOTE SURGE!",
+   "cover_accent": "SURGE",
+   "beats": [
+    {
+     "title": "VOTERS FLOOD?",
+     "accent": "FLOOD",
+     "query": "crowd voting booth",
+     "en": "Did you know over three‑quarters of Chandigarh’s residents voted this time?",
+     "ml": "നിങ്ങൾ അറിയാമോ, ഈ തവണ ചാൻഡിഗഡിലെ വോട്ടർമാരിൽ 75%‑ക്കു മുകളിലായി വോട്ട് ചെയ്തതെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "election stats chart",
+     "en": "Actually, the turnout hit 75.3%, a jump of 15.5 points from 2021.",
+     "ml": "വാസ്തവത്തിൽ, ടേൺഔട്ട് 75.3% ആയി, 2021‑ലെ 60.8%‑നെക്കാൾ 15.5 പോയിന്റ് ഉയർന്നു."
+    },
+    {
+     "title": "WHY THE SURGE?",
+     "accent": "SURGE",
+     "query": "young voters smartphone",
+     "en": "More people, especially youth, are using apps and social media to stay informed.",
+     "ml": "ഇപ്പോൾ യുവാക്കൾ ആപ്പുകളും സോഷ്യൽ മീഡിയയും ഉപയോഗിച്ച് തിരഞ്ഞെടുപ്പുകൾക്കുറിച്ച് അറിയുന്നു."
+    },
+    {
+     "title": "CIVIC POWER",
+     "accent": "POWER",
+     "query": "city council meeting",
+     "en": "Local elections decide who manages schools, roads, and parks in your neighbourhood.",
+     "ml": "പ്രാദേശിക തിരഞ്ഞെടുപ്പുകൾ നിങ്ങളുടെ സ്കൂളുകൾ, റോഡുകൾ, പാർക്കുകൾ എന്നിവയുടെ നിയന്ത്രണം തീരുമാനിക്കുന്നു."
+    },
+    {
+     "title": "YOUR VOICE",
+     "accent": "VOICE",
+     "query": "teenager voting",
+     "en": "Your vote can shape Chandigarh’s future, so start thinking about voting early.",
+     "ml": "നിങ്ങളുടെ വോട്ട് ചാൻഡിഗഡിന്റെ ഭാവി രൂപപ്പെടുത്തും, അതിനാൽ വോട്ടിംഗ് ചിന്തിക്കാൻ ഇപ്പോൾ തുടങ്ങൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "7d2d7bf04609",
+  "created": "2026-12-24T02:26:41+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "headline": "Tesla's first Cybercab reaches a private buyer",
+  "hook": "A driverless two‑seat rideshare just left the factory.",
+  "what": "Tesla handed over its inaugural Cybercab, a two‑seat robotaxi that runs without a steering wheel or pedals, to an individual owner. The delivery happens while a federal probe examines whether the model meets safety regulations.",
+  "why": "For Indian teens, it shows how autonomous transport could appear soon, but safety reviews may delay its arrival. Watch regulatory updates before expecting such rides locally.",
+  "tags": [
+   "Tesla",
+   "robotaxi",
+   "autonomous",
+   "tech",
+   "safety"
+  ],
+  "beats": {
+   "cover": "THE FIRST DRIVERLESS TAXI IS OUT",
+   "cover_accent": "DRIVERLESS",
+   "beats": [
+    {
+     "title": "DRIVERLESS TAXI?",
+     "accent": "DRIVERLESS",
+     "query": "robotaxi factory",
+     "en": "A driverless two‑seat rideshare just left Tesla’s factory.",
+     "ml": "Tesla factory-ൽ നിന്ന് ഒരു driverless രണ്ട് സീറ്റ് rideshare പുറത്തു പോയി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Tesla handover private",
+     "en": "But it wasn’t sold to a city – it went to a private individual.",
+     "ml": "പക്ഷേ, ഇത് ഒരു നഗരത്തിന് അല്ല, ഒരു private buyer‑ക്ക് തന്നെയായിരുന്നു."
+    },
+    {
+     "title": "WHAT IS CYBERCAB?",
+     "accent": "CYBERCAB",
+     "query": "Cybercab interior",
+     "en": "The Cybercab is a two‑seat robotaxi with no steering wheel, pedals or gear‑shift.",
+     "ml": "Cybercab രണ്ട് സീറ്റ് robotaxi ആണ്, steering wheel, pedals, gear‑shift ഒന്നുമില്ല."
+    },
+    {
+     "title": "FEDERAL PROBE",
+     "accent": "PROBE",
+     "query": "federal safety inspection",
+     "en": "A federal probe is now checking if the model meets U.S. safety rules.",
+     "ml": "ഇപ്പോൾ ഒരു federal probe ഈ മോഡൽ US safety regulations പാലിക്കുന്നോ എന്ന് പരിശോധിക്കുന്നു."
+    },
+    {
+     "title": "WHAT THIS MEANS",
+     "accent": "MEANS",
+     "query": "Indian teens app",
+     "en": "For Indian teens, it hints that driverless rides could appear soon, but regulations may push the launch back.",
+     "ml": "ഇന്ത്യൻ teens‑ക്ക്, driverless rides ഉടൻ വരാം എന്ന സൂചന, പക്ഷേ നിയമപരമായ പരിശോധനകൾ കാരണം ലോഞ്ച് വൈകാം."
+    },
+    {
+     "title": "STAY ALERT",
+     "accent": "ALERT",
+     "query": "young people news",
+     "en": "Keep an eye on regulatory updates – the next ride you book could be a Cybercab.",
+     "ml": "നിയമപരമായ updates‑നെ ശ്രദ്ധിക്കുക – അടുത്ത തവണ നിങ്ങൾ ബുക്ക് ചെയ്യുന്ന ride Cybercab ആകാം."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "3c7d048be570",
+  "created": "2026-12-24T02:26:47+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Contagion Live",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEJzc0owUlVpYTJwTUVyMVZ1NzhpYW0tU3JCNWxiR3ZKSWcxTjAtR1VPdmRCcWgwNGNXcGVUZ0l6MnN0aWNHSUlEd3ptSU16eTZXZ09pTUNZaU53UmY0UEVHVDlhRmJEWWROeVVUQTJwd1NqZU1LUzVDcFB1T2d1d2tNNFNtYldLRkJxbzFaS3puTnM?oc=5",
+  "headline": "US sees rise in domestic Clade Ib monkeypox",
+  "hook": "Monkeypox cases are increasing here, not coming from abroad.",
+  "what": "The CDC has released a health advisory about a growing number of Clade Ib monkeypox infections in the United States. These cases are being identified without any recent travel, pointing to local spread. Officials note that this strain is now the most common form in the country.",
+  "why": "Knowing about the outbreak helps you stay aware of worldwide health issues and follow basic safety steps. Keep updated through reliable sources and maintain good hygiene.",
+  "tags": [
+   "mpox",
+   "health",
+   "CDC",
+   "US",
+   "viral"
+  ],
+  "beats": {
+   "cover": "MONKEYPOX SPREADS LOCALLY",
+   "cover_accent": "SPREADS",
+   "beats": [
+    {
+     "title": "MONKEYPOX ON RISE",
+     "accent": "RISE",
+     "query": "disease graph",
+     "en": "Monkeypox cases are increasing in the US, but not from abroad. The CDC has released a health advisory about a growing number of infections.",
+     "ml": "US-il monkeypox cases poganikkunnu, athu abroad-il ninnu varanillallo. CDC health advisory ikuttiyirikkunnu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "aerial map",
+     "en": "These cases are being identified without any recent travel, pointing to local spread.",
+     "ml": "Recent travel illathathu kondu, local spread aayirikkunnu."
+    },
+    {
+     "title": "WHAT IS HAPPENING",
+     "accent": "HAPPENING",
+     "query": "medical lab",
+     "en": "The CDC notes that this strain, Clade Ib, is now the most common form in the country.",
+     "ml": "CDC Clade Ib strain US-il adhikam common aayirikkunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students washing hands",
+     "en": "Knowing about the outbreak helps you stay aware of worldwide health issues and follow basic safety steps.",
+     "ml": "Outbreak ezhuthiyathu arinjikkal, worldwide health issuesine kalayikkukayum, basic safety stepsine pazhakkam kazhikkukayum."
+    },
+    {
+     "title": "STAY SAFE",
+     "accent": "SAFE",
+     "query": "person using UPI",
+     "en": "Keep updated through reliable sources and maintain good hygiene.",
+     "ml": "Reliable sources il update aayirikkatte, good hygiene maintain cheyyatte."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "654068c8bdcc",
   "created": "2026-12-23T21:02:57+05:30",
   "category": "sports",
@@ -2079,173 +2328,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "ab3983373de4",
-  "created": "2026-12-17T19:12:19+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/hooliganism-ed-takes-mobile-phone-after-finding-nothing-in-raid-says-cpms-kk-ragesh-vgj67wfz",
-  "headline": "ED raid in Kannur ends with only a phone seized",
-  "hook": "A lengthy anti-corruption raid turned up just a mobile phone.",
-  "what": "The Enforcement Directorate carried out a several‑hour raid in Kannur, Kerala, linked to plans for an Argentina football team and Lionel Messi's visit. The agency said it found no incriminating material and took away only a mobile phone.",
-  "why": "Such raids raise questions about the use of investigative powers, which can affect public trust. Stay updated on local political developments.",
-  "tags": [
-   "Kerala",
-   "EDraid",
-   "politics",
-   "Messi",
-   "Kannur"
-  ]
- },
- {
-  "id": "0d9098c0c98f",
-  "created": "2026-12-17T09:55:52+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Gadgets 360",
-  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNDAyU1NGRlo3M0hUbkFvMHdwOHVxQk9wT3lkNVRpXzl1VERBbFZTUTdNUFh0RjBlU2t4YjVaYnlHX3ppUkRCdVlQR0NteFYyRGt2NFFIRE5DXzFENmpfenBlSEgxc3FpcTRSTEpvbmdoNVJFREpQLTd5VWFrb0lhdjJQTTl2WXY1UGIzaV9hTU12bDJUQjJyT1FtaERqSGJTcUNCNWplQ1ZYRUVNczQyV0JoTl91cWE5MTJiZzdxbHFiMGJPdTJIVjR5QTVNSDltdks0UUU0NzNrZnY4dDhWQkJnTWtTaTh3aHktS9IB8gFBVV95cUxQUjMwYTZmdXZPQmx2T21DUE11Q3UwZUJrenFjSi1zQVFUWWIzeDRMNkxhcENBbEg1VUdWUzdBelVWWFF1cEYtYkRmOHBDUXM2OGUzVWJlcTNWNDdmVGFzeE1EaDM1bW90blBfaTRQMlVyeXNCM051V2M4VERSaHRZSWpxTmhLelVUZGFSd256TWRLd2tiRE9EZXpCeEkzSFZJcm41aWxQaWgwbURJMGRlMFhtaWt1OHRlUzhrSlJsdnROSHdQTk5TT0JidDdsbG9RVW8tVjE2NjJfMXNsVkhBT2JLNE9jWWxnNXJTM2FLeWlkdw?oc=5",
-  "headline": "New OTT Shows Drop This Week: Ramayana, Call Me Bae 2",
-  "hook": "Stream fresh series and movies from Dec 14‑19.",
-  "what": "This week’s OTT lineup features the mythological series Ramayana, the second season of Call Me Bae, and the sequel Chor Nikal Ke Bhaga 2, among other releases.",
-  "why": "These titles add variety for Gen Z viewers looking for new content; check your favorite streaming apps to catch them.",
-  "tags": [
-   "OTT",
-   "new releases",
-   "Ramayana",
-   "CallMeBae",
-   "ChorNikalKeBhaga"
-  ],
-  "beats": {
-   "cover": "NEW OTT BINGES THIS WEEK!",
-   "cover_accent": "OTT",
-   "beats": [
-    {
-     "title": "WHAT'S NEW?",
-     "accent": "NEW",
-     "query": "streaming apps",
-     "en": "From Dec 14 to 19, fresh series and movies are landing on your favorite OTT platforms.",
-     "ml": "Dec 14‑19 വരെ, പുതിയ സീരീസുകളും സിനിമകളും നിങ്ങളുടെ പ്രിയ OTT ആപ്പുകളിൽ വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "mythology drama",
-     "en": "It’s not just another drama – the epic Ramayana is back, re‑imagined for today’s audience.",
-     "ml": "ഇത് സാധാരണ ഡ്രാമാ അല്ല – മഹാകാവ്യമായ രാമായണം, ഇന്നത്തെ യുവാക്കൾക്കായി പുതുക്കി കൊണ്ടുവന്നതാണ്."
-    },
-    {
-     "title": "THE LINEUP",
-     "accent": "LINEUP",
-     "query": "young couple series",
-     "en": "Alongside Ramayana, we get Call Me Bae 2 and the thriller Chor Nikal Ke Bhaga 2.",
-     "ml": "റാമായണത്തിന് പുറമേ, Call Me Bae 2, Chor Nikal Ke Bhaga 2 എന്ന ത്രില്ലർ എന്നിവയും."
-    },
-    {
-     "title": "HOW TO WATCH",
-     "accent": "WATCH",
-     "query": "phone streaming",
-     "en": "Open your iPhone or Android, launch the streaming app, and hit play – all free with your existing subscription.",
-     "ml": "iPhone അല്ലെങ്കിൽ Android തുറന്ന്, നിങ്ങളുടെ സ്റ്റ്രീമിംഗ് ആപ്പ് തുറക്കൂ, പ്ലേ ബട്ടൺ അമർത്തൂ – സബ്സ്ക്രിപ്ഷൻ ഉള്ളവർക്ക് സൗജന്യമായി."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers laughing",
-     "en": "These shows give Gen Z fresh stories to binge, chat about, and share on socials.",
-     "ml": "Gen Z‑ക്കായി പുതിയ കഥകൾ, ബിംജ് ചെയ്യാൻ, സോഷ്യലുകളിൽ ഷെയർ ചെയ്യാൻ, ചർച്ച ചെയ്യാൻ ഇവ സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "222884ff4382",
-  "created": "2026-12-17T09:57:37+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-  "headline": "Asansol coal mine blast: death toll reaches 18, rescue on",
-  "hook": "18 lives lost underground — families still waiting outside the mine.",
-  "what": "A methane explosion hit the Chinakuri No. 3 coal mine in Asansol. On Day 4 of the operation, the death toll has climbed to 18. Teams from multiple agencies are still carrying out rescue work as families wait in growing distress.",
-  "why": "The tragedy is a stark reminder of the dangers miners face at work. Follow official updates and avoid sharing unverified rescue claims online.",
-  "tags": [
-   "asansol",
-   "coalmine",
-   "methane",
-   "rescue",
-   "day4"
-  ]
- },
- {
-  "id": "39ec83f58c94",
-  "created": "2026-12-17T08:27:51+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "Hindustan Times",
-  "source_url": "https://www.hindustantimes.com/india-news/oppn-india-bloc-to-push-for-debate-on-us-trade-deal-sir-101797450708129.html",
-  "headline": "Opposition bloc seeks debate on US trade pact, electoral roll review",
-  "hook": "Parliament’s winter session may see heated talks on trade and voting lists.",
-  "what": "The INDIA alliance parties are expected to ask the winter session of Parliament to discuss finalising the India‑US interim trade deal. They also want a debate on a special intensive revision of electoral rolls and on chief election commissioner Gyanesh Kumar.",
-  "why": "The trade agreement could influence jobs and prices for young Indians, while changes to voter lists may affect their voting rights. Stay informed and be ready to voice opinions when the debate happens.",
-  "tags": [
-   "india",
-   "trade",
-   "elections",
-   "parliament",
-   "youth"
-  ],
-  "beats": {
-   "cover": "PARLIAMENT'S WINTER IS HEATING UP",
-   "cover_accent": "HEATING",
-   "beats": [
-    {
-     "title": "A HOT WINTER?",
-     "accent": "HOT",
-     "query": "indian parliament building",
-     "en": "It's Parliament's winter session. But this time, things are about to get heated.",
-     "ml": "Ippo Parliament-il winter session aanu. Aanal ee varsham, karyangal choodu kooduthal aakum."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "politicians press conference",
-     "en": "But actually — this isn't routine politics. The opposition INDIA alliance is walking in with a plan.",
-     "ml": "Aanal actually, ithu sadharana politics alla. Opposition INDIA alliance oru plan-ode aanu varunnathu."
-    },
-    {
-     "title": "THE US TRADE DEAL",
-     "accent": "TRADE",
-     "query": "cargo containers port",
-     "en": "Demand one: a debate on finalising the India-US interim trade deal.",
-     "ml": "Aadyam, India-US interim trade deal finalise cheyyunnathine pattikkunna oru debate venam ennu avar aagrahikkunnu."
-    },
-    {
-     "title": "WHO'S ON THE LIST?",
-     "accent": "LIST",
-     "query": "voter id card",
-     "en": "Demand two: a debate on a special intensive revision of electoral rolls — and on chief election commissioner Gyanesh Kumar.",
-     "ml": "Randu, voter list-nte special intensive revision. Athumalla, Chief Election Commissioner Gyanesh Kumar-ine pattiyum oru debate venam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young indians working",
-     "en": "Why should you care? The trade deal could shape jobs and prices, and voter list changes could affect your right to vote.",
-     "ml": "Ningal enthina ithu care cheyyentathu? Trade deal job-ukal-um price-ukal-um maattum. Voter list-il maattam varumbol, athu ningalude voting right-ukku affect cheyyum."
-    },
-    {
-     "title": "RAISE YOUR VOICE",
-     "accent": "VOICE",
-     "query": "first time voter",
-     "en": "So stay informed — and when the debate happens, be ready to voice your opinion.",
-     "ml": "Athal kondu update aayi irikkanam. Debate nadakkumbol, ningalude opinion parayaan ready aayirikkoo."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
