@@ -1,5 +1,321 @@
 [
  {
+  "id": "982ab3554a0e",
+  "created": "2026-12-23T13:22:57+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Rediff.com",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenZtdFo0dWpRXzBhX3p0bktKWDJrZVlfcWVnQTBDUWR3VURucDdQaC1qbXVPUlZDdS0xRWZyVmtKcndhSlNraC1OMTNIRUkxdUtTMTYwT3h1dUZVMFdhTDItc1lsV24xV2dKbmx3TTM2QVNTbFpQMXRFUFgtVzdFWmRuQVFZaXdKSWZ6djBha0lWbllqejE40gGcAUFVX3lxTE1OU3VkVzRjMGc0a2Npb253cEhTZThYaXVDMFZSX0NQbEltaHFZZzFocUxCRG9BcTg0MWt0d3l6TFZzRUJUcmtWSXJSOFlMeXJEZWtrSS1PbkowaTl4VDZ2ZDZvWDJiQzVZdkk4THVKSEl6Q2ZocDNpOVI3UWMzdlZfdjNYQ3lUT3RjLWN4VG1PTnZMb2hOSXR4TjkyOA?oc=5",
+  "headline": "Vaibhav Sooryavanshi Sets Cricket Record While Managing Class 10 Studies",
+  "hook": "Imagine debuting for India and still having to worry about school homework.",
+  "what": "Vaibhav Sooryavanshi became the youngest player to feature in men's international cricket in India during the first T20I against Sri Lanka. India secured a victory in the teen's record-breaking match. Following his debut, his actions regarding homework and Class 10 exam preparation went viral online.",
+  "why": "It shows that even while achieving massive dreams on the field, school tests and homework still remain part of student life.",
+  "tags": [
+   "VaibhavSooryavanshi",
+   "IndianCricket",
+   "INDvsSL",
+   "SportsNews"
+  ],
+  "beats": {
+   "cover": "PLAYING CRICKET VS HOMEWORK",
+   "cover_accent": "HOMEWORK",
+   "beats": [
+    {
+     "title": "PLAYING FOR INDIA?",
+     "accent": "INDIA",
+     "query": "cricket stadium floodlights",
+     "en": "Imagine making your debut for India in international cricket, but still stressing over school homework.",
+     "ml": "ഇന്ത്യൻ ടീമിനായി കളിക്കുക, ഒപ്പം സ്കൂൾ ഹോംവർക്കിനെക്കുറിച്ച് ടെൻഷനടിക്കുക. ആലോചിക്കാൻ പറ്റുന്നുണ്ടോ?"
+    },
+    {
+     "title": "YOUNGEST DEBUT EVER",
+     "accent": "YOUNGEST",
+     "query": "cricket batsman shot",
+     "en": "In the first T20I against Sri Lanka, Vaibhav Sooryavanshi became the youngest player to feature in men's international cricket in India.",
+     "ml": "ശ്രീലങ്കയ്‌ക്കെതിരായ ആദ്യ T20I മത്സരത്തിൽ, Vaibhav Sooryavanshi പുരുഷ അന്താരാഷ്ട്ര ക്രിക്കറ്റിൽ ഇന്ത്യയ്ക്കായി കളിച്ച ഏറ്റവും പ്രായം കുറഞ്ഞ താരമായി."
+    },
+    {
+     "title": "VICTORY ON DEBUT",
+     "accent": "VICTORY",
+     "query": "cricket team celebration",
+     "en": "India secured a victory in the teen's record-breaking match.",
+     "ml": "ഈ കൗമാരതാരത്തിന്റെ റെക്കോർഡ് മത്സരത്തിൽ ഇന്ത്യ തകർപ്പൻ വിജയവും നേടി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "student studying notebook",
+     "en": "Following his debut, his actions regarding homework and Class 10 exam preparation went viral online.",
+     "ml": "എന്നാൽ അരങ്ങേറ്റത്തിന് പിന്നാലെ, പത്താം ക്ലാസ് പരീക്ഷാ തയ്യാറെടുപ്പുകളും ഹോംവർക്കുമാണ് സോഷ്യൽ മീഡിയയിൽ വൈറലായത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager writing desk",
+     "en": "It shows that even while achieving massive dreams on the field, school tests and homework still remain part of student life.",
+     "ml": "ഗ്രൗണ്ടിൽ വലിയ സ്വപ്നങ്ങൾ സ്വന്തമാക്കുമ്പോഴും, സ്കൂൾ പരീക്ഷകളും ഹോംവർക്കും വിദ്യാർത്ഥി ജീവിതത്തിന്റെ ഭാഗം തന്നെയാണെന്ന് ഇത് കാണിച്ചുതരുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "5ef7ceb292c4",
+  "created": "2026-12-23T13:23:42+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVlmdjFneU9tQldsTDRXXzlSR0w5dDdYUmtSZkdjRVJFVjFRdlpTd0JkVGgxSTgzcUdYb3o0eERySlBaNVBwV0dkU3R2OE1YYkplUDFMR3lwd3JSa1ZBektadGVXZDQwcFhoVERaZVhXSTJHdUp3eFFCUDhwUGV6S1lSVkc1MC00VzlxZ3JRTjJqU0ZtS0FPRlgycDB5SE5OallpVk9hdHJfLTBUakthY3Y5M2bSAbwBQVVfeXFMUEwzcHUwZDZIeFUtUGpiYjl5ejZOSTlkdkprTWVITmVraWgtc2hMZ1ZVazN4YnZsaVZOOWdEMjN3NXRzeEp3emY4U3VQRzNlaVk5TW90cmJ3RnBOWTQxcGVRNGppbzFOWV9iLTI5NlB6TFd4MEszX2Z4a1B0ZzZyQXBVQlBELWtaXzczSEp2NjhWMEFLWG1GSmFuNG9Tc1A5WXo2NDdCajJ5akFRZHQwa3o0OEx4cXBOMXZ3SGQ?oc=5",
+  "headline": "ED Raids Premises Linked To Punjabi Singer-Actor Gippy Grewal",
+  "hook": "Investigative agency ED has launched searches at locations tied to Gippy Grewal.",
+  "what": "The Enforcement Directorate is conducting searches at the residence and linked premises of Punjabi singer-actor Gippy Grewal. Raids have taken place across locations associated with the artist, including Mohali. Official updates regarding the ongoing probe are awaited.",
+  "why": "Gippy Grewal is a popular figure in the Indian music and movie scene, so central agency action involving him draws major attention.",
+  "tags": [
+   "GippyGrewal",
+   "EDRaid",
+   "EntertainmentNews",
+   "Punjab"
+  ],
+  "beats": {
+   "cover": "GIPPY GREWAL UNDER ED RADAR",
+   "cover_accent": "RADAR",
+   "beats": [
+    {
+     "title": "BIG STAR UNDER SCANNER",
+     "accent": "SCANNER",
+     "query": "singer concert stage",
+     "en": "One of Punjab's biggest entertainment icons just faced sudden central agency action.",
+     "ml": "പഞ്ചാബിലെ ഏറ്റവും പ്രശസ്തനായ ഒരു സൂപ്പർതാരത്തിന്റെ നേർക്ക്, അപ്രതീക്ഷിതമായി കേന്ദ്ര ഏജൻസിയുടെ നീക്കം വന്നിരിക്കുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "investigation officers walking",
+     "en": "The Enforcement Directorate has launched searches at premises tied to singer-actor Gippy Grewal.",
+     "ml": "പക്ഷേ കാര്യം ഗൗരവമാണ്, പ്രമുഖ പഞ്ചാബി ഗായകനും നടനുമായ Gippy Grewal-മായി ബന്ധപ്പെട്ട കേന്ദ്രങ്ങളിൽ ED പരിശോധന ആരംഭിച്ചു."
+    },
+    {
+     "title": "SEARCHES IN MOHALI",
+     "accent": "MOHALI",
+     "query": "luxury house gate",
+     "en": "Raids are currently underway across multiple locations associated with the artist, including Mohali.",
+     "ml": "Mohali ഉൾപ്പെടെയുള്ള പല സ്ഥലങ്ങളിലായി, അദ്ദേഹത്തിന്റെ വീടുകളിലും ബന്ധപ്പെട്ട ഇടങ്ങളിലും റെയ്ഡ് തുടരുകയാണ്."
+    },
+    {
+     "title": "DETAILS STILL AWAITED",
+     "accent": "AWAITED",
+     "query": "detective examining evidence",
+     "en": "The exact reasons remain under wraps as official updates on the probe are still awaited.",
+     "ml": "എന്താണ് ഈ പരിശോധനയ്ക്ക് പിന്നിലെ കാരണം എന്നതിനെപ്പറ്റി, ഔദ്യോഗിക വിവരങ്ങൾ ഇതുവരെ പുറത്തുവന്നിട്ടില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "crowd cheering screen",
+     "en": "Grewal is a massive face in Indian music and movies, so agency action around him makes major waves.",
+     "ml": "ഇന്ത്യൻ സംഗീത, സിനിമാ രംഗത്ത് വലിയ സ്വാധീനമുള്ള താരമായതുകൊണ്ടാണ്, അദ്ദേഹത്തിനെതിരെയുള്ള ഈ നീക്കം വലിയ വാർത്തയാകുന്നത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "781077461fcd",
+  "created": "2026-12-23T13:24:32+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/delhi-bus-crash-drivers-negligence-delhi-transport-minister-rules-out-brake-failure-in-dtc-bus-crash-12502965#publisher=newsstand",
+  "headline": "Delhi Transport Minister Blames Driver Negligence for DTC Bus Crash",
+  "hook": "Investigators rule out brake failure in the DTC bus crash case.",
+  "what": "The Delhi Transport Minister stated that the recent DTC bus crash occurred due to driver negligence rather than brake failure. Inquiring officials revealed that the driver was previously involved in another bus crash in 2019.",
+  "why": "It highlights road safety issues and driver accountability in public transit systems used by thousands every day.",
+  "tags": [
+   "DelhiTransport",
+   "DTCBus",
+   "RoadSafety",
+   "DelhiNews"
+  ],
+  "beats": {
+   "cover": "TRUTH BEHIND DTC CRASH",
+   "cover_accent": "TRUTH",
+   "beats": [
+    {
+     "title": "WAS IT BRAKE FAILURE?",
+     "accent": "BRAKE",
+     "query": "bus crash scene",
+     "en": "When a DTC bus crashed in Delhi, many assumed it was caused by a sudden brake failure.",
+     "ml": "ഡൽഹിയിൽ DTC bus അപകടത്തിൽപ്പെട്ടപ്പോൾ, brake തകരാറിലായതാണ് കാരണമെന്നാണ് പലരും കരുതിയത്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mechanic inspecting bus",
+     "en": "But investigators officially inspected the vehicle and ruled out any brake failure.",
+     "ml": "എന്നാൽ പരിശോധനയ്ക്ക് ശേഷം, brake failure അല്ല അപകടകാരണമെന്ന് investigators വ്യക്തമാക്കി."
+    },
+    {
+     "title": "THE REAL CAUSE",
+     "accent": "CAUSE",
+     "query": "transport minister speaking",
+     "en": "The Delhi Transport Minister stated that the crash occurred purely due to driver negligence.",
+     "ml": "ഡ്രൈവറുടെ അശ്രദ്ധ കാരണമാണ് ഈ അപകടം ഉണ്ടായതെന്ന് Delhi Transport Minister വെളിപ്പെടുത്തി."
+    },
+    {
+     "title": "SHOCKING PAST RECORD",
+     "accent": "RECORD",
+     "query": "police investigation file",
+     "en": "Inquiring officials revealed that this same driver was previously involved in another bus crash in 2019.",
+     "ml": "ഇതേ ഡ്രൈവർ 2019-ലും മറ്റൊരു bus അപകടത്തിൽപ്പെട്ടിരുന്നു എന്ന് അന്വേഷണ ഉദ്യോഗസ്ഥർ കണ്ടെത്തി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "crowded public bus",
+     "en": "Thousands of people use public transit every day, making driver accountability vital for road safety.",
+     "ml": "ദിവസവും ആയിരക്കണക്കിന് ആളുകളാണ് public transit ഉപയോഗിക്കുന്നത്. അതുകൊണ്ട് റോഡ് സുരക്ഷയിൽ ഡ്രൈവർമാരുടെ ഉത്തരവാദിത്തം വളരെ പ്രധാനമാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "896c52ecf3b4",
+  "created": "2026-12-23T13:25:01+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Onmanorama",
+  "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE1GWXJhTkRBWEl2bC02MWpxLURJVkFRUnNfOFlqNkp5ZEtDcFdmQjNMb0VGcUdsQkVLZ0pYZ1NnSGJadC1PRDJSS19scGlOZXJPWDdDX1U1MGxETk9SbFVRY0pwdzV3c2N3ZUNpZjY5bTVjTGpfcG40UFBpTWkyQk5kd3luSkpqaU12WTFUYmwtbnJCdnJ1WTE3S2ZuTm9IUkptUUVPdEg2V3FscERLR1dsUQ?oc=5",
+  "headline": "Kerala ADGP M R Ajith Kumar back in service",
+  "hook": "Top police chief returns after suspension lifted",
+  "what": "The Additional Director General of Police, M R Ajith Kumar, has been reinstated after the government withdrew his suspension. The decision restores him to his duties.",
+  "why": "His return could influence law‑enforcement actions in the state, so stay aware of any changes in public safety policies.",
+  "tags": [
+   "Kerala",
+   "Police",
+   "ADGP",
+   "Reinstated",
+   "News"
+  ],
+  "beats": {
+   "cover": "POLICE CHIEF RETURNS",
+   "cover_accent": "CHIEF",
+   "beats": [
+    {
+     "title": "TOP POLICE BACK?",
+     "accent": "POLICE",
+     "query": "police chief office",
+     "en": "Did you hear the top police chief is back in action?",
+     "ml": "നിങ്ങൾ കേട്ടോ, സംസ്ഥാനത്തെ മേധാവി പോലീസ് ചീഫ് തിരികെ വന്നെന്ന്?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government document signing",
+     "en": "Actually, his suspension was lifted by the government yesterday.",
+     "ml": "വാസ്തവത്തിൽ, സർക്കാർ ഇന്നലെ അദ്ദേഹത്തിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചു."
+    },
+    {
+     "title": "REINSTATED TODAY",
+     "accent": "REINSTATED",
+     "query": "official signing ceremony",
+     "en": "M R Ajith Kumar is now officially reinstated as ADGP.",
+     "ml": "എം.ആർ. അജിത് കുമാർ ഇപ്പോൾ ഔദ്യോഗികമായി ADGP ആയി തിരികെ നിയമിതനായി."
+    },
+    {
+     "title": "ROLE RESTORED",
+     "accent": "ROLE",
+     "query": "police briefing room",
+     "en": "He resumes overseeing law‑enforcement across Kerala.",
+     "ml": "അദ്ദേഹം കേരളത്തിലെ നിയമം നടപ്പാക്കൽ മേൽനോട്ടം വീണ്ടും ഏറ്റെടുക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "city streets safety",
+     "en": "His return could shift public safety policies, so stay alert.",
+     "ml": "അദ്ദേഹത്തിന്റെ തിരിച്ചു വരവ് പൊതു സുരക്ഷാ നയങ്ങളിൽ മാറ്റം വരുത്താം, അതിനാൽ ജാഗ്രതയോടെ ഇരിക്കുക."
+    },
+    {
+     "title": "WHAT NEXT?",
+     "accent": "NEXT",
+     "query": "people reacting news",
+     "en": "Watch for new police actions in the coming weeks.",
+     "ml": "അടുത്ത ആഴ്ചകളിൽ പുതിയ പോലീസ് നടപടി ക്രമങ്ങൾക്കായി ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "acd356780393",
+  "created": "2026-12-23T13:25:06+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+  "headline": "Lok Sabha Holds Quiet Question Hour, Tackles GST Bills",
+  "hook": "Parliament's first calm Q‑Hour could shape taxes and sports.",
+  "what": "The lower house completed a Question Hour without any interruptions. It will now examine three GST-related bills. The upper house is set to debate a new anti‑doping legislation.",
+  "why": "Decisions on GST affect prices of everyday items, while anti‑doping rules impact Indian athletes. Stay tuned for any changes that could affect your purchases or sports interests.",
+  "tags": [
+   "parliament",
+   "GST",
+   "anti-doping",
+   "youth",
+   "India"
+  ],
+  "beats": {
+   "cover": "PARLIAMENT'S QUIET REVOLUTION",
+   "cover_accent": "QUIET",
+   "beats": [
+    {
+     "title": "FIRST QUIET Q‑HOUR?",
+     "accent": "QUIET",
+     "query": "parliament interior",
+     "en": "Did you know Parliament just held its first completely calm Question Hour?",
+     "ml": "Parliament-ൽ ആദ്യമായി പൂർണ്ണമായും ശാന്തമായ Question Hour നടന്നുവെന്ന് നിങ്ങൾക്കറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "clock ticking",
+     "en": "But actually, it wasn’t just silence – it set the stage for big tax moves.",
+     "ml": "പക്ഷെ, ഇത് വെറും ശാന്തത മാത്രമല്ല – വലിയ നികുതി മാറ്റങ്ങൾക്ക് അടിത്തറയാക്കി."
+    },
+    {
+     "title": "GST BILLS AHEAD",
+     "accent": "GST",
+     "query": "documents bills parliament",
+     "en": "Now the Lok Sabha will examine three new GST bills.",
+     "ml": "ഇപ്പോൾ Lok Sabha മൂന്ന് പുതിയ GST ബില്ലുകൾ പരിശോധിക്കും."
+    },
+    {
+     "title": "WHAT'S IN GST?",
+     "accent": "WHAT'S",
+     "query": "shopping groceries price tags",
+     "en": "These bills could change the tax on everyday items like snacks, apps, and even your iPhone accessories.",
+     "ml": "ഈ ബില്ലുകൾ സ്നാക്കുകൾ, apps, iPhone ആക്‌സസറികൾ പോലുള്ള ദൈനംദിന സാധനങ്ങളുടെ നികുതി മാറ്റാൻ സാധ്യതയുണ്ട്."
+    },
+    {
+     "title": "UPPER HOUSE ACTION",
+     "accent": "UPPER",
+     "query": "senate debate anti doping",
+     "en": "Meanwhile, the Rajya Sabha will debate a new anti‑doping law for Indian athletes.",
+     "ml": "അതേ സമയം, Rajya Sabha ഇന്ത്യൻ കായികതാരങ്ങൾക്ക് പുതിയ anti‑doping നിയമം ചർച്ച ചെയ്യും."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers shopping gym",
+     "en": "So your next purchase price or your favorite sport’s fairness could hinge on these decisions.",
+     "ml": "അതിനാൽ നിങ്ങളുടെ അടുത്ത ഷോപ്പിംഗ് വിലയോ, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള സ്പോർട്ടിന്റെ നീതിയോ, ഈ തീരുമാനങ്ങളിലേയ്ക്ക് ആശ്രയിച്ചിരിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d00d252e1146",
   "created": "2026-12-21T05:06:01+05:30",
   "category": "health",
@@ -1843,224 +2159,6 @@
      "query": "teenagers watching",
      "en": "So before you decide, read the actual reviews – you might find a film worth your time.",
      "ml": "അതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് അവലോകനങ്ങൾ വായിക്കുക – നിങ്ങൾക്ക് സമയം ചെലവഴിക്കാൻ മൂല്യമുള്ള സിനിമ കണ്ടെത്താം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "b0e01349c5fe",
-  "created": "2026-12-17T03:05:37+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Sacnilk",
-  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpMczF5ZkR3MEdhRDlfRnF6WW82M1plek1mZU9tbWc4VlRMZDlfX01ONXhOWW53TmlzQ0pNdEZfUkNaT3JGZ0hXdXN4cngydlMyRnFFMURYY0NLU0FoUzE3VjZFWFJGMlEyMjJzYkIyUWZJdHRtNVg3NjFsZFNmS3RrbXFoUHZG?oc=5",
-  "headline": "Idupu Kayitham Success",
-  "hook": "New movie gets grand success congratulations",
-  "what": "Idupu Kayitham movie has achieved grand success. The team received congratulations from a popular actor. The movie's success is being discussed in various media outlets.",
-  "why": "The success of Idupu Kayitham matters to young Indians as it shows the potential of new movies. It is worth checking out what the movie is about and why it is being talked about.",
-  "tags": [
-   "Idupu Kayitham",
-   "movie success",
-   "new release",
-   "entertainment news"
-  ]
- },
- {
-  "id": "54d65ad4561f",
-  "created": "2026-12-17T03:06:30+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWEw1RzdydmRTZG5hV1RldVhsMXhnek9aVDdxT2hlSzRDeXZ4c2gzZXdYbURxa05nTGRIdG8zXzF5TlJCcm14bnBmUVBJR0xSRzZPS2NkbXhMSWtYak5UWFRVcGt2ZlpWSmJkd3Q5Y0V0ZDBuVDJxeERUQUdOS2FYeXJUQ3REM1JOalctU2JsVEx0bUhtN2x2VnFUWGt4R25jdGRDWngxaVlRQmV6d3dSaFRUakRuWTdULXRfazhBSFJKalI0Rnc0LUlocGVXc3ByXzQyRWRFU3DSAd8BQVVfeXFMTUhTdEYzVGkyd3Z5LUtEc21tX3RLeDNVYWNUakJ3emYxRDUtU1AzYjRDMG1FQnU2NFJMcEE4RzVGS1FsR09rdHBnX2Z2YlFRT1g4UklNTllqV1hzRWJmT0NqUVFSZUs3RWpDWjAxVnh0dGphRy1jWFo1MEF5ZXVDRXM2STlLZnJ4ZGxJMnMzRWF1Vl9YeVNiNWQ4REd2bUJvMnUwNDJKX1NEdmIxTFRuZWZxZjBlaUxWOXV1cGQwNHB3NkZHWXBxd1l3d01aa1hpUVdqZjBPb21idncwN2I4dw?oc=5",
-  "headline": "IPL Auction 2027 Sees Record Breakers",
-  "hook": "New faces and records made at the IPL auction",
-  "what": "The IPL Auction 2027 saw new names added to the register and some players removed. Record-breaking players were sold, including an uncapped player. Last-minute additions also joined the auction list.",
-  "why": "The IPL auction is significant for young Indian cricket fans as it shapes the teams for the upcoming season. Fans can look forward to seeing new talent in action.",
-  "tags": [
-   "IPL Auction",
-   "Cricket",
-   "New Players",
-   "Record Breakers",
-   "Sports"
-  ],
-  "beats": {
-   "cover": "RECORD BREAKING IPL",
-   "cover_accent": "BREAKING",
-   "beats": [
-    {
-     "title": "NEW FACES EMERGE",
-     "accent": "EMERGE",
-     "query": "cricket players auction",
-     "en": "The IPL Auction 2027 saw new names added to the register, and some players were removed. This year's auction was one to watch.",
-     "ml": "IPL Auction 2027, puthiya peygambharude registryil chernnu, chilarum remove aayi. Ithu varshathu auction valare interesting aayi."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "surprised cricket fans",
-     "en": "But actually, it was the record-breaking players who stole the show, including an uncapped player. The bidding was fierce.",
-     "ml": "Pakshe, actually, record breaking players aanu show tile chaithu, athil uncapped player umundu. Bidding valare fierce aayi."
-    },
-    {
-     "title": "LAST MINUTE ADDITIONS",
-     "accent": "ADDITIONS",
-     "query": "cricket players list",
-     "en": "Last-minute additions also joined the auction list, making it even more exciting. The teams were eager to grab the best players.",
-     "ml": "Last minute additions umayum auction listil chernnu, avar ivalkku valare exciting aayi. Teams best playersine grab cheyyan eager aayirunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young cricket fans",
-     "en": "The IPL auction is significant for young Indian cricket fans as it shapes the teams for the upcoming season. Fans can look forward to seeing new talent in action.",
-     "ml": "IPL auction young Indian cricket fansine significant aayi, upcoming season teamsine shape cheyyunnu. Fans puthiya talentine actionil kanekkkaan look forward cheyyam."
-    },
-    {
-     "title": "THE FUTURE LOOKS BRIGHT",
-     "accent": "BRIGHT",
-     "query": "cricket stadium crowd",
-     "en": "With new faces and record-breakers, the future of IPL looks bright. Get ready for an exciting season.",
-     "ml": "Puthiya peygambharum, record breakers umayum, IPLnte future bright aayi. Exciting seasonine get ready cheyyu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "bba0b4a3b03b",
-  "created": "2026-12-17T03:07:13+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/india-news/3-nepalese-un-peacekeepers-in-syria-killed-in-israeli-shelling-indian-soldiers-safe-12474877#publisher=newsstand",
-  "headline": "UN Peacekeepers Killed In Syria",
-  "hook": "Indian soldiers escape harm in deadly attack",
-  "what": "Three Nepalese UN peacekeepers were killed in an attack in Syria. The peacekeepers were part of the UNDOF mission. Indian soldiers are also part of this mission.",
-  "why": "The incident highlights the risks faced by peacekeepers in conflict zones. Indian soldiers are safe, but the attack is a concern for those with family members in similar missions.",
-  "tags": [
-   "Syria",
-   "UN Peacekeepers",
-   "India",
-   "Nepal",
-   "Conflict"
-  ]
- },
- {
-  "id": "c958c4d0f87e",
-  "created": "2026-12-17T03:08:03+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  "headline": "State AGs Act On AI Safety",
-  "hook": "Top lawyers take matters into their own hands on AI",
-  "what": "State attorneys general are using existing laws to stop potentially dangerous AI development. They are invoking laws related to negligence and public nuisance. This approach allows them to take action without waiting for new legislation.",
-  "why": "This move is important for young Indians as it shows how existing laws can be used to address new technologies. It's a reminder to stay informed about the latest developments in AI and their potential impact.",
-  "tags": [
-   "AI",
-   "Tech",
-   "Safety",
-   "Law"
-  ],
-  "beats": {
-   "cover": "AI SAFETY UNDER ATTACK",
-   "cover_accent": "SAFETY",
-   "beats": [
-    {
-     "title": "WHO CONTROLS AI?",
-     "accent": "CONTROLS",
-     "query": "lawyers in court",
-     "en": "Top lawyers are taking matters into their own hands when it comes to AI safety. They're using existing laws to stop potentially dangerous AI development.",
-     "ml": "AI സുരക്ഷയെ കുറിച്ച് ആരാണ് നിയന്ത്രിക്കുന്നത്. അവർ ഹാനികരമായ എഐ വികസനത്തെ തടയാൻ നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "law books on shelf",
-     "en": "But actually, they're invoking laws related to negligence and public nuisance to take action without waiting for new legislation.",
-     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, പുതിയ നിയമങ്ങൾക്ക് കാത്തിരിക്കാതെ പ്രവർത്തനങ്ങൾ ആരംഭിക്കാൻ അവർ അശ്രദ്ധ, പൊതു ക്രൂരത്വം എന്നിവയുമായി ബന്ധപ്പെട്ട നിയമങ്ങൾ ഉപയോഗിക്കുന്നു."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "WORKS",
-     "query": "UPI payment on iPhone",
-     "en": "This approach allows state attorneys general to use existing laws to address new technologies like AI.",
-     "ml": "ഈ സമീപനം സംസ്ഥാന അറ്റോർണി ജനറലുകൾക്ക് എഐ പോലുള്ള പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ ഉപയോഗിക്കാൻ അനുവദിക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using app",
-     "en": "This move is important for young Indians as it shows how existing laws can be used to address new technologies.",
-     "ml": "ഇത് പുതിയ സാങ്കേതികവിദ്യകൾക്ക് നിലവിലുള്ള നിയമങ്ങൾ എങ്ങനെ ഉപയോഗിക്കാം എന്ന് കാണിക്കുന്നതിനാൽ ഇത് യുവ ഇന്ത്യാക്കാർക്ക് പ്രധാനമാണ്."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "news on iPhone",
-     "en": "It's a reminder to stay informed about the latest developments in AI and their potential impact.",
-     "ml": "എഐ യുടെ ഏറ്റവും പുതിയ വികസനങ്ങളെയും അവയുടെ സാധ്യമായ സ്വാധീനത്തെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കാൻ ഇത് ഓർമ്മപ്പെടുത്തുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d86fd5c06513",
-  "created": "2026-12-16T23:32:41+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
-  "headline": "Collegium backs Punjab HC chief for Supreme Court seat",
-  "hook": "Supreme Court could get a new judge soon.",
-  "what": "The collegium has recommended that Ashwani Kumar Mishra, chief justice of the Punjab and Haryana High Court, be appointed as a Supreme Court judge. If the recommendation is approved, the court’s strength will rise to 37 judges.",
-  "why": "A larger bench may speed up decisions on issues that affect youth, such as education and digital rights. Keep an eye out for updates on the appointment.",
-  "tags": [
-   "SupremeCourt",
-   "Judiciary",
-   "India",
-   "LegalNews"
-  ],
-  "beats": {
-   "cover": "NEW SUPREME COURT JUDGE COMING?",
-   "cover_accent": "JUDGE",
-   "beats": [
-    {
-     "title": "A NEW JUDGE?",
-     "accent": "JUDGE",
-     "query": "supreme court building",
-     "en": "Could India's highest court be getting a new member very soon?",
-     "ml": "ഇന്ത്യയുടെ Supreme Court-ലേക്ക് ഉടൻ തന്നെ ഒരു പുതിയ ജഡ്ജി എത്തുമോ?"
-    },
-    {
-     "title": "THE BIG RECOMMENDATION",
-     "accent": "RECOMMENDATION",
-     "query": "courtroom judge gavel",
-     "en": "The collegium has recommended Ashwani Kumar Mishra, Chief Justice of the Punjab and Haryana High Court, to become a Supreme Court judge.",
-     "ml": "പഞ്ചാബ്-ഹരിയാന ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് Ashwani Kumar Mishra-യെ Supreme Court ജഡ്ജിയാക്കാൻ collegium ശുപാർശ ചെയ്തിരിക്കുകയാണ്."
-    },
-    {
-     "title": "STRENGTH RISES TO 37",
-     "accent": "37",
-     "query": "judges row bench",
-     "en": "If this recommendation is officially approved, the court's strength will rise to 37 judges.",
-     "ml": "ഈ ശുപാർശ അംഗീകരിക്കപ്പെട്ടാൽ, കോടതിയിലെ ആകെ ജഡ്ജിമാരുടെ എണ്ണം 37 ആയി ഉയരും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students using laptops",
-     "en": "A larger bench can speed up key decisions on youth issues, like education and digital rights.",
-     "ml": "കൂടുതൽ ജഡ്ജിമാർ ഉണ്ടാകുന്നത് വിദ്യാഭ്യാസം, digital rights എന്നിവ പോലുള്ള നമ്മളെ ബാധിക്കുന്ന വിഷയങ്ങളിൽ വേഗത്തിൽ തീരുമാനമെടുക്കാൻ സഹായിക്കും."
-    },
-    {
-     "title": "WATCH FOR UPDATES",
-     "accent": "UPDATES",
-     "query": "person reading phone",
-     "en": "Keep an eye out for updates on this important appointment.",
-     "ml": "ഈ നിയമനത്തെക്കുറിച്ചുള്ള പുതിയ വാർത്തകൾക്കായി കാത്തിരിക്കാം."
     }
    ],
    "ml_ok": true

@@ -1,0 +1,85 @@
+{
+ "id": "5ef7ceb292c4",
+ "created": "2026-12-23T13:23:42+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVlmdjFneU9tQldsTDRXXzlSR0w5dDdYUmtSZkdjRVJFVjFRdlpTd0JkVGgxSTgzcUdYb3o0eERySlBaNVBwV0dkU3R2OE1YYkplUDFMR3lwd3JSa1ZBektadGVXZDQwcFhoVERaZVhXSTJHdUp3eFFCUDhwUGV6S1lSVkc1MC00VzlxZ3JRTjJqU0ZtS0FPRlgycDB5SE5OallpVk9hdHJfLTBUakthY3Y5M2bSAbwBQVVfeXFMUEwzcHUwZDZIeFUtUGpiYjl5ejZOSTlkdkprTWVITmVraWgtc2hMZ1ZVazN4YnZsaVZOOWdEMjN3NXRzeEp3emY4U3VQRzNlaVk5TW90cmJ3RnBOWTQxcGVRNGppbzFOWV9iLTI5NlB6TFd4MEszX2Z4a1B0ZzZyQXBVQlBELWtaXzczSEp2NjhWMEFLWG1GSmFuNG9Tc1A5WXo2NDdCajJ5akFRZHQwa3o0OEx4cXBOMXZ3SGQ?oc=5",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "ED Raids Premises Linked To Punjabi Singer-Actor Gippy Grewal",
+  "hook": "Investigative agency ED has launched searches at locations tied to Gippy Grewal.",
+  "what": "The Enforcement Directorate is conducting searches at the residence and linked premises of Punjabi singer-actor Gippy Grewal. Raids have taken place across locations associated with the artist, including Mohali. Official updates regarding the ongoing probe are awaited.",
+  "why": "Gippy Grewal is a popular figure in the Indian music and movie scene, so central agency action involving him draws major attention.",
+  "tags": [
+   "GippyGrewal",
+   "EDRaid",
+   "EntertainmentNews",
+   "Punjab"
+  ]
+ },
+ "ml": {
+  "headline": "പഞ്ചാബി ഗായകനും നടനുമായ ഗിപ്പി ഗ്രെവാളിന്റെ വീട്ടിൽ ED പരിശോധന",
+  "hook": "പഞ്ചാബി താരം ഗിപ്പി ഗ്രെവാളുമായി ബന്ധപ്പെട്ട കേന്ദ്രങ്ങളിൽ കേന്ദ്ര ഏജൻസിയായ ED പരിശോധന നടത്തുന്നു.",
+  "what": "പ്രമുഖ പഞ്ചാബി ഗായകനും നടനുമായ ഗിപ്പി ഗ്രെവാളിന്റെ വീടുകളിലും മറ്റ് സ്ഥാപനങ്ങളിലും എൻഫോഴ്സ്മെന്റ് ഡയറക്ടറേറ്റ് പരിശോധന നടത്തി. Mohali ഉൾപ്പെടെയുള്ള താരത്തിന്റെ കേന്ദ്രങ്ങളിലാണ് ഉദ്യോഗസ്ഥർ എത്തിയത്.",
+  "why": "ഇന്ത്യൻ സംഗീത, സിനിമാ രംഗത്തെ പ്രമുഖ താരമായതുകൊണ്ടുതന്നെ ഈ കേന്ദ്ര ഏജൻസി നടപടി വലിയ ചർച്ചയായിട്ടുണ്ട്.",
+  "tags": [
+   "GippyGrewal",
+   "EDRaid",
+   "EntertainmentNews",
+   "Punjab"
+  ],
+  "say": "പഞ്ചാബി ഗായകനും നടനുമായ ഗിപ്പി ഗ്രെവാളിന്റെ വീട്ടിൽ ED റെയ്ഡ്. Mohali ഉൾപ്പെടെ താരവുമായി ബന്ധപ്പെട്ട പലയിടങ്ങളിലും ഉദ്യോഗസ്ഥർ പരിശോധന നടത്തി. ഇന്ത്യൻ മ്യൂസിക്, സിനിമ രംഗത്തെ വലിയ താരമായതുകൊണ്ട് തന്നെ ഈ നടപടി ഇപ്പോൾ വലിയ വാർത്തയായി മാറിയിരിക്കുകയാണ്.",
+  "ok": true,
+  "tags_en": [
+   "GippyGrewal",
+   "EDRaid",
+   "EntertainmentNews",
+   "Punjab"
+  ]
+ },
+ "beats": {
+  "cover": "GIPPY GREWAL UNDER ED RADAR",
+  "cover_accent": "RADAR",
+  "beats": [
+   {
+    "title": "BIG STAR UNDER SCANNER",
+    "accent": "SCANNER",
+    "query": "singer concert stage",
+    "en": "One of Punjab's biggest entertainment icons just faced sudden central agency action.",
+    "ml": "പഞ്ചാബിലെ ഏറ്റവും പ്രശസ്തനായ ഒരു സൂപ്പർതാരത്തിന്റെ നേർക്ക്, അപ്രതീക്ഷിതമായി കേന്ദ്ര ഏജൻസിയുടെ നീക്കം വന്നിരിക്കുകയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "investigation officers walking",
+    "en": "The Enforcement Directorate has launched searches at premises tied to singer-actor Gippy Grewal.",
+    "ml": "പക്ഷേ കാര്യം ഗൗരവമാണ്, പ്രമുഖ പഞ്ചാബി ഗായകനും നടനുമായ Gippy Grewal-മായി ബന്ധപ്പെട്ട കേന്ദ്രങ്ങളിൽ ED പരിശോധന ആരംഭിച്ചു."
+   },
+   {
+    "title": "SEARCHES IN MOHALI",
+    "accent": "MOHALI",
+    "query": "luxury house gate",
+    "en": "Raids are currently underway across multiple locations associated with the artist, including Mohali.",
+    "ml": "Mohali ഉൾപ്പെടെയുള്ള പല സ്ഥലങ്ങളിലായി, അദ്ദേഹത്തിന്റെ വീടുകളിലും ബന്ധപ്പെട്ട ഇടങ്ങളിലും റെയ്ഡ് തുടരുകയാണ്."
+   },
+   {
+    "title": "DETAILS STILL AWAITED",
+    "accent": "AWAITED",
+    "query": "detective examining evidence",
+    "en": "The exact reasons remain under wraps as official updates on the probe are still awaited.",
+    "ml": "എന്താണ് ഈ പരിശോധനയ്ക്ക് പിന്നിലെ കാരണം എന്നതിനെപ്പറ്റി, ഔദ്യോഗിക വിവരങ്ങൾ ഇതുവരെ പുറത്തുവന്നിട്ടില്ല."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "crowd cheering screen",
+    "en": "Grewal is a massive face in Indian music and movies, so agency action around him makes major waves.",
+    "ml": "ഇന്ത്യൻ സംഗീത, സിനിമാ രംഗത്ത് വലിയ സ്വാധീനമുള്ള താരമായതുകൊണ്ടാണ്, അദ്ദേഹത്തിനെതിരെയുള്ള ഈ നീക്കം വലിയ വാർത്തയാകുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

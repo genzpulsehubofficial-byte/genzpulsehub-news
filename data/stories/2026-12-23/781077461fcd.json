@@ -1,0 +1,85 @@
+{
+ "id": "781077461fcd",
+ "created": "2026-12-23T13:24:32+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/delhi-bus-crash-drivers-negligence-delhi-transport-minister-rules-out-brake-failure-in-dtc-bus-crash-12502965#publisher=newsstand",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "Delhi Transport Minister Blames Driver Negligence for DTC Bus Crash",
+  "hook": "Investigators rule out brake failure in the DTC bus crash case.",
+  "what": "The Delhi Transport Minister stated that the recent DTC bus crash occurred due to driver negligence rather than brake failure. Inquiring officials revealed that the driver was previously involved in another bus crash in 2019.",
+  "why": "It highlights road safety issues and driver accountability in public transit systems used by thousands every day.",
+  "tags": [
+   "DelhiTransport",
+   "DTCBus",
+   "RoadSafety",
+   "DelhiNews"
+  ]
+ },
+ "ml": {
+  "headline": "DTC bus അപകടം ഡ്രൈവറുടെ അശ്രദ്ധ കാരണം; brake തകരാറല്ലെന്ന് മന്ത്രി",
+  "hook": "DTC bus അപകടത്തിന് കാരണം brake തകരാറല്ലെന്ന് അധികൃതർ വ്യക്തമാക്കി.",
+  "what": "ഡൽഹിയിലെ DTC bus അപകടം ഡ്രൈവറുടെ അശ്രദ്ധ മൂലമാണ് സംഭവിച്ചതെന്നും brake തകരാറല്ലെന്നും ഗതാഗത മന്ത്രി വ്യക്തമാക്കി. ഇതേ ഡ്രൈവർ 2019-ൽ മറ്റൊരു bus അപകടത്തിലും ഉൾപ്പെട്ടിരുന്നതായി അന്വേഷണ ഉദ്യോഗസ്ഥർ കണ്ടെത്തി.",
+  "why": "പൊതുഗതാഗതം ഉപയോഗിക്കുന്ന യാത്രക്കാരുടെ സുരക്ഷ ഉറപ്പാക്കാൻ ഇത്തരം അന്വേഷണങ്ങൾ അത്യാവശ്യമാണ്.",
+  "tags": [
+   "DelhiNews",
+   "DTCBus",
+   "RoadSafety",
+   "PublicTransport"
+  ],
+  "say": "ഡൽഹിയിലെ DTC bus അപകടത്തിന് കാരണം brake തകരാറല്ലെന്ന് അധികൃതർ വ്യക്തമാക്കി. അപകടം നടന്നത് ഡ്രൈവറുടെ അശ്രദ്ധ കൊണ്ടാണെന്ന് ഗതാഗത മന്ത്രി പറഞ്ഞു. മാത്രമല്ല, ഇതേ ഡ്രൈവർ 2019-ൽ മറ്റൊരു bus അപകടത്തിലും പെട്ടിരുന്നതായി അന്വേഷണത്തിൽ കണ്ടെത്തിയിട്ടുണ്ട്. പൊതുഗതാഗതം ഉപയോഗിക്കുന്ന യാത്രക്കാരുടെ സുരക്ഷ ഉറപ്പാക്കാൻ ഇത്തരം അന്വേഷണങ്ങൾ വളരെ പ്രധാനമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "DelhiTransport",
+   "DTCBus",
+   "RoadSafety",
+   "DelhiNews"
+  ]
+ },
+ "beats": {
+  "cover": "TRUTH BEHIND DTC CRASH",
+  "cover_accent": "TRUTH",
+  "beats": [
+   {
+    "title": "WAS IT BRAKE FAILURE?",
+    "accent": "BRAKE",
+    "query": "bus crash scene",
+    "en": "When a DTC bus crashed in Delhi, many assumed it was caused by a sudden brake failure.",
+    "ml": "ഡൽഹിയിൽ DTC bus അപകടത്തിൽപ്പെട്ടപ്പോൾ, brake തകരാറിലായതാണ് കാരണമെന്നാണ് പലരും കരുതിയത്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "mechanic inspecting bus",
+    "en": "But investigators officially inspected the vehicle and ruled out any brake failure.",
+    "ml": "എന്നാൽ പരിശോധനയ്ക്ക് ശേഷം, brake failure അല്ല അപകടകാരണമെന്ന് investigators വ്യക്തമാക്കി."
+   },
+   {
+    "title": "THE REAL CAUSE",
+    "accent": "CAUSE",
+    "query": "transport minister speaking",
+    "en": "The Delhi Transport Minister stated that the crash occurred purely due to driver negligence.",
+    "ml": "ഡ്രൈവറുടെ അശ്രദ്ധ കാരണമാണ് ഈ അപകടം ഉണ്ടായതെന്ന് Delhi Transport Minister വെളിപ്പെടുത്തി."
+   },
+   {
+    "title": "SHOCKING PAST RECORD",
+    "accent": "RECORD",
+    "query": "police investigation file",
+    "en": "Inquiring officials revealed that this same driver was previously involved in another bus crash in 2019.",
+    "ml": "ഇതേ ഡ്രൈവർ 2019-ലും മറ്റൊരു bus അപകടത്തിൽപ്പെട്ടിരുന്നു എന്ന് അന്വേഷണ ഉദ്യോഗസ്ഥർ കണ്ടെത്തി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "crowded public bus",
+    "en": "Thousands of people use public transit every day, making driver accountability vital for road safety.",
+    "ml": "ദിവസവും ആയിരക്കണക്കിന് ആളുകളാണ് public transit ഉപയോഗിക്കുന്നത്. അതുകൊണ്ട് റോഡ് സുരക്ഷയിൽ ഡ്രൈവർമാരുടെ ഉത്തരവാദിത്തം വളരെ പ്രധാനമാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

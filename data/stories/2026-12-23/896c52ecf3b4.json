@@ -1,0 +1,95 @@
+{
+ "id": "896c52ecf3b4",
+ "created": "2026-12-23T13:25:01+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Onmanorama",
+ "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE1GWXJhTkRBWEl2bC02MWpxLURJVkFRUnNfOFlqNkp5ZEtDcFdmQjNMb0VGcUdsQkVLZ0pYZ1NnSGJadC1PRDJSS19scGlOZXJPWDdDX1U1MGxETk9SbFVRY0pwdzV3c2N3ZUNpZjY5bTVjTGpfcG40UFBpTWkyQk5kd3luSkpqaU12WTFUYmwtbnJCdnJ1WTE3S2ZuTm9IUkptUUVPdEg2V3FscERLR1dsUQ?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala ADGP M R Ajith Kumar back in service",
+  "hook": "Top police chief returns after suspension lifted",
+  "what": "The Additional Director General of Police, M R Ajith Kumar, has been reinstated after the government withdrew his suspension. The decision restores him to his duties.",
+  "why": "His return could influence law‑enforcement actions in the state, so stay aware of any changes in public safety policies.",
+  "tags": [
+   "Kerala",
+   "Police",
+   "ADGP",
+   "Reinstated",
+   "News"
+  ]
+ },
+ "ml": {
+  "headline": "കേരള ADGP എം.ആർ. അജിത് കുമാർ വീണ്ടും സേവനത്തിൽ",
+  "hook": "മുൻ സസ്പെൻഷൻ പിൻവലിച്ച് ഉയർന്ന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി",
+  "what": "അഡീഷണൽ ഡയറക്ടർ ജനറൽ ഓഫ് പോളീസ് (ADGP) എം.ആർ. അജിത് കുമാർ സർക്കാരിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിനാൽ വീണ്ടും ചുമതലയിൽ തിരികെ വന്നിട്ടുണ്ട്. ഇതോടെ അദ്ദേഹം തന്റെ ജോലി തുടരും.",
+  "why": "അദ്ദേഹത്തിന്റെ തിരിച്ചുവരവ് സംസ്ഥാനത്തെ നിയമം നടപ്പാക്കലിനെ ബാധിക്കാം, അതിനാൽ യുവജനങ്ങൾ പൊതു സുരക്ഷാ മാറ്റങ്ങളിലേക്കുള്ള അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "കേരളം",
+   "പോലീസ്",
+   "ADGP",
+   "തിരികെ",
+   "വാർത്ത"
+  ],
+  "say": "മുൻ സസ്പെൻഷൻ പിൻവലിച്ച്, ഉയർന്ന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി. അഡീഷണൽ ഡയറക്ടർ ജനറൽ ഓഫ് പോളീസ്, എം.ആർ. അജിത് കുമാർ, സർക്കാരിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിനാൽ വീണ്ടും ചുമതലയിൽ എത്തിയിട്ടുണ്ട്. ഇനി അദ്ദേഹം ജോലി തുടരും. അദ്ദേഹത്തിന്റെ തിരിച്ചുവരവ് സംസ്ഥാനത്തെ നിയമം നടപ്പാക്കലിനെ ബാധിക്കാം. അതിനാൽ യുവജനങ്ങൾ പൊതു സുരക്ഷാ മാറ്റങ്ങളിലെ അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "Police",
+   "ADGP",
+   "Reinstated",
+   "News"
+  ]
+ },
+ "beats": {
+  "cover": "POLICE CHIEF RETURNS",
+  "cover_accent": "CHIEF",
+  "beats": [
+   {
+    "title": "TOP POLICE BACK?",
+    "accent": "POLICE",
+    "query": "police chief office",
+    "en": "Did you hear the top police chief is back in action?",
+    "ml": "നിങ്ങൾ കേട്ടോ, സംസ്ഥാനത്തെ മേധാവി പോലീസ് ചീഫ് തിരികെ വന്നെന്ന്?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "government document signing",
+    "en": "Actually, his suspension was lifted by the government yesterday.",
+    "ml": "വാസ്തവത്തിൽ, സർക്കാർ ഇന്നലെ അദ്ദേഹത്തിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചു."
+   },
+   {
+    "title": "REINSTATED TODAY",
+    "accent": "REINSTATED",
+    "query": "official signing ceremony",
+    "en": "M R Ajith Kumar is now officially reinstated as ADGP.",
+    "ml": "എം.ആർ. അജിത് കുമാർ ഇപ്പോൾ ഔദ്യോഗികമായി ADGP ആയി തിരികെ നിയമിതനായി."
+   },
+   {
+    "title": "ROLE RESTORED",
+    "accent": "ROLE",
+    "query": "police briefing room",
+    "en": "He resumes overseeing law‑enforcement across Kerala.",
+    "ml": "അദ്ദേഹം കേരളത്തിലെ നിയമം നടപ്പാക്കൽ മേൽനോട്ടം വീണ്ടും ഏറ്റെടുക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "city streets safety",
+    "en": "His return could shift public safety policies, so stay alert.",
+    "ml": "അദ്ദേഹത്തിന്റെ തിരിച്ചു വരവ് പൊതു സുരക്ഷാ നയങ്ങളിൽ മാറ്റം വരുത്താം, അതിനാൽ ജാഗ്രതയോടെ ഇരിക്കുക."
+   },
+   {
+    "title": "WHAT NEXT?",
+    "accent": "NEXT",
+    "query": "people reacting news",
+    "en": "Watch for new police actions in the coming weeks.",
+    "ml": "അടുത്ത ആഴ്ചകളിൽ പുതിയ പോലീസ് നടപടി ക്രമങ്ങൾക്കായി ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

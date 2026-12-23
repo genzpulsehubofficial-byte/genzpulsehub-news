@@ -1,0 +1,95 @@
+{
+ "id": "acd356780393",
+ "created": "2026-12-23T13:25:06+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Lok Sabha Holds Quiet Question Hour, Tackles GST Bills",
+  "hook": "Parliament's first calm Q‑Hour could shape taxes and sports.",
+  "what": "The lower house completed a Question Hour without any interruptions. It will now examine three GST-related bills. The upper house is set to debate a new anti‑doping legislation.",
+  "why": "Decisions on GST affect prices of everyday items, while anti‑doping rules impact Indian athletes. Stay tuned for any changes that could affect your purchases or sports interests.",
+  "tags": [
+   "parliament",
+   "GST",
+   "anti-doping",
+   "youth",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "ലോക്ക്സഭയിൽ ശാന്തമായ ചോദ്യം‑സമയം, ജിഎസ്‌ടി ബില്ലുകൾ ചർച്ച",
+  "hook": "പാർലമെന്റിന്റെ ആദ്യ ശാന്തമായ ചോദ്യം‑സമയം, നികുതികളും കായികങ്ങളും മാറ്റാൻ കഴിയും.",
+  "what": "ലോക്ക്സഭയുടെ ചോദ്യം‑സമയം തടസ്സമില്ലാതെ നടന്നു. ഇപ്പോൾ മൂന്ന് ജിഎസ്‌ടി ബില്ലുകൾ പരിശോധിക്കും. രാജ്യസഭയിൽ പുതിയ ആന്റി‑ഡോപ്പിംഗ് ബിൽ ചർച്ച ചെയ്യാൻ സാധ്യത.",
+  "why": "ജിഎസ്‌ടി മാറ്റങ്ങൾ നിങ്ങളുടെ വാങ്ങലുകളുടെ വിലയെ ബാധിക്കും, ആന്റി‑ഡോപ്പിംഗ് നിയമം ഇന്ത്യൻ കായികതാരങ്ങളെ ബാധിക്കും. മാറ്റങ്ങൾക്കായി ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "parliament",
+   "GST",
+   "anti-doping",
+   "youth",
+   "India"
+  ],
+  "say": "പാർലമെന്റിന്റെ ആദ്യ ശാന്തമായ ചോദ്യം‑സമയം, നികുതികളും കായികങ്ങളും മാറ്റാൻ കഴിയും. ലോക്ക്സഭയുടെ ചോദ്യം‑സമയം തടസ്സമില്ലാതെ നടന്നു. ഇപ്പോൾ മൂന്ന് ജിഎസ്‌ടി ബില്ലുകൾ പരിശോധിക്കും. രാജ്യസഭയിൽ പുതിയ ആന്റി‑ഡോപ്പിംഗ് ബിൽ ചർച്ച ചെയ്യാൻ സാധ്യത. ജിഎസ്‌ടി മാറ്റങ്ങൾ നിങ്ങളുടെ വാങ്ങലുകളുടെ വിലയെ ബാധിക്കും. ആന്റി‑ഡോപ്പിംഗ് നിയമം ഇന്ത്യൻ കായികതാരങ്ങളെ ബാധിക്കും. മാറ്റങ്ങൾക്കായി ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "parliament",
+   "GST",
+   "anti-doping",
+   "youth",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "PARLIAMENT'S QUIET REVOLUTION",
+  "cover_accent": "QUIET",
+  "beats": [
+   {
+    "title": "FIRST QUIET Q‑HOUR?",
+    "accent": "QUIET",
+    "query": "parliament interior",
+    "en": "Did you know Parliament just held its first completely calm Question Hour?",
+    "ml": "Parliament-ൽ ആദ്യമായി പൂർണ്ണമായും ശാന്തമായ Question Hour നടന്നുവെന്ന് നിങ്ങൾക്കറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "clock ticking",
+    "en": "But actually, it wasn’t just silence – it set the stage for big tax moves.",
+    "ml": "പക്ഷെ, ഇത് വെറും ശാന്തത മാത്രമല്ല – വലിയ നികുതി മാറ്റങ്ങൾക്ക് അടിത്തറയാക്കി."
+   },
+   {
+    "title": "GST BILLS AHEAD",
+    "accent": "GST",
+    "query": "documents bills parliament",
+    "en": "Now the Lok Sabha will examine three new GST bills.",
+    "ml": "ഇപ്പോൾ Lok Sabha മൂന്ന് പുതിയ GST ബില്ലുകൾ പരിശോധിക്കും."
+   },
+   {
+    "title": "WHAT'S IN GST?",
+    "accent": "WHAT'S",
+    "query": "shopping groceries price tags",
+    "en": "These bills could change the tax on everyday items like snacks, apps, and even your iPhone accessories.",
+    "ml": "ഈ ബില്ലുകൾ സ്നാക്കുകൾ, apps, iPhone ആക്‌സസറികൾ പോലുള്ള ദൈനംദിന സാധനങ്ങളുടെ നികുതി മാറ്റാൻ സാധ്യതയുണ്ട്."
+   },
+   {
+    "title": "UPPER HOUSE ACTION",
+    "accent": "UPPER",
+    "query": "senate debate anti doping",
+    "en": "Meanwhile, the Rajya Sabha will debate a new anti‑doping law for Indian athletes.",
+    "ml": "അതേ സമയം, Rajya Sabha ഇന്ത്യൻ കായികതാരങ്ങൾക്ക് പുതിയ anti‑doping നിയമം ചർച്ച ചെയ്യും."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers shopping gym",
+    "en": "So your next purchase price or your favorite sport’s fairness could hinge on these decisions.",
+    "ml": "അതിനാൽ നിങ്ങളുടെ അടുത്ത ഷോപ്പിംഗ് വിലയോ, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള സ്പോർട്ടിന്റെ നീതിയോ, ഈ തീരുമാനങ്ങളിലേയ്ക്ക് ആശ്രയിച്ചിരിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}
