@@ -1,0 +1,85 @@
+{
+ "id": "3ee28194f8a5",
+ "created": "2026-12-24T06:41:48+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/chandigarh-news/75-3-polling-recorded-for-35-wards-of-chandigarh-municipal-corporation-12506398#publisher=newsstand",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "75% Voter Turnout in Chandigarh’s 35 Wards",
+  "hook": "Over three‑quarters of voters showed up for local polls.",
+  "what": "In the Chandigarh Municipal Corporation elections, 75.3% of voters cast ballots in 35 wards. A total of 175 candidates contested, including 115 men, 59 women and one transgender candidate.",
+  "why": "High turnout shows growing interest in local governance among youth. Stay informed and consider voting in future elections.",
+  "tags": [
+   "Chandigarh",
+   "Election",
+   "YouthVote",
+   "Turnout"
+  ]
+ },
+ "ml": {
+  "headline": "ചണ്ഡീഗഢ് നഗരസഭാ തെരഞ്ഞെടുപ്പ്: 35 വാർഡുകളിലായി 75% പോളിങ്",
+  "hook": "നഗരത്തിലെ മുക്കാൽ ഭാഗത്തിലധികം ആളുകളും വോട്ട് രേഖപ്പെടുത്തി.",
+  "what": "ചണ്ഡീഗഢ് മുനിസിപ്പൽ കോർപ്പറേഷൻ തെരഞ്ഞെടുപ്പിൽ 35 വാർഡുകളിലായി 75.3% പോളിങ് രേഖപ്പെടുത്തി. ആകെ മത്സരിച്ച 175 സ്ഥാനാർഥികളിൽ 115 പുരുഷന്മാരും 59 സ്ത്രീകളും ഒരു ട്രാൻസ്‌ജെൻഡറും ഉൾപ്പെടുന്നു.",
+  "why": "പ്രാദേശിക ഭരണത്തിൽ ജനങ്ങൾക്കുള്ള താല്പര്യം കൂടുന്നതിന്റെ സൂചനയാണിത്. വരും തെരഞ്ഞെടുപ്പുകളിൽ പങ്കാളികളാകാൻ ഇത്തരം വിവരങ്ങൾ അറിഞ്ഞിരിക്കേണ്ടതുണ്ട്.",
+  "tags": [
+   "ചണ്ഡീഗഡ്",
+   "തിരഞ്ഞെടുപ്പ്",
+   "യുവവോട്ട്",
+   "ടേൺഔട്ട്"
+  ],
+  "say": "മുക്കാൽ ഭാഗത്തിലധികം ആളുകൾ വോട്ട് ചെയ്ത് ശ്രദ്ധേയമായിരിക്കുകയാണ് ചണ്ഡീഗഢ്. അവിടുത്തെ മുനിസിപ്പൽ കോർപ്പറേഷൻ ഇലക്ഷനിലെ 35 വാർഡുകളിലായി, 75.3% voter turnout ആണ് രേഖപ്പെടുത്തിയത്. മത്സരരംഗത്തുണ്ടായിരുന്ന 175 സ്ഥാനാർഥികളിൽ 115 പുരുഷന്മാരും, 59 സ്ത്രീകളും, ഒരു transgender വ്യക്തിയുമുണ്ട്. പ്രാദേശിക ഭരണത്തിൽ ജനങ്ങൾക്ക്, പ്രത്യേകിച്ച് യുവാക്കൾക്ക് താല്പര്യം കൂടുന്നതിന്റെ തെളിവാണിത്. നാളത്തെ വോട്ടർമാരാകാൻ തയ്യാറെടുക്കുന്ന നമ്മളും ഇത്തരം കാര്യങ്ങൾ തീർച്ചയായും അറിഞ്ഞിരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "Chandigarh",
+   "Election",
+   "YouthVote",
+   "Turnout"
+  ]
+ },
+ "beats": {
+  "cover": "RECORD TURNOUT IN CITY ELECTIONS",
+  "cover_accent": "RECORD",
+  "beats": [
+   {
+    "title": "DO LOCAL ELECTIONS MATTER?",
+    "accent": "MATTER",
+    "query": "voters queuing outside",
+    "en": "Most people assume local civic polls are completely ignored. But over three-quarters of voters just showed up to vote in one city!",
+    "ml": "ലോക്കൽ തെരഞ്ഞെടുപ്പുകൾ ആരും ശ്രദ്ധിക്കില്ലെന്നാണ് പലരും കരുതുന്നത്. എന്നാൽ ഒരു നഗരത്തിൽ മുക്കാൽ ഭാഗത്തിലധികം ആളുകൾ വോട്ട് ചെയ്യാൻ എത്തി!"
+   },
+   {
+    "title": "MASSIVE VOTER TURNOUT",
+    "accent": "MASSIVE",
+    "query": "voting ink finger",
+    "en": "In the Chandigarh Municipal Corporation elections, a massive 75.3% of voters cast their ballots. This huge participation took place across 35 wards.",
+    "ml": "ചണ്ഡിഗഡ് മുനിസിപ്പൽ കോർപ്പറേഷൻ തെരഞ്ഞെടുപ്പിൽ 75.3% പേരാണ് വോട്ട് രേഖപ്പെടുത്തിയത്. 35 വാർഡുകളിലാണ് ഈ വലിയ പങ്കാളിത്തം ഉണ്ടായത്."
+   },
+   {
+    "title": "THE DIVERSE CONTEST",
+    "accent": "DIVERSE",
+    "query": "election candidate speech",
+    "en": "A total of 175 candidates contested the election. This included 115 men, 59 women, and one transgender candidate.",
+    "ml": "ആകെ 175 സ്ഥാനാർത്ഥികളാണ് ഇവിടെ മത്സരിച്ചത്. ഇതിൽ 115 പുരുഷന്മാരും, 59 സ്ത്രീകളും, ഒരു ട്രാൻസ്ജെൻഡർ സ്ഥാനാർത്ഥിയും ഉണ്ടായിരുന്നു."
+   },
+   {
+    "title": "YOUTH TAKING CHARGE",
+    "accent": "YOUTH",
+    "query": "young indian voters",
+    "en": "This high turnout reflects a growing interest in local governance, especially among the youth.",
+    "ml": "യുവാക്കൾക്കിടയിൽ പ്രാദേശിക ഭരണത്തിൽ വർധിച്ചുവരുന്ന താല്പര്യമാണ് ഈ ഉയർന്ന പോളിംഗ് കാണിക്കുന്നത്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young citizen smiling",
+    "en": "Local governance directly shapes your city. Stay informed about what is happening, and definitely consider voting in future elections!",
+    "ml": "പ്രാദേശിക ഭരണം നമ്മുടെ നാടിനെ നേരിട്ട് സ്വാധീനിക്കുന്നു. കാര്യങ്ങൾ കൃത്യമായി മനസ്സിലാക്കുക, ഭാവി തെരഞ്ഞെടുപ്പുകളിൽ വോട്ട് ചെയ്യാൻ തയ്യാറാവുക!"
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,5 +1,125 @@
 [
  {
+  "id": "3ee28194f8a5",
+  "created": "2026-12-24T06:41:48+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/chandigarh-news/75-3-polling-recorded-for-35-wards-of-chandigarh-municipal-corporation-12506398#publisher=newsstand",
+  "headline": "75% Voter Turnout in Chandigarh’s 35 Wards",
+  "hook": "Over three‑quarters of voters showed up for local polls.",
+  "what": "In the Chandigarh Municipal Corporation elections, 75.3% of voters cast ballots in 35 wards. A total of 175 candidates contested, including 115 men, 59 women and one transgender candidate.",
+  "why": "High turnout shows growing interest in local governance among youth. Stay informed and consider voting in future elections.",
+  "tags": [
+   "Chandigarh",
+   "Election",
+   "YouthVote",
+   "Turnout"
+  ],
+  "beats": {
+   "cover": "RECORD TURNOUT IN CITY ELECTIONS",
+   "cover_accent": "RECORD",
+   "beats": [
+    {
+     "title": "DO LOCAL ELECTIONS MATTER?",
+     "accent": "MATTER",
+     "query": "voters queuing outside",
+     "en": "Most people assume local civic polls are completely ignored. But over three-quarters of voters just showed up to vote in one city!",
+     "ml": "ലോക്കൽ തെരഞ്ഞെടുപ്പുകൾ ആരും ശ്രദ്ധിക്കില്ലെന്നാണ് പലരും കരുതുന്നത്. എന്നാൽ ഒരു നഗരത്തിൽ മുക്കാൽ ഭാഗത്തിലധികം ആളുകൾ വോട്ട് ചെയ്യാൻ എത്തി!"
+    },
+    {
+     "title": "MASSIVE VOTER TURNOUT",
+     "accent": "MASSIVE",
+     "query": "voting ink finger",
+     "en": "In the Chandigarh Municipal Corporation elections, a massive 75.3% of voters cast their ballots. This huge participation took place across 35 wards.",
+     "ml": "ചണ്ഡിഗഡ് മുനിസിപ്പൽ കോർപ്പറേഷൻ തെരഞ്ഞെടുപ്പിൽ 75.3% പേരാണ് വോട്ട് രേഖപ്പെടുത്തിയത്. 35 വാർഡുകളിലാണ് ഈ വലിയ പങ്കാളിത്തം ഉണ്ടായത്."
+    },
+    {
+     "title": "THE DIVERSE CONTEST",
+     "accent": "DIVERSE",
+     "query": "election candidate speech",
+     "en": "A total of 175 candidates contested the election. This included 115 men, 59 women, and one transgender candidate.",
+     "ml": "ആകെ 175 സ്ഥാനാർത്ഥികളാണ് ഇവിടെ മത്സരിച്ചത്. ഇതിൽ 115 പുരുഷന്മാരും, 59 സ്ത്രീകളും, ഒരു ട്രാൻസ്ജെൻഡർ സ്ഥാനാർത്ഥിയും ഉണ്ടായിരുന്നു."
+    },
+    {
+     "title": "YOUTH TAKING CHARGE",
+     "accent": "YOUTH",
+     "query": "young indian voters",
+     "en": "This high turnout reflects a growing interest in local governance, especially among the youth.",
+     "ml": "യുവാക്കൾക്കിടയിൽ പ്രാദേശിക ഭരണത്തിൽ വർധിച്ചുവരുന്ന താല്പര്യമാണ് ഈ ഉയർന്ന പോളിംഗ് കാണിക്കുന്നത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young citizen smiling",
+     "en": "Local governance directly shapes your city. Stay informed about what is happening, and definitely consider voting in future elections!",
+     "ml": "പ്രാദേശിക ഭരണം നമ്മുടെ നാടിനെ നേരിട്ട് സ്വാധീനിക്കുന്നു. കാര്യങ്ങൾ കൃത്യമായി മനസ്സിലാക്കുക, ഭാവി തെരഞ്ഞെടുപ്പുകളിൽ വോട്ട് ചെയ്യാൻ തയ്യാറാവുക!"
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "744c57a055fa",
+  "created": "2026-12-24T06:43:49+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Managing Madrid",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXJ4UUVFQ0IzOXpaQnN0a1NONFNhRlFMcnFZaXhzaHhhOHpVNzVvZFhiOE5lNTR0WVdDMkhQeGUzN1ByMGV1R1FsYVVfOVFyTXZnVXU1MGlXejNuU21ydnJua20wdnh3R0VidmxJckNTZXlVM2RkSzA2QUduRmlyTHZGeXFQWWFya3NOeHdSLW9Fdko1c2dHY3RTblE5LWhzUXkxRFh4MUgxaGoySUxBakEyNGxVdmJMc1NMeGpWSXE4TTUtNVFxRG1B?oc=5",
+  "headline": "Real Madrid Celebrates Cristiano Ronaldo Following Saudi Super Cup Victory",
+  "hook": "Cristiano Ronaldo is now just eight goals away from a monumental milestone.",
+  "what": "Al Nassr clinched the Saudi Super Cup title, during which Cristiano Ronaldo scored his 992nd career goal. His historic run toward 1,000 goals prompted congratulations from his former club, Real Madrid.",
+  "why": "Football fans can follow Ronaldo's rapid progress as he nears the legendary 1,000-goal mark.",
+  "tags": [
+   "Ronaldo",
+   "AlNassr",
+   "RealMadrid",
+   "Football"
+  ],
+  "beats": {
+   "cover": "RONALDO NEARS 1000 GOALS",
+   "cover_accent": "1000",
+   "beats": [
+    {
+     "title": "EIGHT GOALS AWAY",
+     "accent": "EIGHT",
+     "query": "football stadium spotlight",
+     "en": "What if football history is just eight goals away from being rewritten? Cristiano Ronaldo is standing right on the edge of a monumental milestone.",
+     "ml": "ഫുട്ബോൾ ചരിത്രം തിരുത്തിക്കുറിക്കാൻ ഇനി വെറും 8 ഗോളുകൾ കൂടി മതിയെങ്കിലോ? Cristiano Ronaldo ഒരു ചരിത്ര നേട്ടത്തിന്റെ തൊട്ടരികിലാണ്."
+    },
+    {
+     "title": "SUPER CUP VICTORY",
+     "accent": "VICTORY",
+     "query": "football trophy celebration",
+     "en": "Al Nassr just clinched the Saudi Super Cup title. And during this victory, Ronaldo stepped up once again.",
+     "ml": "Al Nassr ഇപ്പോൾ Saudi Super Cup കിരീടം സ്വന്തമാക്കിയിരിക്കുകയാണ്. ഈ വിജയത്തിലും Ronaldo വീണ്ടും തിളങ്ങി."
+    },
+    {
+     "title": "GOAL NUMBER 992",
+     "accent": "992",
+     "query": "ronaldo scoring goal",
+     "en": "He scored the 992nd goal of his incredible career. That means he is now only eight goals away from the historic 1,000-goal mark.",
+     "ml": "തന്റെ കരിയറിലെ 992-ാമത്തെ ഗോളാണ് അദ്ദേഹം അവിടെ സ്കോർ ചെയ്തത്. ഇതിഹാസ തുല്യമായ 1,000 ഗോളുകളിലേക്ക് ഇനി വെറും 8 ഗോളുകളുടെ ദൂരം മാത്രം."
+    },
+    {
+     "title": "REAL MADRID APPLAUDS",
+     "accent": "APPLAUDS",
+     "query": "real madrid stadium",
+     "en": "This historic run toward 1,000 goals caught global attention, prompting his former club, Real Madrid, to officially celebrate and congratulate him.",
+     "ml": "1,000 ഗോളുകളിലേക്കുള്ള ഈ കുതിപ്പ് കണ്ട്, അദ്ദേഹത്തിന്റെ പഴയ ക്ലബ്ബായ Real Madrid തന്നെ നേരിട്ട് അഭിനന്ദനങ്ങളുമായി എത്തിക്കഴിഞ്ഞു."
+    },
+    {
+     "title": "WITNESSING HISTORY LIVE",
+     "accent": "HISTORY",
+     "query": "cheering football fans",
+     "en": "Now, football fans everywhere can follow his rapid progress as Ronaldo closes in on the legendary 1,000-goal record.",
+     "ml": "Ronaldo ആ മാന്ത്രിക 1,000 ഗോൾ റെക്കോർഡിലേക്ക് അടുക്കുന്നത് ഇനി ഫുട്ബോൾ ആരാധകർക്ക് ഓരോ മത്സരത്തിലും കണ്ടുനിൽക്കാം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "d58594a9ac70",
   "created": "2026-12-24T02:24:53+05:30",
   "category": "health",
@@ -2238,93 +2358,6 @@
      "query": "teenagers watching movies",
      "en": "So, while the box office shows teens love superhero hype, the mixed reviews suggest you might want to read opinions before buying a ticket.",
      "ml": "അതിനാൽ, ബോക്സ് ഓഫീസ് കാണിക്കുന്നത് ടീനേജുകൾക്ക് സൂപ്പർഹീറോ ഹിപ്പ് ഇഷ്ടമാണെന്ന്, പക്ഷേ മിശ്രമായ റിവ്യൂകൾ കാണിച്ച്, ടിക്കറ്റ് വാങ്ങുന്നതിന് മുമ്പ് റിവ്യൂകൾ നോക്കാൻ നല്ലത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3a9aac0d2e21",
-  "created": "2026-12-17T20:52:15+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/gold-prices-today-in-ahmedabad-17-december-thursday-24k-22k-18k-gold-rates-in-jamnagar-surat-other-gujarat-ci-11797485108672.html",
-  "headline": "Gold Hits ₹1,26,310 Per 10 Grams In Ahmedabad After ₹1,770 Jump",
-  "hook": "Planning to buy gold? Ahmedabad prices just jumped ₹1,770 in a day.",
-  "what": "Gold prices in Ahmedabad went up by ₹1,770 on 17 December. The metal now costs ₹1,26,310 per 10 grams. The update also covers 24K, 22K and 18K rates in Gujarat cities like Surat and Jamnagar.",
-  "why": "Gold is a big part of Indian savings, gifting and wedding shopping, so price jumps affect family budgets. If you're planning a purchase, keep an eye on the daily rates first.",
-  "tags": [
-   "gold",
-   "gold rate",
-   "ahmedabad",
-   "gujarat",
-   "money"
-  ]
- },
- {
-  "id": "bda31ed872b3",
-  "created": "2026-12-17T19:12:05+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Mashable India",
-  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYld6TTdwUlZIXzhVb2MxY3FMUXROMmQ0dnZMVE9yQjlkR3pMS2N1VmN4LWFucHFYUnQ5ekJRSnB1a2w0M2RHMXVKMFYzTzJwaHd5MlRvZmduOEJHVGdIRUpBOUh4WUdWSk1NWGluUGVraGh3dXpqS3ZIMWJOZUFHQ2M2bU1vMUNKb3Y3MFQwQXR2TW1JNG1vUkRXNGFQckRCSXZac3ZFWjdvMkc1YWhkRTlfSGgtaXZVSXRmWjFsNFIyaGJxdzVld3pIbU43b1U1VHJHTi1tMk8?oc=5",
-  "headline": "Four New OTT Shows Drop This Week",
-  "hook": "Stream the latest releases from mythic epics to action thrillers.",
-  "what": "Ramayana, Call Me Bae 2, Doomsday Avengers and O.M: Operation Mole are set to premiere on OTT platforms between December 17 and 20. The titles cover mythology, a romance‑comedy sequel, superhero action and spy drama.",
-  "why": "These releases give Gen Z fresh binge‑watch options across genres. Check your favorite streaming app and add them to your watchlist.",
-  "tags": [
-   "OTT",
-   "newreleases",
-   "streaming",
-   "GenZ",
-   "binge"
-  ],
-  "beats": {
-   "cover": "THIS WEEK'S OTT BLAST",
-   "cover_accent": "OTT",
-   "beats": [
-    {
-     "title": "WHAT'S DROPPING?",
-     "accent": "WHAT'S",
-     "query": "streaming icons",
-     "en": "Four brand‑new OTT series drop this week.",
-     "ml": "ഈ ആഴ്ച നാല് പുതിയ OTT സീരീസ് വരുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "mythology epic",
-     "en": "First, a fresh take on the ancient Ramayana.",
-     "ml": "ആദ്യമായി, പുരാതന രാമായണത്തെ ആധുനികമായി പുനർവ്യാഖ്യാനിക്കുന്ന ഒരു സീരീസ്."
-    },
-    {
-     "title": "ROM‑COM RETURN",
-     "accent": "ROM‑COM",
-     "query": "couple laughing",
-     "en": "Next, Call Me Bae 2 returns with a cheeky rom‑com sequel.",
-     "ml": "പിന്നെ, Call Me Bae 2 കൊണ്ടുവരുന്ന ചലച്ചിത്രം പോലെ രസകരമായ റോമാൻസ്‑കോമഡി സീക്വൽ."
-    },
-    {
-     "title": "SUPERHERO SHOWDOWN",
-     "accent": "SUPERHERO",
-     "query": "city explosion",
-     "en": "Then, Doomsday Avengers brings high‑octane superhero action.",
-     "ml": "തുടർന്ന്, Doomsday Avengers എന്നത് ഉയർന്ന ആക്ഷൻ സൂപ്പർഹീറോ കഥയാണ്."
-    },
-    {
-     "title": "SPY DRAMA ALERT",
-     "accent": "SPY",
-     "query": "silhouette spy",
-     "en": "Finally, O.M: Operation Mole serves a gritty spy drama.",
-     "ml": "അവസാനമായി, O.M: Operation Mole എന്നത് കടുത്ത സ്പൈ ഡ്രാമയാണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching",
-     "en": "All four give Gen Z fresh binge‑watch options, so add them to your watchlist now.",
-     "ml": "ഇവയെല്ലാം ജെന്‍റെ‑Z‑ക്ക് വിവിധ ജാനറുകളിൽ പുതിയ ബിംജി‑വാച്ച് ഓപ്ഷനുകൾ നൽകുന്നു, അതിനാൽ നിങ്ങളുടെ സ്ട്രീമിംഗ് ആപ്പ് തുറന്ന് വാച്ച്ലിസ്റ്റിൽ ചേർക്കൂ."
     }
    ],
    "ml_ok": true
