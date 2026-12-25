@@ -1,0 +1,85 @@
+{
+ "id": "de5baad1c6e4",
+ "created": "2026-12-25T06:19:01+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Beaconbio.org",
+ "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZFY0LWhzNFFqdFVPU2Y3UzJaUGwwZnpaNWpnOVpId2EtQzR6dTdNeUNtZDRQMXlzU1pnN3NWRnJ6a29FM3QxTGFWczlDVWFTeTEtS0d3ZW11bUk1cjhmZWt1Nlo1VzJxeF9FX19YdkloWTFyUkdGbmtROGQ2RktQVGhzeExXSUFfNllqN1JIdzV4YzFRQ0hQakNTcTI?oc=5",
+ "source_count": 1,
+ "provider": "gemini",
+ "en": {
+  "headline": "WHO Reviews Mysterious MERS Cases Found in China",
+  "hook": "Health experts are closely tracking unexplained MERS virus infections reported in China.",
+  "what": "The World Health Organization is reviewing evidence after three MERS-CoV cases appeared in Urumqi, China. One person has died, and officials have not yet identified how the patients caught the infection.",
+  "why": "Keeping track of new viral infections helps international health bodies stay alert and monitor global risks.",
+  "tags": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ]
+ },
+ "ml": {
+  "headline": "ചൈനയിൽ 3 പേർക്ക് MERS ബാധ; ലോകാരോഗ്യ സംഘടന പരിശോധന തുടങ്ങി",
+  "hook": "ഉറവിടമറിയാത്ത പുതിയ MERS ബാധ ചൈനയിൽ റിപ്പോർട്ട് ചെയ്തതോടെ അന്വേഷണം തുടങ്ങി.",
+  "what": "ചൈനയിലെ ഉറുംഖിയിൽ 3 പേർക്ക് MERS കൊറോണ വൈറസ് ബാധിച്ചതായി റിപ്പോർട്ട് വന്നു. ഇതിൽ ഒരാൾ മരിക്കുകയും ചെയ്തു. വൈറസിന്റെ ഉറവിടം കണ്ടെത്താൻ സാധിക്കാത്ത സാഹചര്യത്തിൽ ലോകാരോഗ്യ സംഘടന വിവരങ്ങൾ പരിശോധിക്കുകയാണ്.",
+  "why": "പുതിയ വൈറസ് ബാധകളെക്കുറിച്ചുള്ള വിവരങ്ങൾ അറിയുന്നത് രാജ്യാന്തരതലത്തിൽ മുൻകരുതലെടുക്കാൻ സഹായിക്കും.",
+  "tags": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ],
+  "say": "ചൈനയിൽ ഉറവിടം വ്യക്തമല്ലാത്ത, പുതിയൊരു വൈറസ് ബാധ റിപ്പോർട്ട് ചെയ്തിരിക്കുകയാണ്. ചൈനയിലെ ഉറുംഖിയിൽ 3 പേർക്കാണ് MERS കൊറോണ virus ബാധിച്ചത്. ഇതിൽ ഒരാൾ മരിച്ചു. വൈറസ് എവിടെനിന്ന് പടർന്നു എന്ന് ഇതുവരെ കണ്ടെത്താൻ കഴിഞ്ഞിട്ടില്ല. അതുകൊണ്ട് WHO ഇതിന്റെ വിവരങ്ങൾ വിശദമായി പരിശോധിച്ചുവരികയാണ്. ഇത്തരം പുതിയ virus ബാധകളെക്കുറിച്ച് കൃത്യമായി അറിയുന്നത്, ലോകം മുഴുവൻ സമയത്തിന് മുൻകരുതലുകൾ എടുക്കാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ]
+ },
+ "beats": {
+  "cover": "MYSTERIOUS MERS OUTBREAK IN CHINA",
+  "cover_accent": "MYSTERIOUS",
+  "beats": [
+   {
+    "title": "A NEW VIRUS ALERT?",
+    "accent": "VIRUS",
+    "query": "scientist virus microscope",
+    "en": "Health experts around the world are suddenly tracking unexplained viral infections reported in China.",
+    "ml": "ലോകമെമ്പാടുമുള്ള ആരോഗ്യ വിദഗ്ധർ ഇപ്പോൾ, ചൈനയിൽ റിപ്പോർട്ട് ചെയ്ത ചില അജ്ഞാത വൈറസ് ബാധകളെ നിരീക്ഷിക്കുകയാണ്."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "hospital emergency room",
+    "en": "It is a virus called MERS-CoV, and it has resurfaced under completely mysterious circumstances.",
+    "ml": "പക്ഷേ ഇതൊരു പുതിയ വൈറസല്ല, MERS-CoV ആണ്. എന്നാൽ ഇത് പടർന്ന സാഹചര്യം തികച്ചും ദുരൂഹമാണ്."
+   },
+   {
+    "title": "CASES IN URUMQI",
+    "accent": "URUMQI",
+    "query": "china city street",
+    "en": "Three MERS-CoV cases have appeared in Urumqi, China, and one person has tragically died.",
+    "ml": "ചൈനയിലെ Urumqi-യിലാണ് 3 MERS-CoV കേസുകൾ റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നത്. ഇതിൽ ഒരാൾ മരണപ്പെടുകയും ചെയ്തു."
+   },
+   {
+    "title": "THE UNKNOWN SOURCE",
+    "accent": "UNKNOWN",
+    "query": "laboratory test tube",
+    "en": "Officials still have not identified how the patients caught the infection, leading the WHO to review the evidence.",
+    "ml": "ഈ രോഗികൾക്ക് എങ്ങനെയാണ് അണുബാധ ഉണ്ടായതെന്ന് ഉദ്യോഗസ്ഥർക്ക് ഇതുവരെ കണ്ടെത്താനായിട്ടില്ല. ഇപ്പോൾ WHO തെളിവുകൾ പരിശോധിച്ച് വരികയാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "global digital map",
+    "en": "Tracking such unexplained viral infections helps international health bodies stay alert and monitor global risks.",
+    "ml": "ഇത്തരം പുതിയ വൈറസ് ബാധകൾ കൃത്യമായി ട്രാക്ക് ചെയ്യുന്നത്, ആഗോളതലത്തിലുള്ള അപകടസാധ്യതകൾ തിരിച്ചറിഞ്ഞ് മുൻകൂട്ടി ജാഗ്രത പാലിക്കാൻ സഹായിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

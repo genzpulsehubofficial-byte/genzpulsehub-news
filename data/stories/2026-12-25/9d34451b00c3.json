@@ -1,0 +1,88 @@
+{
+ "id": "9d34451b00c3",
+ "created": "2026-12-25T06:21:57+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Magzter",
+ "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTWhhVmtVRkdiLWgtazBIcC1aUUdoSXMyZlZJVjlzNXFkSWxDOGxERGFmM1g2UjBXX29IaFBkVkMzWmpoUUdxRUR1UENPa1RqNWxkdk9BUmk4azZoUTZoWjh1OThIOTIxZjdfX2Z5VXBuNnBYWkFpSlhiRE9LX3I4R3pjVmNxUEE3bmM5TlNxNm9wT0NrUU00VDNyY1JXUQ?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "COVID shots keep shielding against severe illness, WHO says",
+  "hook": "The WHO confirms vaccines still guard you from the worst outcomes.",
+  "what": "The World Health Organization said current COVID‑19 vaccines remain effective, especially in preventing severe disease and death. It also advised high‑risk groups to keep up routine vaccinations.",
+  "why": "Staying vaccinated helps protect you and your family from serious health risks, so follow booster recommendations if you belong to a vulnerable group.",
+  "tags": [
+   "COVID",
+   "vaccines",
+   "WHO",
+   "health",
+   "prevention"
+  ]
+ },
+ "ml": {
+  "headline": "COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഗുരുതര രോഗം തടയുന്നു, WHO പറയുന്നു",
+  "hook": "WHO ഉറപ്പിക്കുന്നു, വാക്സിനുകൾ ഗുരുതര ഫലങ്ങളിൽ നിന്ന് നിങ്ങളെ സംരക്ഷിക്കുന്നു.",
+  "what": "ലോകാരോഗ്യ സംഘടനയുടെ പ്രസ്താവന പ്രകാരം, നിലവിലുള്ള COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്, പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണവും തടയുന്നതിൽ. ഉയർന്ന അപകടസാധ്യതയുള്ളവർക്ക് സ്ഥിരമായ വാക്സിനേഷൻ തുടരാൻ ശുപാർശ ചെയ്യുന്നു.",
+  "why": "വാക്സിനേഷൻ തുടരുന്നത് നിങ്ങളുടെ ആരോഗ്യവും കുടുംബത്തിന്റെ സുരക്ഷയും ഉറപ്പാക്കുന്നു; നിങ്ങൾക്ക് ഉയർന്ന അപകടം ഉണ്ടെങ്കിൽ ബൂസ്റ്റർ ഷോട്ട് എടുത്തു.",
+  "tags": [
+   "COVID",
+   "വാക്സിൻ",
+   "WHO",
+   "ആരോഗ്യം",
+   "രക്ഷ"
+  ],
+  "say": "WHO ഉറപ്പിക്കുന്നു, വാക്സിനുകൾ ഗുരുതര ഫലങ്ങളിൽ നിന്ന് നിങ്ങളെ സംരക്ഷിക്കുന്നു. ലോകാരോഗ്യ സംഘടനയുടെ പ്രസ്താവന പ്രകാരം, നിലവിലുള്ള COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്. പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണവും തടയാൻ ഇവ സഹായിക്കുന്നു. വാക്സിനേഷൻ തുടർന്നാൽ നിങ്ങളുടെ ആരോഗ്യവും കുടുംബത്തിന്റെ സുരക്ഷയും ഉറപ്പാക്കാം. നിങ്ങൾക്ക് ഉയർന്ന അപകടം ഉണ്ടെങ്കിൽ, ബൂസ്റ്റർ ഷോട്ട് എടുത്തു.",
+  "ok": true,
+  "tags_en": [
+   "COVID",
+   "vaccines",
+   "WHO",
+   "health",
+   "prevention"
+  ]
+ },
+ "beats": {
+  "cover": "COVID SHOTS STILL SAVE LIVES",
+  "cover_accent": "SAVE",
+  "beats": [
+   {
+    "title": "VACCINES STILL WORK?",
+    "accent": "WORK",
+    "query": "people getting vaccine",
+    "en": "Did you think COVID shots have lost their power?",
+    "ml": "COVID വാക്‌സിൻമാർക്ക് ശക്തി കുറയുന്നുവെന്ന് നിങ്ങൾ കരുതിയോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "WHO headquarters",
+    "en": "But actually, the WHO says they still shield you from the worst.",
+    "ml": "എന്നാൽ വാസ്തവത്തിൽ, WHO പറയുന്നു ഇവ ഇപ്പോഴും ഗുരുതര രോഗം നിന്നു നിങ്ങളെ സംരക്ഷിക്കുന്നു."
+   },
+   {
+    "title": "PROTECTS SEVERE ILLNESS",
+    "accent": "SEVERE",
+    "query": "hospital ICU empty",
+    "en": "Current COVID‑19 vaccines remain effective, especially at preventing severe disease and death.",
+    "ml": "ഇപ്പോഴത്തെ COVID‑19 വാക്‌സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്, പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണം കൂടാതെ."
+   },
+   {
+    "title": "HIGH‑RISK GROUPS",
+    "accent": "RISK",
+    "query": "elderly family",
+    "en": "The WHO urges high‑risk groups to stay up to date with their routine shots.",
+    "ml": "WHO ഉയർന്ന അപകടസാധ്യതയുള്ള ഗ്രൂപ്പുകൾക്ക് അവരുടെ പതിവ് വാക്‌സിനുകൾ പുതുക്കാൻ ആവശ്യപ്പെടുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "family together",
+    "en": "Staying vaccinated protects you and your family from serious health risks—so follow booster advice if you’re vulnerable.",
+    "ml": "വാക്‌സിനേഷൻ തുടരുന്നത് നിങ്ങളും നിങ്ങളുടെ കുടുംബവും ഗുരുതര ആരോഗ്യ അപകടങ്ങളിൽ നിന്ന് രക്ഷിക്കുന്നു—നിങ്ങൾക്ക് അപകടം കൂടുതലാണെങ്കിൽ ബൂസ്റ്റർ ശുപാർശകൾ പാലിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

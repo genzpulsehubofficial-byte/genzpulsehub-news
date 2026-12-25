@@ -1,5 +1,211 @@
 [
  {
+  "id": "de5baad1c6e4",
+  "created": "2026-12-25T06:19:01+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Beaconbio.org",
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZFY0LWhzNFFqdFVPU2Y3UzJaUGwwZnpaNWpnOVpId2EtQzR6dTdNeUNtZDRQMXlzU1pnN3NWRnJ6a29FM3QxTGFWczlDVWFTeTEtS0d3ZW11bUk1cjhmZWt1Nlo1VzJxeF9FX19YdkloWTFyUkdGbmtROGQ2RktQVGhzeExXSUFfNllqN1JIdzV4YzFRQ0hQakNTcTI?oc=5",
+  "headline": "ചൈനയിൽ 3 പേർക്ക് MERS ബാധ; ലോകാരോഗ്യ സംഘടന പരിശോധന തുടങ്ങി",
+  "hook": "ഉറവിടമറിയാത്ത പുതിയ MERS ബാധ ചൈനയിൽ റിപ്പോർട്ട് ചെയ്തതോടെ അന്വേഷണം തുടങ്ങി.",
+  "what": "ചൈനയിലെ ഉറുംഖിയിൽ 3 പേർക്ക് MERS കൊറോണ വൈറസ് ബാധിച്ചതായി റിപ്പോർട്ട് വന്നു. ഇതിൽ ഒരാൾ മരിക്കുകയും ചെയ്തു. വൈറസിന്റെ ഉറവിടം കണ്ടെത്താൻ സാധിക്കാത്ത സാഹചര്യത്തിൽ ലോകാരോഗ്യ സംഘടന വിവരങ്ങൾ പരിശോധിക്കുകയാണ്.",
+  "why": "പുതിയ വൈറസ് ബാധകളെക്കുറിച്ചുള്ള വിവരങ്ങൾ അറിയുന്നത് രാജ്യാന്തരതലത്തിൽ മുൻകരുതലെടുക്കാൻ സഹായിക്കും.",
+  "tags": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ],
+  "say": "ചൈനയിൽ ഉറവിടം വ്യക്തമല്ലാത്ത, പുതിയൊരു വൈറസ് ബാധ റിപ്പോർട്ട് ചെയ്തിരിക്കുകയാണ്. ചൈനയിലെ ഉറുംഖിയിൽ 3 പേർക്കാണ് MERS കൊറോണ virus ബാധിച്ചത്. ഇതിൽ ഒരാൾ മരിച്ചു. വൈറസ് എവിടെനിന്ന് പടർന്നു എന്ന് ഇതുവരെ കണ്ടെത്താൻ കഴിഞ്ഞിട്ടില്ല. അതുകൊണ്ട് WHO ഇതിന്റെ വിവരങ്ങൾ വിശദമായി പരിശോധിച്ചുവരികയാണ്. ഇത്തരം പുതിയ virus ബാധകളെക്കുറിച്ച് കൃത്യമായി അറിയുന്നത്, ലോകം മുഴുവൻ സമയത്തിന് മുൻകരുതലുകൾ എടുക്കാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ],
+  "beats": {
+   "cover": "MYSTERIOUS MERS OUTBREAK IN CHINA",
+   "cover_accent": "MYSTERIOUS",
+   "beats": [
+    {
+     "title": "A NEW VIRUS ALERT?",
+     "accent": "VIRUS",
+     "query": "scientist virus microscope",
+     "en": "Health experts around the world are suddenly tracking unexplained viral infections reported in China.",
+     "ml": "ലോകമെമ്പാടുമുള്ള ആരോഗ്യ വിദഗ്ധർ ഇപ്പോൾ, ചൈനയിൽ റിപ്പോർട്ട് ചെയ്ത ചില അജ്ഞാത വൈറസ് ബാധകളെ നിരീക്ഷിക്കുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "hospital emergency room",
+     "en": "It is a virus called MERS-CoV, and it has resurfaced under completely mysterious circumstances.",
+     "ml": "പക്ഷേ ഇതൊരു പുതിയ വൈറസല്ല, MERS-CoV ആണ്. എന്നാൽ ഇത് പടർന്ന സാഹചര്യം തികച്ചും ദുരൂഹമാണ്."
+    },
+    {
+     "title": "CASES IN URUMQI",
+     "accent": "URUMQI",
+     "query": "china city street",
+     "en": "Three MERS-CoV cases have appeared in Urumqi, China, and one person has tragically died.",
+     "ml": "ചൈനയിലെ Urumqi-യിലാണ് 3 MERS-CoV കേസുകൾ റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നത്. ഇതിൽ ഒരാൾ മരണപ്പെടുകയും ചെയ്തു."
+    },
+    {
+     "title": "THE UNKNOWN SOURCE",
+     "accent": "UNKNOWN",
+     "query": "laboratory test tube",
+     "en": "Officials still have not identified how the patients caught the infection, leading the WHO to review the evidence.",
+     "ml": "ഈ രോഗികൾക്ക് എങ്ങനെയാണ് അണുബാധ ഉണ്ടായതെന്ന് ഉദ്യോഗസ്ഥർക്ക് ഇതുവരെ കണ്ടെത്താനായിട്ടില്ല. ഇപ്പോൾ WHO തെളിവുകൾ പരിശോധിച്ച് വരികയാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "global digital map",
+     "en": "Tracking such unexplained viral infections helps international health bodies stay alert and monitor global risks.",
+     "ml": "ഇത്തരം പുതിയ വൈറസ് ബാധകൾ കൃത്യമായി ട്രാക്ക് ചെയ്യുന്നത്, ആഗോളതലത്തിലുള്ള അപകടസാധ്യതകൾ തിരിച്ചറിഞ്ഞ് മുൻകൂട്ടി ജാഗ്രത പാലിക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "e02897cf3ae8",
+  "created": "2026-12-25T06:20:50+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXAybmw1SWdZbmVTTllsY04wRHRHWnEtblhJZk9hWW95d1I1WDMwWHh0Z1djUUU4bS1nMU8wQ2lZcW9KNUx1dGRfZVNYT3VFSTBRMk40TjlCQThIT0tsQU1EN3B4TnFSeEZzWGFwSm9PZ1JMQV9VVzZBQU9zbENMaGxCWHpjdExRZlpMUmotaEVHVTd4RFZYbm9ySUl0TldTSzNLQtIBtgFBVV95cUxQcmR4VTIwMXNFdVBqNHJ2RkQ2QnBCdHoxdmVZVWFwN1ZfQkJGS0ZYRFlHWlV0RlNGUmlkeHpZeGtFOTlxanlyNmRMWFlKN1hES056RTdiM3hrN3Rxa3lyNHJFYzRjQVdoci1qQ0Q3dGlaMTliOExDZEZRTFVNejZOOE9Ed1BVTk9rTnp0dkpmTEt4TWFscEZYWVR2Q3ZBTG9EMDZqckh3R2JlX3pEMGkwcjZOdzhjUQ?oc=5",
+  "headline": "വിജയ് ഹസാറെ ട്രോഫി 17 സിക്സറുകൾ; പുതിയ റെക്കോർഡ് നേടി സമീർ റിസ്‌വി",
+  "hook": "ആഭ്യന്തര ക്രിക്കറ്റിൽ സിക്സറുകൾ വാരിയെറിഞ്ഞു, ഒരു തകർപ്പൻ റെക്കോർഡ് നേട്ടം.",
+  "what": "വിജയ് ഹസാറെ ട്രോഫി 159 റൺസ് നേടി, സമീർ റിസ്‌വി 17 സിക്സറുകൾ അടിച്ച് പുതിയ റെക്കോർഡ് സ്വന്തമാക്കി. റുതുരാജ് ഗെയ്ക്വാഡിന്റെ പേരിൽ ഉണ്ടായിരുന്ന റെക്കോർഡ് ഇതോടെ മറികടന്നു. അതേ ടൂർണമെന്റിൽ നിക്കിൻ ജോസിന്റെ മികവിൽ കർണാടക തുടർച്ചയായ അഞ്ചാം ജയവും നേടി.",
+  "why": "ഇന്ത്യൻ ആഭ്യന്തര ക്രിക്കറ്റിൽ യുവതാരങ്ങൾ നടത്തുന്ന വെടിക്കെട്ട് പ്രകടനങ്ങൾ കായികപ്രേമികൾക്ക് വലിയ ആവേശം നൽകുന്നു.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "വിജയ്ഹസാരെട്രോഫി",
+   "സമീർറിസ്‌വി",
+   "ഇന്ത്യൻക്രിക്കറ്റ്"
+  ],
+  "say": "ആഭ്യന്തര ക്രിക്കറ്റിൽ സിക്സറുകൾ വാരിയെറിഞ്ഞു, ഒരു തകർപ്പൻ റെക്കോർഡ് നേട്ടം! വിജയ് ഹസാറെ ട്രോഫി 159 റൺസ് നേടി, സമീർ റിസ്‌വി 17 സിക്സറുകൾ അടിച്ച് പുതിയ റെക്കോർഡ് നേടി. റുതുരാജ് ഗെയ്ക്വാഡ്‌ന്റെ പഴയ റെക്കോർഡ് ഇതോടെ മറികടന്നു. അതേ ടൂർണമെന്റിൽ നിക്കിൻ ജോസിന്റെ മികവിൽ കർണാടക തുടർച്ചയായ അഞ്ചാം ജയവും നേടി. ഇന്ത്യൻ ആഭ്യന്തര ക്രിക്കറ്റിലെ യുവതാരങ്ങളുടെ വെടിക്കെട്ട് പ്രകടനങ്ങൾ കായികപ്രേമികളെ ആവേശത്തോടെ നിറയ്ക്കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "Cricket",
+   "VijayHazareTrophy",
+   "SameerRizvi",
+   "IndianCricket"
+  ],
+  "beats": {
+   "cover": "17 SIXES, ONE RECORD",
+   "cover_accent": "SIXES",
+   "beats": [
+    {
+     "title": "UNBELIEVABLE SIX STORM?",
+     "accent": "SIX",
+     "query": "cricket stadium crowd",
+     "en": "Did you hear about the six‑hitting storm that rocked Indian domestic cricket?",
+     "ml": "നിങ്ങൾ കേട്ടോ ഇന്ത്യൻ ഡൊമസ്റ്റിക് ക്രിക്കറ്റ്‌ലെ ആ സിക്‌സ് സ്റ്റോം?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "player hitting six",
+     "en": "Actually, it was Sameer Rizvi who smashed a record 17 sixes in a single innings.",
+     "ml": "വാസ്തവത്തിൽ, അത് Sameer Rizvi ആയിരുന്നു, ഒരു ഇൻനിംഗിൽ 17 സിക്‌സ്‌മാർ സ്മാഷ് ചെയ്തു."
+    },
+    {
+     "title": "RECORD SMASHED",
+     "accent": "RECORD",
+     "query": "cricket scoreboard",
+     "en": "He scored 159 runs, breaking Ruturaj Gaikwad's previous six‑hitting record.",
+     "ml": "അവൻ 159 റൺസ് നേടി, Ruturaj Gaikwad ന്റെ മുൻ റെക്കോർഡ് തകർത്തു."
+    },
+    {
+     "title": "KARNATAKA DOMINATES",
+     "accent": "KARNATAKA",
+     "query": "team celebrating cricket",
+     "en": "His blast helped Karnataka clinch their fifth straight Vijay Hazare win, with Nikin Jose shining all‑round.",
+     "ml": "അവന്റെ ബാറ്റിംഗ് കൊണ്ട് Karnataka അഞ്ചാമത്തെ തുടർച്ചയായ വിജയം നേടി, Nikin Jose എല്ലാത്തിലും തിളങ്ങി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young cricketers training",
+     "en": "Young players are now setting new attacking standards, proving India's talent pipeline is deeper than ever.",
+     "ml": "ഇപ്പൊൾ യുവ കളിക്കാർ പുതിയ അറ്റാക്കിംഗ് സ്റ്റാൻഡേർഡുകൾ സജ്ജമാക്കുന്നു, ഇന്ത്യയുടെ ടാലന്റ് പൈപ്പ്‌ലൈൻ മുൻപേക്കാൾ കൂടുതൽ ആഴമുള്ളതാണെന്ന് തെളിയിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9d34451b00c3",
+  "created": "2026-12-25T06:21:57+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Magzter",
+  "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTWhhVmtVRkdiLWgtazBIcC1aUUdoSXMyZlZJVjlzNXFkSWxDOGxERGFmM1g2UjBXX29IaFBkVkMzWmpoUUdxRUR1UENPa1RqNWxkdk9BUmk4azZoUTZoWjh1OThIOTIxZjdfX2Z5VXBuNnBYWkFpSlhiRE9LX3I4R3pjVmNxUEE3bmM5TlNxNm9wT0NrUU00VDNyY1JXUQ?oc=5",
+  "headline": "COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഗുരുതര രോഗം തടയുന്നു, WHO പറയുന്നു",
+  "hook": "WHO ഉറപ്പിക്കുന്നു, വാക്സിനുകൾ ഗുരുതര ഫലങ്ങളിൽ നിന്ന് നിങ്ങളെ സംരക്ഷിക്കുന്നു.",
+  "what": "ലോകാരോഗ്യ സംഘടനയുടെ പ്രസ്താവന പ്രകാരം, നിലവിലുള്ള COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്, പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണവും തടയുന്നതിൽ. ഉയർന്ന അപകടസാധ്യതയുള്ളവർക്ക് സ്ഥിരമായ വാക്സിനേഷൻ തുടരാൻ ശുപാർശ ചെയ്യുന്നു.",
+  "why": "വാക്സിനേഷൻ തുടരുന്നത് നിങ്ങളുടെ ആരോഗ്യവും കുടുംബത്തിന്റെ സുരക്ഷയും ഉറപ്പാക്കുന്നു; നിങ്ങൾക്ക് ഉയർന്ന അപകടം ഉണ്ടെങ്കിൽ ബൂസ്റ്റർ ഷോട്ട് എടുത്തു.",
+  "tags": [
+   "COVID",
+   "വാക്സിൻ",
+   "WHO",
+   "ആരോഗ്യം",
+   "രക്ഷ"
+  ],
+  "say": "WHO ഉറപ്പിക്കുന്നു, വാക്സിനുകൾ ഗുരുതര ഫലങ്ങളിൽ നിന്ന് നിങ്ങളെ സംരക്ഷിക്കുന്നു. ലോകാരോഗ്യ സംഘടനയുടെ പ്രസ്താവന പ്രകാരം, നിലവിലുള്ള COVID‑19 വാക്സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്. പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണവും തടയാൻ ഇവ സഹായിക്കുന്നു. വാക്സിനേഷൻ തുടർന്നാൽ നിങ്ങളുടെ ആരോഗ്യവും കുടുംബത്തിന്റെ സുരക്ഷയും ഉറപ്പാക്കാം. നിങ്ങൾക്ക് ഉയർന്ന അപകടം ഉണ്ടെങ്കിൽ, ബൂസ്റ്റർ ഷോട്ട് എടുത്തു.",
+  "ok": true,
+  "tags_en": [
+   "COVID",
+   "vaccines",
+   "WHO",
+   "health",
+   "prevention"
+  ],
+  "beats": {
+   "cover": "COVID SHOTS STILL SAVE LIVES",
+   "cover_accent": "SAVE",
+   "beats": [
+    {
+     "title": "VACCINES STILL WORK?",
+     "accent": "WORK",
+     "query": "people getting vaccine",
+     "en": "Did you think COVID shots have lost their power?",
+     "ml": "COVID വാക്‌സിൻമാർക്ക് ശക്തി കുറയുന്നുവെന്ന് നിങ്ങൾ കരുതിയോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "WHO headquarters",
+     "en": "But actually, the WHO says they still shield you from the worst.",
+     "ml": "എന്നാൽ വാസ്തവത്തിൽ, WHO പറയുന്നു ഇവ ഇപ്പോഴും ഗുരുതര രോഗം നിന്നു നിങ്ങളെ സംരക്ഷിക്കുന്നു."
+    },
+    {
+     "title": "PROTECTS SEVERE ILLNESS",
+     "accent": "SEVERE",
+     "query": "hospital ICU empty",
+     "en": "Current COVID‑19 vaccines remain effective, especially at preventing severe disease and death.",
+     "ml": "ഇപ്പോഴത്തെ COVID‑19 വാക്‌സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്, പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണം കൂടാതെ."
+    },
+    {
+     "title": "HIGH‑RISK GROUPS",
+     "accent": "RISK",
+     "query": "elderly family",
+     "en": "The WHO urges high‑risk groups to stay up to date with their routine shots.",
+     "ml": "WHO ഉയർന്ന അപകടസാധ്യതയുള്ള ഗ്രൂപ്പുകൾക്ക് അവരുടെ പതിവ് വാക്‌സിനുകൾ പുതുക്കാൻ ആവശ്യപ്പെടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "family together",
+     "en": "Staying vaccinated protects you and your family from serious health risks—so follow booster advice if you’re vulnerable.",
+     "ml": "വാക്‌സിനേഷൻ തുടരുന്നത് നിങ്ങളും നിങ്ങളുടെ കുടുംബവും ഗുരുതര ആരോഗ്യ അപകടങ്ങളിൽ നിന്ന് രക്ഷിക്കുന്നു—നിങ്ങൾക്ക് അപകടം കൂടുതലാണെങ്കിൽ ബൂസ്റ്റർ ശുപാർശകൾ പാലിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "3ee28194f8a5",
   "created": "2026-12-24T06:41:48+05:30",
   "category": "headlines",
@@ -1765,131 +1971,6 @@
    "pilgrimage",
    "crowd control",
    "Kerala"
-  ]
- },
- {
-  "id": "d27d3977e424",
-  "created": "2026-12-17T21:38:55+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/bribe-for-levelling-land-village-officer-assistant-caught-red-handed-with-40-000-in-kochi-c4dg16mx",
-  "headline": "കൊച്ചിയിലെ ഗ്രാമ ഉദ്യോഗസ്ഥർ 40,000 രൂപ ലഞ്ച് പിടികൂടി",
-  "hook": "ഭൂമിയെ സമതലമാക്കാൻ പണം ആവശ്യപ്പെട്ട രണ്ട് ഉദ്യോഗസ്ഥരെ പിടിച്ചു.",
-  "what": "കൊച്ചി വിസിലൻസ് ഉദ്യോഗസ്ഥർ ഒരു ഗ്രാമ ഉദ്യോഗസ്ഥനും സഹായിയും ഭൂമി സമതലപ്പെടുത്താൻ പണം ആവശ്യപ്പെട്ടപ്പോൾ തടഞ്ഞു. ഓഫീസിൽ നിന്നു 40,000 രൂപയും ഒരു കാറും ജപ്തം ചെയ്തു.",
-  "why": "പ്രാദേശിക സേവനങ്ങളിൽ കപടതയുടെ അപകടം കാണിക്കുന്നു; യുവാക്കൾക്ക് ഇത്തരത്തിലുള്ള ലഞ്ച് ശ്രമം കണ്ടാൽ റിപ്പോർട്ട് ചെയ്യണം.",
-  "tags": [
-   "കേരളം",
-   "കപടത",
-   "വിവേചന",
-   "ഭൂമി",
-   "യുവാക്കൾ"
-  ],
-  "say": "ഭൂമിയെ സമതലമാക്കാൻ പണം ചോദിച്ച രണ്ട് ഉദ്യോഗസ്ഥരെ കൊച്ചിയിലെ വിസിലൻസ് പിടിച്ചു. ഒരു ഗ്രാമ ഉദ്യോഗസ്ഥനും അവന്റെ സഹായിയും 40,000 രൂപയും ഒരു കാറും ജപ്തം ചെയ്തു. ഇതു പ്രാദേശിക സേവനങ്ങളിൽ കപടതയുടെ അപകടം കാണിക്കുന്നു. യുവാക്കളേ, ഇത്തരത്തിലുള്ള ലഞ്ച് ശ്രമം കണ്ടാൽ ഉടൻ റിപ്പോർട്ട് ചെയ്യൂ.",
-  "ok": true,
-  "tags_en": [
-   "Kerala",
-   "corruption",
-   "vigilance",
-   "land",
-   "youth"
-  ]
- },
- {
-  "id": "35be62eb49c5",
-  "created": "2026-12-17T20:49:27+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQmlnQ1YwemtFTTBhaEJBQVNoZE43dGNLS05CYWlxUjd5ZWszTFRxRWRXUWZfV3pqR0Z0MlB4b2s1U0hLaHNtZnc4S3V3RzdmQVB5N2hzaHlDWkhqa1A3Rjl2ZDFoOUF5bURzdFlCb1VSSVhTVENDZzNWdTVyRWt5UHZmV0Q0UmJNUjZJa2tqUm02eTBBemJwb2dsX3g2SWhuemZzZXNta1RPV05WOGhpbTNDUDlZWXZLOHFRRmFnaDA3SVRzekFtU29HWENBLS04YUFWM1lyaTQ2MkZmVmlSaDE5SWgwdElpeDV0RGZsSQ?oc=5",
-  "headline": "Avengers: Doomsday നേടി ₹118 cr, പ്രതികരണങ്ങൾ മിശ്രം",
-  "hook": "സൂപ്പർഹീറോ ആരാധകർ, പുതിയ Marvel ചിത്രം ഇതിനകം റെക്കോർഡ് തകർത്തു, ചർച്ചകൾക്ക് കാരണമായി.",
-  "what": "പുതിയ Marvel ചിത്രം \"Avengers: Doomsday\" 8 pm വരെ ഏകദേശം ₹118 കോടി സമാഹരിച്ചു. വിമർശകർ പറയുന്നത്, ആക്ഷൻ‑പാക്ക്ഡ് ആണെങ്കിലും പിന്തുടരാൻ ബുദ്ധിമുട്ടാണെന്ന്. ചിലർ അത് ഏറ്റവും മോശം Marvel ചിത്രം എന്ന് വിളിച്ചു. മഹേഷ് ബാബുവിന്റെ മകൻ അത് “mid” എന്ന് വിലയിരുത്തി.",
-  "why": "ഇത്തരം ഉയർന്ന വരുമാനം യുവജനങ്ങളിൽ സൂപ്പർഹീറോ സിനിമകളുടെ ആകർഷണം കാണിക്കുന്നു. പക്ഷേ വിമർശനങ്ങൾ മിശ്രമായതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് റിവ്യൂകൾ പരിശോധിക്കുന്നത് നല്ലതാണ്.",
-  "tags": [
-   "ചലച്ചിത്രം",
-   "marvel",
-   "ബോക്സോഫീസ്",
-   "വിമർശനം",
-   "യുവജനങ്ങൾ"
-  ],
-  "say": "സൂപ്പർഹീറോ ആരാധകർ, പുതിയ Marvel ചിത്രം ഇതിനകം റെക്കോർഡ് തകർത്തു, ചർച്ചകൾക്ക് കാരണമായി. Avengers: Doomsday 8 pm വരെ ഏകദേശം ₹118 കോടി സമാഹരിച്ചു. വിമർശകർ പറയുന്നത്, ആക്ഷൻ‑പാക്ക്ഡ് ആണെങ്കിലും പിന്തുടരാൻ ബുദ്ധിമുട്ടാണെന്ന്. ചിലർ അത് ഏറ്റവും മോശം Marvel ചിത്രം എന്ന് വിളിച്ചു. മഹേഷ് ബാബുവിന്റെ മകൻ അത് “mid” എന്ന് വിലയിരുത്തി. ഇത്തരമൊരു ഉയർന്ന വരുമാനം യുവജനങ്ങളിൽ സൂപ്പർഹീറോ സിനിമകളുടെ ആകർഷണം കാണിക്കുന്നു. പക്ഷേ വിമർശനങ്ങൾ മിശ്രമായതിനാൽ, സിനിമ കാണുന്നതിന് മുമ്പ് റിവ്യൂകൾ പരിശോധിക്കുന്നത് നല്ലതാണ്.",
-  "ok": true,
-  "tags_en": [
-   "movies",
-   "marvel",
-   "boxoffice",
-   "reviews",
-   "teen"
-  ],
-  "beats": {
-   "cover": "AVENGERS BREAKS RECORDS?",
-   "cover_accent": "RECORDS",
-   "beats": [
-    {
-     "title": "SUPERHERO RECORDS?",
-     "accent": "RECORDS",
-     "query": "movie theater crowd",
-     "en": "Did you know Avengers: Doomsday earned Rs 118 crore by 8 pm on its opening day?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, Avengers: Doomsday 8 pm വരെ ആദ്യദിവസം Rs 118 crore നേടി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "movie critics panel",
-     "en": "But actually, critics say it’s action‑packed yet confusing, calling it the worst Marvel film.",
-     "ml": "പക്ഷേ, വിമർശകർ പറയുന്നത്, ആക്ഷൻ നിറഞ്ഞതാണെങ്കിലും മനസ്സിലാക്കാൻ ബുദ്ധിമുട്ടാണ്, ഇതിനെ ഏറ്റവും മോശം Marvel സിനിമ എന്നു വിളിക്കുന്നു."
-    },
-    {
-     "title": "CRITIC REACTIONS",
-     "accent": "CRITIC",
-     "query": "review headlines",
-     "en": "Some reviewers praised the stunts, while others slammed the plot for being hard to follow.",
-     "ml": "ചില വിമർശകർ സ്റ്റണ്ടുകൾക്ക് പ്രശംസ നൽകി, മറ്റുള്ളവർ കഥയെ അന്ധമായി പോകുന്നതായി വിമർശിച്ചു."
-    },
-    {
-     "title": "MID REACTION",
-     "accent": "MID",
-     "query": "Mahesh Babu son interview",
-     "en": "Even Mahesh Babu’s son called the film ‘mid’, adding to the buzz.",
-     "ml": "Mahesh Babuയുടെ മകൻ പോലും ഈ സിനിമയെ ‘mid’ എന്ന് വിളിച്ചു, ചർച്ചയെ കൂടുതൽ ചൂടാക്കി."
-    },
-    {
-     "title": "WHY WATCH?",
-     "accent": "WHY",
-     "query": "teenagers watching movies",
-     "en": "So, while the box office shows teens love superhero hype, the mixed reviews suggest you might want to read opinions before buying a ticket.",
-     "ml": "അതിനാൽ, ബോക്സ് ഓഫീസ് കാണിക്കുന്നത് ടീനേജുകൾക്ക് സൂപ്പർഹീറോ ഹിപ്പ് ഇഷ്ടമാണെന്ന്, പക്ഷേ മിശ്രമായ റിവ്യൂകൾ കാണിച്ച്, ടിക്കറ്റ് വാങ്ങുന്നതിന് മുമ്പ് റിവ്യൂകൾ നോക്കാൻ നല്ലത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "3a9aac0d2e21",
-  "created": "2026-12-17T20:52:15+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/personal-finance/gold-prices-today-in-ahmedabad-17-december-thursday-24k-22k-18k-gold-rates-in-jamnagar-surat-other-gujarat-ci-11797485108672.html",
-  "headline": "അഹമ്മദാബാദിൽ സ്വർണ്ണവില കുതിച്ചു: 10 ഗ്രാമിന് ₹1,26,310",
-  "hook": "സ്വർണ്ണം വാങ്ങാൻ ആലോചിക്കുന്നുണ്ടോ? അഹമ്മദാബാദിൽ ഒരു ദിവസം കൊണ്ട് ₹1,770 വില കൂടി.",
-  "what": "ഡിസംബർ 17-ന് അഹമ്മദാബാദിൽ സ്വർണ്ണത്തിന്റെ വില ₹1,770 ഉയർന്നു. ഇപ്പോൾ 10 ഗ്രാം സ്വർണ്ണത്തിന് ₹1,26,310 ആണ് നിരക്ക്. സൂററ്റ്, ജാംനഗർ തുടങ്ങിയ ഗുജറാത്ത് നഗരങ്ങളിലെ 24K, 22K, 18K നിരക്കുകളും ഈ വാർത്തയിൽ ഉൾപ്പെടുന്നു.",
-  "why": "ഇന്ത്യൻ കുടുംബങ്ങളിൽ സമ്പാദ്യത്തിനും സമ്മാനത്തിനും വിവാഹ വാങ്ങലുകൾക്കും സ്വർണ്ണം വലിയ പങ്ക് വഹിക്കുന്നു, അതിനാൽ വിലക്കുതിപ്പ് കുടുംബങ്ങളുടെ ചെലവുകളെ ബാധിക്കും. വാങ്ങാൻ ഉദ്ദേശമുണ്ടെങ്കിൽ ദിവസേനയുള്ള നിരക്കുകൾ ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "സ്വർണ്ണം",
-   "സ്വർണ്ണവില",
-   "അഹമ്മദാബാദ്",
-   "ഗുജറാത്ത്",
-   "പണം"
-  ],
-  "ok": true,
-  "tags_en": [
-   "gold",
-   "gold rate",
-   "ahmedabad",
-   "gujarat",
-   "money"
   ]
  }
 ]

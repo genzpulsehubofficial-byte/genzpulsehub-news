@@ -1,5 +1,186 @@
 [
  {
+  "id": "de5baad1c6e4",
+  "created": "2026-12-25T06:19:01+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Beaconbio.org",
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZFY0LWhzNFFqdFVPU2Y3UzJaUGwwZnpaNWpnOVpId2EtQzR6dTdNeUNtZDRQMXlzU1pnN3NWRnJ6a29FM3QxTGFWczlDVWFTeTEtS0d3ZW11bUk1cjhmZWt1Nlo1VzJxeF9FX19YdkloWTFyUkdGbmtROGQ2RktQVGhzeExXSUFfNllqN1JIdzV4YzFRQ0hQakNTcTI?oc=5",
+  "headline": "WHO Reviews Mysterious MERS Cases Found in China",
+  "hook": "Health experts are closely tracking unexplained MERS virus infections reported in China.",
+  "what": "The World Health Organization is reviewing evidence after three MERS-CoV cases appeared in Urumqi, China. One person has died, and officials have not yet identified how the patients caught the infection.",
+  "why": "Keeping track of new viral infections helps international health bodies stay alert and monitor global risks.",
+  "tags": [
+   "health",
+   "WHO",
+   "MERS",
+   "virusupdate"
+  ],
+  "beats": {
+   "cover": "MYSTERIOUS MERS OUTBREAK IN CHINA",
+   "cover_accent": "MYSTERIOUS",
+   "beats": [
+    {
+     "title": "A NEW VIRUS ALERT?",
+     "accent": "VIRUS",
+     "query": "scientist virus microscope",
+     "en": "Health experts around the world are suddenly tracking unexplained viral infections reported in China.",
+     "ml": "ലോകമെമ്പാടുമുള്ള ആരോഗ്യ വിദഗ്ധർ ഇപ്പോൾ, ചൈനയിൽ റിപ്പോർട്ട് ചെയ്ത ചില അജ്ഞാത വൈറസ് ബാധകളെ നിരീക്ഷിക്കുകയാണ്."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "hospital emergency room",
+     "en": "It is a virus called MERS-CoV, and it has resurfaced under completely mysterious circumstances.",
+     "ml": "പക്ഷേ ഇതൊരു പുതിയ വൈറസല്ല, MERS-CoV ആണ്. എന്നാൽ ഇത് പടർന്ന സാഹചര്യം തികച്ചും ദുരൂഹമാണ്."
+    },
+    {
+     "title": "CASES IN URUMQI",
+     "accent": "URUMQI",
+     "query": "china city street",
+     "en": "Three MERS-CoV cases have appeared in Urumqi, China, and one person has tragically died.",
+     "ml": "ചൈനയിലെ Urumqi-യിലാണ് 3 MERS-CoV കേസുകൾ റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നത്. ഇതിൽ ഒരാൾ മരണപ്പെടുകയും ചെയ്തു."
+    },
+    {
+     "title": "THE UNKNOWN SOURCE",
+     "accent": "UNKNOWN",
+     "query": "laboratory test tube",
+     "en": "Officials still have not identified how the patients caught the infection, leading the WHO to review the evidence.",
+     "ml": "ഈ രോഗികൾക്ക് എങ്ങനെയാണ് അണുബാധ ഉണ്ടായതെന്ന് ഉദ്യോഗസ്ഥർക്ക് ഇതുവരെ കണ്ടെത്താനായിട്ടില്ല. ഇപ്പോൾ WHO തെളിവുകൾ പരിശോധിച്ച് വരികയാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "global digital map",
+     "en": "Tracking such unexplained viral infections helps international health bodies stay alert and monitor global risks.",
+     "ml": "ഇത്തരം പുതിയ വൈറസ് ബാധകൾ കൃത്യമായി ട്രാക്ക് ചെയ്യുന്നത്, ആഗോളതലത്തിലുള്ള അപകടസാധ്യതകൾ തിരിച്ചറിഞ്ഞ് മുൻകൂട്ടി ജാഗ്രത പാലിക്കാൻ സഹായിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "e02897cf3ae8",
+  "created": "2026-12-25T06:20:50+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricinfo",
+  "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXAybmw1SWdZbmVTTllsY04wRHRHWnEtblhJZk9hWW95d1I1WDMwWHh0Z1djUUU4bS1nMU8wQ2lZcW9KNUx1dGRfZVNYT3VFSTBRMk40TjlCQThIT0tsQU1EN3B4TnFSeEZzWGFwSm9PZ1JMQV9VVzZBQU9zbENMaGxCWHpjdExRZlpMUmotaEVHVTd4RFZYbm9ySUl0TldTSzNLQtIBtgFBVV95cUxQcmR4VTIwMXNFdVBqNHJ2RkQ2QnBCdHoxdmVZVWFwN1ZfQkJGS0ZYRFlHWlV0RlNGUmlkeHpZeGtFOTlxanlyNmRMWFlKN1hES056RTdiM3hrN3Rxa3lyNHJFYzRjQVdoci1qQ0Q3dGlaMTliOExDZEZRTFVNejZOOE9Ed1BVTk9rTnp0dkpmTEt4TWFscEZYWVR2Q3ZBTG9EMDZqckh3R2JlX3pEMGkwcjZOdzhjUQ?oc=5",
+  "headline": "Sameer Rizvi Smashes Record 17 Sixes in Vijay Hazare Trophy Century",
+  "hook": "Indian domestic cricket just witnessed an unbelievable six-hitting storm.",
+  "what": "Sameer Rizvi set a new milestone in the Vijay Hazare Trophy by launching 17 sixes in a massive knock of 159 runs. His power-packed performance helped him overtake Ruturaj Gaikwad's previous sixes record. The tournament also saw Karnataka claim their fifth consecutive victory powered by Nikin Jose's all-round form.",
+  "why": "Young domestic players are setting new standards in attacking cricket, showing plenty of depth in India's talent pipeline.",
+  "tags": [
+   "Cricket",
+   "VijayHazareTrophy",
+   "SameerRizvi",
+   "IndianCricket"
+  ],
+  "beats": {
+   "cover": "17 SIXES, ONE RECORD",
+   "cover_accent": "SIXES",
+   "beats": [
+    {
+     "title": "UNBELIEVABLE SIX STORM?",
+     "accent": "SIX",
+     "query": "cricket stadium crowd",
+     "en": "Did you hear about the six‑hitting storm that rocked Indian domestic cricket?",
+     "ml": "നിങ്ങൾ കേട്ടോ ഇന്ത്യൻ ഡൊമസ്റ്റിക് ക്രിക്കറ്റ്‌ലെ ആ സിക്‌സ് സ്റ്റോം?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "player hitting six",
+     "en": "Actually, it was Sameer Rizvi who smashed a record 17 sixes in a single innings.",
+     "ml": "വാസ്തവത്തിൽ, അത് Sameer Rizvi ആയിരുന്നു, ഒരു ഇൻനിംഗിൽ 17 സിക്‌സ്‌മാർ സ്മാഷ് ചെയ്തു."
+    },
+    {
+     "title": "RECORD SMASHED",
+     "accent": "RECORD",
+     "query": "cricket scoreboard",
+     "en": "He scored 159 runs, breaking Ruturaj Gaikwad's previous six‑hitting record.",
+     "ml": "അവൻ 159 റൺസ് നേടി, Ruturaj Gaikwad ന്റെ മുൻ റെക്കോർഡ് തകർത്തു."
+    },
+    {
+     "title": "KARNATAKA DOMINATES",
+     "accent": "KARNATAKA",
+     "query": "team celebrating cricket",
+     "en": "His blast helped Karnataka clinch their fifth straight Vijay Hazare win, with Nikin Jose shining all‑round.",
+     "ml": "അവന്റെ ബാറ്റിംഗ് കൊണ്ട് Karnataka അഞ്ചാമത്തെ തുടർച്ചയായ വിജയം നേടി, Nikin Jose എല്ലാത്തിലും തിളങ്ങി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young cricketers training",
+     "en": "Young players are now setting new attacking standards, proving India's talent pipeline is deeper than ever.",
+     "ml": "ഇപ്പൊൾ യുവ കളിക്കാർ പുതിയ അറ്റാക്കിംഗ് സ്റ്റാൻഡേർഡുകൾ സജ്ജമാക്കുന്നു, ഇന്ത്യയുടെ ടാലന്റ് പൈപ്പ്‌ലൈൻ മുൻപേക്കാൾ കൂടുതൽ ആഴമുള്ളതാണെന്ന് തെളിയിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "9d34451b00c3",
+  "created": "2026-12-25T06:21:57+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Magzter",
+  "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTWhhVmtVRkdiLWgtazBIcC1aUUdoSXMyZlZJVjlzNXFkSWxDOGxERGFmM1g2UjBXX29IaFBkVkMzWmpoUUdxRUR1UENPa1RqNWxkdk9BUmk4azZoUTZoWjh1OThIOTIxZjdfX2Z5VXBuNnBYWkFpSlhiRE9LX3I4R3pjVmNxUEE3bmM5TlNxNm9wT0NrUU00VDNyY1JXUQ?oc=5",
+  "headline": "COVID shots keep shielding against severe illness, WHO says",
+  "hook": "The WHO confirms vaccines still guard you from the worst outcomes.",
+  "what": "The World Health Organization said current COVID‑19 vaccines remain effective, especially in preventing severe disease and death. It also advised high‑risk groups to keep up routine vaccinations.",
+  "why": "Staying vaccinated helps protect you and your family from serious health risks, so follow booster recommendations if you belong to a vulnerable group.",
+  "tags": [
+   "COVID",
+   "vaccines",
+   "WHO",
+   "health",
+   "prevention"
+  ],
+  "beats": {
+   "cover": "COVID SHOTS STILL SAVE LIVES",
+   "cover_accent": "SAVE",
+   "beats": [
+    {
+     "title": "VACCINES STILL WORK?",
+     "accent": "WORK",
+     "query": "people getting vaccine",
+     "en": "Did you think COVID shots have lost their power?",
+     "ml": "COVID വാക്‌സിൻമാർക്ക് ശക്തി കുറയുന്നുവെന്ന് നിങ്ങൾ കരുതിയോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "WHO headquarters",
+     "en": "But actually, the WHO says they still shield you from the worst.",
+     "ml": "എന്നാൽ വാസ്തവത്തിൽ, WHO പറയുന്നു ഇവ ഇപ്പോഴും ഗുരുതര രോഗം നിന്നു നിങ്ങളെ സംരക്ഷിക്കുന്നു."
+    },
+    {
+     "title": "PROTECTS SEVERE ILLNESS",
+     "accent": "SEVERE",
+     "query": "hospital ICU empty",
+     "en": "Current COVID‑19 vaccines remain effective, especially at preventing severe disease and death.",
+     "ml": "ഇപ്പോഴത്തെ COVID‑19 വാക്‌സിനുകൾ ഇപ്പോഴും ഫലപ്രദമാണ്, പ്രത്യേകിച്ച് ഗുരുതര രോഗവും മരണം കൂടാതെ."
+    },
+    {
+     "title": "HIGH‑RISK GROUPS",
+     "accent": "RISK",
+     "query": "elderly family",
+     "en": "The WHO urges high‑risk groups to stay up to date with their routine shots.",
+     "ml": "WHO ഉയർന്ന അപകടസാധ്യതയുള്ള ഗ്രൂപ്പുകൾക്ക് അവരുടെ പതിവ് വാക്‌സിനുകൾ പുതുക്കാൻ ആവശ്യപ്പെടുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "family together",
+     "en": "Staying vaccinated protects you and your family from serious health risks—so follow booster advice if you’re vulnerable.",
+     "ml": "വാക്‌സിനേഷൻ തുടരുന്നത് നിങ്ങളും നിങ്ങളുടെ കുടുംബവും ഗുരുതര ആരോഗ്യ അപകടങ്ങളിൽ നിന്ന് രക്ഷിക്കുന്നു—നിങ്ങൾക്ക് അപകടം കൂടുതലാണെങ്കിൽ ബൂസ്റ്റർ ശുപാർശകൾ പാലിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "3ee28194f8a5",
   "created": "2026-12-24T06:41:48+05:30",
   "category": "headlines",
@@ -2165,202 +2346,6 @@
     }
    ],
    "ml_ok": false
-  }
- },
- {
-  "id": "355dfd62eabc",
-  "created": "2026-12-17T23:40:32+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1rZ21kbzBZcHFfZHdhSU9KOG5vS1lfQkZfVm5PQzVWdDJuc3NMSHQ3RnpSZEFkUndod211dHpnaWhiQ0dRdGFmUndGcHo1M3hHdHdKTjN2WTRCRzdIWTV6aXFESmEtdHRIV2JzdE52aFptcTBTYnh4RkZySV82ZlQtNHk3SXprZUo1UFZmWWtGcGM5MHlsNXBwY01KenRsUzBjOXF5VndNNXhmSWFfU2RxVkpyNU1SVGkw?oc=5",
-  "headline": "Sabarimala Crowds Surge",
-  "hook": "Thousands throng Sabarimala, putting police to the test",
-  "what": "The number of pilgrims visiting Sabarimala has increased significantly, resulting in long queues. Police are working to manage the crowds. The situation is challenging for authorities",
-  "why": "This affects young Indians who plan to visit Sabarimala, as they should be prepared for large crowds and potential delays. It's essential to follow police instructions to ensure a safe and smooth experience",
-  "tags": [
-   "Sabarimala",
-   "pilgrimage",
-   "crowd control",
-   "Kerala"
-  ],
-  "beats": {
-   "cover": "SABARIMALA CROWDS SURGE",
-   "cover_accent": "SURGE",
-   "beats": [
-    {
-     "title": "WHAT'S HAPPENING",
-     "accent": "HAPPENING",
-     "query": "crowded temple",
-     "en": "Thousands of pilgrims are thronging Sabarimala, resulting in long queues. The situation is challenging for authorities.",
-     "ml": "Sabarimala-yil aayirangalude oru thirakku, valiya queue undakkiyirikkunnu. Adhikarikale santhoshamilla."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police crowd control",
-     "en": "But actually, police are working hard to manage the crowds and ensure a safe experience for all pilgrims.",
-     "ml": "Pinne, police adhikarikar marunnu, janaakkoodi theerchaariyikkunnu, ellavarke ummakkum oru surakshitha anubhavam undaakkunnathu."
-    },
-    {
-     "title": "THE CHALLENGE",
-     "accent": "CHALLENGE",
-     "query": "long queues",
-     "en": "The significant increase in pilgrims has led to long queues, making it a challenge for authorities to manage.",
-     "ml": "Yaatrakkarudeyude koodiyattam koodi, valiya queue undakkiyirikkunnu, adhikarikarke oru viliyaadavum aayittundu."
-    },
-    {
-     "title": "WHAT TO EXPECT",
-     "accent": "EXPECT",
-     "query": "students planning trip",
-     "en": "If you're planning to visit Sabarimala, be prepared for large crowds and potential delays.",
-     "ml": "Ningal Sabarimala-yil pooyakkuvolliyirikkunnil engane, valiya janaakkoodi ummakkum kaalathom undaakkunnathu, ningal tayaarikkuvolli."
-    },
-    {
-     "title": "STAY SAFE",
-     "accent": "SAFE",
-     "query": "police instructions",
-     "en": "To ensure a safe and smooth experience, it's essential to follow police instructions and guidelines.",
-     "ml": "Surakshitha anubhavam undaakkan oru nirapadya anubhavam, police nirdeshangalum margadarshakalum pazhthirikkunnathu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians traveling",
-     "en": "This affects young Indians who plan to visit Sabarimala, so be aware and plan accordingly to have a safe and enjoyable experience.",
-     "ml": "Ithu young Indiansine Sabarimala-yil pooyakkuvolliyirikkunathinu bhaavamundu, ningal bodhamundu, yogyamayode pooyakkuvolli."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "d27d3977e424",
-  "created": "2026-12-17T21:38:55+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Mathrubhumi English",
-  "source_url": "https://english.mathrubhumi.com/news/kerala/bribe-for-levelling-land-village-officer-assistant-caught-red-handed-with-40-000-in-kochi-c4dg16mx",
-  "headline": "Village officials nabbed with ₹40,000 bribe in Kochi",
-  "hook": "Two local officers were caught demanding cash to smooth land.",
-  "what": "Vigilance officers in Kochi intercepted a village officer and his assistant while they tried to obtain money for land leveling. The authorities seized ₹40,000 and a vehicle from the office.",
-  "why": "Shows that corruption can affect local services; youths should report any bribery attempts to authorities.",
-  "tags": [
-   "Kerala",
-   "corruption",
-   "vigilance",
-   "land",
-   "youth"
-  ],
-  "beats": {
-   "cover": "KOCHI BRIBE BUSTED!",
-   "cover_accent": "BRIBE",
-   "beats": [
-    {
-     "title": "BRIBE HIDDEN?",
-     "accent": "BRIBE",
-     "query": "village office",
-     "en": "Did you know a simple land request in Kochi turned into a ₹40,000 bribe?",
-     "ml": "Kochi‑il land request simple aayirunnu, pakshe ₹40,000 bribe aayi maari."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police raid",
-     "en": "But actually, vigilance officers caught the officials red‑handed.",
-     "ml": "Pakshe, vigilance officers avare red‑handed aayi pakarnu."
-    },
-    {
-     "title": "THE STING",
-     "accent": "STING",
-     "query": "handshake cash",
-     "en": "They intercepted a village officer and his assistant trying to get cash for land leveling.",
-     "ml": "Village officerum assistantum land levelinginu cash venam ennu intercept cheythu."
-    },
-    {
-     "title": "SEIZED ASSETS",
-     "accent": "SEIZED",
-     "query": "confiscated money car",
-     "en": "The team seized ₹40,000 in cash and even a vehicle from the office.",
-     "ml": "Team ₹40,000 cashum office‑il ninnum oru vehicle um confiscate cheythu."
-    },
-    {
-     "title": "LOCAL IMPACT",
-     "accent": "IMPACT",
-     "query": "community protest",
-     "en": "This shows how corruption can choke basic services that affect everyday life.",
-     "ml": "Ithu corruption local services block cheyyunnu enna proof aanu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "youth reporting",
-     "en": "If you see any bribery, report it – your voice can keep our towns clean.",
-     "ml": "Ningal oru bribe kandal, report cheyyuka – ningalude voice nammalude town clean aakkan sahayikkum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "35be62eb49c5",
-  "created": "2026-12-17T20:49:27+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "The Indian Express",
-  "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQmlnQ1YwemtFTTBhaEJBQVNoZE43dGNLS05CYWlxUjd5ZWszTFRxRWRXUWZfV3pqR0Z0MlB4b2s1U0hLaHNtZnc4S3V3RzdmQVB5N2hzaHlDWkhqa1A3Rjl2ZDFoOUF5bURzdFlCb1VSSVhTVENDZzNWdTVyRWt5UHZmV0Q0UmJNUjZJa2tqUm02eTBBemJwb2dsX3g2SWhuemZzZXNta1RPV05WOGhpbTNDUDlZWXZLOHFRRmFnaDA3SVRzekFtU29HWENBLS04YUFWM1lyaTQ2MkZmVmlSaDE5SWgwdElpeDV0RGZsSQ?oc=5",
-  "headline": "Avengers: Doomsday hits Rs 118 cr, gets mixed reviews",
-  "hook": "Superhero fans, the latest Marvel release is already breaking records and sparking debate.",
-  "what": "The new Marvel film \"Avengers: Doomsday\" earned roughly Rs 118 crore by 8 pm on its opening day. Critics called it action‑packed but hard to follow, and some labeled it the worst Marvel movie. Mahesh Babu’s son described it as “mid”.",
-  "why": "The strong earnings show high teen interest in superhero cinema, but the mixed critical response suggests you might want to check reviews before deciding to watch.",
-  "tags": [
-   "movies",
-   "marvel",
-   "boxoffice",
-   "reviews",
-   "teen"
-  ],
-  "beats": {
-   "cover": "AVENGERS BREAKS RECORDS?",
-   "cover_accent": "RECORDS",
-   "beats": [
-    {
-     "title": "SUPERHERO RECORDS?",
-     "accent": "RECORDS",
-     "query": "movie theater crowd",
-     "en": "Did you know Avengers: Doomsday earned Rs 118 crore by 8 pm on its opening day?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, Avengers: Doomsday 8 pm വരെ ആദ്യദിവസം Rs 118 crore നേടി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "movie critics panel",
-     "en": "But actually, critics say it’s action‑packed yet confusing, calling it the worst Marvel film.",
-     "ml": "പക്ഷേ, വിമർശകർ പറയുന്നത്, ആക്ഷൻ നിറഞ്ഞതാണെങ്കിലും മനസ്സിലാക്കാൻ ബുദ്ധിമുട്ടാണ്, ഇതിനെ ഏറ്റവും മോശം Marvel സിനിമ എന്നു വിളിക്കുന്നു."
-    },
-    {
-     "title": "CRITIC REACTIONS",
-     "accent": "CRITIC",
-     "query": "review headlines",
-     "en": "Some reviewers praised the stunts, while others slammed the plot for being hard to follow.",
-     "ml": "ചില വിമർശകർ സ്റ്റണ്ടുകൾക്ക് പ്രശംസ നൽകി, മറ്റുള്ളവർ കഥയെ അന്ധമായി പോകുന്നതായി വിമർശിച്ചു."
-    },
-    {
-     "title": "MID REACTION",
-     "accent": "MID",
-     "query": "Mahesh Babu son interview",
-     "en": "Even Mahesh Babu’s son called the film ‘mid’, adding to the buzz.",
-     "ml": "Mahesh Babuയുടെ മകൻ പോലും ഈ സിനിമയെ ‘mid’ എന്ന് വിളിച്ചു, ചർച്ചയെ കൂടുതൽ ചൂടാക്കി."
-    },
-    {
-     "title": "WHY WATCH?",
-     "accent": "WHY",
-     "query": "teenagers watching movies",
-     "en": "So, while the box office shows teens love superhero hype, the mixed reviews suggest you might want to read opinions before buying a ticket.",
-     "ml": "അതിനാൽ, ബോക്സ് ഓഫീസ് കാണിക്കുന്നത് ടീനേജുകൾക്ക് സൂപ്പർഹീറോ ഹിപ്പ് ഇഷ്ടമാണെന്ന്, പക്ഷേ മിശ്രമായ റിവ്യൂകൾ കാണിച്ച്, ടിക്കറ്റ് വാങ്ങുന്നതിന് മുമ്പ് റിവ്യൂകൾ നോക്കാൻ നല്ലത്."
-    }
-   ],
-   "ml_ok": true
   }
  }
 ]
