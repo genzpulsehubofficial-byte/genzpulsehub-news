@@ -1,0 +1,88 @@
+{
+ "id": "f6db5258f156",
+ "created": "2026-12-28T19:32:05+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricket World",
+ "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGtBYklOMVZudnRkLTM4elNmRmtYV2xoSWUxeWd2VFdNS1lSWHE2dFVSSl9OTzNGZ2szeEFXanU4ZVpwczZBMWdfam9yV2Y1Q0ktOHpsVExDRVpBT0cyRjBiYVVaWXhWOVVaMHU2RDdCLVF5VlRMZGQzaHdsWElad25RR0ttNG1RQnpXSlJGTmVZRVN5RThwZg?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Curran clinches win in Gabba thriller as BBL heats up",
+  "hook": "A last-ball finish decides the game and Bartlett is back.",
+  "what": "Australia’s Curran held his nerve to seal a victory on the final delivery at the Gabba. The upcoming Big Bash League match pits Brisbane Heat against Adelaide Strikers on Dec 28, with striker Bartlett returning to the lineup.",
+  "why": "Young fans should watch the clash for high‑octane cricket and see how a comeback player can impact the team.",
+  "tags": [
+   "cricket",
+   "BBL",
+   "Gabba",
+   "BrisbaneHeat",
+   "AdelaideStrikers"
+  ]
+ },
+ "ml": {
+  "headline": "കറൺ ഗബ്ബയിലെ അവസാന ബോൾ ത്രില്ലറിൽ ജയം ഉറപ്പിച്ചു",
+  "hook": "അവസാന ബോൾ ഫിനിഷ് ഗെയിം നിശ്ചയിച്ചു, Barrett തിരികെ വന്നു",
+  "what": "ഓസ്‌ട്രേലിയൻ കറൺ ഗബ്ബയിൽ അവസാന ഡെലിവറിയിൽ ശാന്തത പുലർത്തി വിജയം നേടി. വരാനിരിക്കുന്ന BBL 2026‑27 മാച്ചിൽ Brisbane Heat vs Adelaide Strikers ഡിസംബർ 28ന് കളിയാകും, Strikers‑ക്ക് Barrett തിരികെ ചേർക്കുന്നു.",
+  "why": "യുവജനങ്ങൾക്ക് ഉയർന്ന ഊർജ്ജമുള്ള ക്രിക്കറ്റ് കാണാൻ, ഒരു തിരിച്ചുവരവ് കളിക്കാരന്റെ സ്വാധീനം മനസ്സിലാക്കാൻ ഈ മത്സരം കാണണം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "BBL",
+   "ഗബ്ബ",
+   "ബ്രിസ്ബേൺഹീറ്റ്",
+   "അഡിലൈഡ്‌സ്ട്രൈക്കേഴ്സ്"
+  ],
+  "say": "അവസാന ബോൾ ഫിനിഷ് ഗെയിം നിശ്ചയിച്ചു, Barrett തിരികെ വന്നു. ഓസ്‌ട്രേലിയൻ കറൺ ഗബ്ബയിൽ ശാന്തത പുലർത്തി ജയിച്ചു. വരാനിരിക്കുന്ന BBL 2026‑27 മാച്ചിൽ Brisbane Heat vs Adelaide Strikers ഡിസംബർ 28ന് കളിയാകും, Strikers‑ക്ക് Barrett തിരികെ ചേർക്കുന്നു. യുവജനങ്ങൾക്ക് ഉയർന്ന ഊർജ്ജമുള്ള ക്രിക്കറ്റ് കാണാൻ, ഒരു തിരിച്ചുവരവ് കളിക്കാരന്റെ സ്വാധീനം മനസ്സിലാക്കാൻ ഈ മത്സരം കാണണം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "BBL",
+   "Gabba",
+   "BrisbaneHeat",
+   "AdelaideStrikers"
+  ]
+ },
+ "beats": {
+  "cover": "LAST BALL FINISH DECIDES GAME",
+  "cover_accent": "LAST",
+  "beats": [
+   {
+    "title": "LAST BALL FINISH",
+    "accent": "LAST",
+    "query": "final ball cricket",
+    "en": "A last-ball finish decides the game.",
+    "ml": "ഒരു അവസാന ബാലത്തിൽ ഗെയിം തീരുമാനിക്കുന്നു."
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "BUT",
+    "query": "cricket stadium lights",
+    "en": "But actually, the win was sealed on the final delivery at the Gabba.",
+    "ml": "എന്നാൽ, വിജയം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ സ്റ്റീൽ ചെയ്തു."
+   },
+   {
+    "title": "CURRAN HOLDS NERVE",
+    "accent": "CURRAN",
+    "query": "final ball player",
+    "en": "Australia's Curran held his nerve. He sealed a victory on the final delivery at the Gabba.",
+    "ml": "ഓസ്ട്രേലിയയിലെ Curran ധൈര്യം ഉപയോഗിച്ചു. അദ്ദേഹം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ വിജയം സ്റ്റീൽ ചെയ്തു."
+   },
+   {
+    "title": "BBL CLASH DECEMBER 28",
+    "accent": "BBL",
+    "query": "cricket stadium",
+    "en": "The upcoming Big Bash League match pits Brisbane Heat against Adelaide Strikers on Dec 28. Striker Bartlett is returning to the lineup.",
+    "ml": "വരവിരുന്ന ബിഗ് ബാഷ് ലീഗ് മത്സരം ബ്രഞ്ചൺ ഹീറ്റിനെ ആഡൽഹോ സ്ട്രൈക്കറുമായി എത്തിപ്പിക്കുന്നു, Dec 28. സ്ട്രൈക്കർ Bartlett തിരിച്ചെത്തുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "WHY",
+    "query": "young cricket fans",
+    "en": "Young fans should watch the clash for high-octane cricket. See how a comeback player can impact the team.",
+    "ml": "യുവ ഫാണ്ടുകൾ ഈ ക്ലഷ്ഷിന് നേട്ടം കളിയ്ക്ക് കാണാൻ കാത്തിരിക്കണം. ഒരു കണ്ടുപിടുത്ത കളിക്കാരന് ടീമിന് സഹായിക്കാമെന്ന് നോക്കണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

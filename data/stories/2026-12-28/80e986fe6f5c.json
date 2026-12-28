@@ -1,0 +1,88 @@
+{
+ "id": "80e986fe6f5c",
+ "created": "2026-12-28T19:42:26+05:30",
+ "category": "kerala",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/kerala/iuml-unhappy-over-keralam-adgp-ajith-kumars-reinstatement/article71865211.ece",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "IUML protests ADGP Ajith Kumar’s reinstatement",
+  "hook": "Kerala’s top police chief is back, and a key party isn’t happy.",
+  "what": "The state’s ADGP Ajith Kumar has been reinstated. The Indian Union Muslim League (IUML) expressed unhappiness. Party leaders met the chief minister to convey their stance.",
+  "why": "It highlights political tension over police appointments in Kerala, showing how parties can influence law‑enforcement decisions. Young people should stay aware of state politics that affect governance.",
+  "tags": [
+   "Kerala",
+   "IUML",
+   "Police",
+   "Politics",
+   "ADGP"
+  ]
+ },
+ "ml": {
+  "headline": "IUML ADGP അജിത് കുമാറിന്റെ പുനഃസ്ഥാപനത്തെതിരെ",
+  "hook": "കേരളത്തിലെ പ്രധാന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി, ഒരു വലിയ പാർട്ടി അസന്തോഷം പ്രകടിപ്പിച്ചു.",
+  "what": "സംസ്ഥാന ADGP അജിത് കുമാർ വീണ്ടും നിയമിതനായി. ഇന്ത്യൻ യൂണിയൻ മുസ്ലിം ലീഗ് (IUML) ഇതിനെക്കുറിച്ച് അസന്തോഷം പ്രകടിപ്പിച്ചു. പാർട്ടി നേതാക്കൾ ചീഫ് മിനിസ്ട്രിയുമായി ചർച്ച നടത്തി, തങ്ങളുടെ നിലപാട് അറിയിച്ചു.",
+  "why": "പോലീസ് നിയമനങ്ങളിൽ രാഷ്ട്രീയ തർക്കം കാണിക്കുന്നത് സംസ്ഥാന ഭരണത്തിൽ എങ്ങനെ സ്വാധീനം ചെലുത്തുന്നു എന്ന് വ്യക്തമാക്കുന്നു. യുവജനങ്ങൾ സംസ്ഥാന രാഷ്ട്രീയത്തെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുക.",
+  "tags": [
+   "കേരളം",
+   "IUML",
+   "പോലീസ്",
+   "രാഷ്ട്രീയം",
+   "ADGP"
+  ],
+  "say": "കേരളത്തിലെ പ്രധാന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി. IUML അജിത് കുമാറിന്റെ ADGP പുനഃസ്ഥാപനത്തെതിരെ ശക്തമായ അസന്തോഷം പ്രകടിപ്പിച്ചു. സംസ്ഥാന ADGP ആയി അജിത് കുമാർ വീണ്ടും നിയമിതനായി. IUML നേതാക്കൾ ചീഫ് മിനിസ്ട്രിയുമായി കൂടിക്കാഴ്ച നടത്തി, തങ്ങളുടെ നിലപാട് പറഞ്ഞു. ഇതു പോലീസിന്റെ നിയമനത്തിൽ രാഷ്ട്രീയ തർക്കം ഉണ്ടാകുന്നുവെന്ന് കാണിക്കുന്നു, സംസ്ഥാന ഭരണത്തിൽ ഇതിന് വലിയ സ്വാധീനം. അതിനാൽ, യുവജനങ്ങളേ, സംസ്ഥാന രാഷ്ട്രീയത്തെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "IUML",
+   "Police",
+   "Politics",
+   "ADGP"
+  ]
+ },
+ "beats": {
+  "cover": "POLICE REINSTATED, IUML REACTS!",
+  "cover_accent": "POLICE",
+  "beats": [
+   {
+    "title": "TOP POLICE BACK?",
+    "accent": "POLICE",
+    "query": "police chief office",
+    "en": "Kerala’s top police chief is back in action.",
+    "ml": "Kerala-yude top police chief munnil vechu thirichu vannu."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "political protest",
+    "en": "But the Indian Union Muslim League isn’t celebrating.",
+    "ml": "Pakshe Indian Union Muslim League ithu kandu santhoshikunnilla."
+   },
+   {
+    "title": "ADGP REINSTATED",
+    "accent": "ADGP",
+    "query": "official ceremony",
+    "en": "The ADGP, Ajith Kumar, has been officially reinstated.",
+    "ml": "ADGP Ajith Kumar official aayi reinstated aayi."
+   },
+   {
+    "title": "IUML'S RESPONSE",
+    "accent": "IUML'S",
+    "query": "party leaders meeting",
+    "en": "IUML leaders met the chief minister to voice their displeasure.",
+    "ml": "IUML leader-ukal chief minister-ney meet cheythu avarude asammatham paranju."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "young people discussion",
+    "en": "These tensions show how political parties can shape law‑enforcement, affecting everyday life for Kerala’s youth.",
+    "ml": "Ithoru tension nammalude daily life-ine affect cheyyum, karanam parties police appointments-ine shape cheyyunnu."
+   }
+  ],
+  "ml_ok": false
+ }
+}

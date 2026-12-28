@@ -1,0 +1,95 @@
+{
+ "id": "1e2dfe703a38",
+ "created": "2026-12-28T19:31:59+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "India Today",
+ "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObnBJUHk2QV9HUGI5Y3lwQy1jdzhXMXppZm11M0lNMS1KQjk3dEtOREkyS2RnSXBfa2p4Nkp5RmpSQWM2aWg0alYyajFaMWVub3laR2VJRXc4dGx4VkIxaFhWY01PUG9MY1Q3Y3VMeC1oOFlhZGlqZl9CbE9vN3F5VWVZbUt3SUtXZHFTcHRGXzdfMU5mVXBmby0zSi1VSmdFYUFlUVhMZGdSaExtX3FLN2tjX0pRMkhrRmpuek9OMGc2R2EyNi1HYU1TUjNud0I4TU5Xa2FxM0h5N1d2UHd6VGp30gHnAUFVX3lxTE5pcF9nZE1WMXBKa294ZGdEaE1GXzNxWnVhaGdjSmw0a1dFWVhURzBOREMyU0lMT1FucTNJdWd3TExBT0hQZ0JoQlc5QTViakg1aEpfSU0yVlJsY2JiVHlZUGdPRU9ta0FXVEpXaGZzaXdSZHhXN0dTamFlLXNzWGU2cXM4R2NnelhfMU9vZExBZzREWnJlc2V5b0lWaVFwTkhGeVM5UlcxZTNOVi02ODBYWDEtZ1Jyem9sMzhaNFBrTE5zY0tsbTZVWUZvV2Q5MmZXblVKUGgtTXRRWXhBMldpaGxvNzdsaw?oc=5",
+ "source_count": 5,
+ "provider": "groq",
+ "en": {
+  "headline": "New Year OTT Lineup Hits Netflix, Prime, JioHotstar",
+  "hook": "Fresh shows and movies drop this week for your binge list.",
+  "what": "This week several new titles are premiering on Netflix, Prime Video and JioHotstar to celebrate the New Year. The platforms have added a mix of movies and series.",
+  "why": "Young viewers get fresh content to stream during holidays, so check the apps for the latest releases.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "NewYear",
+   "BingeWatch"
+  ]
+ },
+ "ml": {
+  "headline": "പുതുവത്സര OTT റിലീസുകൾ Netflix, Prime Video, JioHotstar-ൽ",
+  "hook": "ഈ ആഴ്ച നിങ്ങളുടെ പ്ലേലിസ്റ്റിൽ പുതിയ ഷോകളും സിനിമകളും ചേർക്കൂ.",
+  "what": "പുതുവത്സരത്തെ ആഘോഷിക്കാൻ Netflix, Prime Video, JioHotstar-ൽ ഈ ആഴ്ച പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങി. ഓരോ പ്ലാറ്റ്ഫോംയും വ്യത്യസ്ത തരത്തിലുള്ള ഉള്ളടക്കം ചേർത്തിട്ടുണ്ട്.",
+  "why": "ഹോളിഡേ സമയത്ത് പുതിയ കണ്ടന്റ് സ്റ്റ്രീം ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഇത് ഒരു അവസരമാണ്. ആപ്പുകൾ തുറന്ന് പുതിയ റിലീസുകൾ നോക്കൂ.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "പുതുവത്സരം",
+   "ബിംജ്വാച്ച്"
+  ],
+  "say": "ഈ ആഴ്ച നിങ്ങളുടെ പ്ലേലിസ്റ്റിൽ പുതിയ ഷോകളും സിനിമകളും ചേർക്കൂ. Netflix, Prime Video, JioHotstar-ൽ പുതുവത്സരത്തെ ആഘോഷിക്കാൻ പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങി. ഓരോ പ്ലാറ്റ്ഫോംയും വ്യത്യസ്ത തരത്തിലുള്ള ഉള്ളടക്കം ചേർത്തിട്ടുണ്ട്. ഹോളിഡേ സമയത്ത് പുതിയ കണ്ടന്റ് സ്റ്റ്രീം ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഇത് ഒരു അവസരമാണ്. ആപ്പുകൾ തുറന്ന് പുതിയ റിലീസുകൾ നോക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "NewYear",
+   "BingeWatch"
+  ]
+ },
+ "beats": {
+  "cover": "NEW YEAR BINGE ALERT",
+  "cover_accent": "BINGE",
+  "beats": [
+   {
+    "title": "WHAT'S NEW?",
+    "accent": "NEW",
+    "query": "streaming icons",
+    "en": "Ready for a fresh binge? New shows and movies just dropped this week.",
+    "ml": "Ready ആകുന്നോ ഒരു പുതിയ binge‑ന്? ഈ ആഴ്ച Netflix, Prime, JioHotstar-ൽ പുതിയ ഷോകളും സിനിമകളും ഇറങ്ങി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "surprised teen",
+    "en": "But actually, it’s not just one platform – three big players are adding titles.",
+    "ml": "പക്ഷേ, അത്ര സിംപിൾ അല്ല – Netflix, Prime Video, JioHotstar എന്ന മൂന്ന് പ്ലാറ്റ്ഫോംമുകൾ എല്ലാം പുതിയ കണ്ടന്റുകൾ ചേർത്തു."
+   },
+   {
+    "title": "NETFLIX DROP",
+    "accent": "NETFLIX",
+    "query": "Netflix releases",
+    "en": "Netflix rolls out a new drama series and a blockbuster movie.",
+    "ml": "Netflix-ൽ ഒരു പുതിയ ഡ്രാമാ സീരീസ്, ഒരു ബ്ലോക്ക്ബസ്റ്റർ സിനിമ ചേർത്തു."
+   },
+   {
+    "title": "PRIME PICKS",
+    "accent": "PRIME",
+    "query": "Prime new",
+    "en": "Prime Video adds a teen thriller and a comedy special.",
+    "ml": "Prime Video-യിൽ ഒരു ടെൻ ത്രില്ലർ, ഒരു കോമഡി സ്പെഷ്യൽ ചേർത്തു."
+   },
+   {
+    "title": "JIOHOTSTAR HITS",
+    "accent": "JIOHOTSTAR",
+    "query": "JioHotstar releases",
+    "en": "JioHotstar brings a sports documentary and a rom‑com film.",
+    "ml": "JioHotstar-ൽ ഒരു സ്പോർട്സ് ഡോക്യുമെന്ററി, ഒരു റൊം‑കം സിനിമ ലഭ്യമാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers streaming",
+    "en": "So during the holidays, you’ve got fresh binge‑worthy content right at your fingertips.",
+    "ml": "അതിനാൽ അവധി കാലത്ത്, നിങ്ങളുടെ ഫോണിൽ തന്നെ പുതിയ binge‑worthy കണ്ടന്റ് ലഭിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

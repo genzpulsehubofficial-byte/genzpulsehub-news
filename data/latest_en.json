@@ -1,5 +1,195 @@
 [
  {
+  "id": "1e2dfe703a38",
+  "created": "2026-12-28T19:31:59+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObnBJUHk2QV9HUGI5Y3lwQy1jdzhXMXppZm11M0lNMS1KQjk3dEtOREkyS2RnSXBfa2p4Nkp5RmpSQWM2aWg0alYyajFaMWVub3laR2VJRXc4dGx4VkIxaFhWY01PUG9MY1Q3Y3VMeC1oOFlhZGlqZl9CbE9vN3F5VWVZbUt3SUtXZHFTcHRGXzdfMU5mVXBmby0zSi1VSmdFYUFlUVhMZGdSaExtX3FLN2tjX0pRMkhrRmpuek9OMGc2R2EyNi1HYU1TUjNud0I4TU5Xa2FxM0h5N1d2UHd6VGp30gHnAUFVX3lxTE5pcF9nZE1WMXBKa294ZGdEaE1GXzNxWnVhaGdjSmw0a1dFWVhURzBOREMyU0lMT1FucTNJdWd3TExBT0hQZ0JoQlc5QTViakg1aEpfSU0yVlJsY2JiVHlZUGdPRU9ta0FXVEpXaGZzaXdSZHhXN0dTamFlLXNzWGU2cXM4R2NnelhfMU9vZExBZzREWnJlc2V5b0lWaVFwTkhGeVM5UlcxZTNOVi02ODBYWDEtZ1Jyem9sMzhaNFBrTE5zY0tsbTZVWUZvV2Q5MmZXblVKUGgtTXRRWXhBMldpaGxvNzdsaw?oc=5",
+  "headline": "New Year OTT Lineup Hits Netflix, Prime, JioHotstar",
+  "hook": "Fresh shows and movies drop this week for your binge list.",
+  "what": "This week several new titles are premiering on Netflix, Prime Video and JioHotstar to celebrate the New Year. The platforms have added a mix of movies and series.",
+  "why": "Young viewers get fresh content to stream during holidays, so check the apps for the latest releases.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "NewYear",
+   "BingeWatch"
+  ],
+  "beats": {
+   "cover": "NEW YEAR BINGE ALERT",
+   "cover_accent": "BINGE",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "streaming icons",
+     "en": "Ready for a fresh binge? New shows and movies just dropped this week.",
+     "ml": "Ready ആകുന്നോ ഒരു പുതിയ binge‑ന്? ഈ ആഴ്ച Netflix, Prime, JioHotstar-ൽ പുതിയ ഷോകളും സിനിമകളും ഇറങ്ങി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, it’s not just one platform – three big players are adding titles.",
+     "ml": "പക്ഷേ, അത്ര സിംപിൾ അല്ല – Netflix, Prime Video, JioHotstar എന്ന മൂന്ന് പ്ലാറ്റ്ഫോംമുകൾ എല്ലാം പുതിയ കണ്ടന്റുകൾ ചേർത്തു."
+    },
+    {
+     "title": "NETFLIX DROP",
+     "accent": "NETFLIX",
+     "query": "Netflix releases",
+     "en": "Netflix rolls out a new drama series and a blockbuster movie.",
+     "ml": "Netflix-ൽ ഒരു പുതിയ ഡ്രാമാ സീരീസ്, ഒരു ബ്ലോക്ക്ബസ്റ്റർ സിനിമ ചേർത്തു."
+    },
+    {
+     "title": "PRIME PICKS",
+     "accent": "PRIME",
+     "query": "Prime new",
+     "en": "Prime Video adds a teen thriller and a comedy special.",
+     "ml": "Prime Video-യിൽ ഒരു ടെൻ ത്രില്ലർ, ഒരു കോമഡി സ്പെഷ്യൽ ചേർത്തു."
+    },
+    {
+     "title": "JIOHOTSTAR HITS",
+     "accent": "JIOHOTSTAR",
+     "query": "JioHotstar releases",
+     "en": "JioHotstar brings a sports documentary and a rom‑com film.",
+     "ml": "JioHotstar-ൽ ഒരു സ്പോർട്സ് ഡോക്യുമെന്ററി, ഒരു റൊം‑കം സിനിമ ലഭ്യമാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers streaming",
+     "en": "So during the holidays, you’ve got fresh binge‑worthy content right at your fingertips.",
+     "ml": "അതിനാൽ അവധി കാലത്ത്, നിങ്ങളുടെ ഫോണിൽ തന്നെ പുതിയ binge‑worthy കണ്ടന്റ് ലഭിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f6db5258f156",
+  "created": "2026-12-28T19:32:05+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricket World",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGtBYklOMVZudnRkLTM4elNmRmtYV2xoSWUxeWd2VFdNS1lSWHE2dFVSSl9OTzNGZ2szeEFXanU4ZVpwczZBMWdfam9yV2Y1Q0ktOHpsVExDRVpBT0cyRjBiYVVaWXhWOVVaMHU2RDdCLVF5VlRMZGQzaHdsWElad25RR0ttNG1RQnpXSlJGTmVZRVN5RThwZg?oc=5",
+  "headline": "Curran clinches win in Gabba thriller as BBL heats up",
+  "hook": "A last-ball finish decides the game and Bartlett is back.",
+  "what": "Australia’s Curran held his nerve to seal a victory on the final delivery at the Gabba. The upcoming Big Bash League match pits Brisbane Heat against Adelaide Strikers on Dec 28, with striker Bartlett returning to the lineup.",
+  "why": "Young fans should watch the clash for high‑octane cricket and see how a comeback player can impact the team.",
+  "tags": [
+   "cricket",
+   "BBL",
+   "Gabba",
+   "BrisbaneHeat",
+   "AdelaideStrikers"
+  ],
+  "beats": {
+   "cover": "LAST BALL FINISH DECIDES GAME",
+   "cover_accent": "LAST",
+   "beats": [
+    {
+     "title": "LAST BALL FINISH",
+     "accent": "LAST",
+     "query": "final ball cricket",
+     "en": "A last-ball finish decides the game.",
+     "ml": "ഒരു അവസാന ബാലത്തിൽ ഗെയിം തീരുമാനിക്കുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "BUT",
+     "query": "cricket stadium lights",
+     "en": "But actually, the win was sealed on the final delivery at the Gabba.",
+     "ml": "എന്നാൽ, വിജയം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ സ്റ്റീൽ ചെയ്തു."
+    },
+    {
+     "title": "CURRAN HOLDS NERVE",
+     "accent": "CURRAN",
+     "query": "final ball player",
+     "en": "Australia's Curran held his nerve. He sealed a victory on the final delivery at the Gabba.",
+     "ml": "ഓസ്ട്രേലിയയിലെ Curran ധൈര്യം ഉപയോഗിച്ചു. അദ്ദേഹം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ വിജയം സ്റ്റീൽ ചെയ്തു."
+    },
+    {
+     "title": "BBL CLASH DECEMBER 28",
+     "accent": "BBL",
+     "query": "cricket stadium",
+     "en": "The upcoming Big Bash League match pits Brisbane Heat against Adelaide Strikers on Dec 28. Striker Bartlett is returning to the lineup.",
+     "ml": "വരവിരുന്ന ബിഗ് ബാഷ് ലീഗ് മത്സരം ബ്രഞ്ചൺ ഹീറ്റിനെ ആഡൽഹോ സ്ട്രൈക്കറുമായി എത്തിപ്പിക്കുന്നു, Dec 28. സ്ട്രൈക്കർ Bartlett തിരിച്ചെത്തുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "WHY",
+     "query": "young cricket fans",
+     "en": "Young fans should watch the clash for high-octane cricket. See how a comeback player can impact the team.",
+     "ml": "യുവ ഫാണ്ടുകൾ ഈ ക്ലഷ്ഷിന് നേട്ടം കളിയ്ക്ക് കാണാൻ കാത്തിരിക്കണം. ഒരു കണ്ടുപിടുത്ത കളിക്കാരന് ടീമിന് സഹായിക്കാമെന്ന് നോക്കണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "80e986fe6f5c",
+  "created": "2026-12-28T19:42:26+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/iuml-unhappy-over-keralam-adgp-ajith-kumars-reinstatement/article71865211.ece",
+  "headline": "IUML protests ADGP Ajith Kumar’s reinstatement",
+  "hook": "Kerala’s top police chief is back, and a key party isn’t happy.",
+  "what": "The state’s ADGP Ajith Kumar has been reinstated. The Indian Union Muslim League (IUML) expressed unhappiness. Party leaders met the chief minister to convey their stance.",
+  "why": "It highlights political tension over police appointments in Kerala, showing how parties can influence law‑enforcement decisions. Young people should stay aware of state politics that affect governance.",
+  "tags": [
+   "Kerala",
+   "IUML",
+   "Police",
+   "Politics",
+   "ADGP"
+  ],
+  "beats": {
+   "cover": "POLICE REINSTATED, IUML REACTS!",
+   "cover_accent": "POLICE",
+   "beats": [
+    {
+     "title": "TOP POLICE BACK?",
+     "accent": "POLICE",
+     "query": "police chief office",
+     "en": "Kerala’s top police chief is back in action.",
+     "ml": "Kerala-yude top police chief munnil vechu thirichu vannu."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "political protest",
+     "en": "But the Indian Union Muslim League isn’t celebrating.",
+     "ml": "Pakshe Indian Union Muslim League ithu kandu santhoshikunnilla."
+    },
+    {
+     "title": "ADGP REINSTATED",
+     "accent": "ADGP",
+     "query": "official ceremony",
+     "en": "The ADGP, Ajith Kumar, has been officially reinstated.",
+     "ml": "ADGP Ajith Kumar official aayi reinstated aayi."
+    },
+    {
+     "title": "IUML'S RESPONSE",
+     "accent": "IUML'S",
+     "query": "party leaders meeting",
+     "en": "IUML leaders met the chief minister to voice their displeasure.",
+     "ml": "IUML leader-ukal chief minister-ney meet cheythu avarude asammatham paranju."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "young people discussion",
+     "en": "These tensions show how political parties can shape law‑enforcement, affecting everyday life for Kerala’s youth.",
+     "ml": "Ithoru tension nammalude daily life-ine affect cheyyum, karanam parties police appointments-ine shape cheyyunnu."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "de5baad1c6e4",
   "created": "2026-12-25T06:19:01+05:30",
   "category": "health",
@@ -2157,192 +2347,6 @@
      "query": "UPI app security",
      "en": "It's essential to be aware of such incidents and their impact on the tech industry.",
      "ml": "Ippol thanne awareness undakkanam, tech industry umma impact ennu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "4f3bbd9e49a7",
-  "created": "2026-12-17T23:34:30+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUm5pVEtYXzhBYWZubnV4ZmhLWlNKYTI5TXFBNFVMX2llaWQwMUJadXRjNjZ5X25rY1dJSm53YTJtZm9LVkpPbU10YlJQNUJNanlNckhfTEkxUG84WVJhVDFTX3EzLXFzbzZSbTZ1cU1VM05NSGNvNktYdUM5N2hQdk9IemNlQjZTQkc2cUJYNFFzd1hGTGlQMlhyMkZOdkNUVl9SQjI3VTdmRE5NZVJLeG5vOWxHWGZiUFpXbzlRQTBGVVQtNm96NmdUaWltM3M?oc=5",
-  "headline": "Three detained after attacking hospital staff in Wayanad",
-  "hook": "Violence in a hospital? Here's what happened in Wayanad.",
-  "what": "Police arrested three people for physically assaulting hospital staff and threatening the duty doctor at a Wayanad hospital. The incident took place inside the medical facility.",
-  "why": "Safety in medical centres matters for everyone, especially students who may need treatment. Report any harassment to authorities and promote respectful behavior.",
-  "tags": [
-   "Wayanad",
-   "HospitalSafety",
-   "Arrests",
-   "India"
-  ],
-  "beats": {
-   "cover": "WHY ATTACK A HOSPITAL?",
-   "cover_accent": "ATTACK",
-   "beats": [
-    {
-     "title": "HOSPITAL UNDER ATTACK?",
-     "accent": "ATTACK",
-     "query": "hospital corridor night",
-     "en": "Violence inside a hospital? That's exactly what just happened in Wayanad, Kerala.",
-     "ml": "ആശുപത്രിക്കുള്ളിൽ അക്രമം? അതു തന്നെയാണ് വയനാട്ടിൽ സംഭവിച്ചത്."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "Kerala hospital building",
-     "en": "But actually, the people attacked weren't patients. They were the staff who care for them, right inside the medical facility.",
-     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, ആക്രമിക്കപ്പെട്ടവർ രോഗികളല്ല. അവരെ പരിചരിക്കുന്ന staff ആണ്, ആശുപത്രിക്കുള്ളിൽ തന്നെ."
-    },
-    {
-     "title": "WHAT HAPPENED INSIDE",
-     "accent": "INSIDE",
-     "query": "hospital staff argument",
-     "en": "Three people physically assaulted the hospital staff. They even threatened the duty doctor on shift.",
-     "ml": "3 പേർ ആശുപത്രി staff-നെ ശാരീരികമായി ആക്രമിച്ചു. duty doctor-നെ ഭീഷണിപ്പെടുത്തുകയും ചെയ്തു."
-    },
-    {
-     "title": "POLICE ACT FAST",
-     "accent": "FAST",
-     "query": "police arrest suspect",
-     "en": "Police stepped in quickly. All three were detained for the assault.",
-     "ml": "പോലീസ് ഉടനെ ഇടപെട്ടു. ആക്രമണത്തിൽ ഉൾപ്പെട്ട 3 പേരെയും കസ്റ്റഡിയിലെടുത്തു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students hospital waiting",
-     "en": "Hospitals keep us safe at our weakest moments. If the staff there aren't safe, students who need treatment aren't either.",
-     "ml": "നമ്മൾ ഏറ്റവും ദുർബലരാകുമ്പോൾ നമ്മെ സംരക്ഷിക്കുന്നത് ആശുപത്രികളാണ്. അവിടുത്തെ staff സുരക്ഷിതരല്ലെങ്കിൽ, ചികിത്സ തേടുന്ന students ഉൾപ്പെടെ ആരും സുരക്ഷിതരല്ല."
-    },
-    {
-     "title": "SPEAK UP, STAY SAFE",
-     "accent": "SPEAK",
-     "query": "student phone call",
-     "en": "See harassment in a hospital? Report it to the authorities. Respect is what keeps hospitals safe for everyone.",
-     "ml": "ആശുപത്രിയിൽ ഉപദ്രവം കാണുന്നുവോ? അധികൃതരെ അറിയിക്കൂ. പരസ്പര ബഹുമാനമാണ് ആശുപത്രികളെ എല്ലാവർക്കും സുരക്ഷിതമാക്കുന്നത്."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "0b8eeaf369c4",
-  "created": "2026-12-17T23:38:38+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
-  "headline": "PM Modi Welcome Event Cancelled",
-  "hook": "A ceremony planned for the Prime Minister's return has been called off",
-  "what": "The Prime Minister is set to arrive at the IGI airport after a tour of four nations. A welcome ceremony was planned but has been cancelled. The tour saw India signing trade deals with several countries.",
-  "why": "The cancellation is due to a tragic incident in Bengal. Young Indians should be aware of current events that affect the nation.",
-  "tags": [
-   "PM Visit",
-   "Trade Deals",
-   "Bengal Tragedy"
-  ],
-  "beats": {
-   "cover": "WELCOME CEREMONY CANCELLED",
-   "cover_accent": "CANCELLED",
-   "beats": [
-    {
-     "title": "BIG WELCOME PLANNED",
-     "accent": "WELCOME",
-     "query": "airport arrival ceremony",
-     "en": "A grand ceremony was planned to welcome Prime Minister Modi back home. He's returning after a tour of 4 nations.",
-     "ml": "Prime Minister Modi yethra 4 rashtrangalude tour inte return cheyyunnu, avalkku swagatham ceremony ayirunnu plan cheythirunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cancelled event board",
-     "en": "But actually, the welcome ceremony has been called off. This decision was made due to a tragic incident in Bengal.",
-     "ml": "Pakshe, swagatham ceremony cancel cheythitundu, Bengal ile ullathu oru daurbhagya prasangathal alpam."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "Bengal news footage",
-     "en": "The Prime Minister's tour saw India signing trade deals with several countries. This is a significant achievement for our nation.",
-     "ml": "Prime Minister yude tour ile India ulla rashtrangal odethu trade deals sign cheythu, ithu deshathe ullathu oru mahatvapoorna sidhanam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students watching news",
-     "en": "As young Indians, it's essential to stay aware of current events that affect our nation. This helps us understand the bigger picture.",
-     "ml": "Namukke young Indians ennu, deshathe ullathu varttamana prasangangal ullathu arinjikkunnathu avashyam, ithu namkku deshathe ullathu vazhikku oru big picture manassilakkan anayathu."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "UPI news app",
-     "en": "Stay updated with the latest news and events through reputable sources. This will help you make informed decisions.",
-     "ml": "Reputable sources ulla latest news um varttamana prasangangal um UPI news app ulla update aakkunnu, ithu nammal informed decisions edukkunnu anayathu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "139ebb22bc19",
-  "created": "2026-12-17T23:39:19+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Hindustan Times",
-  "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdnRnUmVXSVlQUS13LW1BLV9rdlp5OUUyMVZsSWJOUUdoTThDbVExVXZGWFFPNUNCd215cGxnaGNfc3c4N2xRYTdwaXhrbzRYZk9ha3M0M2hHd0RpQlJaYzdNSHctQXh5QnlsLTJpemlrZ0I3LTYtRWgzcWZneFBTdzhsanM4ZER6YWZJbkxnZHFyc0M0dm9IN3lrZkItWWJzUUc4b3dabjhwRkI3TzEzNWpveVg4YmVnay1BV2p3d3JXRWJpMEtjODVBamRfclg0Z2Fpc2FxVHZGZW41M3E0VnZ1dWFKRXozd1hhbkQzUVBnVlAtXzNJbUFET2ZkRzVpclVJckp0bGdGTVZfVEpNQ1hnekVHelNKTGt0aHdsTVPSAaYCQVVfeXFMUHFHTzNTRVdEQm5QaS0wcTR2ZHFISms5UVpQVTZ3dmtMQWQ4OHZxWmdHTGZTZW9KVWxTVjFjWjRXT1JDT28wNFVwSV9wVFdjckJkVk96OVBJTWdTeUZ6d04wVEtSN1VUVjk3dlZoOXFoMnBuNk9ZQjU3Vy0zRVFHLTc1Y1IxTC1obzYtQWlwX2tnSmNLZHpwYVpVdjRWMk9ZaEtTeXdrUTRNT2NFX0hHNXNVWml2Y3VIc1pOajd3Wm1ySFpJVWFJSVREaXRZdk5RVnJkcjRzYzFyTU9VeWRvaG1KTzh3VU1lMzAwNXdtZ0Rhbmd0QVFWem5WeU1VdUdUTnd1NkF2blBZX0ZPc3F1Z1MzVmk5SVg5aGQxOGZCMXJBMjNpZWt3?oc=5",
-  "headline": "Avengers Doomsday Off To Strong Start",
-  "hook": "Marvel heroes take box office by storm despite mixed reviews",
-  "what": "The new Avengers movie has released and is performing well at the box office. It has seen a massive start in India, with a significant number of tickets sold. The film's pre-sales have also broken records in China.",
-  "why": "This matters to young Indians who are fans of the Marvel franchise and want to stay updated on the latest movies. They can catch the film in theaters now.",
-  "tags": [
-   "Avengers",
-   "Marvel",
-   "Movies",
-   "Box Office"
-  ],
-  "beats": {
-   "cover": "AVENGERS BOX OFFICE STORM",
-   "cover_accent": "BOX",
-   "beats": [
-    {
-     "title": "MARVEL HEROES RISE",
-     "accent": "HEROES",
-     "query": "Marvel heroes clips",
-     "en": "The new Avengers movie is taking the box office by storm, despite mixed reviews. It's a massive hit among fans!",
-     "ml": "Marvel heroes, box office il ethra valareyum, mixed reviews undayirikkum. Fans ikkede ethra hit aayirikkunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "movie tickets selling",
-     "en": "But actually, the film's success isn't a surprise, given its massive pre-sales in India and China. Tickets are selling out fast!",
-     "ml": "Pakshe, actually, film ithine success surprise alla, India, China ile pre-sales undayirikkunnu. Tickets ethra fast aayirikkunnu!"
-    },
-    {
-     "title": "RECORD BREAKING SALES",
-     "accent": "RECORD",
-     "query": "box office records",
-     "en": "The film's pre-sales have broken records in China, and it's seeing a massive start in India, with a significant number of tickets sold.",
-     "ml": "Film ile pre-sales China ile records break cheythittundu, India ile um ethra start aayirikkunnu, tickets ethra number undu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians watching movie",
-     "en": "This matters to young Indians who are fans of the Marvel franchise and want to stay updated on the latest movies.",
-     "ml": "Young Indians Marvel franchise ile fans aayal, latest movies ile update aayakkam undengil, ithu matter todu."
-    },
-    {
-     "title": "CATCH IT NOW",
-     "accent": "NOW",
-     "query": "movie theater",
-     "en": "They can catch the film in theaters now and be a part of the Marvel universe.",
-     "ml": "Theater il now film kanekkam, Marvel universe ile bhagavallabhavum undakkam."
     }
    ],
    "ml_ok": false

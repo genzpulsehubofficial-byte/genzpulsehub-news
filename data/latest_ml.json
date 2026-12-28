@@ -1,5 +1,180 @@
 [
  {
+  "id": "1e2dfe703a38",
+  "created": "2026-12-28T19:31:59+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "India Today",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObnBJUHk2QV9HUGI5Y3lwQy1jdzhXMXppZm11M0lNMS1KQjk3dEtOREkyS2RnSXBfa2p4Nkp5RmpSQWM2aWg0alYyajFaMWVub3laR2VJRXc4dGx4VkIxaFhWY01PUG9MY1Q3Y3VMeC1oOFlhZGlqZl9CbE9vN3F5VWVZbUt3SUtXZHFTcHRGXzdfMU5mVXBmby0zSi1VSmdFYUFlUVhMZGdSaExtX3FLN2tjX0pRMkhrRmpuek9OMGc2R2EyNi1HYU1TUjNud0I4TU5Xa2FxM0h5N1d2UHd6VGp30gHnAUFVX3lxTE5pcF9nZE1WMXBKa294ZGdEaE1GXzNxWnVhaGdjSmw0a1dFWVhURzBOREMyU0lMT1FucTNJdWd3TExBT0hQZ0JoQlc5QTViakg1aEpfSU0yVlJsY2JiVHlZUGdPRU9ta0FXVEpXaGZzaXdSZHhXN0dTamFlLXNzWGU2cXM4R2NnelhfMU9vZExBZzREWnJlc2V5b0lWaVFwTkhGeVM5UlcxZTNOVi02ODBYWDEtZ1Jyem9sMzhaNFBrTE5zY0tsbTZVWUZvV2Q5MmZXblVKUGgtTXRRWXhBMldpaGxvNzdsaw?oc=5",
+  "headline": "പുതുവത്സര OTT റിലീസുകൾ Netflix, Prime Video, JioHotstar-ൽ",
+  "hook": "ഈ ആഴ്ച നിങ്ങളുടെ പ്ലേലിസ്റ്റിൽ പുതിയ ഷോകളും സിനിമകളും ചേർക്കൂ.",
+  "what": "പുതുവത്സരത്തെ ആഘോഷിക്കാൻ Netflix, Prime Video, JioHotstar-ൽ ഈ ആഴ്ച പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങി. ഓരോ പ്ലാറ്റ്ഫോംയും വ്യത്യസ്ത തരത്തിലുള്ള ഉള്ളടക്കം ചേർത്തിട്ടുണ്ട്.",
+  "why": "ഹോളിഡേ സമയത്ത് പുതിയ കണ്ടന്റ് സ്റ്റ്രീം ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഇത് ഒരു അവസരമാണ്. ആപ്പുകൾ തുറന്ന് പുതിയ റിലീസുകൾ നോക്കൂ.",
+  "tags": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "പുതുവത്സരം",
+   "ബിംജ്വാച്ച്"
+  ],
+  "say": "ഈ ആഴ്ച നിങ്ങളുടെ പ്ലേലിസ്റ്റിൽ പുതിയ ഷോകളും സിനിമകളും ചേർക്കൂ. Netflix, Prime Video, JioHotstar-ൽ പുതുവത്സരത്തെ ആഘോഷിക്കാൻ പുതിയ സിനിമകളും സീരീസുകളും പുറത്തിറങ്ങി. ഓരോ പ്ലാറ്റ്ഫോംയും വ്യത്യസ്ത തരത്തിലുള്ള ഉള്ളടക്കം ചേർത്തിട്ടുണ്ട്. ഹോളിഡേ സമയത്ത് പുതിയ കണ്ടന്റ് സ്റ്റ്രീം ചെയ്യാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് ഇത് ഒരു അവസരമാണ്. ആപ്പുകൾ തുറന്ന് പുതിയ റിലീസുകൾ നോക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "Netflix",
+   "PrimeVideo",
+   "JioHotstar",
+   "NewYear",
+   "BingeWatch"
+  ],
+  "beats": {
+   "cover": "NEW YEAR BINGE ALERT",
+   "cover_accent": "BINGE",
+   "beats": [
+    {
+     "title": "WHAT'S NEW?",
+     "accent": "NEW",
+     "query": "streaming icons",
+     "en": "Ready for a fresh binge? New shows and movies just dropped this week.",
+     "ml": "Ready ആകുന്നോ ഒരു പുതിയ binge‑ന്? ഈ ആഴ്ച Netflix, Prime, JioHotstar-ൽ പുതിയ ഷോകളും സിനിമകളും ഇറങ്ങി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised teen",
+     "en": "But actually, it’s not just one platform – three big players are adding titles.",
+     "ml": "പക്ഷേ, അത്ര സിംപിൾ അല്ല – Netflix, Prime Video, JioHotstar എന്ന മൂന്ന് പ്ലാറ്റ്ഫോംമുകൾ എല്ലാം പുതിയ കണ്ടന്റുകൾ ചേർത്തു."
+    },
+    {
+     "title": "NETFLIX DROP",
+     "accent": "NETFLIX",
+     "query": "Netflix releases",
+     "en": "Netflix rolls out a new drama series and a blockbuster movie.",
+     "ml": "Netflix-ൽ ഒരു പുതിയ ഡ്രാമാ സീരീസ്, ഒരു ബ്ലോക്ക്ബസ്റ്റർ സിനിമ ചേർത്തു."
+    },
+    {
+     "title": "PRIME PICKS",
+     "accent": "PRIME",
+     "query": "Prime new",
+     "en": "Prime Video adds a teen thriller and a comedy special.",
+     "ml": "Prime Video-യിൽ ഒരു ടെൻ ത്രില്ലർ, ഒരു കോമഡി സ്പെഷ്യൽ ചേർത്തു."
+    },
+    {
+     "title": "JIOHOTSTAR HITS",
+     "accent": "JIOHOTSTAR",
+     "query": "JioHotstar releases",
+     "en": "JioHotstar brings a sports documentary and a rom‑com film.",
+     "ml": "JioHotstar-ൽ ഒരു സ്പോർട്സ് ഡോക്യുമെന്ററി, ഒരു റൊം‑കം സിനിമ ലഭ്യമാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers streaming",
+     "en": "So during the holidays, you’ve got fresh binge‑worthy content right at your fingertips.",
+     "ml": "അതിനാൽ അവധി കാലത്ത്, നിങ്ങളുടെ ഫോണിൽ തന്നെ പുതിയ binge‑worthy കണ്ടന്റ് ലഭിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "f6db5258f156",
+  "created": "2026-12-28T19:32:05+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricket World",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGtBYklOMVZudnRkLTM4elNmRmtYV2xoSWUxeWd2VFdNS1lSWHE2dFVSSl9OTzNGZ2szeEFXanU4ZVpwczZBMWdfam9yV2Y1Q0ktOHpsVExDRVpBT0cyRjBiYVVaWXhWOVVaMHU2RDdCLVF5VlRMZGQzaHdsWElad25RR0ttNG1RQnpXSlJGTmVZRVN5RThwZg?oc=5",
+  "headline": "കറൺ ഗബ്ബയിലെ അവസാന ബോൾ ത്രില്ലറിൽ ജയം ഉറപ്പിച്ചു",
+  "hook": "അവസാന ബോൾ ഫിനിഷ് ഗെയിം നിശ്ചയിച്ചു, Barrett തിരികെ വന്നു",
+  "what": "ഓസ്‌ട്രേലിയൻ കറൺ ഗബ്ബയിൽ അവസാന ഡെലിവറിയിൽ ശാന്തത പുലർത്തി വിജയം നേടി. വരാനിരിക്കുന്ന BBL 2026‑27 മാച്ചിൽ Brisbane Heat vs Adelaide Strikers ഡിസംബർ 28ന് കളിയാകും, Strikers‑ക്ക് Barrett തിരികെ ചേർക്കുന്നു.",
+  "why": "യുവജനങ്ങൾക്ക് ഉയർന്ന ഊർജ്ജമുള്ള ക്രിക്കറ്റ് കാണാൻ, ഒരു തിരിച്ചുവരവ് കളിക്കാരന്റെ സ്വാധീനം മനസ്സിലാക്കാൻ ഈ മത്സരം കാണണം.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "BBL",
+   "ഗബ്ബ",
+   "ബ്രിസ്ബേൺഹീറ്റ്",
+   "അഡിലൈഡ്‌സ്ട്രൈക്കേഴ്സ്"
+  ],
+  "say": "അവസാന ബോൾ ഫിനിഷ് ഗെയിം നിശ്ചയിച്ചു, Barrett തിരികെ വന്നു. ഓസ്‌ട്രേലിയൻ കറൺ ഗബ്ബയിൽ ശാന്തത പുലർത്തി ജയിച്ചു. വരാനിരിക്കുന്ന BBL 2026‑27 മാച്ചിൽ Brisbane Heat vs Adelaide Strikers ഡിസംബർ 28ന് കളിയാകും, Strikers‑ക്ക് Barrett തിരികെ ചേർക്കുന്നു. യുവജനങ്ങൾക്ക് ഉയർന്ന ഊർജ്ജമുള്ള ക്രിക്കറ്റ് കാണാൻ, ഒരു തിരിച്ചുവരവ് കളിക്കാരന്റെ സ്വാധീനം മനസ്സിലാക്കാൻ ഈ മത്സരം കാണണം.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "BBL",
+   "Gabba",
+   "BrisbaneHeat",
+   "AdelaideStrikers"
+  ],
+  "beats": {
+   "cover": "LAST BALL FINISH DECIDES GAME",
+   "cover_accent": "LAST",
+   "beats": [
+    {
+     "title": "LAST BALL FINISH",
+     "accent": "LAST",
+     "query": "final ball cricket",
+     "en": "A last-ball finish decides the game.",
+     "ml": "ഒരു അവസാന ബാലത്തിൽ ഗെയിം തീരുമാനിക്കുന്നു."
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "BUT",
+     "query": "cricket stadium lights",
+     "en": "But actually, the win was sealed on the final delivery at the Gabba.",
+     "ml": "എന്നാൽ, വിജയം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ സ്റ്റീൽ ചെയ്തു."
+    },
+    {
+     "title": "CURRAN HOLDS NERVE",
+     "accent": "CURRAN",
+     "query": "final ball player",
+     "en": "Australia's Curran held his nerve. He sealed a victory on the final delivery at the Gabba.",
+     "ml": "ഓസ്ട്രേലിയയിലെ Curran ധൈര്യം ഉപയോഗിച്ചു. അദ്ദേഹം Gabba ആറ്റത്തിലെ അവസാന ഡൽിവറിൽ വിജയം സ്റ്റീൽ ചെയ്തു."
+    },
+    {
+     "title": "BBL CLASH DECEMBER 28",
+     "accent": "BBL",
+     "query": "cricket stadium",
+     "en": "The upcoming Big Bash League match pits Brisbane Heat against Adelaide Strikers on Dec 28. Striker Bartlett is returning to the lineup.",
+     "ml": "വരവിരുന്ന ബിഗ് ബാഷ് ലീഗ് മത്സരം ബ്രഞ്ചൺ ഹീറ്റിനെ ആഡൽഹോ സ്ട്രൈക്കറുമായി എത്തിപ്പിക്കുന്നു, Dec 28. സ്ട്രൈക്കർ Bartlett തിരിച്ചെത്തുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "WHY",
+     "query": "young cricket fans",
+     "en": "Young fans should watch the clash for high-octane cricket. See how a comeback player can impact the team.",
+     "ml": "യുവ ഫാണ്ടുകൾ ഈ ക്ലഷ്ഷിന് നേട്ടം കളിയ്ക്ക് കാണാൻ കാത്തിരിക്കണം. ഒരു കണ്ടുപിടുത്ത കളിക്കാരന് ടീമിന് സഹായിക്കാമെന്ന് നോക്കണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "80e986fe6f5c",
+  "created": "2026-12-28T19:42:26+05:30",
+  "category": "kerala",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/iuml-unhappy-over-keralam-adgp-ajith-kumars-reinstatement/article71865211.ece",
+  "headline": "IUML ADGP അജിത് കുമാറിന്റെ പുനഃസ്ഥാപനത്തെതിരെ",
+  "hook": "കേരളത്തിലെ പ്രധാന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി, ഒരു വലിയ പാർട്ടി അസന്തോഷം പ്രകടിപ്പിച്ചു.",
+  "what": "സംസ്ഥാന ADGP അജിത് കുമാർ വീണ്ടും നിയമിതനായി. ഇന്ത്യൻ യൂണിയൻ മുസ്ലിം ലീഗ് (IUML) ഇതിനെക്കുറിച്ച് അസന്തോഷം പ്രകടിപ്പിച്ചു. പാർട്ടി നേതാക്കൾ ചീഫ് മിനിസ്ട്രിയുമായി ചർച്ച നടത്തി, തങ്ങളുടെ നിലപാട് അറിയിച്ചു.",
+  "why": "പോലീസ് നിയമനങ്ങളിൽ രാഷ്ട്രീയ തർക്കം കാണിക്കുന്നത് സംസ്ഥാന ഭരണത്തിൽ എങ്ങനെ സ്വാധീനം ചെലുത്തുന്നു എന്ന് വ്യക്തമാക്കുന്നു. യുവജനങ്ങൾ സംസ്ഥാന രാഷ്ട്രീയത്തെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുക.",
+  "tags": [
+   "കേരളം",
+   "IUML",
+   "പോലീസ്",
+   "രാഷ്ട്രീയം",
+   "ADGP"
+  ],
+  "say": "കേരളത്തിലെ പ്രധാന പോലീസ് ഉദ്യോഗസ്ഥൻ മടങ്ങി. IUML അജിത് കുമാറിന്റെ ADGP പുനഃസ്ഥാപനത്തെതിരെ ശക്തമായ അസന്തോഷം പ്രകടിപ്പിച്ചു. സംസ്ഥാന ADGP ആയി അജിത് കുമാർ വീണ്ടും നിയമിതനായി. IUML നേതാക്കൾ ചീഫ് മിനിസ്ട്രിയുമായി കൂടിക്കാഴ്ച നടത്തി, തങ്ങളുടെ നിലപാട് പറഞ്ഞു. ഇതു പോലീസിന്റെ നിയമനത്തിൽ രാഷ്ട്രീയ തർക്കം ഉണ്ടാകുന്നുവെന്ന് കാണിക്കുന്നു, സംസ്ഥാന ഭരണത്തിൽ ഇതിന് വലിയ സ്വാധീനം. അതിനാൽ, യുവജനങ്ങളേ, സംസ്ഥാന രാഷ്ട്രീയത്തെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "IUML",
+   "Police",
+   "Politics",
+   "ADGP"
+  ]
+ },
+ {
   "id": "de5baad1c6e4",
   "created": "2026-12-25T06:19:01+05:30",
   "category": "health",
@@ -1896,81 +2071,5 @@
    ],
    "ml_ok": true
   }
- },
- {
-  "id": "0b8eeaf369c4",
-  "created": "2026-12-17T23:38:38+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
-  "headline": "പ്രധാനമന്ത്രി മോദിയുടെ സ്വീകരണ ചടങ്ങ് റദ്ദാക്കി",
-  "hook": "പ്രധാനമന്ത്രിയുടെ തിരിച്ചെത്തിനുള്ള ചടങ്ങ് റദ്ദാക്കി",
-  "what": "4 രാജ്യങ്ങളുടെ പര്യടനത്തിന് ശേഷം ഐജിഐ വിമാനത്താവളത്തിൽ പ്രധാനമന്ത്രി എത്തിച്ചേരും. ഒരു സ്വീകരണ ചടങ്ങ് നടത്താൻ തീരുമാനിച്ചിരുന്നു, എന്നാൽ അത് റദ്ദാക്കി. പര്യടനത്തിൽ ഇന്ത്യ 10 രാജ്യങ്ങളുമായി വ്യാപാര കരാറുകൾ ഒപ്പിട്ടു.",
-  "why": "ബംഗാൾ ദുരന്തത്തെ തുടർന്നാണ് ചടങ്ങ് റദ്ദാക്കിയത്. രാജ്യത്തെ ബാധിക്കുന്ന സംഭവവികാസങ്ങളെക്കുറിച്ച് യുവ ഇന്ത്യക്കാർക്ക് അറിയേണ്ടതുണ്ട്.",
-  "tags": [
-   "പ്രധാനമന്ത്രി സന്ദർശനം",
-   "വ്യാപാര കരാറുകൾ",
-   "ബംഗാൾ ദുരന്തം"
-  ],
-  "say": "പ്രധാനമന്ത്രി മോദി ഇപ്പോൾ നാല് രാജ്യങ്ങളുടെ പര്യടനത്തിൽ നിന്ന് തിരിച്ചെത്തുകയാണ്. ഐജിഐ വിമാനത്താവളത്തിൽ അദ്ദേഹത്തെ സ്വീകരിക്കാൻ ഒരു ചടങ്ങ് നടത്താൻ തീരുമാനിച്ചിരുന്നു. പക്ഷേ, ബംഗാൾ ദുരന്തത്തെ തുടർന്ന് അത് റദ്ദാക്കി. പര്യടനത്തിൽ ഇന്ത്യ മറ്റ് രാജ്യങ്ങളുമായി വ്യാപാര കരാറുകൾ ഒപ്പിട്ടു, ഇത് ഇന്ത്യയ്ക്ക് ഗുണം ചെയ്യും. ഇത്തരം സംഭവവികാസങ്ങളെക്കുറിച്ച് നമുക്ക് അറിയാം.",
-  "ok": true,
-  "tags_en": [
-   "PM Visit",
-   "Trade Deals",
-   "Bengal Tragedy"
-  ]
- },
- {
-  "id": "139ebb22bc19",
-  "created": "2026-12-17T23:39:19+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Hindustan Times",
-  "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdnRnUmVXSVlQUS13LW1BLV9rdlp5OUUyMVZsSWJOUUdoTThDbVExVXZGWFFPNUNCd215cGxnaGNfc3c4N2xRYTdwaXhrbzRYZk9ha3M0M2hHd0RpQlJaYzdNSHctQXh5QnlsLTJpemlrZ0I3LTYtRWgzcWZneFBTdzhsanM4ZER6YWZJbkxnZHFyc0M0dm9IN3lrZkItWWJzUUc4b3dabjhwRkI3TzEzNWpveVg4YmVnay1BV2p3d3JXRWJpMEtjODVBamRfclg0Z2Fpc2FxVHZGZW41M3E0VnZ1dWFKRXozd1hhbkQzUVBnVlAtXzNJbUFET2ZkRzVpclVJckp0bGdGTVZfVEpNQ1hnekVHelNKTGt0aHdsTVPSAaYCQVVfeXFMUHFHTzNTRVdEQm5QaS0wcTR2ZHFISms5UVpQVTZ3dmtMQWQ4OHZxWmdHTGZTZW9KVWxTVjFjWjRXT1JDT28wNFVwSV9wVFdjckJkVk96OVBJTWdTeUZ6d04wVEtSN1VUVjk3dlZoOXFoMnBuNk9ZQjU3Vy0zRVFHLTc1Y1IxTC1obzYtQWlwX2tnSmNLZHpwYVpVdjRWMk9ZaEtTeXdrUTRNT2NFX0hHNXNVWml2Y3VIc1pOajd3Wm1ySFpJVWFJSVREaXRZdk5RVnJkcjRzYzFyTU9VeWRvaG1KTzh3VU1lMzAwNXdtZ0Rhbmd0QVFWem5WeU1VdUdUTnd1NkF2blBZX0ZPc3F1Z1MzVmk5SVg5aGQxOGZCMXJBMjNpZWt3?oc=5",
-  "headline": "അവഞ്ചേഴ്സ് ഡൂംസ്ഡേ ശക്തമായ തുടക്കം കുറിച്ചു",
-  "hook": "മിക്സഡ് അവലോകനങ്ങളെ തോൽപ്പിച്ച് മാർവൽ ഹീറോകൾ ബോക്സ് ഓഫീസ് പിടിച്ചെടുത്തു",
-  "what": "പുതിയ അവഞ്ചേഴ്സ് സിനിമ ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുകയും ബോക്സ് ഓഫീസിൽ മികച്ച പ്രകടനം കാഴ്ചവയ്ക്കുകയും ചെയ്യുന്നു. ഇന്ത്യയിൽ ഗണ്യമായ എണ്ണം ടിക്കറ്റുകൾ വിറ്റഴിക്കപ്പെട്ടിട്ടുണ്ട്. ചൈനയിലെ പ്രീ-സെയിൽ റെക്കോർഡുകളും ഈ സിനിമ തകർത്തിരിക്കുന്നു.",
-  "why": "മാർവൽ ഫ്രാൻചൈസിയുടെ ആരാധകരായ യുവ ഇന്ത്യക്കാർക്ക് ഇത് പ്രസക്തമാണ്, അവർക്ക് പുതിയ സിനിമകളെക്കുറിച്ച് അറിയേണ്ടതുണ്ട്. അവർക്ക് ഇപ്പോൾ തിയേറ്ററുകളിൽ സിനിമ കാണാം.",
-  "tags": [
-   "അവഞ്ചേഴ്സ്",
-   "മാർവൽ",
-   "സിനിമ",
-   "ബോക്സ് ഓഫീസ്"
-  ],
-  "say": "പുതിയ അവഞ്ചേഴ്സ് സിനിമ ഇറങ്ങിയിരിക്കുന്നു. ബോക്സ് ഓഫീസിൽ മികച്ച പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. ഇന്ത്യയിൽ ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിക്കപ്പെട്ടിട്ടുണ്ട്. ചൈനയിലെ പ്രീ-സെയിൽ റെക്കോർഡുകളും തകർന്നിരിക്കുന്നു. മാർവൽ ആരാധകർക്ക് ഇത് പ്രസക്തമാണ്. അവർക്ക് പുതിയ സിനിമകളെക്കുറിച്ച് അറിയേണ്ടതുണ്ട്. ഇപ്പോൾ തിയേറ്ററുകളിൽ സിനിമ കാണാം.",
-  "ok": true,
-  "tags_en": [
-   "Avengers",
-   "Marvel",
-   "Movies",
-   "Box Office"
-  ]
- },
- {
-  "id": "355dfd62eabc",
-  "created": "2026-12-17T23:40:32+05:30",
-  "category": "kerala",
-  "breaking": false,
-  "source": "Onmanorama",
-  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1rZ21kbzBZcHFfZHdhSU9KOG5vS1lfQkZfVm5PQzVWdDJuc3NMSHQ3RnpSZEFkUndod211dHpnaWhiQ0dRdGFmUndGcHo1M3hHdHdKTjN2WTRCRzdIWTV6aXFESmEtdHRIV2JzdE52aFptcTBTYnh4RkZySV82ZlQtNHk3SXprZUo1UFZmWWtGcGM5MHlsNXBwY01KenRsUzBjOXF5VndNNXhmSWFfU2RxVkpyNU1SVGkw?oc=5",
-  "headline": "ശബരിമല തിരക്ക് വർദ്ധിച്ചു",
-  "hook": "ആയിരക്കണക്കിന് പേർ ശബരിമലയിൽ, പൊലീസ് അമർത്തുന്നത് പ്രയാസകരം",
-  "what": "ശബരിമല സന്ദർശിക്കുന്ന തീർത്ഥാടകരുടെ എണ്ണം ഗണ്യമായി വർദ്ധിച്ചതിനാൽ നീണ്ട ക്യൂകൾ ഉണ്ടായി. ജനക്കൂട്ടത്തെ കൈകാര്യം ചെയ്യാൻ പൊലീസ് പ്രവർത്തിക്കുന്നു. അധികാരികൾക്ക് സാഹചര്യം വെല്ലുവിളിയാണ്.",
-  "why": "ശബരിമല സന്ദർശിക്കാൻ ആഗ്രഹിക്കുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഇത് സ്വാധീനം ചെലുത്തുന്നു, അവർക്ക് വലിയ ജനക്കൂട്ടത്തിനും സാധ്യമായ താമസത്തിനും തയ്യാറെടുക്കണം. സുരക്ഷിതവും സുഗമവുമായ അനുഭവത്തിനായി പൊലീസ് നിർദ്ദേശങ്ങൾ പാലിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "tags": [
-   "ശബരിമല",
-   "തീർത്ഥാടനം",
-   "ജനക്കൂട്ട നിയന്ത്രണം",
-   "കേരളം"
-  ],
-  "say": "ശബരിമലയിൽ ഇപ്പോൾ വളരെ തിരക്ക്. ആയിരക്കണക്കിന് ആളുകൾ അവിടെയെത്തിയിരിക്കുന്നു. പൊലീസ് ജനക്കൂട്ടത്തെ കൈകാര്യം ചെയ്യാൻ ശ്രമിക്കുന്നു. എന്നാൽ അത് വളരെ പ്രയാസകരമാണ്. നിങ്ങൾക്ക് ശബരിമല സന്ദ൰ശിക്കാൻ താല്പര്യമുണ്ടെങ്കിൽ, വലിയ ജനക്കൂട്ടത്തിനും സാധ്യമായ താമസത്തിനും തയ്യാറെടുക്കണം. പൊലീസ് നിർദ്ദേശങ്ങൾ പാലിക്കുന്നത് സുരക്ഷിതവും സുഗമവുമായ അനുഭവത്തിനായി പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "Sabarimala",
-   "pilgrimage",
-   "crowd control",
-   "Kerala"
-  ]
  }
 ]
