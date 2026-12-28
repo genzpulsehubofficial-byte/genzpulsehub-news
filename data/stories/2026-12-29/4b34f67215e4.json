@@ -1,0 +1,88 @@
+{
+ "id": "4b34f67215e4",
+ "created": "2026-12-29T05:21:13+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/bjp-jd-s-allege-karnataka-congress-mlas-to-get-double-funds-of-opposition-12523977#publisher=newsstand",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "BJP, JD(S) claim Karnataka Congress MLAs get double funds",
+  "hook": "Are Congress lawmakers getting extra cash? Parties say yes.",
+  "what": "The BJP and Janata Dal (Secular) have accused Karnataka Congress legislators of receiving double the opposition funds. JD(S) also questioned whether D K Shivakumar functions as the state chief minister or only for Congress MLAs.",
+  "why": "If true, it raises concerns about political funding transparency, which can affect governance and services that matter to young people.",
+  "tags": [
+   "Karnataka",
+   "Congress",
+   "Funding",
+   "Politics",
+   "Youth"
+  ]
+ },
+ "ml": {
+  "headline": "BJP, JD(S) പറയുന്നു കര്‍ണാടക കോൺഗ്രസ് എംഎൽഎകള്‍ക്ക് ഇരട്ട ഫണ്ടുകൾ",
+  "hook": "കോൺഗ്രസ് നിയമസഭാംഗങ്ങള്‍ക്ക് അധിക പണം? പാർട്ടികള്‍ പറയുന്നു അതെ.",
+  "what": "ബിജെപി, ജെഡി(എസ്) എന്നിവർ കര്‍ണാടക കോൺഗ്രസ് എംഎൽഎകള്‍ക്ക് പ്രതിപക്ഷ ഫണ്ടുകളുടെ ഇരട്ടം ലഭിക്കുന്നുവെന്ന് ആരോപിച്ചു. ജെഡി(എസ്) ഡി. കെ. ശിവകുമാർ സംസ്ഥാനമുഖ്യമന്ത്രിയാണോ, കോൺഗ്രസ് എംഎൽഎകളുടെ നേതാവാണോ എന്നും ചോദിച്ചു.",
+  "why": "ഇത് സത്യമായാല്‍, രാഷ്ട്രീയ ധനവിതരണത്തിന്റെ സുതാര്യതയില്‍ ചോദ്യങ്ങള്‍ ഉയരും, യുവജനങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും ഇത് സ്വാധീനം ചെലുത്തും.",
+  "tags": [
+   "Karnataka",
+   "Congress",
+   "Funding",
+   "Politics",
+   "Youth"
+  ],
+  "say": "കോൺഗ്രസ് നിയമസഭാംഗങ്ങള്‍ക്ക് അധിക പണം? പാർട്ടികള്‍ പറയുന്നു അതെ. ബിജെപി, ജെഡി(എസ്) എന്നിവർ കര്‍ണാടക കോൺഗ്രസ് എംഎൽഎകള്‍ക്ക് പ്രതിപക്ഷ ഫണ്ടുകളുടെ ഇരട്ടം ലഭിക്കുന്നുവെന്ന് ആരോപിച്ചു. ജെഡി(എസ്) ഡി. കെ. ശിവകുമാർ സംസ്ഥാനമുഖ്യമന്ത്രിയാണോ, കോൺഗ്രസ് എംഎൽഎകളുടെ നേതാവാണോ എന്നും ചോദിച്ചു. ഇത് സത്യമായാല്‍, രാഷ്ട്രീയ ധനവിതരണത്തിന്റെ സുതാര്യതയില്‍ ചോദ്യങ്ങള്‍ ഉയരും, യുവജനങ്ങളുടെ ജീവിതത്തെ ബാധിക്കുന്ന നയങ്ങളിലേക്കും ഇത് സ്വാധീനം ചെലുത്തും.",
+  "ok": true,
+  "tags_en": [
+   "Karnataka",
+   "Congress",
+   "Funding",
+   "Politics",
+   "Youth"
+  ]
+ },
+ "beats": {
+  "cover": "KARNATAKA'S SECRET CASH",
+  "cover_accent": "CASH",
+  "beats": [
+   {
+    "title": "DOUBLE CASH CLAIM?",
+    "accent": "CASH",
+    "query": "politicians handshake money",
+    "en": "Are Congress lawmakers in Karnataka getting double the opposition funds?",
+    "ml": "Karnataka‑il Congress MLA‑marude kittunna cash double aanu ennu vicharikkunnundo?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "newsroom debate",
+    "en": "The BJP and JD(S) say they’ve seen evidence of extra cash flowing to Congress MLAs.",
+    "ml": "BJP-um JD(S)-um paranjathu, avar evidences kaanichu Congress MLA‑marude extra cash kittiyathennu."
+   },
+   {
+    "title": "OPPOSITION FUNDING",
+    "accent": "FUNDING",
+    "query": "money transfer graphics",
+    "en": "They allege the funds are twice what other parties receive, suggesting a hidden cash stream.",
+    "ml": "Avarkku vishwasam, opposition‑inu kittunna funds‑inu double amount aanu ivarude fund, athu oru secret cash stream aanu."
+   },
+   {
+    "title": "SHIVAKUMAR ROLE?",
+    "accent": "SHIVAKUMAR",
+    "query": "politician speaking",
+    "en": "JD(S) also asked if D K Shivakumar is acting as the state chief minister or just a patron for Congress legislators.",
+    "ml": "JD(S) chothichu, D K Shivakumar state chief minister aayi work cheyyunnundo, allenkil Congress MLA‑marude patron mathram aayi?"
+   },
+   {
+    "title": "TRANSPARENCY MATTERS",
+    "accent": "TRANSPARENCY",
+    "query": "young people protest",
+    "en": "If true, opaque funding could skew policies that affect schools, jobs, and tech opportunities for Indian teens.",
+    "ml": "Ithu sathyam aanel, funding‑ile transparency illaatha kaaranam policies‑il impact varum – school, jobs, tech opportunities ellam nammalude future‑ne affect cheyyum."
+   }
+  ],
+  "ml_ok": false
+ }
+}

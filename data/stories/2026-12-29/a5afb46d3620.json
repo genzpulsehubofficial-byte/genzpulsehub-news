@@ -1,0 +1,88 @@
+{
+ "id": "a5afb46d3620",
+ "created": "2026-12-29T05:27:06+05:30",
+ "category": "tech",
+ "region": "world",
+ "breaking": false,
+ "source": "TechCrunch",
+ "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "AI pressures junior coders, boosts construction jobs and cyber‑security demand",
+  "hook": "Your next career move could be shaped by AI’s shifting job map.",
+  "what": "AI hasn’t caused a mass layoff yet, but it’s tightening chances for entry‑level programmers. At the same time, AI is spawning new roles in building and maintaining AI systems, and may raise demand for cybersecurity specialists.",
+  "why": "For Gen Z, this means looking beyond basic coding and adding AI‑model or security skills to stay relevant in the job market.",
+  "tags": [
+   "AIjobs",
+   "coding",
+   "cybersecurity",
+   "techcareers",
+   "futurework"
+  ]
+ },
+ "ml": {
+  "headline": "AI ജൂനിയർ കോഡർമാരെ സമ്മർദിക്കുന്നു, കൺസ്ട്രക്ഷൻ ജോലികളും സൈബർ സുരക്ഷയും വർധിപ്പിക്കുന്നു",
+  "hook": "AIയുടെ ജോലി മാറ്റം നിങ്ങളുടെ കരിയർ തിരഞ്ഞെടുപ്പിനെ സ്വാധീനിക്കാം.",
+  "what": "AI ഇതുവരെ വലിയ തൊഴിലില്ലായ്മ സൃഷ്ടിച്ചിട്ടില്ല, പക്ഷേ എൻട്രി‑ലെവൽ പ്രോഗ്രാമർമാർക്ക് അവസരങ്ങൾ കുറയുന്നു. അതേ സമയം AI സിസ്റ്റം നിർമ്മാണം, പരിപാലനം എന്നിവയിൽ പുതിയ ജോലികൾ വരുന്നു, സൈബർ സുരക്ഷാ വിദഗ്ധരുടെ ആവശ്യം കൂടി ഉയരാൻ സാധ്യതയുണ്ട്.",
+  "why": "Gen Z-ക്ക് AI മോഡൽ നിർമ്മാണം, സൈബർ ഡിഫൻസ് പോലുള്ള കഴിവുകൾ പഠിക്കാൻ പ്രോത്സാഹനം നൽകണം, അടിസ്ഥാന കോഡിംഗ് മാത്രം മതിയാകില്ല; കൂടുതൽ നൈപുണ്യങ്ങൾ കൈവരിക്കുക.",
+  "tags": [
+   "AIjobs",
+   "coding",
+   "cybersecurity",
+   "techcareers",
+   "futurework"
+  ],
+  "say": "AI ജോലി മാറ്റം വരുത്തുകയാണ്, അത് നിങ്ങളുടെ കരിയർ തിരഞ്ഞെടുപ്പിനെ സ്വാധീനിക്കും. AI ഇതുവരെ വലിയ തൊഴിലില്ലായ്മ സൃഷ്ടിച്ചിട്ടില്ല. പക്ഷേ എൻട്രി‑ലെവൽ പ്രോഗ്രാമർമാർക്ക് അവസരങ്ങൾ കുറയുന്നു. അതേ സമയം AI സിസ്റ്റം നിർമ്മാണം, പരിപാലനം എന്നിവയിൽ പുതിയ ജോലികൾ വരുന്നു. സൈബർ സുരക്ഷാ വിദഗ്ധരുടെ ആവശ്യം കൂടി ഉയരും. Gen Z-ക്ക് AI മോഡൽ നിർമ്മാണം, സൈബർ ഡിഫൻസ് പോലുള്ള കഴിവുകൾ പഠിക്കാൻ പ്രോത്സാഹനം വേണം. അടിസ്ഥാന കോഡിംഗ് മാത്രം മതിയാകില്ല. കൂടുതൽ നൈപുണ്യങ്ങൾ കൈവരിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "AIjobs",
+   "coding",
+   "cybersecurity",
+   "techcareers",
+   "futurework"
+  ]
+ },
+ "beats": {
+  "cover": "AI IS REWRITING CAREERS",
+  "cover_accent": "AI",
+  "beats": [
+   {
+    "title": "AI REWRITES JOBS?",
+    "accent": "AI",
+    "query": "teenagers smartphone",
+    "en": "Ever wondered if AI could change the job you’ll get after school?",
+    "ml": "നിങ്ങൾക്കു ചിന്തിച്ചിട്ടുണ്ടോ, AI നിങ്ങളുടെ സ്കൂൾ കഴിഞ്ഞു കിട്ടുന്ന ജോലി മാറ്റുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "computer code closeup",
+    "en": "It’s not firing programmers out, but it’s making entry‑level coding jobs harder to land.",
+    "ml": "പ്രോഗ്രാമർമാർക്ക് ജോലി നഷ്ടമാകുന്നില്ല, പക്ഷേ എൻട്രി‑ലെവൽ കോഡിംഗ് ജോലികൾ നേടാൻ കൂടുതൽ പ്രയാസം വരുന്നു."
+   },
+   {
+    "title": "NEW AI BUILDER ROLES",
+    "accent": "AI",
+    "query": "construction site AI",
+    "en": "At the same time, AI is creating whole new careers – from training models to keeping the AI infrastructure running.",
+    "ml": "അതേ സമയം, AI മോഡലുകൾ ട്രെയിൻ ചെയ്യുന്നതും, AI ഇൻഫ്രാസ്ട്രക്ചർ പരിപാലിക്കുന്നതും പോലുള്ള പുതിയ കരിയറുകൾ ഉണ്ടാക്കുന്നു."
+   },
+   {
+    "title": "CYBERSECURITY BOOST",
+    "accent": "CYBERSECURITY",
+    "query": "cyber security monitor",
+    "en": "And because AI can be a target, companies are hunting for more cybersecurity specialists.",
+    "ml": "AI ഒരു ലക്ഷ്യമായി മാറുന്നതിനാൽ, കമ്പനികൾ കൂടുതൽ സൈബർസെക്യൂരിറ്റി വിദഗ്ധരെ തേടുന്നു."
+   },
+   {
+    "title": "STAY RELEVANT",
+    "accent": "RELEVANT",
+    "query": "students learning laptop",
+    "en": "So for Gen Z, learning just code isn’t enough – add AI‑model or security skills to stay ahead.",
+    "ml": "അതുകൊണ്ട് Gen Z-ക്കായി, വെറും കോഡ് പഠിക്കുന്നത് മതിയാകില്ല – AI മോഡൽ അല്ലെങ്കിൽ സുരക്ഷാ സ്കിൽസ് ചേർത്ത് മുന്നേറൂ."
+   }
+  ],
+  "ml_ok": true
+ }
+}

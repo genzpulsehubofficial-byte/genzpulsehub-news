@@ -1,0 +1,85 @@
+{
+ "id": "8669fb41d59c",
+ "created": "2026-12-29T05:21:17+05:30",
+ "category": "entertainment",
+ "region": "kl",
+ "breaking": false,
+ "source": "Sacnilk",
+ "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGFOUmFtMjhjbGgydEpZcjQ2Tk9EeEgtLVdMQllJbW5Oa2FVZGpwZnlGeUY2UEFLSUJNRXdtdmFOcTc1M29UWUxUTHhDaGFjMU45NF9FTUNzVlNCZnJWV01TX2JNc3VaLXJicEhZd2RNdXNZVlRXNjVmcVduVE4tcGpxZWY5MWs?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Athimanoharam's Day 6 Box Office Figures Released",
+  "hook": "Check how the film performed after a week in theatres.",
+  "what": "The movie Athimanoharam posted its box office numbers for the sixth day. The figures were reported by Sacnilk.",
+  "why": "Seeing its earnings helps young viewers decide if they want to watch it now.",
+  "tags": [
+   "Athimanoharam",
+   "BoxOffice",
+   "Movies",
+   "Entertainment"
+  ]
+ },
+ "ml": {
+  "headline": "Athimanoharam-ന്റെ ആറാം ദിവസം ബോക്സ് ഓഫീസ് കണക്ക് പുറത്തുവിട്ടു",
+  "hook": "ഒരു ആഴ്ച കഴിഞ്ഞു, Athimanoharam എങ്ങനെയെന്ന് നോക്കാം.",
+  "what": "Sacnilk റിപ്പോർട്ട് പ്രകാരം, സിനിമയുടെ ആറാം ദിവസത്തെ ബോക്സ് ഓഫീസ് കണക്ക് പുറത്തുവിട്ടു.",
+  "why": "ഇത് സിനിമ കാണാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് തീരുമാനിക്കാൻ സഹായിക്കും.",
+  "tags": [
+   "Athimanoharam",
+   "BoxOffice",
+   "Movies",
+   "Entertainment"
+  ],
+  "say": "ഒരു ആഴ്ച കഴിഞ്ഞു, Athimanoharam എങ്ങനെയെന്ന് നോക്കാം. Sacnilk റിപ്പോർട്ട് പ്രകാരം, സിനിമയുടെ ആറാം ദിവസത്തെ ബോക്സ് ഓഫീസ് കണക്ക് പുറത്തുവിട്ടു. ഇത് കാണാൻ ആഗ്രഹിക്കുന്ന യുവാക്കൾക്ക് തീരുമാനിക്കാൻ സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "Athimanoharam",
+   "BoxOffice",
+   "Movies",
+   "Entertainment"
+  ]
+ },
+ "beats": {
+  "cover": "DAY 6 BOX OFFICE FIGURES",
+  "cover_accent": "DAY",
+  "beats": [
+   {
+    "title": "AFTER A WEEK?",
+    "accent": "AFTER",
+    "query": "film theatre",
+    "en": "After a week in theatres, how did the film perform?",
+    "ml": "തിരയ്ക്കുന്ന സ്ഥലത്ത് ഒരു ആഴ്ച കഴിഞ്ഞു, ചലച്ചിത്രം എങ്ങനെ പ്രകടിച്ചു?"
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "BUT",
+    "query": "news desk",
+    "en": "But actually, the figures are for Day 6, not just after a week.",
+    "ml": "എന്നാൽ, ഫരണ്ടുകൾ ദിവസം 6 ആണ്, ആകയ്ക്ക് ശക്തി കിട്ടിയില്ല."
+   },
+   {
+    "title": "DAY 6 NUMBERS",
+    "accent": "DAY",
+    "query": "box office screen",
+    "en": "Athimanoharam posted its box office numbers for the sixth day.",
+    "ml": "Athimanoharam ദിവസം 6 ബോക്സ് ഓഫീസ് ഫരണ്ടുകൾ പ്രസിദ്ധീകരിച്ചു."
+   },
+   {
+    "title": "REPORTED BY SACNILK",
+    "accent": "SACNILK",
+    "query": "news agency",
+    "en": "The figures were reported by Sacnilk.",
+    "ml": "ഈ ഫരണ്ടുകൾ Sacnilk ആണ് പ്രസിദ്ധീകരിച്ചത്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "WHY",
+    "query": "students decision",
+    "en": "Seeing its earnings helps young viewers decide if they want to watch it now.",
+    "ml": "വരുമാനം കാണുമ്പോൾ, ഇളയവർ ഇപ്പോൾ കാണണം എന്ന് തീരുമാനിക്കാൻ സഹായിക്കുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

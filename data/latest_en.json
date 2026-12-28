@@ -1,5 +1,247 @@
 [
  {
+  "id": "f37d34e56dcf",
+  "created": "2026-12-29T05:19:57+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Rediff.com",
+  "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbVhqbm9JeWdSbVZncGQ2d0U3WFNVR0ozQlRWTWdsZTJPSVA3SEd0Z1lta0pwa09xVE1jbzdlSzVBMUhfS2F2QzBHRlFBRU80c2dWN0FWRXpJMWc2aTk1NWs4TFNmTnRaRmhnU3dKWGk4WXpJYXM4UUtXZnhOeWNMRkJxb2J2bzN1ckZEWXQ5cEJmUEt3VHYwQThNN3MyLVJCZnBJNFZYOEwzXzRTbGFsNlNrVnpvdDc2TExpWVZ1N3FiYTV3dVFhaHlSeG44X0dYXzRr0gHYAUFVX3lxTE85cjUzM3ludTlzbGJ6enBYZ2ZMN0xjY09UcVE3Y2xxM1FfdWZ3ZUZJa0toakRNaDJYX21nRUhfLXZJUEVUeEFkRndIYXRYeWY3M2NxRVFpcmlNdkw5UUgzanFXejRGM0FKTG9uMXFWVU1uNW0wbUYyOFNfeURHQkxZMzRQN2lXOVdxYUJfQ0FsWDd6RUNjYXJXZ0VjX1otcTgxRzJ6WWJLb2pfQ2ZHcFdlQmhqM1FlYXQxX2dLc1FfQVZsSHNGeUZLSnZoNUQ0MVV2V2xBcm5UUQ?oc=5",
+  "headline": "Harsha Bhogle Reacts To Gautam Gambhir’s Commentator Jibe",
+  "hook": "Cricket commentator Harsha Bhogle has finally addressed Gautam Gambhir's sharp remark.",
+  "what": "Harsha Bhogle addressed Gautam Gambhir's comment about analysts who have never held a cricket bat. Bhogle mentioned that he was just collateral damage, stating Gambhir was likely targeting someone else. He added that he has known Gambhir for twenty years and is also acquainted with his family.",
+  "why": "It clears the air on recent debate among Indian cricket fans regarding commentator critiques.",
+  "tags": [
+   "cricket",
+   "harshabhogle",
+   "gautamgambhir",
+   "teamindia"
+  ],
+  "beats": {
+   "cover": "GAMBHIR'S JIBE EXPOSED",
+   "cover_accent": "JIBE",
+   "beats": [
+    {
+     "title": "GAMBHIR'S BITE?",
+     "accent": "BITE",
+     "query": "cricket commentator",
+     "en": "Did Gautam Gambhir just throw a jab at a beloved commentator?",
+     "ml": "Gautam Gambhir nannayi oru jab cheythu, nammalude priya commentator‑ine?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "studio interview",
+     "en": "But actually, Harsha Bhogle says he was just collateral damage.",
+     "ml": "Pakshe, Harsha Bhogle parayunnu, avan veendum collateral damage aanu."
+    },
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "gambhir comment",
+     "en": "Gambhir criticized analysts who never held a bat, implying they lack real experience.",
+     "ml": "Gambhir paranjathu, bat pidichittillaatha analysts‑ukalude real experience illa ennu."
+    },
+    {
+     "title": "BHOGLE'S RESPONSE",
+     "accent": "BHOGLE",
+     "query": "harsha bhogle interview",
+     "en": "Bhogle replied that Gambhir was probably targeting someone else, and that he’s known Gambhir for twenty years.",
+     "ml": "Bhogle vilichu, Gambhir vere yaarodengilum target cheythirikkum, avane 20 varsham ninnu ariyunnu."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "cricket fans reaction",
+     "en": "Clearing the air helps fans focus on the game, not the drama.",
+     "ml": "Ithu clear cheyyunnath kond, fans‑ukal game‑il focus cheyyum, drama‑il alla."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "4b34f67215e4",
+  "created": "2026-12-29T05:21:13+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/bjp-jd-s-allege-karnataka-congress-mlas-to-get-double-funds-of-opposition-12523977#publisher=newsstand",
+  "headline": "BJP, JD(S) claim Karnataka Congress MLAs get double funds",
+  "hook": "Are Congress lawmakers getting extra cash? Parties say yes.",
+  "what": "The BJP and Janata Dal (Secular) have accused Karnataka Congress legislators of receiving double the opposition funds. JD(S) also questioned whether D K Shivakumar functions as the state chief minister or only for Congress MLAs.",
+  "why": "If true, it raises concerns about political funding transparency, which can affect governance and services that matter to young people.",
+  "tags": [
+   "Karnataka",
+   "Congress",
+   "Funding",
+   "Politics",
+   "Youth"
+  ],
+  "beats": {
+   "cover": "KARNATAKA'S SECRET CASH",
+   "cover_accent": "CASH",
+   "beats": [
+    {
+     "title": "DOUBLE CASH CLAIM?",
+     "accent": "CASH",
+     "query": "politicians handshake money",
+     "en": "Are Congress lawmakers in Karnataka getting double the opposition funds?",
+     "ml": "Karnataka‑il Congress MLA‑marude kittunna cash double aanu ennu vicharikkunnundo?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "newsroom debate",
+     "en": "The BJP and JD(S) say they’ve seen evidence of extra cash flowing to Congress MLAs.",
+     "ml": "BJP-um JD(S)-um paranjathu, avar evidences kaanichu Congress MLA‑marude extra cash kittiyathennu."
+    },
+    {
+     "title": "OPPOSITION FUNDING",
+     "accent": "FUNDING",
+     "query": "money transfer graphics",
+     "en": "They allege the funds are twice what other parties receive, suggesting a hidden cash stream.",
+     "ml": "Avarkku vishwasam, opposition‑inu kittunna funds‑inu double amount aanu ivarude fund, athu oru secret cash stream aanu."
+    },
+    {
+     "title": "SHIVAKUMAR ROLE?",
+     "accent": "SHIVAKUMAR",
+     "query": "politician speaking",
+     "en": "JD(S) also asked if D K Shivakumar is acting as the state chief minister or just a patron for Congress legislators.",
+     "ml": "JD(S) chothichu, D K Shivakumar state chief minister aayi work cheyyunnundo, allenkil Congress MLA‑marude patron mathram aayi?"
+    },
+    {
+     "title": "TRANSPARENCY MATTERS",
+     "accent": "TRANSPARENCY",
+     "query": "young people protest",
+     "en": "If true, opaque funding could skew policies that affect schools, jobs, and tech opportunities for Indian teens.",
+     "ml": "Ithu sathyam aanel, funding‑ile transparency illaatha kaaranam policies‑il impact varum – school, jobs, tech opportunities ellam nammalude future‑ne affect cheyyum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
+  "id": "8669fb41d59c",
+  "created": "2026-12-29T05:21:17+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Sacnilk",
+  "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGFOUmFtMjhjbGgydEpZcjQ2Tk9EeEgtLVdMQllJbW5Oa2FVZGpwZnlGeUY2UEFLSUJNRXdtdmFOcTc1M29UWUxUTHhDaGFjMU45NF9FTUNzVlNCZnJWV01TX2JNc3VaLXJicEhZd2RNdXNZVlRXNjVmcVduVE4tcGpxZWY5MWs?oc=5",
+  "headline": "Athimanoharam's Day 6 Box Office Figures Released",
+  "hook": "Check how the film performed after a week in theatres.",
+  "what": "The movie Athimanoharam posted its box office numbers for the sixth day. The figures were reported by Sacnilk.",
+  "why": "Seeing its earnings helps young viewers decide if they want to watch it now.",
+  "tags": [
+   "Athimanoharam",
+   "BoxOffice",
+   "Movies",
+   "Entertainment"
+  ],
+  "beats": {
+   "cover": "DAY 6 BOX OFFICE FIGURES",
+   "cover_accent": "DAY",
+   "beats": [
+    {
+     "title": "AFTER A WEEK?",
+     "accent": "AFTER",
+     "query": "film theatre",
+     "en": "After a week in theatres, how did the film perform?",
+     "ml": "തിരയ്ക്കുന്ന സ്ഥലത്ത് ഒരു ആഴ്ച കഴിഞ്ഞു, ചലച്ചിത്രം എങ്ങനെ പ്രകടിച്ചു?"
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "BUT",
+     "query": "news desk",
+     "en": "But actually, the figures are for Day 6, not just after a week.",
+     "ml": "എന്നാൽ, ഫരണ്ടുകൾ ദിവസം 6 ആണ്, ആകയ്ക്ക് ശക്തി കിട്ടിയില്ല."
+    },
+    {
+     "title": "DAY 6 NUMBERS",
+     "accent": "DAY",
+     "query": "box office screen",
+     "en": "Athimanoharam posted its box office numbers for the sixth day.",
+     "ml": "Athimanoharam ദിവസം 6 ബോക്സ് ഓഫീസ് ഫരണ്ടുകൾ പ്രസിദ്ധീകരിച്ചു."
+    },
+    {
+     "title": "REPORTED BY SACNILK",
+     "accent": "SACNILK",
+     "query": "news agency",
+     "en": "The figures were reported by Sacnilk.",
+     "ml": "ഈ ഫരണ്ടുകൾ Sacnilk ആണ് പ്രസിദ്ധീകരിച്ചത്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "WHY",
+     "query": "students decision",
+     "en": "Seeing its earnings helps young viewers decide if they want to watch it now.",
+     "ml": "വരുമാനം കാണുമ്പോൾ, ഇളയവർ ഇപ്പോൾ കാണണം എന്ന് തീരുമാനിക്കാൻ സഹായിക്കുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "a5afb46d3620",
+  "created": "2026-12-29T05:27:06+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "headline": "AI pressures junior coders, boosts construction jobs and cyber‑security demand",
+  "hook": "Your next career move could be shaped by AI’s shifting job map.",
+  "what": "AI hasn’t caused a mass layoff yet, but it’s tightening chances for entry‑level programmers. At the same time, AI is spawning new roles in building and maintaining AI systems, and may raise demand for cybersecurity specialists.",
+  "why": "For Gen Z, this means looking beyond basic coding and adding AI‑model or security skills to stay relevant in the job market.",
+  "tags": [
+   "AIjobs",
+   "coding",
+   "cybersecurity",
+   "techcareers",
+   "futurework"
+  ],
+  "beats": {
+   "cover": "AI IS REWRITING CAREERS",
+   "cover_accent": "AI",
+   "beats": [
+    {
+     "title": "AI REWRITES JOBS?",
+     "accent": "AI",
+     "query": "teenagers smartphone",
+     "en": "Ever wondered if AI could change the job you’ll get after school?",
+     "ml": "നിങ്ങൾക്കു ചിന്തിച്ചിട്ടുണ്ടോ, AI നിങ്ങളുടെ സ്കൂൾ കഴിഞ്ഞു കിട്ടുന്ന ജോലി മാറ്റുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "computer code closeup",
+     "en": "It’s not firing programmers out, but it’s making entry‑level coding jobs harder to land.",
+     "ml": "പ്രോഗ്രാമർമാർക്ക് ജോലി നഷ്ടമാകുന്നില്ല, പക്ഷേ എൻട്രി‑ലെവൽ കോഡിംഗ് ജോലികൾ നേടാൻ കൂടുതൽ പ്രയാസം വരുന്നു."
+    },
+    {
+     "title": "NEW AI BUILDER ROLES",
+     "accent": "AI",
+     "query": "construction site AI",
+     "en": "At the same time, AI is creating whole new careers – from training models to keeping the AI infrastructure running.",
+     "ml": "അതേ സമയം, AI മോഡലുകൾ ട്രെയിൻ ചെയ്യുന്നതും, AI ഇൻഫ്രാസ്ട്രക്ചർ പരിപാലിക്കുന്നതും പോലുള്ള പുതിയ കരിയറുകൾ ഉണ്ടാക്കുന്നു."
+    },
+    {
+     "title": "CYBERSECURITY BOOST",
+     "accent": "CYBERSECURITY",
+     "query": "cyber security monitor",
+     "en": "And because AI can be a target, companies are hunting for more cybersecurity specialists.",
+     "ml": "AI ഒരു ലക്ഷ്യമായി മാറുന്നതിനാൽ, കമ്പനികൾ കൂടുതൽ സൈബർസെക്യൂരിറ്റി വിദഗ്ധരെ തേടുന്നു."
+    },
+    {
+     "title": "STAY RELEVANT",
+     "accent": "RELEVANT",
+     "query": "students learning laptop",
+     "en": "So for Gen Z, learning just code isn’t enough – add AI‑model or security skills to stay ahead.",
+     "ml": "അതുകൊണ്ട് Gen Z-ക്കായി, വെറും കോഡ് പഠിക്കുന്നത് മതിയാകില്ല – AI മോഡൽ അല്ലെങ്കിൽ സുരക്ഷാ സ്കിൽസ് ചേർത്ത് മുന്നേറൂ."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "1e2dfe703a38",
   "created": "2026-12-28T19:31:59+05:30",
   "category": "entertainment",
@@ -2104,252 +2346,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "eb00cd32db44",
-  "created": "2026-12-18T02:37:26+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Filmfare",
-  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWdZOFJndG1SOG84Vm5zazI4WENsXzdzSzl6NUhqUF9EZkpRT3diRXgtWDVYWmZPZlpMdGJveGNFbjBMNDloWURHcDJvcHlrckZDdTR2ZE5rWXNQc1lVR0N6dGI1eWMxSVVDWWFFWkZNaHhfZEU0d9IBfkFVX3lxTE9ieW9McHQycFJqN2xGVWEyTDQxcHdONktjOEV4cEt3WHhEYWVNRWtzSThQWlZheVBrMFNsNzVNdkpPd3hYS1Bzb1h2QWl3ZTFkeGIza3RQRG5xNVQxa0pQWlJ4R0VpUnZQM1k5RkJ4cDBkTVFGQ2RLN0lubVdPQQ?oc=5",
-  "headline": "Stars Shine at Filmfare OTT Awards",
-  "hook": "Big wins and glamorous red carpet appearances at the Filmfare OTT Awards",
-  "what": "The Filmfare OTT Awards 2026 took place with several stars in attendance. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit. The event saw a glamorous red carpet walk by various celebrities.",
-  "why": "The awards recognize outstanding work in the OTT space, which is increasingly popular among young Indians. Fans can check out the full winners list to see who took home the coveted awards.",
-  "tags": [
-   "Filmfare",
-   "OTT Awards",
-   "Bollywood",
-   "Red Carpet"
-  ],
-  "beats": {
-   "cover": "STARS SHINE BRIGHT",
-   "cover_accent": "STARS",
-   "beats": [
-    {
-     "title": "BIG WINNERS",
-     "accent": "WINNERS",
-     "query": "red carpet arrivals",
-     "en": "The Filmfare OTT Awards 2026 saw big wins and glamorous red carpet appearances. Several stars were in attendance.",
-     "ml": "Filmfare OTT Awards 2026, perum azhakkamulla red carpet pradarshanangal, neritta nakshatrarkkum undu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "celebrities holding awards",
-     "en": "But actually, the awards recognize outstanding work in the OTT space. Many notable personalities won awards, including Aryan Khan and Madhuri Dixit.",
-     "ml": "Pinne, OTT vyavasayatthe utsahamulla prathibhaye puraskarangal, Aryan Khan, Madhuri Dixit, pole ullavarkkum puraskarangal undu."
-    },
-    {
-     "title": "WHO WON",
-     "accent": "WON",
-     "query": "awards show audience",
-     "en": "The event saw a glamorous red carpet walk by various celebrities. Fans can check out the full winners list to see who took home the awards.",
-     "ml": "Ivanalla puraskarangal vannu, neritta celebrities um red carpet il walk cheythu, fansine full winners list kananam, avar ethu puraskarangal vannathe kananam."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians using iPhone",
-     "en": "The awards matter because the OTT space is increasingly popular among young Indians. It recognizes outstanding work in this space.",
-     "ml": "Young Indians, OTT space perum prasiddhamanu, ivalude puraskarangal, utsahamulla prathibhaye puraskarikkunnu, athu kolum."
-    },
-    {
-     "title": "CHECK IT OUT",
-     "accent": "OUT",
-     "query": "UPI payment on app",
-     "en": "So, check out the full winners list to see who won the coveted awards. You can watch your favorite shows on OTT platforms using the app.",
-     "ml": "Ningalkku full winners list kanan, avar ethu puraskarangal vannathe kananam, ningalde favourite shows OTT platforms il app il cheythu kandonnu."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "42a7c629ad0d",
-  "created": "2026-12-18T02:38:10+05:30",
-  "category": "jobs",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
-  "headline": "Court Orders BMC To Match Job",
-  "hook": "Pharmacy graduate offered sweeper's post, court intervenes",
-  "what": "A pharmacy graduate was offered a sweeper's post by the BMC. The Bombay High Court has directed the BMC to appoint her to a suitable post. The appointment must be made within two weeks.",
-  "why": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
-  "tags": [
-   "job rights",
-   "education matters",
-   "career guidance"
-  ],
-  "beats": {
-   "cover": "SWEEPER OR PHARMACIST",
-   "cover_accent": "PHARMACIST",
-   "beats": [
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "job interview hall",
-     "en": "A pharmacy graduate was offered a sweeper's post by the BMC. This is not what she expected after graduating.",
-     "ml": "BMC, pharmacy graduate sweeper post offer cheythu, athu avar expect cheythathu illa."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "court building exterior",
-     "en": "But actually, the Bombay High Court intervened in this matter. The court directed the BMC to appoint her to a suitable post.",
-     "ml": "Pakshe, Bombay High Court ithu matteril intervention cheythu, BMC avarke suitable postil appoint cheyyan direct cheythu."
-    },
-    {
-     "title": "THE RULING",
-     "accent": "RULING",
-     "query": "judge gavel down",
-     "en": "The appointment must be made within two weeks. This ruling shows that the court values educational qualifications.",
-     "ml": "Appointment 2 weeks akalam cheyyanam, enna court educational qualificationine value cheyyunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students looking at iPhone",
-     "en": "This matter is important as it affects the allocation of jobs based on educational qualifications. Young Indians should be aware of their rights when applying for jobs.",
-     "ml": "Ithu important aanu, educational qualificationine thalli job allocation affect cheyyunnu, young Indians job apply cheyyum pothu avare adhikarangal arinjikkukayyaa."
-    },
-    {
-     "title": "YOUR RIGHTS",
-     "accent": "RIGHTS",
-     "query": "UPI payment on app",
-     "en": "As a young Indian, it's essential to know your rights when applying for jobs. You have the right to a job that matches your qualifications.",
-     "ml": "Ningal young Indian aanu, job apply cheyyum pothu adhikarangal arinjikkukayyaa, qualificationine thalli job avarkku right undu."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "students in library",
-     "en": "Stay aware of your rights and the laws that protect you. This will help you make informed decisions when applying for jobs.",
-     "ml": "Adhikarangalum, ningal protect cheyyunna laws um arinjikkukayyaa, job apply cheyyum pothu informed decisions edukkum ithu sahayikkum."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "d5bacaa91bb9",
-  "created": "2026-12-18T02:38:57+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "India Today",
-  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0s4LU9kRG85bHRBRU5hYXlpdk5rSEd1cFd1NDJLRDI5SHFJZTFCaGtxZS1GdE1LQWdfYVlvS1N6ZVFRV0pYX2NqZWNlNXRvc01YeVpvWUhaQm5KUTcwZW41MHY2bUJQNzRPY3FXcEdfbjB2Zk5tbG4zQWtDanVwSXNlaHl5UlQ0SlJBazBaai01RGVQWjMzMU1JaGowZUswY3BQRU5lVXlsTVROV0tNREdnRGdMMmcyWXFBVGFjYzU4OHFlNm9CWUt1dTlQR3hsQ1o5NE1LSdIB3AFBVV95cUxQVk9nTVFMSmc0V3djZXJhOTAydGVzazhPa3BhVHY2ekNiLXlLZWw0TlBGSUlMRTd2elFwaWJyUGpydm9MZDBiT0o5T0hjNjF1Z1NtQnhydkZGMWoxZm41R0dUeTNwcm1wbXllYXp5dUtaVnVsU1VFZ3NnTkZBNkQ0R3FxeldwalpNeGM4LXB4SVdyUFFXd2NhOEktaEl1alYtWnQzeUE1bFVJenlpVWlSRUxOeHFmTmY4bDN6aUpyUk84RXhad3Jfdl8ydWtzMzJueXNKdzhfMkhIV2Y0?oc=5",
-  "headline": "Mahesh Babu's Son Reviews Avengers",
-  "hook": "A young celeb's honest take on the latest Avengers movie",
-  "what": "Mahesh Babu's son watched Avengers: Doomsday and shared his review. He gave the movie 2.5 stars. He expressed disappointment at waking up early for the film.",
-  "why": "The review is making waves online, giving young Indians a glimpse into the opinions of a celebrity kid. It's a reminder that everyone has their own take on the latest movies",
-  "tags": [
-   "Avengers",
-   "Movie Review",
-   "Celeb Kid",
-   "Entertainment"
-  ],
-  "beats": {
-   "cover": "YOUNG CELEB REVIEW",
-   "cover_accent": "REVIEW",
-   "beats": [
-    {
-     "title": "CELEB KID REVIEW",
-     "accent": "KID",
-     "query": "young boy watching movie",
-     "en": "A young celeb's honest take on the latest Avengers movie is making waves online. Mahesh Babu's son shared his review of Avengers: Doomsday.",
-     "ml": "Oru young celebinte honest take Avengers movie online il wave ularthiyirikkunnu. Mahesh Babu son Avengers: Doomsday review share cheythu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "movie rating on screen",
-     "en": "But actually, his review was not all positive, giving the movie 2.5 stars.",
-     "ml": "Pakshe actually, avarude review positive alla, movie 2.5 stars koduthu."
-    },
-    {
-     "title": "THE REVIEW",
-     "accent": "REVIEW",
-     "query": "boy waking up early",
-     "en": "He expressed disappointment at waking up early for the film, which is relatable to many.",
-     "ml": "Avar film kandappo early wake up cheythathu, athu manyarke relatable aanu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students discussing movie",
-     "en": "The review is a reminder that everyone has their own take on the latest movies.",
-     "ml": "Review oru reminder aanu, ellenicke ulla take undu latest movies."
-    },
-    {
-     "title": "YOUR TAKE",
-     "accent": "TAKE",
-     "query": "young people watching movie",
-     "en": "So, what's your take on the latest Avengers movie?",
-     "ml": "Ente take enna latest Avengers movie?"
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "6ee19beacb8e",
-  "created": "2026-12-18T02:39:58+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-  "headline": "Mercor Addresses Security Incident",
-  "hook": "A security incident sparks concern among Mercor customers",
-  "what": "Mercor's CEO has responded to allegations about the company's security after a competitor's claims were retracted. The allegations were made by an anonymous account. Some customers had paused their projects due to the incident.",
-  "why": "The incident matters to young Indians as it raises questions about data security and trust in tech companies. It's essential to be aware of such incidents and their impact on the tech industry.",
-  "tags": [
-   "Mercor",
-   "security",
-   "tech",
-   "startup"
-  ],
-  "beats": {
-   "cover": "TECH SECURITY BREACH",
-   "cover_accent": "BREACH",
-   "beats": [
-    {
-     "title": "SECURITY INCIDENT",
-     "accent": "INCIDENT",
-     "query": "anonymous hacker",
-     "en": "A security incident has sparked concern among Mercor customers, but what really happened?",
-     "ml": "Mercor umma addehamanu, ennu orikkalum, athu shariyayittundo."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "CEO response",
-     "en": "But actually, the allegations were made by an anonymous account and were later retracted by a competitor.",
-     "ml": "Pakshe, athu oru anonymous account il ninnu vannu, pinne oru competitor avare retract cheythu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "paused projects",
-     "en": "Some customers had paused their projects due to the incident, raising concerns about data security.",
-     "ml": "Chilar customers avare project pause cheythu, data security umma sandeham undaku."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians using iPhone",
-     "en": "The incident matters to young Indians as it raises questions about trust in tech companies.",
-     "ml": "I incident young Indians umma matter aavunnu, tech companies il trust undakkanam ennu chodi."
-    },
-    {
-     "title": "STAY AWARE",
-     "accent": "AWARE",
-     "query": "UPI app security",
-     "en": "It's essential to be aware of such incidents and their impact on the tech industry.",
-     "ml": "Ippol thanne awareness undakkanam, tech industry umma impact ennu."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]
