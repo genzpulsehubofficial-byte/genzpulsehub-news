@@ -1,11 +1,5 @@
 {
  "en": {
-  "f7abc1254395": {
-   "at": "2026-11-25 05:59",
-   "youtube": "https://youtube.com/shorts/5iQRqhy_X18",
-   "instagram": "skipped (Instagram not linked to Page / no Meta token)",
-   "facebook": "fb:1498064902240486"
-  },
   "3daf01eb2420": {
    "at": "2026-11-25 06:02",
    "youtube": "https://youtube.com/shorts/VaoXz8fT-VM",
@@ -1799,15 +1793,15 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
    "facebook": "fb:1699855805215190"
+  },
+  "bf240bdaf521": {
+   "at": "2026-12-29 10:47",
+   "youtube": "https://youtube.com/shorts/lo76ruwb8Lw",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:2549225082231781"
   }
  },
  "ml": {
-  "aa567504865c": {
-   "at": "2026-11-26 16:04",
-   "youtube": "skipped (daily cap/pause)",
-   "instagram": "ig:18037400018811899",
-   "facebook": "skipped (daily cap/pause)"
-  },
   "d7a1b093890f": {
    "at": "2026-11-26 16:05",
    "youtube": "skipped (daily cap/pause)",
@@ -3601,6 +3595,12 @@
    "youtube": "skipped (daily cap/pause)",
    "instagram": "ig:18160717045530393",
    "facebook": "fb:1646738360595505"
+  },
+  "bf240bdaf521": {
+   "at": "2026-12-29 10:48",
+   "youtube": "https://youtube.com/shorts/Ws-6jALQzhE",
+   "instagram": "error: upload {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+   "facebook": "fb:1720871332975019"
   }
  }
 }
