@@ -1,0 +1,95 @@
+{
+ "id": "d92d17382de1",
+ "created": "2026-12-29T11:40:36+05:30",
+ "category": "entertainment",
+ "region": "in",
+ "breaking": false,
+ "source": "Esquire India",
+ "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNel9ucWpwY2NyQkw0ejIxaG52Q3RZY3A2SEJyU2ZhMlVJamNsREdCZVBjMzVraDdSdEFBSjF4X0tOYVhMSVNkN2h1RGxsSVlsdWlKRmp0SzlqdGVrVFFGOVV4VFJ4RHBQS1dvSVV5Z1UtNm1raUFCSTk2UEQ4czNoNS1kOEJfVG9GbFlzV1JsNzBwV0tlUnFOUWRaX1lMZUMtUjQ0S05ta1gyNnlvcmFBdGxudDlRaDlSeTVzcHl4RU1RMklJQkhzRGlwbDZKSmJuVy1SUHlVMFJ1c3NxTGZyRC1LRndkYVpGRjY1QkZ30gH7AUFVX3lxTE95dGhLSXd0UTBYOWNPQk5iakVscngtb3pSdnRuaDN4YkJtV1l5SjJjd3E3UjZWNUNGbHlSV19TWHMxTDhEb2ZUNmNCUkh5VHU3Q2Z0a2hMWjFKd0drLW15TV9zSVJjUU14dFlaLVJQRzN1ZmttMHRzbUxaMlUxU21DaVk1SFRiMmpNUzFsLVlfYTM1N1RfUGM0bFdIN0Yxd0JfTEh2cWdYOHlFN1FPZ0VDVVZDZTVud0RUMDJvWkpZRHFpQ2o3V0pFenRCcllELTN5RF91Mi10Z3hId29nZnowendlTmhBM0wzT0FNVWRvTEFCYm92NzZHZUUw?oc=5",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Seven South Indian OTT titles drop this week",
+  "hook": "New movies and series to binge on your favorite apps.",
+  "what": "From Dec 28 to Jan 3, seven South Indian films and shows launch on streaming services like ZEE5 and Netflix. The lineup spans multiple languages and genres.",
+  "why": "It gives Gen Z a fresh batch of regional content to stream over the holidays. Check the platforms for release schedules and add them to your watchlist.",
+  "tags": [
+   "SouthIndian",
+   "OTT",
+   "NewReleases",
+   "BingeWatch",
+   "GenZ"
+  ]
+ },
+ "ml": {
+  "headline": "ഈ ആഴ്ച ഏഴ് തെക്കന്‍ ഇന്ത്യൻ OTT ശീര്‍ഷകങ്ങള്‍",
+  "hook": "നിങ്ങളുടെ പ്രിയപ്പെട്ട ആപ്പുകളില്‍ പുതിയ സിനിമകളും സീരീസുകളും",
+  "what": "ഡിസം 28 മുതൽ ജനു 3 വരെ, ZEE5, Netflix പോലുള്ള പ്ലാറ്റ്ഫോമുകളില്‍ ഏഴ് തെക്കന്‍ ഇന്ത്യൻ സിനിമകളും ഷോകളും പുറത്തിറങ്ങുന്നു. വിവിധ ഭാഷകളും ശൈലികളും ഉള്‍പ്പെടുന്നു.",
+  "why": "ഹോളിഡേ കാലത്ത് യുവാക്കള്‍ക്ക് പുതിയ പ്രദേശിക കണ്ടന്‍റ് ലഭിക്കുന്നു. പ്ലാറ്റ്ഫോം ഷെഡ്യൂളുകൾ പരിശോധിച്ച് നിങ്ങളുടെ വാച്ച്‌ലിസ്റ്റില്‍ ചേര്‍ക്കൂ.",
+  "tags": [
+   "SouthIndian",
+   "OTT",
+   "NewReleases",
+   "BingeWatch",
+   "GenZ"
+  ],
+  "say": "നിങ്ങളുടെ പ്രിയപ്പെട്ട ആപ്പുകളിൽ പുതിയ സിനിമകളും സീരീസുകളും വരുന്നു. ഡിസം 28 മുതൽ ജനു 3 വരെ, ZEE5, Netflix പോലുള്ള പ്ലാറ്റ്ഫോമുകളിൽ ഏഴ് തെക്കൻ ഇന്ത്യൻ സിനിമകളും ഷോകളും പുറത്തിറങ്ങും. വിവിധ ഭാഷകളും ശൈലികളും കാണാം. ഹോളിഡേ കാലത്ത് യുവാക്കൾക്ക് പുതിയ പ്രദേശിക കണ്ടന്റ് ലഭിക്കും. പ്ലാറ്റ്ഫോം ഷെഡ്യൂൾ പരിശോധിച്ച് വാച്ച്‌ലിസ്റ്റിൽ ചേർക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "SouthIndian",
+   "OTT",
+   "NewReleases",
+   "BingeWatch",
+   "GenZ"
+  ]
+ },
+ "beats": {
+  "cover": "7 NEW SOUTH INDIAN BINGES",
+  "cover_accent": "BINGES",
+  "beats": [
+   {
+    "title": "BINGE ALERT",
+    "accent": "BINGE",
+    "query": "teenagers watching",
+    "en": "Seven fresh South Indian titles are dropping this week. Ready to add them to your queue?",
+    "ml": "ഈ ആഴ്ച ഏഴ് പുതിയ ദക്ഷിണേന്ത്യൻ ടൈറ്റിലുകൾ ഇറങ്ങുന്നു. നിങ്ങളുടെ ക്യൂവിലേക്ക് ചേർക്കാൻ തയ്യാറാണോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "surprised face",
+    "en": "But it's not just Bollywood – it's Tamil, Telugu, Malayalam, and Kannada content.",
+    "ml": "പക്ഷേ, ഇത് വെറും ബോളിവുഡ് മാത്രമല്ല – ഇത് തമിഴ്, തെലുങ്ക്, മലയാളം, കന്നഡാ ഉള്ളടക്കമാണ്."
+   },
+   {
+    "title": "DEC 28‑JAN 3",
+    "accent": "JAN",
+    "query": "calendar dates",
+    "en": "From Dec 28 to Jan 3, all seven titles go live.",
+    "ml": "ഡിസം 28 മുതൽ ജനു 3 വരെ, ഈ ഏഴ് ടൈറ്റിലുകളും ലൈവാകും."
+   },
+   {
+    "title": "ZEE5 & NETFLIX",
+    "accent": "NETFLIX",
+    "query": "streaming app logos",
+    "en": "You’ll find them on ZEE5 and Netflix, right on your phone.",
+    "ml": "ഇവ ZEE5, Netflix എന്നിവയിൽ, നിങ്ങളുടെ ഫോണിൽ തന്നെ കാണാം."
+   },
+   {
+    "title": "MIXED GENRES",
+    "accent": "GENRES",
+    "query": "movie genres collage",
+    "en": "The lineup mixes drama, comedy, thriller – in four languages.",
+    "ml": "ഡ്രാമ, കോമഡി, ത്രില്ലർ – നാല് ഭാഷകളിൽ ഈ ലിസ്റ്റ് മിശ്രിതമാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers chilling",
+    "en": "It gives Gen Z fresh regional binge‑watch material over the holidays.",
+    "ml": "ഹോളിഡേ കാലത്ത് Gen Z‑ക്ക് പുതിയ പ്രാദേശിക ബിംജ്‑വാച്ച് ഉള്ളടക്കം ലഭിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

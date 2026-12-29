@@ -1,0 +1,95 @@
+{
+ "id": "b39a31a68d17",
+ "created": "2026-12-29T11:35:03+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Cricbuzz",
+ "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTDdvblh4Q1FEN1hLaHUxWVJYZVRoR19lcE80aTQtSFJGcF9oUGZ3dFZfUTB3WkJ5Y1pzU0lNUTQtZHZCbzZiTThxajJIQXVLU3J2YndZM3czNWVaakV6WnRXYVZZdjR4N2lVSHNvcVNpR2dfZFo2bXhJN21ZNzUwME0xQ1hhYXVrbTlXcUE2LU96NGczbjhBejVZbw?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Blundell’s Century Puts NZ Ahead in Melbourne Test",
+  "hook": "A big NZ bat swing changes the game in Australia.",
+  "what": "Tom Blundell hit a hundred, giving New Zealand the edge in the Melbourne Test. New Zealand’s aggressive batting plan is pressuring Australia, which held a narrow lead at tea on Day 4. The match is part of the ICC World Test Championship.",
+  "why": "The result affects championship points and highlights NZ’s strength, something young fans should watch for upcoming series.",
+  "tags": [
+   "cricket",
+   "NZvsAUS",
+   "WorldTestChampionship",
+   "Melbourne",
+   "Blundell"
+  ]
+ },
+ "ml": {
+  "headline": "ബ്ലണ്ടെല്ലിന്റെ സൈന്‍ചര്‍ NZ-നെ മെല്‍ബണ്‍ ടെസ്റ്റില്‍ മുന്നിലാക്കി",
+  "hook": "NZ-യുടെ ശക്തമായ ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയില്‍ മാറ്റം വരുത്തി.",
+  "what": "ടോം ബ്ലണ്ടെൽ നൂറു റൺസ് നേടി, മെല്‍ബണ്‍ ടെസ്റ്റില്‍ NZ-ന് മുന്‍തൂക്കം നല്‍കി. NZ-യുടെ ആക്രാമക ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയെ സമ്മര്‍ദ്ദത്തിലാക്കി, നാലാം ദിവസത്തെ ടീയില്‍ അവര്‍ക്ക് ചെറു ലീഡ് മാത്രമേ ഉണ്ടായിരുന്നുള്ളു. ഈ മത്സരം ICC വേൾഡ് ടെസ്റ്റ് ചാമ്പ്യന്‍ഷിപ്പിന്റെ ഭാഗമാണ്.",
+  "why": "ഫലങ്ങൾ ചാമ്പ്യന്‍ഷിപ്പ് പോയിന്റുകള്‍ക്ക് സ്വാധീനം ചെലുത്തും, യുവ ഫാന്‍മാര്‍ക്ക് അടുത്ത സീരീസുകള്‍ ശ്രദ്ധിക്കാന്‍ ഇത് ഒരു സൂചനയാണ്.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "NZvsAUS",
+   "വേൾഡ്‌ടെസ്റ്റ്",
+   "മെൽബൺ",
+   "ബ്ലണ്ടെൽ"
+  ],
+  "say": "NZ-യുടെ ശക്തമായ ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയില്‍ മാറ്റം വരുത്തി. ടോം ബ്ലണ്ടെൽ നൂറു റൺസ് നേടി, മെല്‍ബണ്‍ ടെസ്റ്റില്‍ NZ-ന് മുന്‍തൂക്കം നല്‍കി. NZ-യുടെ ആക്രാമക ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയെ സമ്മര്‍ദ്ദത്തിലാക്കി, നാലാം ദിവസത്തെ ടീയില്‍ അവര്‍ക്ക് ചെറു ലീഡ് മാത്രമേ ഉണ്ടായിരുന്നുള്ളു. ഇത് ചാമ്പ്യന്‍ഷിപ്പ് പോയിന്റുകള്‍ക്ക് സ്വാധീനം ചെലുത്തും, യുവ ഫാന്‍മാര്‍ക്ക് അടുത്ത സീരീസുകള്‍ ശ്രദ്ധിക്കാന്‍ ഒരു സൂചനയാണ്.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "NZvsAUS",
+   "WorldTestChampionship",
+   "Melbourne",
+   "Blundell"
+  ]
+ },
+ "beats": {
+  "cover": "NZ SWING CHANGES THE GAME",
+  "cover_accent": "SWING",
+  "beats": [
+   {
+    "title": "A BIG SWING?",
+    "accent": "BIG",
+    "query": "cricket batsman swing",
+    "en": "A big New Zealand bat swing changes the game in Australia.",
+    "ml": "New Zealand erachu swing aayi Australia game badhaayi."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "player hundred celebration",
+    "en": "But actually, Tom Blundell hit a hundred, giving New Zealand the edge in the Melbourne Test.",
+    "ml": "പക്ഷേ, Tom Blundell 100 കൂട്ടി, New Zealand Melbourne ഇലൽ മുന്നിൽ നിൽക്കുന്നു."
+   },
+   {
+    "title": "TOM HIT A HUNDRED",
+    "accent": "HUNDRED",
+    "query": "cricket batsman hundred",
+    "en": "Tom Blundell hit a hundred.",
+    "ml": "Tom Blundell 100 കൂട്ടി."
+   },
+   {
+    "title": "NZ AGGRESSIVE PLAN",
+    "accent": "AGGRESSIVE",
+    "query": "team batting plan",
+    "en": "New Zealand's aggressive batting plan is pressuring Australia.",
+    "ml": "New Zealand ആഗ്രഹപരമായ ബട്ടിംഗ് പ്ലാൻ ഓസ്ട്രേലിയയെ ഒട്ടിക്കുന്നു."
+   },
+   {
+    "title": "NARROW LEAD AT TEA",
+    "accent": "NARROW",
+    "query": "team tea break",
+    "en": "Australia held a narrow lead at tea on Day 4. The match is part of the ICC World Test Championship.",
+    "ml": "Australia Day 4 ന് tea സമയത്ത് നേർത്ത മുന്നിൽ നിലനിർത്തി. ഈ Test ICC World Test Championship ഭാഗമാണ്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "championship points",
+    "en": "The result affects championship points and highlights New Zealand's strength. Young fans should watch for upcoming series.",
+    "ml": "ഈ ഫലം championship points ബാധിക്കുന്നു, New Zealand strength പ്രകടിപ്പിക്കുന്നു. യുവ ഫാനുകൾ അടുത്ത സീരീസുകൾ നോക്കണം."
+   }
+  ],
+  "ml_ok": false
+ }
+}

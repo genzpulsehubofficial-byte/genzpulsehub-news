@@ -1,0 +1,88 @@
+{
+ "id": "5a57f1fc8315",
+ "created": "2026-12-29T11:40:30+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "Chess.com",
+ "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXU3ZHlYZWdUa3A0RXRkZ2ZiZUVSdGxzNFJ0eE9mSDlnd1A1THhQRjNsTDlEbEVTZFZXXzdOcWg4cUZwZ3NvdzBraTUtcnFSejBpZ1dfWlJxNzEyUWpSSS1FcEZlc1M2NVNncXMxMExrMWc1YTlfRFl2cFRIUE5fT0MwTVNEX1pjeHF2UVJxcDJTbzZZU1o2TmVtMkY?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Pranav V and Lei Tingjie clinch first World Rapid crowns",
+  "hook": "India celebrates a new rapid chess champion.",
+  "what": "At the 2026 FIDE World Rapid Championship, India's Pranav Venkatesh and China's Lei Tingjie each secured their inaugural rapid world titles. Pranav's victory marks India's second rapid world champion.",
+  "why": "Their wins raise the profile of rapid chess among Indian youth and may encourage more players to try the fast‑paced format.",
+  "tags": [
+   "chess",
+   "worldrapid",
+   "pranav",
+   "lei",
+   "sports"
+  ]
+ },
+ "ml": {
+  "headline": "പ്രണവ് വി, ലെ തിംഗ്‍ജി ആദ്യ ലോക റാപിഡ് ചാമ്പ്യന്‍സ്",
+  "hook": "ഇന്ത്യയുടെ പുതിയ റാപിഡ് ചതുരംഗ ചാമ്പ്യന്‍.",
+  "what": "2026 FIDE World Rapid Championship‑ൽ ഇന്ത്യയുടെ പ്രണവ് വെങ്കടേഷ്, ചൈനയുടെ ലെ തിംഗ്‍ജി തങ്ങളുടേതായ ആദ്യ റാപിഡ് ലോക ശീർഷകം നേടി. പ്രണവിന്റെ വിജയം ഇന്ത്യയുടെ രണ്ടാമത്തെ റാപിഡ് ചാമ്പ്യന്‍ ആയി.",
+  "why": "ഇത് യുവജനങ്ങളിൽ റാപിഡ് ചതുരംഗത്തെ പ്രചോദിപ്പിച്ച് കൂടുതൽ ആളുകൾക്ക് ഈ വേഗതയുള്ള ഫോർമാറ്റ് പരീക്ഷിക്കാൻ പ്രേരിപ്പിക്കും.",
+  "tags": [
+   "ചതുരംഗം",
+   "ലോകറാപിഡ്",
+   "പ്രണവ്",
+   "ലെി",
+   "സ്പോർട്സ്"
+  ],
+  "say": "ഇന്ത്യയുടെ പുതിയ റാപിഡ് ചതുരംഗ ചാമ്പ്യന്‍! 2026‑ൽ FIDE World Rapid Championship‑ൽ ഇന്ത്യയുടെ പ്രണവ് വെങ്കടേഷ്, ചൈനയുടെ ലെ തിംഗ്‍ജി, തങ്ങളുടേതായ ആദ്യ റാപിഡ് ലോക ശീർഷകം നേടി. പ്രണവിന്റെ വിജയം ഇന്ത്യയുടെ രണ്ടാമത്തെ റാപിഡ് ചാമ്പ്യന്‍ ആക്കി. ഇത് യുവജനങ്ങളെ റാപിഡ് ചതുരംഗം കളിക്കാൻ പ്രോത്സാഹിപ്പിക്കും, കൂടുതൽ ആളുകൾക്ക് ഈ വേഗതയുള്ള ഫോർമാറ്റ് പരീക്ഷിക്കാൻ ഉത്സാഹം നൽകും.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "worldrapid",
+   "pranav",
+   "lei",
+   "sports"
+  ]
+ },
+ "beats": {
+  "cover": "INDIA'S NEW RAPID CHESS KING",
+  "cover_accent": "RAPID",
+  "beats": [
+   {
+    "title": "WHO CLAIMED RAPID?",
+    "accent": "RAPID",
+    "query": "chess tournament",
+    "en": "Who just became the world’s fastest chess champion?",
+    "ml": "അടുത്തിടെ ലോകത്തിലെ ഏറ്റവും വേഗതയുള്ള rapid ചസ്‌സിന്റെ ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾ അറിയാമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "pranav v",
+    "en": "But actually, it wasn’t a veteran—it was India’s Pranav Venkatesh.",
+    "ml": "അത് ഒരു പരിചയസമ്പന്നനായ കളിക്കാരൻ അല്ല; ഇന്ത്യക്കാരൻ പ്രണവ് വെങ്കടേശാണ്."
+   },
+   {
+    "title": "PRANAV'S VICTORY",
+    "accent": "PRANAV",
+    "query": "pranav celebrating",
+    "en": "He clinched the 2026 FIDE World Rapid title, making him India’s second rapid world champion.",
+    "ml": "പ്രണവ് 2026 FIDE World Rapid ചാമ്പ്യൻ ആയി, ഇന്ത്യയുടെ രണ്ടാം rapid ചാമ്പ്യൻ ആയി."
+   },
+   {
+    "title": "LEI TINGJIE'S WIN",
+    "accent": "LEI",
+    "query": "lei tingjie",
+    "en": "On the women’s side, China’s Lei Tingjie captured her first rapid world crown.",
+    "ml": "മഹിലാ വിഭാഗത്തിൽ, ചൈനീസ് Lei Tingjie ആദ്യ rapid ലോക ചാമ്പ്യൻ ആയി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers playing chess",
+    "en": "Their wins shine a spotlight on rapid chess, urging Indian teens to try the fast‑paced format.",
+    "ml": "ഇവരുടെ വിജയങ്ങൾ rapid ചസ്‌സ്‌നെ യുവജനങ്ങളിൽ പ്രചോദിപ്പിച്ച്, സ്കൂളിലും ആപ്പുകളിലും കൂടുതൽ കുട്ടികളെ ആകർഷിക്കും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

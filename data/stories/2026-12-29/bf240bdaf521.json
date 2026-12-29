@@ -1,0 +1,95 @@
+{
+ "id": "bf240bdaf521",
+ "created": "2026-12-29T11:34:56+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Indian seafarer dies after drone strike on MV Ocean Freedom",
+  "hook": "A drone hit the ship carrying Indian crew, prompting a tragic loss.",
+  "what": "The Antigua‑Barbuda‑flagged vessel MV Ocean Freedom was attacked by a drone while sailing with 17 Indian seafarers aboard. The ship was later diverted to the United Arab Emirates.",
+  "why": "The incident highlights risks faced by Indian maritime workers abroad; families are being helped by the Shipping Ministry to repatriate the deceased.",
+  "tags": [
+   "India",
+   "seafarers",
+   "drone",
+   "shipping",
+   "UAE"
+  ]
+ },
+ "ml": {
+  "headline": "ഡ്രോണ്‍ ആക്രമണത്തില്‍ MV Ocean Freedom‑ല്‍ ഒരു ഇന്ത്യൻ സമുദ്ര തൊഴിലാളി മരണം",
+  "hook": "ഡ്രോണ്‍ ഹിറ്റില്‍ 17 ഇന്ത്യൻ ക്രൂവുമുള്ള കപ്പല്‍ ദുരന്തം നേരിട്ടു.",
+  "what": "അന്‍റിഗ്വാ-ബാര്‍ബുഡ പതാകയുള്ള MV Ocean Freedom‑ന് ഡ്രോണ്‍ ആക്രമണം നടന്നു, കപ്പലില്‍ 17 ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികള്‍ ഉണ്ടായിരുന്നു. ആക്രമണത്തിനു ശേഷം കപ്പല്‍ യു.എഇയിലേക്ക് തിരിച്ചു കൊണ്ടു പോകപ്പെട്ടു.",
+  "why": "ഇന്ത്യന്‍ സമുദ്ര തൊഴിലാളികള്‍ വിദേശത്ത് നേരിടുന്ന അപകടങ്ങള്‍ ഇതില്‍ കാണാം; കുടുംബത്തെ സഹായിക്കാന്‍ ഷിപ്പിംഗ് മന്ത്രാലയം പിന്തുണ നല്‍കുന്നു.",
+  "tags": [
+   "India",
+   "seafarers",
+   "drone",
+   "shipping",
+   "UAE"
+  ],
+  "say": "ഡ്രോണ്‍ ഹിറ്റില്‍ 17 ഇന്ത്യൻ ക്രൂവുമുള്ള കപ്പല്‍ ദുരന്തം നേരിട്ടു. അന്‍റിഗ്വാ-ബാര്‍ബുഡ പതാകയുള്ള MV Ocean Freedom‑ന് ഡ്രോണ്‍ ആക്രമണം നടന്നു. കപ്പലില്‍ 17 ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികള്‍ ഉണ്ടായിരുന്നു. ആക്രമണത്തിനു ശേഷം കപ്പല്‍ യു.എഇയിലേക്ക് തിരിച്ചു കൊണ്ടു പോകപ്പെട്ടു. ഇന്ത്യന്‍ സമുദ്ര തൊഴിലാളികള്‍ വിദേശത്ത് നേരിടുന്ന അപകടങ്ങള്‍ ഇതില്‍ കാണാം; കുടുംബത്തെ സഹായിക്കാന്‍ ഷിപ്പിംഗ് മന്ത്രാലയം പിന്തുണ നല്‍കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "seafarers",
+   "drone",
+   "shipping",
+   "UAE"
+  ]
+ },
+ "beats": {
+  "cover": "DRONE STRIKE CLAIMS INDIAN SEAFARER",
+  "cover_accent": "DRONE",
+  "beats": [
+   {
+    "title": "DRONE HIT SHIP?",
+    "accent": "DRONE",
+    "query": "drone over sea",
+    "en": "Did a drone really strike a merchant vessel carrying Indian crew?",
+    "ml": "ഒരു ഡ്രോൺ വാസ്തവത്തിൽ ഇന്ത്യൻ ക്രൂ ഉള്ള ഒരു കപ്പലിനെ അടിച്ചതാണോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "ship under attack",
+    "en": "But actually, the Antigua‑Barbuda‑flagged MV Ocean Freedom was hit while 17 Indian seafarers were on board.",
+    "ml": "പക്ഷേ, ആന്റിഗ്വാ‑ബർബുഡാ ഫ്ലാഗുള്ള MV Ocean Freedom‑ൽ 17 ഇന്ത്യൻ സീഫെയർസ് സവാരി ചെയ്തിരിക്കുമ്പോൾ ഡ്രോൺ അടിച്ചു."
+   },
+   {
+    "title": "ATTACK DETAILS",
+    "accent": "ATTACK",
+    "query": "drone strike ship",
+    "en": "The drone struck the vessel in international waters, causing damage and a fatality among the crew.",
+    "ml": "ഡ്രോൺ അന്തർദേശീയ ജലങ്ങളിൽ കപ്പലിൽ അടിച്ചു, കേടുപാടുകൾക്കും ക്രൂയിൽ ഒരു മരണത്തിനും കാരണമായി."
+   },
+   {
+    "title": "DIVERSION TO UAE",
+    "accent": "UAE",
+    "query": "ship docking UAE",
+    "en": "After the strike, the ship was diverted to the United Arab Emirates for safety and medical aid.",
+    "ml": "ആക്രമണം കഴിഞ്ഞു, കപ്പൽ സുരക്ഷയും മെഡിക്കൽ സഹായവും വേണ്ടി യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സിലേക്ക് തിരിച്ചു."
+   },
+   {
+    "title": "MINISTRY RESPONSE",
+    "accent": "MINISTRY",
+    "query": "government assistance families",
+    "en": "India’s Shipping Ministry is helping families and arranging repatriation of the deceased seafarer.",
+    "ml": "ഇന്ത്യയുടെ ഷിപ്പിംഗ് മന്ത്രാലയം കുടുംബങ്ങളെ സഹായിക്കുകയും മരിച്ച സീഫെയറിന്റെ തിരിച്ചുവരവ് ക്രമീകരിക്കുകയും ചെയ്യുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "maritime workers India",
+    "en": "This highlights the growing risks Indian maritime workers face abroad and why safety matters.",
+    "ml": "ഇത് വിദേശത്ത് ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികൾ നേരിടുന്ന അപകടങ്ങൾ വർധിക്കുന്നതിനെ കാണിക്കുന്നു, സുരക്ഷയുടെ പ്രാധാന്യം ഇതിലൂടെയാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

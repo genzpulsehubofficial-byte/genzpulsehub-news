@@ -1,5 +1,257 @@
 [
  {
+  "id": "bf240bdaf521",
+  "created": "2026-12-29T11:34:56+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
+  "headline": "ഡ്രോണ്‍ ആക്രമണത്തില്‍ MV Ocean Freedom‑ല്‍ ഒരു ഇന്ത്യൻ സമുദ്ര തൊഴിലാളി മരണം",
+  "hook": "ഡ്രോണ്‍ ഹിറ്റില്‍ 17 ഇന്ത്യൻ ക്രൂവുമുള്ള കപ്പല്‍ ദുരന്തം നേരിട്ടു.",
+  "what": "അന്‍റിഗ്വാ-ബാര്‍ബുഡ പതാകയുള്ള MV Ocean Freedom‑ന് ഡ്രോണ്‍ ആക്രമണം നടന്നു, കപ്പലില്‍ 17 ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികള്‍ ഉണ്ടായിരുന്നു. ആക്രമണത്തിനു ശേഷം കപ്പല്‍ യു.എഇയിലേക്ക് തിരിച്ചു കൊണ്ടു പോകപ്പെട്ടു.",
+  "why": "ഇന്ത്യന്‍ സമുദ്ര തൊഴിലാളികള്‍ വിദേശത്ത് നേരിടുന്ന അപകടങ്ങള്‍ ഇതില്‍ കാണാം; കുടുംബത്തെ സഹായിക്കാന്‍ ഷിപ്പിംഗ് മന്ത്രാലയം പിന്തുണ നല്‍കുന്നു.",
+  "tags": [
+   "India",
+   "seafarers",
+   "drone",
+   "shipping",
+   "UAE"
+  ],
+  "say": "ഡ്രോണ്‍ ഹിറ്റില്‍ 17 ഇന്ത്യൻ ക്രൂവുമുള്ള കപ്പല്‍ ദുരന്തം നേരിട്ടു. അന്‍റിഗ്വാ-ബാര്‍ബുഡ പതാകയുള്ള MV Ocean Freedom‑ന് ഡ്രോണ്‍ ആക്രമണം നടന്നു. കപ്പലില്‍ 17 ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികള്‍ ഉണ്ടായിരുന്നു. ആക്രമണത്തിനു ശേഷം കപ്പല്‍ യു.എഇയിലേക്ക് തിരിച്ചു കൊണ്ടു പോകപ്പെട്ടു. ഇന്ത്യന്‍ സമുദ്ര തൊഴിലാളികള്‍ വിദേശത്ത് നേരിടുന്ന അപകടങ്ങള്‍ ഇതില്‍ കാണാം; കുടുംബത്തെ സഹായിക്കാന്‍ ഷിപ്പിംഗ് മന്ത്രാലയം പിന്തുണ നല്‍കുന്നു.",
+  "ok": true,
+  "tags_en": [
+   "India",
+   "seafarers",
+   "drone",
+   "shipping",
+   "UAE"
+  ],
+  "beats": {
+   "cover": "DRONE STRIKE CLAIMS INDIAN SEAFARER",
+   "cover_accent": "DRONE",
+   "beats": [
+    {
+     "title": "DRONE HIT SHIP?",
+     "accent": "DRONE",
+     "query": "drone over sea",
+     "en": "Did a drone really strike a merchant vessel carrying Indian crew?",
+     "ml": "ഒരു ഡ്രോൺ വാസ്തവത്തിൽ ഇന്ത്യൻ ക്രൂ ഉള്ള ഒരു കപ്പലിനെ അടിച്ചതാണോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "ship under attack",
+     "en": "But actually, the Antigua‑Barbuda‑flagged MV Ocean Freedom was hit while 17 Indian seafarers were on board.",
+     "ml": "പക്ഷേ, ആന്റിഗ്വാ‑ബർബുഡാ ഫ്ലാഗുള്ള MV Ocean Freedom‑ൽ 17 ഇന്ത്യൻ സീഫെയർസ് സവാരി ചെയ്തിരിക്കുമ്പോൾ ഡ്രോൺ അടിച്ചു."
+    },
+    {
+     "title": "ATTACK DETAILS",
+     "accent": "ATTACK",
+     "query": "drone strike ship",
+     "en": "The drone struck the vessel in international waters, causing damage and a fatality among the crew.",
+     "ml": "ഡ്രോൺ അന്തർദേശീയ ജലങ്ങളിൽ കപ്പലിൽ അടിച്ചു, കേടുപാടുകൾക്കും ക്രൂയിൽ ഒരു മരണത്തിനും കാരണമായി."
+    },
+    {
+     "title": "DIVERSION TO UAE",
+     "accent": "UAE",
+     "query": "ship docking UAE",
+     "en": "After the strike, the ship was diverted to the United Arab Emirates for safety and medical aid.",
+     "ml": "ആക്രമണം കഴിഞ്ഞു, കപ്പൽ സുരക്ഷയും മെഡിക്കൽ സഹായവും വേണ്ടി യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സിലേക്ക് തിരിച്ചു."
+    },
+    {
+     "title": "MINISTRY RESPONSE",
+     "accent": "MINISTRY",
+     "query": "government assistance families",
+     "en": "India’s Shipping Ministry is helping families and arranging repatriation of the deceased seafarer.",
+     "ml": "ഇന്ത്യയുടെ ഷിപ്പിംഗ് മന്ത്രാലയം കുടുംബങ്ങളെ സഹായിക്കുകയും മരിച്ച സീഫെയറിന്റെ തിരിച്ചുവരവ് ക്രമീകരിക്കുകയും ചെയ്യുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "maritime workers India",
+     "en": "This highlights the growing risks Indian maritime workers face abroad and why safety matters.",
+     "ml": "ഇത് വിദേശത്ത് ഇന്ത്യൻ സമുദ്ര തൊഴിലാളികൾ നേരിടുന്ന അപകടങ്ങൾ വർധിക്കുന്നതിനെ കാണിക്കുന്നു, സുരക്ഷയുടെ പ്രാധാന്യം ഇതിലൂടെയാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "b39a31a68d17",
+  "created": "2026-12-29T11:35:03+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Cricbuzz",
+  "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTDdvblh4Q1FEN1hLaHUxWVJYZVRoR19lcE80aTQtSFJGcF9oUGZ3dFZfUTB3WkJ5Y1pzU0lNUTQtZHZCbzZiTThxajJIQXVLU3J2YndZM3czNWVaakV6WnRXYVZZdjR4N2lVSHNvcVNpR2dfZFo2bXhJN21ZNzUwME0xQ1hhYXVrbTlXcUE2LU96NGczbjhBejVZbw?oc=5",
+  "headline": "ബ്ലണ്ടെല്ലിന്റെ സൈന്‍ചര്‍ NZ-നെ മെല്‍ബണ്‍ ടെസ്റ്റില്‍ മുന്നിലാക്കി",
+  "hook": "NZ-യുടെ ശക്തമായ ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയില്‍ മാറ്റം വരുത്തി.",
+  "what": "ടോം ബ്ലണ്ടെൽ നൂറു റൺസ് നേടി, മെല്‍ബണ്‍ ടെസ്റ്റില്‍ NZ-ന് മുന്‍തൂക്കം നല്‍കി. NZ-യുടെ ആക്രാമക ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയെ സമ്മര്‍ദ്ദത്തിലാക്കി, നാലാം ദിവസത്തെ ടീയില്‍ അവര്‍ക്ക് ചെറു ലീഡ് മാത്രമേ ഉണ്ടായിരുന്നുള്ളു. ഈ മത്സരം ICC വേൾഡ് ടെസ്റ്റ് ചാമ്പ്യന്‍ഷിപ്പിന്റെ ഭാഗമാണ്.",
+  "why": "ഫലങ്ങൾ ചാമ്പ്യന്‍ഷിപ്പ് പോയിന്റുകള്‍ക്ക് സ്വാധീനം ചെലുത്തും, യുവ ഫാന്‍മാര്‍ക്ക് അടുത്ത സീരീസുകള്‍ ശ്രദ്ധിക്കാന്‍ ഇത് ഒരു സൂചനയാണ്.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "NZvsAUS",
+   "വേൾഡ്‌ടെസ്റ്റ്",
+   "മെൽബൺ",
+   "ബ്ലണ്ടെൽ"
+  ],
+  "say": "NZ-യുടെ ശക്തമായ ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയില്‍ മാറ്റം വരുത്തി. ടോം ബ്ലണ്ടെൽ നൂറു റൺസ് നേടി, മെല്‍ബണ്‍ ടെസ്റ്റില്‍ NZ-ന് മുന്‍തൂക്കം നല്‍കി. NZ-യുടെ ആക്രാമക ബാറ്റിംഗ് പ്ലാന്‍ ഓസ്‌ട്രേലിയയെ സമ്മര്‍ദ്ദത്തിലാക്കി, നാലാം ദിവസത്തെ ടീയില്‍ അവര്‍ക്ക് ചെറു ലീഡ് മാത്രമേ ഉണ്ടായിരുന്നുള്ളു. ഇത് ചാമ്പ്യന്‍ഷിപ്പ് പോയിന്റുകള്‍ക്ക് സ്വാധീനം ചെലുത്തും, യുവ ഫാന്‍മാര്‍ക്ക് അടുത്ത സീരീസുകള്‍ ശ്രദ്ധിക്കാന്‍ ഒരു സൂചനയാണ്.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "NZvsAUS",
+   "WorldTestChampionship",
+   "Melbourne",
+   "Blundell"
+  ]
+ },
+ {
+  "id": "5a57f1fc8315",
+  "created": "2026-12-29T11:40:30+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "Chess.com",
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXU3ZHlYZWdUa3A0RXRkZ2ZiZUVSdGxzNFJ0eE9mSDlnd1A1THhQRjNsTDlEbEVTZFZXXzdOcWg4cUZwZ3NvdzBraTUtcnFSejBpZ1dfWlJxNzEyUWpSSS1FcEZlc1M2NVNncXMxMExrMWc1YTlfRFl2cFRIUE5fT0MwTVNEX1pjeHF2UVJxcDJTbzZZU1o2TmVtMkY?oc=5",
+  "headline": "പ്രണവ് വി, ലെ തിംഗ്‍ജി ആദ്യ ലോക റാപിഡ് ചാമ്പ്യന്‍സ്",
+  "hook": "ഇന്ത്യയുടെ പുതിയ റാപിഡ് ചതുരംഗ ചാമ്പ്യന്‍.",
+  "what": "2026 FIDE World Rapid Championship‑ൽ ഇന്ത്യയുടെ പ്രണവ് വെങ്കടേഷ്, ചൈനയുടെ ലെ തിംഗ്‍ജി തങ്ങളുടേതായ ആദ്യ റാപിഡ് ലോക ശീർഷകം നേടി. പ്രണവിന്റെ വിജയം ഇന്ത്യയുടെ രണ്ടാമത്തെ റാപിഡ് ചാമ്പ്യന്‍ ആയി.",
+  "why": "ഇത് യുവജനങ്ങളിൽ റാപിഡ് ചതുരംഗത്തെ പ്രചോദിപ്പിച്ച് കൂടുതൽ ആളുകൾക്ക് ഈ വേഗതയുള്ള ഫോർമാറ്റ് പരീക്ഷിക്കാൻ പ്രേരിപ്പിക്കും.",
+  "tags": [
+   "ചതുരംഗം",
+   "ലോകറാപിഡ്",
+   "പ്രണവ്",
+   "ലെി",
+   "സ്പോർട്സ്"
+  ],
+  "say": "ഇന്ത്യയുടെ പുതിയ റാപിഡ് ചതുരംഗ ചാമ്പ്യന്‍! 2026‑ൽ FIDE World Rapid Championship‑ൽ ഇന്ത്യയുടെ പ്രണവ് വെങ്കടേഷ്, ചൈനയുടെ ലെ തിംഗ്‍ജി, തങ്ങളുടേതായ ആദ്യ റാപിഡ് ലോക ശീർഷകം നേടി. പ്രണവിന്റെ വിജയം ഇന്ത്യയുടെ രണ്ടാമത്തെ റാപിഡ് ചാമ്പ്യന്‍ ആക്കി. ഇത് യുവജനങ്ങളെ റാപിഡ് ചതുരംഗം കളിക്കാൻ പ്രോത്സാഹിപ്പിക്കും, കൂടുതൽ ആളുകൾക്ക് ഈ വേഗതയുള്ള ഫോർമാറ്റ് പരീക്ഷിക്കാൻ ഉത്സാഹം നൽകും.",
+  "ok": true,
+  "tags_en": [
+   "chess",
+   "worldrapid",
+   "pranav",
+   "lei",
+   "sports"
+  ],
+  "beats": {
+   "cover": "INDIA'S NEW RAPID CHESS KING",
+   "cover_accent": "RAPID",
+   "beats": [
+    {
+     "title": "WHO CLAIMED RAPID?",
+     "accent": "RAPID",
+     "query": "chess tournament",
+     "en": "Who just became the world’s fastest chess champion?",
+     "ml": "അടുത്തിടെ ലോകത്തിലെ ഏറ്റവും വേഗതയുള്ള rapid ചസ്‌സിന്റെ ചാമ്പ്യന്‍ ആരാണെന്ന് നിങ്ങൾ അറിയാമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "pranav v",
+     "en": "But actually, it wasn’t a veteran—it was India’s Pranav Venkatesh.",
+     "ml": "അത് ഒരു പരിചയസമ്പന്നനായ കളിക്കാരൻ അല്ല; ഇന്ത്യക്കാരൻ പ്രണവ് വെങ്കടേശാണ്."
+    },
+    {
+     "title": "PRANAV'S VICTORY",
+     "accent": "PRANAV",
+     "query": "pranav celebrating",
+     "en": "He clinched the 2026 FIDE World Rapid title, making him India’s second rapid world champion.",
+     "ml": "പ്രണവ് 2026 FIDE World Rapid ചാമ്പ്യൻ ആയി, ഇന്ത്യയുടെ രണ്ടാം rapid ചാമ്പ്യൻ ആയി."
+    },
+    {
+     "title": "LEI TINGJIE'S WIN",
+     "accent": "LEI",
+     "query": "lei tingjie",
+     "en": "On the women’s side, China’s Lei Tingjie captured her first rapid world crown.",
+     "ml": "മഹിലാ വിഭാഗത്തിൽ, ചൈനീസ് Lei Tingjie ആദ്യ rapid ലോക ചാമ്പ്യൻ ആയി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers playing chess",
+     "en": "Their wins shine a spotlight on rapid chess, urging Indian teens to try the fast‑paced format.",
+     "ml": "ഇവരുടെ വിജയങ്ങൾ rapid ചസ്‌സ്‌നെ യുവജനങ്ങളിൽ പ്രചോദിപ്പിച്ച്, സ്കൂളിലും ആപ്പുകളിലും കൂടുതൽ കുട്ടികളെ ആകർഷിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d92d17382de1",
+  "created": "2026-12-29T11:40:36+05:30",
+  "category": "entertainment",
+  "breaking": false,
+  "source": "Esquire India",
+  "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNel9ucWpwY2NyQkw0ejIxaG52Q3RZY3A2SEJyU2ZhMlVJamNsREdCZVBjMzVraDdSdEFBSjF4X0tOYVhMSVNkN2h1RGxsSVlsdWlKRmp0SzlqdGVrVFFGOVV4VFJ4RHBQS1dvSVV5Z1UtNm1raUFCSTk2UEQ4czNoNS1kOEJfVG9GbFlzV1JsNzBwV0tlUnFOUWRaX1lMZUMtUjQ0S05ta1gyNnlvcmFBdGxudDlRaDlSeTVzcHl4RU1RMklJQkhzRGlwbDZKSmJuVy1SUHlVMFJ1c3NxTGZyRC1LRndkYVpGRjY1QkZ30gH7AUFVX3lxTE95dGhLSXd0UTBYOWNPQk5iakVscngtb3pSdnRuaDN4YkJtV1l5SjJjd3E3UjZWNUNGbHlSV19TWHMxTDhEb2ZUNmNCUkh5VHU3Q2Z0a2hMWjFKd0drLW15TV9zSVJjUU14dFlaLVJQRzN1ZmttMHRzbUxaMlUxU21DaVk1SFRiMmpNUzFsLVlfYTM1N1RfUGM0bFdIN0Yxd0JfTEh2cWdYOHlFN1FPZ0VDVVZDZTVud0RUMDJvWkpZRHFpQ2o3V0pFenRCcllELTN5RF91Mi10Z3hId29nZnowendlTmhBM0wzT0FNVWRvTEFCYm92NzZHZUUw?oc=5",
+  "headline": "ഈ ആഴ്ച ഏഴ് തെക്കന്‍ ഇന്ത്യൻ OTT ശീര്‍ഷകങ്ങള്‍",
+  "hook": "നിങ്ങളുടെ പ്രിയപ്പെട്ട ആപ്പുകളില്‍ പുതിയ സിനിമകളും സീരീസുകളും",
+  "what": "ഡിസം 28 മുതൽ ജനു 3 വരെ, ZEE5, Netflix പോലുള്ള പ്ലാറ്റ്ഫോമുകളില്‍ ഏഴ് തെക്കന്‍ ഇന്ത്യൻ സിനിമകളും ഷോകളും പുറത്തിറങ്ങുന്നു. വിവിധ ഭാഷകളും ശൈലികളും ഉള്‍പ്പെടുന്നു.",
+  "why": "ഹോളിഡേ കാലത്ത് യുവാക്കള്‍ക്ക് പുതിയ പ്രദേശിക കണ്ടന്‍റ് ലഭിക്കുന്നു. പ്ലാറ്റ്ഫോം ഷെഡ്യൂളുകൾ പരിശോധിച്ച് നിങ്ങളുടെ വാച്ച്‌ലിസ്റ്റില്‍ ചേര്‍ക്കൂ.",
+  "tags": [
+   "SouthIndian",
+   "OTT",
+   "NewReleases",
+   "BingeWatch",
+   "GenZ"
+  ],
+  "say": "നിങ്ങളുടെ പ്രിയപ്പെട്ട ആപ്പുകളിൽ പുതിയ സിനിമകളും സീരീസുകളും വരുന്നു. ഡിസം 28 മുതൽ ജനു 3 വരെ, ZEE5, Netflix പോലുള്ള പ്ലാറ്റ്ഫോമുകളിൽ ഏഴ് തെക്കൻ ഇന്ത്യൻ സിനിമകളും ഷോകളും പുറത്തിറങ്ങും. വിവിധ ഭാഷകളും ശൈലികളും കാണാം. ഹോളിഡേ കാലത്ത് യുവാക്കൾക്ക് പുതിയ പ്രദേശിക കണ്ടന്റ് ലഭിക്കും. പ്ലാറ്റ്ഫോം ഷെഡ്യൂൾ പരിശോധിച്ച് വാച്ച്‌ലിസ്റ്റിൽ ചേർക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "SouthIndian",
+   "OTT",
+   "NewReleases",
+   "BingeWatch",
+   "GenZ"
+  ],
+  "beats": {
+   "cover": "7 NEW SOUTH INDIAN BINGES",
+   "cover_accent": "BINGES",
+   "beats": [
+    {
+     "title": "BINGE ALERT",
+     "accent": "BINGE",
+     "query": "teenagers watching",
+     "en": "Seven fresh South Indian titles are dropping this week. Ready to add them to your queue?",
+     "ml": "ഈ ആഴ്ച ഏഴ് പുതിയ ദക്ഷിണേന്ത്യൻ ടൈറ്റിലുകൾ ഇറങ്ങുന്നു. നിങ്ങളുടെ ക്യൂവിലേക്ക് ചേർക്കാൻ തയ്യാറാണോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "surprised face",
+     "en": "But it's not just Bollywood – it's Tamil, Telugu, Malayalam, and Kannada content.",
+     "ml": "പക്ഷേ, ഇത് വെറും ബോളിവുഡ് മാത്രമല്ല – ഇത് തമിഴ്, തെലുങ്ക്, മലയാളം, കന്നഡാ ഉള്ളടക്കമാണ്."
+    },
+    {
+     "title": "DEC 28‑JAN 3",
+     "accent": "JAN",
+     "query": "calendar dates",
+     "en": "From Dec 28 to Jan 3, all seven titles go live.",
+     "ml": "ഡിസം 28 മുതൽ ജനു 3 വരെ, ഈ ഏഴ് ടൈറ്റിലുകളും ലൈവാകും."
+    },
+    {
+     "title": "ZEE5 & NETFLIX",
+     "accent": "NETFLIX",
+     "query": "streaming app logos",
+     "en": "You’ll find them on ZEE5 and Netflix, right on your phone.",
+     "ml": "ഇവ ZEE5, Netflix എന്നിവയിൽ, നിങ്ങളുടെ ഫോണിൽ തന്നെ കാണാം."
+    },
+    {
+     "title": "MIXED GENRES",
+     "accent": "GENRES",
+     "query": "movie genres collage",
+     "en": "The lineup mixes drama, comedy, thriller – in four languages.",
+     "ml": "ഡ്രാമ, കോമഡി, ത്രില്ലർ – നാല് ഭാഷകളിൽ ഈ ലിസ്റ്റ് മിശ്രിതമാണ്."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers chilling",
+     "en": "It gives Gen Z fresh regional binge‑watch material over the holidays.",
+     "ml": "ഹോളിഡേ കാലത്ത് Gen Z‑ക്ക് പുതിയ പ്രാദേശിക ബിംജ്‑വാച്ച് ഉള്ളടക്കം ലഭിക്കും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "f37d34e56dcf",
   "created": "2026-12-29T05:19:57+05:30",
   "category": "sports",
@@ -1963,154 +2215,6 @@
    "tech stocks",
    "AI",
    "Nasdaq"
-  ]
- },
- {
-  "id": "1a57e42c0816",
-  "created": "2026-12-18T03:20:28+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
-  "headline": "ട്രംപ് 2028 ലെ തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു",
-  "hook": "അമേരിക്കൻ പ്രസിഡന്റ് അടുത്ത തിരഞ്ഞെടുപ്പിൽ ആശ്ചര്യകരമായ തിരഞ്ഞെടുപ്പിനെ വെളിപ്പെടുത്തി",
-  "what": "ഡോണാൾഡ് ട്രംപ് 2028-ലെ വൈറ്റ് ഹൗസ് തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു. ടിക്കറ്റിന് നേതൃത്വം നൽകേണ്ടത് ആരെന്ന് ട്രംപ് വ്യക്തമാക്കിയില്ല.",
-  "why": "അന്താരാഷ്ട്ര രാഷ്ട്രീയം പിന്തുടരുന്ന യുവ ഇന്ത്യക്കാർക്ക് ഈ വികസനം പ്രധാനമാണ്, ഇത് ആഗോള ബന്ധങ്ങളെയും നയങ്ങളെയും ബാധിക്കും. ആഗോള സംഭവങ്ങളെയും അവയുടെ സാധ്യമായ അനന്തരഫലങ്ങളെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "tags": [
-   "യുഎസ് തിരഞ്ഞെടുപ്പ്",
-   "വൈറ്റ് ഹൗസ്",
-   "രാഷ്ട്രീയം"
-  ],
-  "say": "അമേരിക്കൻ പ്രസിഡന്റ് ഡോണാൾഡ് ട്രംപ്, 2028-ലെ തിരഞ്ഞെടുപ്പിൽ JD Vance, Marco Rubio എന്നിവരെ പിന്തുണയ്ക്കുന്നു. ഇത് ഒരു പ്രധാന വികസനമാണ്. കാരണം, അമേരിക്കയുടെ തിരഞ്ഞെടുപ്പ് ലോകത്തെ സ്വാധീനിക്കുന്നു. അതിനാൽ, ആഗോള സംഭവങ്ങളെയും അവയുടെ സാധ്യമായ അനന്തരഫലങ്ങളെയും കുറിച്ച് അറിവുള്ളവരായിരിക്കേണ്ടത് പ്രധാനമാണ്.",
-  "ok": true,
-  "tags_en": [
-   "US Election",
-   "White House",
-   "Politics"
-  ]
- },
- {
-  "id": "fb31a4c91e60",
-  "created": "2026-12-18T03:21:32+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Deadline",
-  "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVVDV3J4SmxhQml6UWFOWFFBa01aamI0LVpnNllIYnNmaE1TWUlGaXJDVGIwOHJhT0o2ZlE2MzRETTdpdmFyRHJGVE1fTVBlR1BoaDc5S3JNLVFaSHlMcjlzSERuSlVmZmxXWFJURzZkeVNWdHk3dVdjU21ZandQYWJHX281VVBuZUJZ?oc=5",
-  "headline": "അവാഞ്ചേഴ്‌സ്: എൻഡ്‌ഗെയിം ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു",
-  "hook": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു",
-  "what": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം 101 ദശലക്ഷം ഡോളർ വിദേശ ബോക്‌സ് ഓഫീസിൽ സമ്പാദിച്ചു. ഇന്ത്യയിലും നല്ല പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. പ്രീ-സേലുകളിലും മോർണിംഗ് ഷോകളിലും ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിച്ചു. ഇന്ത്യയിലെ ആരാധകരിൽ വലിയ തല്പരത ജനിപ്പിച്ചു",
-  "why": "അവാഞ്ചേഴ്‌സ് പരമ്പരയുടെ ആരാധകരായ ഇന്ത്യൻ യുവാക്കൾക്ക് ഇത് പ്രസക്തമാണ്. ചിത്രത്തിന്റെ പ്രകടനം അറിയാൻ താൽപ്പര്യമുണ്ടാകും. ചിത്രം കാണാൻ താൽപ്പര്യമുണ്ടാകും",
-  "tags": [
-   "അവാഞ്ചേഴ്സ്",
-   "ഡൂംസ്ഡേ",
-   "ബോക്സ് ഓഫീസ്",
-   "സിനിമ",
-   "ഹോളിവുഡ്"
-  ],
-  "say": "അവാഞ്ചേഴ്‌സ് എൻഡ്‌ഗെയിം എന്ന സിനിമ ലോകമെമ്പാടും ബോക്‌സ് ഓഫീസ് റെക്കോർഡുകൾ ത്രാസ്സുന്നു. 101 ദശലക്ഷം ഡോളർ വിദേശ ബോക്‌സ് ഓഫീസിൽ സമ്പാദിച്ചു. ഇന്ത്യയിലും നല്ല പ്രകടനം കാഴ്ചവയ്ക്കുന്നു. പ്രീ-സേലുകളിലും മോർണിംഗ് ഷോകളിലും ധാരാളം ടിക്കറ്റുകൾ വിറ്റഴിച്ചു. ഇത് ഇന്ത്യൻ യുവാക്കൾക്ക് പ്രസക്തമാണ്. കാരണം, അവാഞ്ചേഴ്‌സ് പരമ്പരയുടെ ആരാധകരാണ് അവർ. ചിത്രത്തിന്റെ പ്രകടനം അറിയാൻ താൽപ്പര്യമുണ്ടാകും. ചിത്രം കാണാൻ താൽപ്പര്യമുണ്ടാകും.",
-  "ok": true,
-  "tags_en": [
-   "Avengers",
-   "Doomsday",
-   "Box Office",
-   "Movies",
-   "Hollywood"
-  ]
- },
- {
-  "id": "832d6c89feeb",
-  "created": "2026-12-18T02:36:38+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/video-a-bow-and-a-saulte-as-pm-modi-meets-giorgia-meloni-in-brussels-12479663#publisher=newsstand",
-  "headline": "പ്രധാനമന്ത്രി മോഡി ബ്രസ്സല്സിൽ മെലോണിയെ അഭിവാദ്യം ചെയ്തു",
-  "hook": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു.",
-  "what": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി എന്നിവരെ ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ഒരു ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി.",
-  "why": "ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. ഏതെങ്കിലും നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "മോഡി",
-   "മെലോണി",
-   "ബ്രസ്സല്സ്",
-   "കൂട്ടുകാഴ്ച",
-   "ഇന്ത്യ"
-  ],
-  "say": "ലോക നേതാക്കൾ ക്യാമറയിൽ ഔപചാരിക സല്യൂട്ട് പങ്കുവെച്ചു. പ്രധാനമന്ത്രി മോഡി, ഇറ്റലിയുടെ പ്രധാനമന്ത്രി ജോർജിയ മെലോണി ബ്രസ്സല്സിൽ കണ്ടുമുട്ടി. പൊതുവേദിയിൽ അവർ ചുരുങ്ങിയ വന്ദനം, സല്യൂട്ട് നടത്തി. ഇത്തരത്തിലുള്ള അന്താരാഷ്ട്ര കൂടിക്കാഴ്ചകൾ ഇന്ത്യയുടെ വിദേശ ബന്ധത്തെ ബാധിക്കുന്നു, യുവജനങ്ങളുടെ പഠന-തൊഴിൽ അവസരങ്ങളിലേക്കും സ്വാധീനം ചെലുത്താം. നയ മാറ്റങ്ങളിലേക്ക് ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "Modi",
-   "Meloni",
-   "Brussels",
-   "Diplomacy",
-   "India"
-  ],
-  "beats": {
-   "cover": "INDIA‑ITALY DIPLOMACY IN ACTION",
-   "cover_accent": "DIPLOMACY",
-   "beats": [
-    {
-     "title": "WHO SAW THIS?",
-     "accent": "WHO",
-     "query": "world leaders",
-     "en": "Did you spot two world leaders sharing a formal salute in Brussels?",
-     "ml": "നിങ്ങൾ ബ്രസ്സൽസിൽ രണ്ട് ലോക നേതാക്കൾ ഒരു ഔപചാരിക സല്യൂട്ട് പങ്കിടുന്നത് കണ്ടോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "political handshake",
-     "en": "But actually, it wasn’t a handshake – it was a brief bow and salute.",
-     "ml": "പക്ഷേ, അത് ഹാൻഡ്‌ഷേക്ക് അല്ല – ഒരു ചുരുങ്ങിയ വണക്കം, സല്യൂട്ട് ആയിരുന്നു."
-    },
-    {
-     "title": "MEETING DETAILS",
-     "accent": "MEETING",
-     "query": "Modi Meloni",
-     "en": "Prime Minister Narendra Modi met Italy’s Prime Minister Giorgia Meloni on the EU’s Brussels stage.",
-     "ml": "പ്രധാനമന്ത്രി നരേന്ദ്ര മോഡി, ഇറ്റലിയിലെ പ്രധാനമന്ത്രി ജിയോർജിയ മെലോനി, യൂറോപ്യൻ യൂണിയന്റെ ബ്രസ്സൽസ് വേദിയിൽ കൂടിക്കാഴ്ച നടത്തി."
-    },
-    {
-     "title": "SYMBOLIC GESTURE",
-     "accent": "SYMBOLIC",
-     "query": "bow salute",
-     "en": "The two leaders exchanged a short bow and a crisp salute, a sign of mutual respect in diplomacy.",
-     "ml": "രണ്ട് നേതാക്കൾ ചുരുങ്ങിയ വണക്കം, കൃത്യമായ സല്യൂട്ട് നൽകി, ഇത് കൂട്ട്‌ബന്ധത്തിൽ പരസ്പര ബഹുമാനത്തിന്റെ അടയാളം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "youth travel",
-     "en": "Such meetings pave the way for trade deals and student exchange programmes, opening doors for Indian teens to study or work abroad.",
-     "ml": "ഇത്തരത്തിലുള്ള കൂടിക്കാഴ്ചകൾ വ്യാപാര കരാറുകളും വിദ്യാർത്ഥി എക്സ്ചേഞ്ച് പ്രോഗ്രാമുകളും സൃഷ്ടിക്കുന്നു, ഇന്ത്യയിലെ യുവാക്കൾക്ക് വിദേശത്ത് പഠിക്കാനും ജോലി ചെയ്യാനും പുതിയ വഴികൾ തുറക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "eb00cd32db44",
-  "created": "2026-12-18T02:37:26+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "Filmfare",
-  "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWdZOFJndG1SOG84Vm5zazI4WENsXzdzSzl6NUhqUF9EZkpRT3diRXgtWDVYWmZPZlpMdGJveGNFbjBMNDloWURHcDJvcHlrckZDdTR2ZE5rWXNQc1lVR0N6dGI1eWMxSVVDWWFFWkZNaHhfZEU0d9IBfkFVX3lxTE9ieW9McHQycFJqN2xGVWEyTDQxcHdONktjOEV4cEt3WHhEYWVNRWtzSThQWlZheVBrMFNsNzVNdkpPd3hYS1Bzb1h2QWl3ZTFkeGIza3RQRG5xNVQxa0pQWlJ4R0VpUnZQM1k5RkJ4cDBkTVFGQ2RLN0lubVdPQQ?oc=5",
-  "headline": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ: താരങ്ങളുടെ ജയം",
-  "hook": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ താരങ്ങളുടെ വിജയവും റെഡ് കാർപെറ്റിലെ പ്രത്യക്ഷപ്പെടൽക്കളും",
-  "what": "2026-ൽ നടന്ന ഫിലിംഫെയർ ഒടിടി അവാർഡുകളിൽ നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് തുടങ്ങിയ പ്രശസ്ത വ്യക്തികൾ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ നിരവധി സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു.",
-  "why": "ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കുന്നതിനായി അവാർഡുകൾ നൽകുന്നു, ഇത് യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. പ്രേക്ഷകർക്ക് എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
-  "tags": [
-   "ഫിലിംഫെയർ",
-   "ഒടിടി അവാർഡുകൾ",
-   "ബോളിവുഡ്",
-   "റെഡ് കാർപെറ്റ്"
-  ],
-  "say": "ഫിലിംഫെയർ ഒടിടി അവാർഡുകൾ 2026-ൽ നടന്നു. നിരവധി താരങ്ങൾ പങ്കെടുത്തു. ആര്യൻ ഖാൻ, മാധുരി ദീക്ഷിത് എന്നിവർ അവാർഡുകൾ നേടി. റെഡ് കാർപെറ്റിൽ സെലിബ്രിറ്റികൾ പ്രത്യക്ഷപ്പെട്ടു. ഒടിടി സ്ഥലത്തെ മികച്ച പ്രവർത്തനങ്ങളെ അംഗീകരിക്കാൻ അവാർഡുകൾ നൽകുന്നു. യുവ ഇന്ത്യക്കാർക്കിടയിൽ വളരെ ജനപ്രിയമാണ്. എല്ലാ വിജയികളുടെയും പട്ടിക പരിശോധിക്കാം.",
-  "ok": true,
-  "tags_en": [
-   "Filmfare",
-   "OTT Awards",
-   "Bollywood",
-   "Red Carpet"
   ]
  }
 ]
