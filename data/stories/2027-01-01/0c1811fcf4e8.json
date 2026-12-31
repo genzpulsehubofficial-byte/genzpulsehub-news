@@ -1,0 +1,85 @@
+{
+ "id": "0c1811fcf4e8",
+ "created": "2027-01-01T00:27:59+05:30",
+ "category": "trending",
+ "region": "in",
+ "breaking": true,
+ "source": "The Hindu",
+ "source_url": "https://www.thehindu.com/news/national/telangana/hyderabad-rings-in-2027-with-parties-at-every-turn/article71877728.ece",
+ "source_count": 2,
+ "provider": "gemini",
+ "en": {
+  "headline": "Hyderabad Welcomes 2027 With Massive Celebrations Across City Hotspots",
+  "hook": "Hyderabad just stepped into 2027 with energetic party vibes across town.",
+  "what": "Hyderabad ushered in 2027 with celebratory events lighting up several corners of the city. Social media invites, private gigs, and local gatherings fueled the festive atmosphere. Heavy crowds were spotted around Necklace Road, ITC Kohenur, and other bustling stretches.",
+  "why": "It showcases how metro hubs come alive with coordinated offline and social media gatherings during major festive turnouts.",
+  "tags": [
+   "Hyderabad",
+   "NewYear2027",
+   "CityVibes",
+   "TrendingNow"
+  ]
+ },
+ "ml": {
+  "headline": "2027-നെ വരവേറ്റ് ഹൈദരാബാദിൽ വൻ ആഘോഷങ്ങൾ",
+  "hook": "വൻ ആഘോഷങ്ങളോടെ ഹൈദരാബാദ് നഗരം 2027-ലേക്ക് കടന്നു.",
+  "what": "നഗരത്തിന്റെ വിവിധ ഭാഗങ്ങളിൽ നടന്ന ഒട്ടേറെ പാർട്ടികളോടെയാണ് ഹൈദരാബാദ് 2027-ലേക്ക് പ്രവേശിച്ചത്. സോഷ്യൽ മീഡിയ വഴിയുള്ള ക്ഷണങ്ങളും സ്വകാര്യ സംഗീത പരിപാടികളും റസിഡൻഷ്യൽ ആഘോഷങ്ങളും പരിപാടികൾക്ക് ആവേശം പകർന്നു. നെക്‌ലസ് റോഡ്, ഐടിസി കൊഹിനൂർ തുടങ്ങിയ പ്രധാന ഇടങ്ങളിൽ വൻ ജനക്കൂട്ടമാണ് തടിച്ചുകൂടിയത്.",
+  "why": "നഗരങ്ങളിലെ വലിയ ഒത്തുചേരലുകളിലും ആഘോഷങ്ങളിലും സോഷ്യൽ മീഡിയ ഇവന്റുകൾ എത്രത്തോളം സ്വാധീനം ചെലുത്തുന്നുണ്ടെന്ന് ഇത് വ്യക്തമാക്കുന്നു.",
+  "tags": [
+   "ഹൈദരാബാദ്",
+   "പുതുവത്സരം",
+   "ലൈഫ്സ്റ്റൈൽ",
+   "ട്രെൻഡിങ്"
+  ],
+  "say": "ഗംഭീര ആഘോഷങ്ങളോടെ, ഹൈദരാബാദ് നഗരം 2027-ലേക്ക് കടന്നു. നഗരത്തിന്റെ പല ഭാഗങ്ങളിലും, കിടിലൻ parties ആണ് നടന്നത്. social media വഴിയുള്ള ക്ഷണങ്ങളും, private മ്യൂസിക് ഷോകളും, residential ആഘോഷങ്ങളുമൊക്കെ ആഘോഷങ്ങൾക്ക് ആവേശം കൂട്ടി. Necklace Road, ITC Kohenur പോലുള്ള പ്രധാന സ്ഥലങ്ങളിലൊക്കെ, വലിയ ജനക്കൂട്ടമാണ് എത്തിയത്. നഗരങ്ങളിലെ വലിയ celebrations-ലും ഒത്തുചേരലുകളിലും, social media events എത്രത്തോളം പ്രധാനമാണെന്നാണ് ഇത് കാണിക്കുന്നത്.",
+  "ok": true,
+  "tags_en": [
+   "Hyderabad",
+   "NewYear2027",
+   "CityVibes",
+   "TrendingNow"
+  ]
+ },
+ "beats": {
+  "cover": "HYDERABAD LIGHTS UP 2027",
+  "cover_accent": "2027",
+  "beats": [
+   {
+    "title": "HYDERABAD IN 2027",
+    "accent": "2027",
+    "query": "city night celebration",
+    "en": "Did you see how Hyderabad just stepped into 2027? Energetic party vibes completely took over the city.",
+    "ml": "ഹൈദരാബാദ് 2027-ലേക്ക് കടന്നത് എങ്ങനെയാണെന്ന് കണ്ടോ? വമ്പൻ പാർട്ടി വൈബുകളോടെയാണ് നഗരം പുതുവർഷത്തെ വരവേറ്റത്."
+   },
+   {
+    "title": "BUT ACROSS TOWN",
+    "accent": "TOWN",
+    "query": "crowded night street",
+    "en": "Celebratory events were not in just one place. They were actively lighting up multiple corners of the city.",
+    "ml": "ഇതൊരു സ്ഥലത്ത് മാത്രം ഒതുങ്ങിനിന്നില്ല. നഗരത്തിന്റെ പല കോണുകളിലും ആഘോഷ പരിപാടികൾ മിന്നിത്തിളങ്ങി."
+   },
+   {
+    "title": "POWERED BY SOCIALS",
+    "accent": "SOCIALS",
+    "query": "phone party screen",
+    "en": "Social media invites, private gigs, and local gatherings all fueled this massive festive atmosphere.",
+    "ml": "Social media ഇൻവൈറ്റുകളും, private gigs-ഉം, പ്രാദേശിക ഒത്തുചേരലുകളുമാണ് ഈ ആഘോഷത്തിന് ആവേശം കൂട്ടിയത്."
+   },
+   {
+    "title": "PACKED CITY HOTSPOTS",
+    "accent": "PACKED",
+    "query": "city crowd lights",
+    "en": "Heavy crowds were spotted flooding major spots like Necklace Road and ITC Kohenur.",
+    "ml": "Necklace Road, ITC Kohenur തുടങ്ങിയ പ്രധാന സ്ഥലങ്ങളിലെല്ലാം വലിയ ജനക്കൂട്ടമാണ് തടിച്ചുകൂടിയത്."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "metro city night",
+    "en": "It shows how modern metro hubs come alive when coordinated offline plans meet social media turnouts.",
+    "ml": "സോഷ്യൽ മീഡിയയും ഓഫ്‍ലൈൻ ഒത്തുചേരലുകളും ഒത്തുചേരുമ്പോൾ മെട്രോ നഗരങ്ങൾ എങ്ങനെ ഉണർന്നുപ്രവർത്തിക്കുന്നു എന്നാണ് ഇത് കാണിക്കുന്നത്."
+   }
+  ],
+  "ml_ok": true
+ }
+}
