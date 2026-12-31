@@ -1,0 +1,88 @@
+{
+ "id": "552b510507c1",
+ "created": "2026-12-31T16:59:51+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "EMJ",
+ "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Study Finds Obesity Linked to Adult Asthma Risk",
+  "hook": "Your weight could affect breathing later in life.",
+  "what": "Research shows a connection between higher body fat and metabolic markers with asthma in adults. The findings suggest obesity may increase the chance of developing the condition.",
+  "why": "Understanding this link helps young people manage weight to lower future health risks. Maintaining a healthy lifestyle can be a preventive step.",
+  "tags": [
+   "asthma",
+   "obesity",
+   "health",
+   "metabolism",
+   "wellness"
+  ]
+ },
+ "ml": {
+  "headline": "പഠനം കാണിക്കുന്നു, മോടി ഉള്ളവർക്കു മുതിർന്നവരുടെ ആസ്ത്മം വർദ്ധിക്കുന്നു",
+  "hook": "നിങ്ങളുടെ വണ്ണം ഭാവിയിൽ ശ്വാസം മുട്ടലിനെ ബാധിക്കാം.",
+  "what": "പഠനത്തിൽ കാണിച്ചു, ഉയർന്ന ശരീര കൊഴുപ്പ്, മെറ്റബോളിക് സൂചികകൾ മുതിർന്നവരുടെ ആസ്ത്മവുമായി ബന്ധമുണ്ടെന്ന്. അതിനാൽ മോടി ഉള്ളവർക്കു ആ രോഗം പിടിക്കാൻ സാധ്യത കൂടുതലാണ്.",
+  "why": "ഇത് മനസ്സിലാക്കാൻ വണ്ണം നിയന്ത്രിച്ച് ഭാവിയിലെ ആരോഗ്യ അപകടം കുറയ്ക്കാം. ആരോഗ്യകരമായ ജീവിതശൈലി പിന്തുടരൂ.",
+  "tags": [
+   "ആസ്ത്മ",
+   "മോടി",
+   "ആരോഗ്യം",
+   "മെറ്റബോളിസം",
+   "വെൽനെസ്"
+  ],
+  "say": "നിങ്ങളുടെ വണ്ണം ഭാവിയിൽ ശ്വാസം മുട്ടലിനെ ബാധിക്കാം. പഠനത്തിൽ കാണിച്ചു, ഉയർന്ന ശരീര കൊഴുപ്പ്, മെറ്റബോളിക് സൂചികകൾ മുതിർന്നവരുടെ ആസ്ത്മവുമായി ബന്ധമുണ്ടെന്ന്. അതിനാൽ മോടി ഉള്ളവർക്കു ആ രോഗം പിടിക്കാൻ സാധ്യത കൂടുതലാണ്. ഇത് മനസ്സിലാക്കാൻ വണ്ണം നിയന്ത്രിച്ച് ഭാവിയിലെ ആരോഗ്യ അപകടം കുറയ്ക്കാം. ആരോഗ്യകരമായ ജീവിതശൈലി പിന്തുടരൂ.",
+  "ok": true,
+  "tags_en": [
+   "asthma",
+   "obesity",
+   "health",
+   "metabolism",
+   "wellness"
+  ]
+ },
+ "beats": {
+  "cover": "YOUR WEIGHT CAN STEAL BREATH",
+  "cover_accent": "WEIGHT",
+  "beats": [
+   {
+    "title": "CAN WE BREATHE?",
+    "accent": "BREATHE",
+    "query": "teen breathing",
+    "en": "Ever wondered if the weight you carry today could affect how you breathe tomorrow?",
+    "ml": "നിങ്ങൾക്ക് തോന്നുന്നുണ്ടോ, ഇന്നത്തെ ഭാരം നാളെ ശ്വസിക്കാൻ ബാധിക്കുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY",
+    "accent": "ACTUALLY",
+    "query": "research lab",
+    "en": "Scientists found that higher body fat and certain metabolic markers raise the odds of adult asthma.",
+    "ml": "ശാസ്ത്രജ്ഞർ കണ്ടെത്തിയത്, ഉയർന്ന ശരീര കൊഴുപ്പ്, ചില മെറ്റാബോലിക് മാർക്കറുകൾ മുതിർന്നവർക്കുള്ള ആസ്ത്മയുടെ സാധ്യത വർധിപ്പിക്കുന്നു."
+   },
+   {
+    "title": "FAT & AIRWAYS",
+    "accent": "FAT",
+    "query": "fat cells lungs",
+    "en": "Extra fat can inflame the airways, making them tighter and more reactive.",
+    "ml": "കൂടുതൽ കൊഴുപ്പ് ശ്വാസവാതകൾക്ക് അണുബാധ സൃഷ്ടിച്ച്, അവയെ കൂടുതൽ സങ്കുചിതമാക്കുന്നു."
+   },
+   {
+    "title": "METABOLIC SIGNALS",
+    "accent": "METABOLIC",
+    "query": "blood markers",
+    "en": "Metabolic signals from obesity also trigger inflammation that worsens asthma.",
+    "ml": "ഒബെസിറ്റി നിന്നുള്ള മെറ്റാബോളിക് സിഗ്നലുകൾ അണുബാധ ഉണർത്തി, ആസ്ത്മയെ കൂടുതൽ മോശമാക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "healthy teen lifestyle",
+    "en": "So keeping a healthy weight now can protect your lungs later—less asthma, more freedom.",
+    "ml": "അതിനാൽ, ഇപ്പോൾ ആരോഗ്യകരമായ ഭാരം നിലനിർത്തുന്നത് നിങ്ങളുടെ ശ്വാസകോശങ്ങളെ ഭാവിയിൽ സംരക്ഷിക്കും—ആസ്ത്മ കുറവ്, കൂടുതൽ സ്വാതന്ത്ര്യം."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,5 +1,187 @@
 [
  {
+  "id": "80cf956fbee0",
+  "created": "2026-12-31T16:57:23+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUU9CTFlaaUs3c25RcUNHQ2RWdS1HVV91YUItdGtNamZrb2ZZWlNGd192N0ExdTlYOVBueHlXbTFjWUYwS2tLOS00SG4wam8tSkpnMWZnM0k3c1ZlUVhKOERFcG0tT0ZNS0ZmejRLOFljdEo5eU42c1lyOWZTMThlLW5SLVZjUzBxQkVCTHFKNXFwdXhod2VEbWVBcmxnbkZVRmVaUVNYVVdLZ2FBMzNpaGdTcEVzNEJLN0lSYmFOS0xndHpsOWZMYlQ0OW9HX21uZU9zcEtqWkhNVkxYdmxSVnJEQkliLVFfc2FEaTIzVVdLXzJ3cFFERThtWlRYU21jclFnejI0QVp3eDg?oc=5",
+  "headline": "New Zealand Cricket Denies Ball-Tampering Claims Over Viral MCG Video",
+  "hook": "A viral clip from the MCG sparked cheating rumors, but team officials just shut them down.",
+  "what": "A viral video featuring cricketers Nathan Smith and Devon Conway sparked ball-tampering accusations at the MCG. New Zealand Cricket dismissed the claims, stating there was no exchange of any item and describing the moment as a low five. While acknowledging the footage might look suspicious online, the board completely rejected the allegations.",
+  "why": "Young cricket fans tracking trending match debates get clear confirmation that the team denies any wrongdoing.",
+  "tags": [
+   "cricket",
+   "newzealand",
+   "balltampering",
+   "mcg",
+   "viralvideo"
+  ],
+  "beats": {
+   "cover": "DID NEW ZEALAND CHEAT?",
+   "cover_accent": "CHEAT",
+   "beats": [
+    {
+     "title": "CAUGHT ON CAMERA?",
+     "accent": "CAMERA",
+     "query": "cricket stadium audience",
+     "en": "A viral video from the MCG sparked massive cheating rumors. Did New Zealand players tamper with the match ball?",
+     "ml": "MCG-യിൽ നിന്നുള്ള ഒരു viral video വലിയ ചതിയുടെ സംശയങ്ങൾക്ക് വഴിവെച്ചു. New Zealand താരങ്ങൾ ball tamper ചെയ്തോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket umpire ball",
+     "en": "Team officials have completely stepped in and shut down all these cheating allegations.",
+     "ml": "എന്നാൽ team officials ഈ ആരോപണങ്ങൾ പൂർണ്ണമായി തള്ളിക്കളഞ്ഞു കഴിഞ്ഞു."
+    },
+    {
+     "title": "THE VIRAL MOMENT",
+     "accent": "VIRAL",
+     "query": "cricket players talking",
+     "en": "The video showed cricketers Nathan Smith and Devon Conway in a moment that looked suspicious online.",
+     "ml": "Nathan Smith, Devon Conway എന്നിവരുള്ള ആ video online-ൽ സംശയമുണർത്തുന്നതായിരുന്നു."
+    },
+    {
+     "title": "JUST A LOW FIVE",
+     "accent": "FIVE",
+     "query": "athletes low five",
+     "en": "New Zealand Cricket stated there was no exchange of any item, describing the interaction as just a low five.",
+     "ml": "യാതൊരു സാധനവും കൈമാറിയിട്ടില്ലെന്നും, അതൊരു low five മാത്രമാണെന്നും New Zealand Cricket വ്യക്തമാക്കി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager browsing smartphone",
+     "en": "If you follow trending cricket debates online, the team has officially confirmed there was no wrongdoing.",
+     "ml": "trending ക്രിക്കറ്റ് ചർച്ചകൾ ശ്രദ്ധിക്കുന്നവർക്ക്, ടീം ഒരു തെറ്റും ചെയ്തിട്ടില്ലെന്ന വ്യക്തമായ സ്ഥിരീകരണമാണിത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "fe43fc23368c",
+  "created": "2026-12-31T16:57:59+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
+  "headline": "Massive Avalanche in J&K's Gurez Leaves 28 Dead, Many Missing",
+  "hook": "A devastating avalanche has buried an entire village in Jammu and Kashmir.",
+  "what": "A massive avalanche struck and buried a village located in Jammu and Kashmir's Gurez area. At least 28 people have lost their lives, while several others remain missing. It is still not known exactly when the snowslide hit the village.",
+  "why": "Severe winter conditions and avalanches in high-altitude border regions pose dangerous risks to remote communities.",
+  "tags": [
+   "JammuAndKashmir",
+   "GurezAvalanche",
+   "NaturalDisaster",
+   "BreakingNews"
+  ],
+  "beats": {
+   "cover": "VILLAGE BURIED IN KASHMIR",
+   "cover_accent": "BURIED",
+   "beats": [
+    {
+     "title": "BURIED UNDER SNOW?",
+     "accent": "BURIED",
+     "query": "snowy mountain avalanche",
+     "en": "Imagine an entire village completely disappearing under a massive wall of snow.",
+     "ml": "ഒരു ഗ്രാമം മുഴുവൻ, പെട്ടെന്ന് മഞ്ഞിനടിയിൽ കാണാതായാൽ എങ്ങനെയിരിക്കും?"
+    },
+    {
+     "title": "TRAGEDY IN GUREZ",
+     "accent": "TRAGEDY",
+     "query": "snow covered village",
+     "en": "In Jammu and Kashmir's Gurez area, a devastating avalanche struck and buried an entire village.",
+     "ml": "ജമ്മു കാശ്മീരിലെ Gurez-ൽ, ഒരു വലിയ ഹിമപാതം വന്ന് ഒരു ഗ്രാമത്തെ മുഴുവനായി മൂടിയിരിക്കുകയാണ്."
+    },
+    {
+     "title": "WHEN DID IT STRIKE?",
+     "accent": "WHEN",
+     "query": "blizzard snow storm",
+     "en": "Terrifyingly, it is still not known exactly when this massive snowslide actually hit.",
+     "ml": "പേടിപ്പെടുത്തുന്ന കാര്യം, ഈ ഹിമപാതം കൃത്യം എപ്പോഴാണ് ആ ഗ്രാമത്തിൽ പതിച്ചതെന്ന് ഇപ്പോഴും ആർക്കും അറിയില്ല."
+    },
+    {
+     "title": "AT LEAST 28 DEAD",
+     "accent": "28",
+     "query": "mountain rescue search",
+     "en": "At least 28 people have lost their lives, and several others are still missing.",
+     "ml": "കുറഞ്ഞത് 28 പേർ മരണപ്പെട്ടു. നിരവധി ആളുകളെ ഇപ്പോഴും കാണാനില്ല."
+    },
+    {
+     "title": "THE DANGEROUS BORDER",
+     "accent": "DANGEROUS",
+     "query": "remote mountain peak",
+     "en": "Severe winter conditions and sudden avalanches pose extreme, life-threatening risks to these remote border communities.",
+     "ml": "ഉയർന്ന അതിർത്തി പ്രദേശങ്ങളിലെ കഠിനമായ തണുപ്പും ഹിമപാതങ്ങളും, അവിടുത്തെ സാധാരണ മനുഷ്യർക്ക് ഉണ്ടാക്കുന്നത് വലിയ അപകടങ്ങളാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "552b510507c1",
+  "created": "2026-12-31T16:59:51+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "EMJ",
+  "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5",
+  "headline": "Study Finds Obesity Linked to Adult Asthma Risk",
+  "hook": "Your weight could affect breathing later in life.",
+  "what": "Research shows a connection between higher body fat and metabolic markers with asthma in adults. The findings suggest obesity may increase the chance of developing the condition.",
+  "why": "Understanding this link helps young people manage weight to lower future health risks. Maintaining a healthy lifestyle can be a preventive step.",
+  "tags": [
+   "asthma",
+   "obesity",
+   "health",
+   "metabolism",
+   "wellness"
+  ],
+  "beats": {
+   "cover": "YOUR WEIGHT CAN STEAL BREATH",
+   "cover_accent": "WEIGHT",
+   "beats": [
+    {
+     "title": "CAN WE BREATHE?",
+     "accent": "BREATHE",
+     "query": "teen breathing",
+     "en": "Ever wondered if the weight you carry today could affect how you breathe tomorrow?",
+     "ml": "നിങ്ങൾക്ക് തോന്നുന്നുണ്ടോ, ഇന്നത്തെ ഭാരം നാളെ ശ്വസിക്കാൻ ബാധിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "research lab",
+     "en": "Scientists found that higher body fat and certain metabolic markers raise the odds of adult asthma.",
+     "ml": "ശാസ്ത്രജ്ഞർ കണ്ടെത്തിയത്, ഉയർന്ന ശരീര കൊഴുപ്പ്, ചില മെറ്റാബോലിക് മാർക്കറുകൾ മുതിർന്നവർക്കുള്ള ആസ്ത്മയുടെ സാധ്യത വർധിപ്പിക്കുന്നു."
+    },
+    {
+     "title": "FAT & AIRWAYS",
+     "accent": "FAT",
+     "query": "fat cells lungs",
+     "en": "Extra fat can inflame the airways, making them tighter and more reactive.",
+     "ml": "കൂടുതൽ കൊഴുപ്പ് ശ്വാസവാതകൾക്ക് അണുബാധ സൃഷ്ടിച്ച്, അവയെ കൂടുതൽ സങ്കുചിതമാക്കുന്നു."
+    },
+    {
+     "title": "METABOLIC SIGNALS",
+     "accent": "METABOLIC",
+     "query": "blood markers",
+     "en": "Metabolic signals from obesity also trigger inflammation that worsens asthma.",
+     "ml": "ഒബെസിറ്റി നിന്നുള്ള മെറ്റാബോളിക് സിഗ്നലുകൾ അണുബാധ ഉണർത്തി, ആസ്ത്മയെ കൂടുതൽ മോശമാക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "healthy teen lifestyle",
+     "en": "So keeping a healthy weight now can protect your lungs later—less asthma, more freedom.",
+     "ml": "അതിനാൽ, ഇപ്പോൾ ആരോഗ്യകരമായ ഭാരം നിലനിർത്തുന്നത് നിങ്ങളുടെ ശ്വാസകോശങ്ങളെ ഭാവിയിൽ സംരക്ഷിക്കും—ആസ്ത്മ കുറവ്, കൂടുതൽ സ്വാതന്ത്ര്യം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "bf240bdaf521",
   "created": "2026-12-29T11:34:56+05:30",
   "category": "headlines",
@@ -2221,187 +2403,6 @@
      "query": "live cricket score",
      "en": "The tour is a significant event in the women's cricket calendar, so stay tuned for more updates.",
      "ml": "Tour women's cricket calendar ile ullu oru pradhaanam aanu, aanitto more updates ine ningal follow cheyyam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "511fb1fdf8bc",
-  "created": "2026-12-18T04:01:02+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "ET Auto",
-  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORS1tVWxDUTdBM3dkTzJSV0NrVzNtMVNSRHRGX2JnMmdjbkR1ZGEwY3g0Q0c3eTdtX2hSWWxWX2VsOTRCS0JTZmNmUk9zbFNZV0cwcjJLZE9JLXN5MTJtWXBTbE5lR0FGQnlMdmR0NXNrSDQ5bHJxeWlQTjNGWENoMF9xNmpUdDVZRzNES3pXLUZiaXZCanRDNVY5d3c3Uk9MUndqeUtnc2FYejJUT3pmNlVUQTJlejNZb1pOdGJnSDRBZ212QXhXYmd6eDIydFhzbzg5NzNlR0JsRWQ5SFHSAeMBQVVfeXFMTURYMmZMX1g3cTdCVERGcllsUVhOUDRtWjlta1FHNmpkTFRlbEpYWk1XNnpLck9rRlc4UDhsbWxCY0l6SkljREFGb1FRTE1MUl9GeU5pUmxzejhGZTFXYkFhdXNxWlNyWnJicEFXcGRNMllLM1hjMTlJVU5WOTFWRUdJaUVkdnQxZnZiWnRJcExjYzUyWXJKd2pVS2lHVGRRN1U5SDlobkdDUDhtOVg0NDU0OW1PeFMtR2lPRkNTUUFQUkJIYnBsUjVIUkVkSWVxdzBLenBsdnNVU21TbHA3WklLblE?oc=5",
-  "headline": "Car Prices Going Up",
-  "hook": "Get ready to pay more for your dream car",
-  "what": "Tata Motors is increasing prices of its cars and SUVs. The price hike will start from January 2027. Other car companies are also planning to increase their prices.",
-  "why": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
-  "tags": [
-   "car prices",
-   "price hike",
-   "Tata Motors",
-   "new year"
-  ],
-  "beats": {
-   "cover": "CAR PRICES SURGE",
-   "cover_accent": "SURGE",
-   "beats": [
-    {
-     "title": "DREAM CAR",
-     "accent": "DREAM",
-     "query": "young person looking car",
-     "en": "Get ready to pay more for your dream car. Car prices are going up!",
-     "ml": "Ningalude dream car vangi, adhikam panam kettanam. Car vila adhikam panam varanam."
-    },
-    {
-     "title": "BUT ACTUALLY",
-     "accent": "ACTUALLY",
-     "query": "Tata Motors logo",
-     "en": "But actually, it's not just a rumour. Tata Motors is increasing prices of its cars and SUVs.",
-     "ml": "Pakshe, ithu oru rumour alla. Tata Motors athuude car, SUV vila adhikam panam vekkanam."
-    },
-    {
-     "title": "WHEN IT HAPPENS",
-     "accent": "HAPPENS",
-     "query": "calendar flip January 2027",
-     "en": "The price hike will start from January 2027. So, be prepared for the increased cost.",
-     "ml": "Adhikam panam January 2027 munbu aarambikkanam. Ningal adhikam costine ullathu rakshakanam."
-    },
-    {
-     "title": "OTHERS FOLLOW",
-     "accent": "FOLLOW",
-     "query": "other car company logos",
-     "en": "Other car companies are also planning to increase their prices. It's not just Tata Motors.",
-     "ml": "Mashu car companykalum adhikam panam vekkanam enna plan chayyunnu. Ithu Tata Motors alle alla."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young Indians looking at car prices",
-     "en": "This price hike will affect young Indians who are planning to buy a car. They should be prepared for the increased cost.",
-     "ml": "Ithu adhikam panam young Indiansine prabhavikkum. Car vangi ennathu plan chayyunnathu, adhikam costine ullathu rakshakanam."
-    }
-   ],
-   "ml_ok": false
-  }
- },
- {
-  "id": "709080538622",
-  "created": "2026-12-18T04:01:57+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "NBC 5 Chicago",
-  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
-  "headline": "Big Movies Hit Theaters",
-  "hook": "Two highly anticipated films are now out",
-  "what": "Avengers: Doomsday and Dune: Part 3 have been released. Theaters are expecting a huge turnout for these movies. Advance sales have already crossed a significant milestone",
-  "why": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters",
-  "tags": [
-   "Avengers",
-   "Dune",
-   "movies",
-   "box office"
-  ],
-  "beats": {
-   "cover": "BIG MOVIES RELEASED",
-   "cover_accent": "BIG",
-   "beats": [
-    {
-     "title": "NEW MOVIES OUT",
-     "accent": "NEW",
-     "query": "movie posters",
-     "en": "Two highly anticipated films are now out in theaters. Avengers: Doomsday and Dune: Part 3 have finally been released.",
-     "ml": "2 വലിയ ചിത്രങ്ങൾ ഇപ്പോൾ തിയേറ്ററുകളിൽ എത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ പുറത്തിറങ്ങിയിരിക്കുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "theater ticket counter",
-     "en": "But actually, the excitement around these movies is huge. Theaters are expecting a huge turnout for these movies.",
-     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, ഈ സിനിമകളെ ചുറ്റിപ്പറ്റിയുള്ള ഉറച്ച പ്രതീക്ഷകൾ വലുതാണ്. ഈ സിനിമകൾക്കായി തിയേറ്ററുകൾ ഒരു വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു."
-    },
-    {
-     "title": "ADVANCE SALES",
-     "accent": "SALES",
-     "query": "online ticket booking",
-     "en": "Advance sales have already crossed a significant milestone, showing the high demand for these movies.",
-     "ml": "മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു, ഈ സിനിമകൾക്കായുള്ള ഉയർന്ന ആവശ്യകത കാണിക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young viewers in theater",
-     "en": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters.",
-     "ml": "ഈ സിനിമകൾ വളരെ പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്, ഈ സിനിമകളുടെ പ്രകടനം ആരാധകരും സിനിമാ വ്യവസായവും ശ്രദ്ധാപൂർവ്വം നിരീക്ഷിക്കും. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "852c610b08a5",
-  "created": "2026-12-18T03:18:52+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
-  "headline": "Apple teams up with Servify for self‑service repairs in India",
-  "hook": "Fix your iPhone yourself, no Apple Store needed.",
-  "what": "Apple has joined forces with device‑management platform Servify to roll out a self‑service repair option in India. The partnership aims to broaden the range of repair and service choices for Indian users.",
-  "why": "It gives young users quicker, cheaper ways to fix their devices, reducing wait times. Look out for the new service in the Apple Support app.",
-  "tags": [
-   "Apple",
-   "Servify",
-   "SelfServiceRepair",
-   "India",
-   "Tech"
-  ],
-  "beats": {
-   "cover": "FIX YOUR IPHONE",
-   "cover_accent": "iPhone",
-   "beats": [
-    {
-     "title": "NO APPLE STORE",
-     "accent": "Store",
-     "query": "iPhone repair shop",
-     "en": "Imagine fixing your iPhone without visiting an Apple Store. It's now possible in India.",
-     "ml": "Apple Store-il poyo, iPhone theerkanam. India-yil ippol ithu sambhavam."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "actually",
-     "query": "partnership agreement",
-     "en": "But actually, Apple has partnered with Servify to make this happen.",
-     "ml": "Pakshe, Apple Servify-ye koduthu ithu saktham akkiyathu."
-    },
-    {
-     "title": "HOW IT WORKS",
-     "accent": "works",
-     "query": "device management platform",
-     "en": "The partnership aims to broaden the range of repair and service choices for Indian users through Servify's device-management platform.",
-     "ml": "Indian users-kk ippol repair, service vibhagangal Servify-ye udhaharanamulla platform-il kayyil akkiyathu."
-    },
-    {
-     "title": "QUICKER REPAIRS",
-     "accent": "quicker",
-     "en": "This means quicker, cheaper ways to fix your device, reducing wait times.",
-     "query": "students using iPhone",
-     "ml": "Ithu artham, device theerkanam veendum, randum, kazhinja samayam kurayum."
-    },
-    {
-     "title": "WHERE TO FIND",
-     "accent": "find",
-     "query": "Apple Support app",
-     "en": "You can find this new service in the Apple Support app.",
-     "ml": "Ithu puthiya service Apple Support app-il kayyil kidakkum."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "matters",
-     "query": "young users happy",
-     "en": "So, young users like you can enjoy a hassle-free experience with your iPhone.",
-     "ml": "Anayatha, ningalde iPhone-od ippol hassle-free anubhavam kazhinja samayam nammal kidakkum."
     }
    ],
    "ml_ok": false

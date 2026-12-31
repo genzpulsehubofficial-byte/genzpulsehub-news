@@ -1,0 +1,85 @@
+{
+ "id": "fe43fc23368c",
+ "created": "2026-12-31T16:57:59+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
+ "source_count": 3,
+ "provider": "gemini",
+ "en": {
+  "headline": "Massive Avalanche in J&K's Gurez Leaves 28 Dead, Many Missing",
+  "hook": "A devastating avalanche has buried an entire village in Jammu and Kashmir.",
+  "what": "A massive avalanche struck and buried a village located in Jammu and Kashmir's Gurez area. At least 28 people have lost their lives, while several others remain missing. It is still not known exactly when the snowslide hit the village.",
+  "why": "Severe winter conditions and avalanches in high-altitude border regions pose dangerous risks to remote communities.",
+  "tags": [
+   "JammuAndKashmir",
+   "GurezAvalanche",
+   "NaturalDisaster",
+   "BreakingNews"
+  ]
+ },
+ "ml": {
+  "headline": "ജമ്മു കശ്മീരിലെ ഗുരേസിൽ വൻ ഹിമപാതം: 28 മരണം, നിരവധി പേരെ കാണാനില്ല",
+  "hook": "ജമ്മു കശ്മീരിലെ ഒരു ഗ്രാമത്തെ മൂടി വൻ ഹിമപാതം.",
+  "what": "ജമ്മു കശ്മീരിലെ ഗുരേസ് മേഖലയിലുള്ള ഒരു ഗ്രാമത്തിന് മുകളിലേക്ക് കൂറ്റൻ ഹിമപാതം പതിച്ചു. അപകടത്തിൽ 28 പേർ മരിക്കുകയും നിരവധി പേരെ കാണാതാവുകയും ചെയ്തു. ഈ ഹിമപാതം കൃത്യമായി എപ്പോഴാണ് ഉണ്ടായതെന്ന് ഇപ്പോഴും വ്യക്തമായിട്ടില്ല.",
+  "why": "കഠിനമായ ശൈത്യവും പ്രകൃതിദുരന്തങ്ങളും മലയോര മേഖലകളിൽ ജീവിക്കുന്നവരെ എത്രത്തോളം അപകടത്തിലാക്കുന്നു എന്ന് ഈ സംഭവം വ്യക്തമാക്കുന്നു.",
+  "tags": [
+   "കശ്മീർ",
+   "ഹിമപാതം",
+   "ഗുരേസ്",
+   "വാർത്തകൾ"
+  ],
+  "say": "ജമ്മു കശ്മീരിലെ ഒരു ഗ്രാമത്തെ ഒന്നാകെ മൂടി, വലിയൊരു ഹിമപാതം ഉണ്ടായിരിക്കുകയാണ്. ഗുരേസ് മേഖലയിലുണ്ടായ ഈ അപകടത്തിൽ, 28 പേർ മരിച്ചു. നിരവധി പേരെ ഇനിയും കണ്ടെത്താനുണ്ട്. ഹിമപാതം കൃത്യമായി എപ്പോഴാണ് ഉണ്ടായതെന്ന് ഇപ്പോഴും വ്യക്തമല്ല. കഠിനമായ തണുപ്പും ഇത്തരം പ്രകൃതിദുരന്തങ്ങളും, മലയോരങ്ങളിൽ കഴിയുന്നവരുടെ ജീവിതം എത്രമാത്രം ദുരിതത്തിലാക്കുന്നു എന്ന് വ്യക്തമാക്കുന്നതാണ് ഈ സംഭവം.",
+  "ok": true,
+  "tags_en": [
+   "JammuAndKashmir",
+   "GurezAvalanche",
+   "NaturalDisaster",
+   "BreakingNews"
+  ]
+ },
+ "beats": {
+  "cover": "VILLAGE BURIED IN KASHMIR",
+  "cover_accent": "BURIED",
+  "beats": [
+   {
+    "title": "BURIED UNDER SNOW?",
+    "accent": "BURIED",
+    "query": "snowy mountain avalanche",
+    "en": "Imagine an entire village completely disappearing under a massive wall of snow.",
+    "ml": "ഒരു ഗ്രാമം മുഴുവൻ, പെട്ടെന്ന് മഞ്ഞിനടിയിൽ കാണാതായാൽ എങ്ങനെയിരിക്കും?"
+   },
+   {
+    "title": "TRAGEDY IN GUREZ",
+    "accent": "TRAGEDY",
+    "query": "snow covered village",
+    "en": "In Jammu and Kashmir's Gurez area, a devastating avalanche struck and buried an entire village.",
+    "ml": "ജമ്മു കാശ്മീരിലെ Gurez-ൽ, ഒരു വലിയ ഹിമപാതം വന്ന് ഒരു ഗ്രാമത്തെ മുഴുവനായി മൂടിയിരിക്കുകയാണ്."
+   },
+   {
+    "title": "WHEN DID IT STRIKE?",
+    "accent": "WHEN",
+    "query": "blizzard snow storm",
+    "en": "Terrifyingly, it is still not known exactly when this massive snowslide actually hit.",
+    "ml": "പേടിപ്പെടുത്തുന്ന കാര്യം, ഈ ഹിമപാതം കൃത്യം എപ്പോഴാണ് ആ ഗ്രാമത്തിൽ പതിച്ചതെന്ന് ഇപ്പോഴും ആർക്കും അറിയില്ല."
+   },
+   {
+    "title": "AT LEAST 28 DEAD",
+    "accent": "28",
+    "query": "mountain rescue search",
+    "en": "At least 28 people have lost their lives, and several others are still missing.",
+    "ml": "കുറഞ്ഞത് 28 പേർ മരണപ്പെട്ടു. നിരവധി ആളുകളെ ഇപ്പോഴും കാണാനില്ല."
+   },
+   {
+    "title": "THE DANGEROUS BORDER",
+    "accent": "DANGEROUS",
+    "query": "remote mountain peak",
+    "en": "Severe winter conditions and sudden avalanches pose extreme, life-threatening risks to these remote border communities.",
+    "ml": "ഉയർന്ന അതിർത്തി പ്രദേശങ്ങളിലെ കഠിനമായ തണുപ്പും ഹിമപാതങ്ങളും, അവിടുത്തെ സാധാരണ മനുഷ്യർക്ക് ഉണ്ടാക്കുന്നത് വലിയ അപകടങ്ങളാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

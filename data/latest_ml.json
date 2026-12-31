@@ -1,5 +1,213 @@
 [
  {
+  "id": "80cf956fbee0",
+  "created": "2026-12-31T16:57:23+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUU9CTFlaaUs3c25RcUNHQ2RWdS1HVV91YUItdGtNamZrb2ZZWlNGd192N0ExdTlYOVBueHlXbTFjWUYwS2tLOS00SG4wam8tSkpnMWZnM0k3c1ZlUVhKOERFcG0tT0ZNS0ZmejRLOFljdEo5eU42c1lyOWZTMThlLW5SLVZjUzBxQkVCTHFKNXFwdXhod2VEbWVBcmxnbkZVRmVaUVNYVVdLZ2FBMzNpaGdTcEVzNEJLN0lSYmFOS0xndHpsOWZMYlQ0OW9HX21uZU9zcEtqWkhNVkxYdmxSVnJEQkliLVFfc2FEaTIzVVdLXzJ3cFFERThtWlRYU21jclFnejI0QVp3eDg?oc=5",
+  "headline": "പന്ത് ചുരണ്ടൽ ആരോപണം തള്ളി ന്യൂസിലൻഡ് ക്രിക്കറ്റ് ബോർഡ്",
+  "hook": "MCG-യിലെ വൈറൽ വീഡിയോയ്ക്ക് പിന്നാലെ ഉയർന്ന വിവാദങ്ങൾക്ക് മറുപടിയുമായി ന്യൂസിലൻഡ് ക്രിക്കറ്റ് ബോർഡ്.",
+  "what": "നഥാൻ സ്മിത്തും ഡെവോൺ കോൺവേയും ഉൾപ്പെട്ട വീഡിയോ പ്രചരിച്ചതോടെയാണ് പന്ത് ചുരണ്ടൽ ആരോപണങ്ങൾ ഉയർന്നത്. എന്നാൽ അവിടെ അത്തരം കൈമാറ്റങ്ങളൊന്നും നടന്നിട്ടില്ലെന്നും, അതൊരു 'ലോ ഫൈവ്' മാത്രമാണെന്നും ന്യൂസിലൻഡ് ക്രിക്കറ്റ് വ്യക്തമാക്കി. ദൃശ്യങ്ങൾ ചിലർക്ക് സംശയമുണർത്തുന്നതായി തോന്നാമെങ്കിലും ആരോപണങ്ങൾ പൂർണ്ണമായും അടിസ്ഥാനരഹിതമാണെന്ന് അവർ അറിയിച്ചു.",
+  "why": "സോഷ്യൽ മീഡിയയിൽ ക്രിക്കറ്റ് പ്രേമികൾക്കിടയിൽ പടർന്ന വലിയൊരു വിവാദത്തിനാണ് ഇതോടെ ഔദ്യോഗികമായി മറുപടി ലഭിച്ചത്.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "ന്യൂസിലാൻഡ്",
+   "എംസിജി",
+   "സ്പോർട്സ്",
+   "വൈറൽ"
+  ],
+  "say": "MCG-യിലെ ആ വൈറൽ വീഡിയോയ്ക്ക് പിന്നാലെ വന്ന പന്ത് ചുരണ്ടൽ ആരോപണം, പൂർണ്ണമായി തള്ളിയിരിക്കുകയാണ് New Zealand Cricket. Nathan Smith-ഉം Devon Conway-യും തമ്മിലുള്ള ഒരു video പ്രചരിച്ചതോടെയാണ് ഈ വിവാദം തുടങ്ങിയത്. ഇരുവരും കയ്യിൽ എന്തോ വെച്ച് കൈമാറിയെന്നായിരുന്നു സോഷ്യൽ മീഡിയയിലെ സംശയം. എന്നാൽ, അവിടെ അങ്ങനെയൊന്നും നടന്നിട്ടില്ലെന്നും, അതൊരു വെറും low five മാത്രമാണെന്നും New Zealand Cricket വ്യക്തമാക്കി. കാണുമ്പോൾ ചിലർക്ക് സംശയം തോന്നാമെങ്കിലും, ഈ ആരോപണങ്ങളിൽ ഒരു സത്യവുമില്ലെന്നാണ് അവർ പറയുന്നത്. സോഷ്യൽ മീഡിയയിൽ cricket ആരാധകർക്കിടയിൽ പടർന്ന വലിയൊരു ചർച്ചയ്ക്കാണ്, ഇതോടെ ഔദ്യോഗികമായി തന്നെ മറുപടി കിട്ടിയിരിക്കുന്നത്.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "newzealand",
+   "balltampering",
+   "mcg",
+   "viralvideo"
+  ],
+  "beats": {
+   "cover": "DID NEW ZEALAND CHEAT?",
+   "cover_accent": "CHEAT",
+   "beats": [
+    {
+     "title": "CAUGHT ON CAMERA?",
+     "accent": "CAMERA",
+     "query": "cricket stadium audience",
+     "en": "A viral video from the MCG sparked massive cheating rumors. Did New Zealand players tamper with the match ball?",
+     "ml": "MCG-യിൽ നിന്നുള്ള ഒരു viral video വലിയ ചതിയുടെ സംശയങ്ങൾക്ക് വഴിവെച്ചു. New Zealand താരങ്ങൾ ball tamper ചെയ്തോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cricket umpire ball",
+     "en": "Team officials have completely stepped in and shut down all these cheating allegations.",
+     "ml": "എന്നാൽ team officials ഈ ആരോപണങ്ങൾ പൂർണ്ണമായി തള്ളിക്കളഞ്ഞു കഴിഞ്ഞു."
+    },
+    {
+     "title": "THE VIRAL MOMENT",
+     "accent": "VIRAL",
+     "query": "cricket players talking",
+     "en": "The video showed cricketers Nathan Smith and Devon Conway in a moment that looked suspicious online.",
+     "ml": "Nathan Smith, Devon Conway എന്നിവരുള്ള ആ video online-ൽ സംശയമുണർത്തുന്നതായിരുന്നു."
+    },
+    {
+     "title": "JUST A LOW FIVE",
+     "accent": "FIVE",
+     "query": "athletes low five",
+     "en": "New Zealand Cricket stated there was no exchange of any item, describing the interaction as just a low five.",
+     "ml": "യാതൊരു സാധനവും കൈമാറിയിട്ടില്ലെന്നും, അതൊരു low five മാത്രമാണെന്നും New Zealand Cricket വ്യക്തമാക്കി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenager browsing smartphone",
+     "en": "If you follow trending cricket debates online, the team has officially confirmed there was no wrongdoing.",
+     "ml": "trending ക്രിക്കറ്റ് ചർച്ചകൾ ശ്രദ്ധിക്കുന്നവർക്ക്, ടീം ഒരു തെറ്റും ചെയ്തിട്ടില്ലെന്ന വ്യക്തമായ സ്ഥിരീകരണമാണിത്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "fe43fc23368c",
+  "created": "2026-12-31T16:57:59+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand",
+  "headline": "ജമ്മു കശ്മീരിലെ ഗുരേസിൽ വൻ ഹിമപാതം: 28 മരണം, നിരവധി പേരെ കാണാനില്ല",
+  "hook": "ജമ്മു കശ്മീരിലെ ഒരു ഗ്രാമത്തെ മൂടി വൻ ഹിമപാതം.",
+  "what": "ജമ്മു കശ്മീരിലെ ഗുരേസ് മേഖലയിലുള്ള ഒരു ഗ്രാമത്തിന് മുകളിലേക്ക് കൂറ്റൻ ഹിമപാതം പതിച്ചു. അപകടത്തിൽ 28 പേർ മരിക്കുകയും നിരവധി പേരെ കാണാതാവുകയും ചെയ്തു. ഈ ഹിമപാതം കൃത്യമായി എപ്പോഴാണ് ഉണ്ടായതെന്ന് ഇപ്പോഴും വ്യക്തമായിട്ടില്ല.",
+  "why": "കഠിനമായ ശൈത്യവും പ്രകൃതിദുരന്തങ്ങളും മലയോര മേഖലകളിൽ ജീവിക്കുന്നവരെ എത്രത്തോളം അപകടത്തിലാക്കുന്നു എന്ന് ഈ സംഭവം വ്യക്തമാക്കുന്നു.",
+  "tags": [
+   "കശ്മീർ",
+   "ഹിമപാതം",
+   "ഗുരേസ്",
+   "വാർത്തകൾ"
+  ],
+  "say": "ജമ്മു കശ്മീരിലെ ഒരു ഗ്രാമത്തെ ഒന്നാകെ മൂടി, വലിയൊരു ഹിമപാതം ഉണ്ടായിരിക്കുകയാണ്. ഗുരേസ് മേഖലയിലുണ്ടായ ഈ അപകടത്തിൽ, 28 പേർ മരിച്ചു. നിരവധി പേരെ ഇനിയും കണ്ടെത്താനുണ്ട്. ഹിമപാതം കൃത്യമായി എപ്പോഴാണ് ഉണ്ടായതെന്ന് ഇപ്പോഴും വ്യക്തമല്ല. കഠിനമായ തണുപ്പും ഇത്തരം പ്രകൃതിദുരന്തങ്ങളും, മലയോരങ്ങളിൽ കഴിയുന്നവരുടെ ജീവിതം എത്രമാത്രം ദുരിതത്തിലാക്കുന്നു എന്ന് വ്യക്തമാക്കുന്നതാണ് ഈ സംഭവം.",
+  "ok": true,
+  "tags_en": [
+   "JammuAndKashmir",
+   "GurezAvalanche",
+   "NaturalDisaster",
+   "BreakingNews"
+  ],
+  "beats": {
+   "cover": "VILLAGE BURIED IN KASHMIR",
+   "cover_accent": "BURIED",
+   "beats": [
+    {
+     "title": "BURIED UNDER SNOW?",
+     "accent": "BURIED",
+     "query": "snowy mountain avalanche",
+     "en": "Imagine an entire village completely disappearing under a massive wall of snow.",
+     "ml": "ഒരു ഗ്രാമം മുഴുവൻ, പെട്ടെന്ന് മഞ്ഞിനടിയിൽ കാണാതായാൽ എങ്ങനെയിരിക്കും?"
+    },
+    {
+     "title": "TRAGEDY IN GUREZ",
+     "accent": "TRAGEDY",
+     "query": "snow covered village",
+     "en": "In Jammu and Kashmir's Gurez area, a devastating avalanche struck and buried an entire village.",
+     "ml": "ജമ്മു കാശ്മീരിലെ Gurez-ൽ, ഒരു വലിയ ഹിമപാതം വന്ന് ഒരു ഗ്രാമത്തെ മുഴുവനായി മൂടിയിരിക്കുകയാണ്."
+    },
+    {
+     "title": "WHEN DID IT STRIKE?",
+     "accent": "WHEN",
+     "query": "blizzard snow storm",
+     "en": "Terrifyingly, it is still not known exactly when this massive snowslide actually hit.",
+     "ml": "പേടിപ്പെടുത്തുന്ന കാര്യം, ഈ ഹിമപാതം കൃത്യം എപ്പോഴാണ് ആ ഗ്രാമത്തിൽ പതിച്ചതെന്ന് ഇപ്പോഴും ആർക്കും അറിയില്ല."
+    },
+    {
+     "title": "AT LEAST 28 DEAD",
+     "accent": "28",
+     "query": "mountain rescue search",
+     "en": "At least 28 people have lost their lives, and several others are still missing.",
+     "ml": "കുറഞ്ഞത് 28 പേർ മരണപ്പെട്ടു. നിരവധി ആളുകളെ ഇപ്പോഴും കാണാനില്ല."
+    },
+    {
+     "title": "THE DANGEROUS BORDER",
+     "accent": "DANGEROUS",
+     "query": "remote mountain peak",
+     "en": "Severe winter conditions and sudden avalanches pose extreme, life-threatening risks to these remote border communities.",
+     "ml": "ഉയർന്ന അതിർത്തി പ്രദേശങ്ങളിലെ കഠിനമായ തണുപ്പും ഹിമപാതങ്ങളും, അവിടുത്തെ സാധാരണ മനുഷ്യർക്ക് ഉണ്ടാക്കുന്നത് വലിയ അപകടങ്ങളാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "552b510507c1",
+  "created": "2026-12-31T16:59:51+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "EMJ",
+  "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5",
+  "headline": "പഠനം കാണിക്കുന്നു, മോടി ഉള്ളവർക്കു മുതിർന്നവരുടെ ആസ്ത്മം വർദ്ധിക്കുന്നു",
+  "hook": "നിങ്ങളുടെ വണ്ണം ഭാവിയിൽ ശ്വാസം മുട്ടലിനെ ബാധിക്കാം.",
+  "what": "പഠനത്തിൽ കാണിച്ചു, ഉയർന്ന ശരീര കൊഴുപ്പ്, മെറ്റബോളിക് സൂചികകൾ മുതിർന്നവരുടെ ആസ്ത്മവുമായി ബന്ധമുണ്ടെന്ന്. അതിനാൽ മോടി ഉള്ളവർക്കു ആ രോഗം പിടിക്കാൻ സാധ്യത കൂടുതലാണ്.",
+  "why": "ഇത് മനസ്സിലാക്കാൻ വണ്ണം നിയന്ത്രിച്ച് ഭാവിയിലെ ആരോഗ്യ അപകടം കുറയ്ക്കാം. ആരോഗ്യകരമായ ജീവിതശൈലി പിന്തുടരൂ.",
+  "tags": [
+   "ആസ്ത്മ",
+   "മോടി",
+   "ആരോഗ്യം",
+   "മെറ്റബോളിസം",
+   "വെൽനെസ്"
+  ],
+  "say": "നിങ്ങളുടെ വണ്ണം ഭാവിയിൽ ശ്വാസം മുട്ടലിനെ ബാധിക്കാം. പഠനത്തിൽ കാണിച്ചു, ഉയർന്ന ശരീര കൊഴുപ്പ്, മെറ്റബോളിക് സൂചികകൾ മുതിർന്നവരുടെ ആസ്ത്മവുമായി ബന്ധമുണ്ടെന്ന്. അതിനാൽ മോടി ഉള്ളവർക്കു ആ രോഗം പിടിക്കാൻ സാധ്യത കൂടുതലാണ്. ഇത് മനസ്സിലാക്കാൻ വണ്ണം നിയന്ത്രിച്ച് ഭാവിയിലെ ആരോഗ്യ അപകടം കുറയ്ക്കാം. ആരോഗ്യകരമായ ജീവിതശൈലി പിന്തുടരൂ.",
+  "ok": true,
+  "tags_en": [
+   "asthma",
+   "obesity",
+   "health",
+   "metabolism",
+   "wellness"
+  ],
+  "beats": {
+   "cover": "YOUR WEIGHT CAN STEAL BREATH",
+   "cover_accent": "WEIGHT",
+   "beats": [
+    {
+     "title": "CAN WE BREATHE?",
+     "accent": "BREATHE",
+     "query": "teen breathing",
+     "en": "Ever wondered if the weight you carry today could affect how you breathe tomorrow?",
+     "ml": "നിങ്ങൾക്ക് തോന്നുന്നുണ്ടോ, ഇന്നത്തെ ഭാരം നാളെ ശ്വസിക്കാൻ ബാധിക്കുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY",
+     "accent": "ACTUALLY",
+     "query": "research lab",
+     "en": "Scientists found that higher body fat and certain metabolic markers raise the odds of adult asthma.",
+     "ml": "ശാസ്ത്രജ്ഞർ കണ്ടെത്തിയത്, ഉയർന്ന ശരീര കൊഴുപ്പ്, ചില മെറ്റാബോലിക് മാർക്കറുകൾ മുതിർന്നവർക്കുള്ള ആസ്ത്മയുടെ സാധ്യത വർധിപ്പിക്കുന്നു."
+    },
+    {
+     "title": "FAT & AIRWAYS",
+     "accent": "FAT",
+     "query": "fat cells lungs",
+     "en": "Extra fat can inflame the airways, making them tighter and more reactive.",
+     "ml": "കൂടുതൽ കൊഴുപ്പ് ശ്വാസവാതകൾക്ക് അണുബാധ സൃഷ്ടിച്ച്, അവയെ കൂടുതൽ സങ്കുചിതമാക്കുന്നു."
+    },
+    {
+     "title": "METABOLIC SIGNALS",
+     "accent": "METABOLIC",
+     "query": "blood markers",
+     "en": "Metabolic signals from obesity also trigger inflammation that worsens asthma.",
+     "ml": "ഒബെസിറ്റി നിന്നുള്ള മെറ്റാബോളിക് സിഗ്നലുകൾ അണുബാധ ഉണർത്തി, ആസ്ത്മയെ കൂടുതൽ മോശമാക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "healthy teen lifestyle",
+     "en": "So keeping a healthy weight now can protect your lungs later—less asthma, more freedom.",
+     "ml": "അതിനാൽ, ഇപ്പോൾ ആരോഗ്യകരമായ ഭാരം നിലനിർത്തുന്നത് നിങ്ങളുടെ ശ്വാസകോശങ്ങളെ ഭാവിയിൽ സംരക്ഷിക്കും—ആസ്ത്മ കുറവ്, കൂടുതൽ സ്വാതന്ത്ര്യം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "bf240bdaf521",
   "created": "2026-12-29T11:34:56+05:30",
   "category": "headlines",
@@ -2100,121 +2308,6 @@
    "price hike",
    "Tata Motors",
    "new year"
-  ]
- },
- {
-  "id": "709080538622",
-  "created": "2026-12-18T04:01:57+05:30",
-  "category": "entertainment",
-  "breaking": false,
-  "source": "NBC 5 Chicago",
-  "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajdxczl6YjlmTjhmbDEwQm1lRVd6U1NJOEx6WUtpSEJOc0ROOXBtUE01enM0UGcwd2RBeHFKR1YxYkFtLTVyR2tzSXlsWjV4M0NFQ1BYS0VQeWJ6TC1STVJEWHdGbmZONjJxYThIbUx1RXd1eXBSaFVrUDlVOEgzZ182Zjd2QnFMMk4tWWZyblh1R1A4RmFaYjZGUGNuUlpMdmJGZmtkMkJvdHUtVXZJUFlzbWNJcGZRUGtPV2taVlQ1LXZkZVhoSFh5MEFYUUlMVUxzdG0xMGVEdTlUX1HSAeYBQVVfeXFMUDNJSEpxc3VqeFM3eDBtYW5ocmUxUjJ2dFMzZ3FiMXhDS1ZlY2dhQk9PbEJ6aGg2WUpDUHVpb3FmaEFaWmJ2a3Y0VW0xZC05a29MWkFpRi0xMTBQY1kyMk1uVUZQbVhlamE1VVNWZFoxb1hnbmdRajR6WXRxeHBxMTQ4ZnluNVZKOFFPekk4QXNDTjllMVVsbWNRNmFCRGQ1N19oS2hnNFE3elFRSTZxRUpoX1llNmM0d1poMXF4dUlBclpYMjhVM0Eyb2IxYld6dHEweFZnWFNZZjlVWkJzdVpiNzdPY3c?oc=5",
-  "headline": "വലിയ സിനിമകൾ തിയേറ്ററുകളിൽ",
-  "hook": "രണ്ട് പ്രതീക്ഷിക്കപ്പെടുന്ന ചിത്രങ്ങൾ ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുന്നു.",
-  "what": "Avengers: Doomsday ഉം Dune: Part 3 ഉം ഇപ്പോൾ പുറത്തിറങ്ങിയിരിക്കുന്നു. തിയേറ്ററുകൾ ഈ സിനിമകൾക്കായി വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു. മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു.",
-  "why": "ഈ സിനിമകൾ വളരെയധികം പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്. ഇവയുടെ പ്രകടനം ആരാധകർക്കും സിനിമാ വ്യവസായത്തിനും പ്രധാനമാണ്. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം.",
-  "tags": [
-   "Avengers",
-   "Dune",
-   "സിനിമ",
-   "box office"
-  ],
-  "say": "രണ്ട് പ്രതീക്ഷിക്കപ്പെടുന്ന സിനിമകൾ ഇപ്പോൾ തിയേറ്ററുകളിലെത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ ആണ് അവ. തിയേറ്ററുകൾ വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു. കാരണം, ഇവ വളരെയധികം പ്രതീക്ഷിക്കപ്പെടുന്ന സിനിമകളാണ്. യുവാക്കൾക്ക് ഇവ കാണാൻ തിയേറ്ററുകളിൽ എത്താം.",
-  "ok": true,
-  "tags_en": [
-   "Avengers",
-   "Dune",
-   "movies",
-   "box office"
-  ],
-  "beats": {
-   "cover": "BIG MOVIES RELEASED",
-   "cover_accent": "BIG",
-   "beats": [
-    {
-     "title": "NEW MOVIES OUT",
-     "accent": "NEW",
-     "query": "movie posters",
-     "en": "Two highly anticipated films are now out in theaters. Avengers: Doomsday and Dune: Part 3 have finally been released.",
-     "ml": "2 വലിയ ചിത്രങ്ങൾ ഇപ്പോൾ തിയേറ്ററുകളിൽ എത്തിയിരിക്കുന്നു. Avengers: Doomsday, Dune: Part 3 എന്നിവ പുറത്തിറങ്ങിയിരിക്കുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "theater ticket counter",
-     "en": "But actually, the excitement around these movies is huge. Theaters are expecting a huge turnout for these movies.",
-     "ml": "പക്ഷേ യാഥാർത്ഥ്യം, ഈ സിനിമകളെ ചുറ്റിപ്പറ്റിയുള്ള ഉറച്ച പ്രതീക്ഷകൾ വലുതാണ്. ഈ സിനിമകൾക്കായി തിയേറ്ററുകൾ ഒരു വലിയ തിരക്ക് പ്രതീക്ഷിക്കുന്നു."
-    },
-    {
-     "title": "ADVANCE SALES",
-     "accent": "SALES",
-     "query": "online ticket booking",
-     "en": "Advance sales have already crossed a significant milestone, showing the high demand for these movies.",
-     "ml": "മുൻകൂർ വിൽപ്പനകൾ ഇതിനകം ഒരു പ്രധാന മൈലുകല്ല് കടന്നുകഴിഞ്ഞിരിക്കുന്നു, ഈ സിനിമകൾക്കായുള്ള ഉയർന്ന ആവശ്യകത കാണിക്കുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "young viewers in theater",
-     "en": "These movies are highly anticipated and their performance will be closely watched by fans and the film industry. Young viewers can catch these films in theaters.",
-     "ml": "ഈ സിനിമകൾ വളരെ പ്രതീക്ഷിക്കപ്പെടുന്നവയാണ്, ഈ സിനിമകളുടെ പ്രകടനം ആരാധകരും സിനിമാ വ്യവസായവും ശ്രദ്ധാപൂർവ്വം നിരീക്ഷിക്കും. യുവ വീക്ഷകർക്ക് ഈ സിനിമകൾ തിയേറ്ററുകളിൽ കാണാം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "852c610b08a5",
-  "created": "2026-12-18T03:18:52+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "Inc42",
-  "source_url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
-  "headline": "Apple-നും Servify-നും ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ",
-  "hook": "iPhone സ്വയം ശരിയാക്കൂ, Apple Store ആവശ്യമില്ല.",
-  "what": "Apple, Servify-നൊപ്പം പങ്കാളിത്തം സ്ഥാപിച്ച് ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ സേവനം ആരംഭിച്ചു. ഈ കൂട്ടുകെട്ട് ഉപയോക്താക്കൾക്ക് കൂടുതൽ റിപെയർ, സർവീസ് ഓപ്ഷനുകൾ നൽകും.",
-  "why": "ഇത് യുവജനങ്ങൾക്ക് വേഗത്തിൽ, ചെലവ് കുറച്ച് ഫോൺ ശരിയാക്കാൻ സഹായിക്കും. Apple Support ആപ്പിൽ പുതിയ സേവനം ശ്രദ്ധിക്കുക.",
-  "tags": [
-   "Apple",
-   "Servify",
-   "SelfServiceRepair",
-   "India",
-   "Tech"
-  ],
-  "say": "iPhone സ്വയം ശരിയാക്കൂ, Apple Store ആവശ്യമില്ല. Apple, Servify-നൊപ്പം പങ്കാളിത്തം സ്ഥാപിച്ച് ഇന്ത്യയിൽ സ്വയംമറവു റിപെയർ സേവനം ആരംഭിച്ചു. ഇനി ആപ്പ് വഴിയേ ഫോണിന്റെ പ്രശ്നം പരിഹരിക്കാം. ഇത് യുവജനങ്ങൾക്ക് വേഗത്തിൽ, ചെലവ് കുറച്ച് ഫോൺ ശരിയാക്കാൻ സഹായിക്കും. പുതിയ സേവനം Apple Support ആപ്പിൽ കാണാം.",
-  "ok": true,
-  "tags_en": [
-   "Apple",
-   "Servify",
-   "SelfServiceRepair",
-   "India",
-   "Tech"
-  ]
- },
- {
-  "id": "de247cf86b74",
-  "created": "2026-12-18T03:19:39+05:30",
-  "category": "money",
-  "breaking": false,
-  "source": "Investopedia",
-  "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
-  "headline": "സ്റ്റോക്ക് മാർക്കറ്റിൽ വലിയ ലാഭം",
-  "hook": "പ്രധാന ടെക്ക് സ്റ്റോക്കുകൾ തിരിച്ചെത്തുന്നു",
-  "what": "സ്റ്റോക്ക് മാർക്കറ്റിൽ വലിയ ലാഭം കണ്ടെത്തി, ടെക്ക് മേഖലയുടെ നേതൃത്വത്തിൽ. പ്രധാന ടെക്ക് കമ്പനികളാണ് ഈ തിരിച്ചുവരവിന് കാരണം. സ്റ്റോക്ക് വിലകൾ മാർക്കറ്റിൽ ഉയരുന്നു.",
-  "why": "സമ്പദ്‌വ്യവസ്ഥയെയും ജോലി വിപണിയെയും ബാധിക്കാനുള്ള കഴിവ് കൊണ്ട് ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്. മാർക്കറ്റ് വാർത്തകൾ ശ്രദ്ധിക്കുന്നത് പ്രധാനമാണ്.",
-  "tags": [
-   "സ്റ്റോക്ക് മാർക്കറ്റ്",
-   "ടെക്ക് സ്റ്റോക്കുകൾ",
-   "AI",
-   "Nasdaq"
-  ],
-  "say": "സ്റ്റോക്ക് മാർക്കറ്റിൽ വലിയ ലാഭം. പ്രധാന ടെക്ക് സ്റ്റോക്കുകൾ തിരിച്ചെത്തുന്നു. ഇത് ടെക്ക് കമ്പനികളാൽ നയിക്കപ്പെടുന്നു. സ്റ്റോക്ക് വിലകൾ ഉയരുന്നു. ഇത് യുവ ഇന്ത്യക്കാർക്ക് പ്രധാനമാണ്, സമ്പദ്‌വ്യവസ്ഥയെയും ജോലി വിപണിയെയും ബാധിക്കുന്നു. മാർക്കറ്റ് വാർത്തകൾ ശ്രദ്ധിക്കുക.",
-  "ok": true,
-  "tags_en": [
-   "stock market",
-   "tech stocks",
-   "AI",
-   "Nasdaq"
   ]
  }
 ]
