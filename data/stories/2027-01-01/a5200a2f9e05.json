@@ -1,0 +1,88 @@
+{
+ "id": "a5200a2f9e05",
+ "created": "2027-01-01T21:15:15+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": false,
+ "source": "BikeAdvice",
+ "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hobTdBck84eURlUkEtbDYtNjd6S1pzM1Bnb0dHaDk4bEJjSVU3Ni1XZVh5VmZOM1BDOTFOUTR1d2hkaVl0X0NZeE1XYlRBWnoyVG1NeHhhNDJ3ei1XNEprUVBvNk5ua1E5RkVRZ3NBZjFIclI2Sm0zam1XZW90VnFn?oc=5",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "TVS December sales jump 26% to over 5.8 lakh bikes",
+  "hook": "A big boost for two‑wheelers as TVS tops forecasts.",
+  "what": "TVS Motor reported December 2026 deliveries of 610,066 two‑wheelers, a 26% rise from the previous year. Total dispatches hit 6.10 lakh, with electric models climbing 83%.",
+  "why": "The surge shows strong demand among young riders and may bring more EV options on Indian roads; watch for upcoming bike launches.",
+  "tags": [
+   "TVS",
+   "twoWheeler",
+   "sales",
+   "EV",
+   "India"
+  ]
+ },
+ "ml": {
+  "headline": "TVS-യുടെ ഡിസംബർ വിൽപ്പന 26% ഉയർന്നു, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്നു",
+  "hook": "രണ്ട് ചക്രവാഹനങ്ങളുടെ വിൽപ്പനയിൽ വലിയ വർധന, TVS‑യുടെ പ്രവചനം മറികടന്നു.",
+  "what": "TVS Motor‑ന് ഡിസംബർ 2026‑ൽ 610,066 രണ്ട് ചക്രവാഹനങ്ങൾ വിതരണം ചെയ്തു, കഴിഞ്ഞ വർഷത്തേക്കാൾ 26% വർധന. മൊത്തം ഡിസ്‌പാച്ചുകൾ 6.10 ലക്ഷം ആയി, ഇലക്ട്രിക് മോഡലുകളുടെ വിതരണം 83% വർധിച്ചു.",
+  "why": "യുവ റൈഡർമാരുടെ ആവശ്യം ശക്തമാണെന്ന് ഇത് കാണിക്കുന്നു, കൂടുതൽ EV ബൈക്കുകൾ വരാനിടയുണ്ട്; പുതിയ മോഡലുകൾക്ക് ശ്രദ്ധ കൊടുക്കൂ.",
+  "tags": [
+   "TVS",
+   "രണ്ടുചക്രവാഹനം",
+   "വിൽപ്പന",
+   "ഇലക്ട്രിക്",
+   "India"
+  ],
+  "say": "TVS‑യുടെ ഡിസംബർ വിൽപ്പനയിൽ 26% വർധന, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്നു. TVS Motor‑ന് ഡിസംബർ 2026‑ൽ 610,066 രണ്ട് ചക്രവാഹനങ്ങൾ വിതരണം ചെയ്തു. ഇത് കഴിഞ്ഞ വർഷത്തേക്കാൾ 26% കൂടുതലാണ്. മൊത്തം ഡിസ്‌പാച്ചുകൾ 6.10 ലക്ഷം ആയി, ഇലക്ട്രിക് മോഡലുകളുടെ വിതരണം 83% വർധിച്ചു. യുവ റൈഡർമാരുടെ ആവശ്യം ശക്തമാണെന്ന് ഇത് തെളിയിക്കുന്നു. ഇനി കൂടുതൽ EV ബൈക്കുകൾ വരും. പുതിയ മോഡലുകൾക്ക് ശ്രദ്ധ കൊടുക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "TVS",
+   "twoWheeler",
+   "sales",
+   "EV",
+   "India"
+  ]
+ },
+ "beats": {
+  "cover": "TVS SALES SKYROCKET 2026",
+  "cover_accent": "SKYROCKET",
+  "beats": [
+   {
+    "title": "WHY THE SURGE?",
+    "accent": "SURGE",
+    "query": "busy city traffic bikes",
+    "en": "TVS just announced a 26% jump in December sales, topping 5.8 lakh bikes.",
+    "ml": "TVS December sales 26% വർധിച്ചു, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്ന് പോയി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "factory line motorcycles",
+    "en": "But the real story is the numbers behind the scenes – 610,066 two‑wheelers were delivered in December alone.",
+    "ml": "പക്ഷേ, പിന്നിലെ സംഖ്യകൾ നോക്കൂ – ഡിസംബർ മാസത്തിൽ മാത്രം 610,066 രണ്ട് ചക്രങ്ങൾ ഡെലിവർ ചെയ്തു."
+   },
+   {
+    "title": "EV BOOST",
+    "accent": "EV",
+    "query": "electric scooter charging",
+    "en": "Electric models surged 83%, showing young riders are shifting to greener rides.",
+    "ml": "ഇലക്ട്രിക് മോഡലുകൾ 83% വളർന്നു, യുവ റൈഡർമാർ ഗ്രീൻ ബൈക്കുകൾക്ക് മാറുന്നു."
+   },
+   {
+    "title": "TOTAL DISPATCH",
+    "accent": "TOTAL",
+    "query": "warehouse bike pallets",
+    "en": "Overall, TVS dispatched 6.10 lakh bikes in the month, beating forecasts.",
+    "ml": "മൊത്തത്തിൽ TVS 6.10 ലക്ഷം ബൈക്കുകൾ ഡിസംബറിൽ അയച്ചു, പ്രവചനങ്ങളെ മറികടന്നു."
+   },
+   {
+    "title": "WHAT'S NEXT?",
+    "accent": "NEXT",
+    "query": "young rider on bike",
+    "en": "For Indian teens, this means more bike choices and faster EV roll‑outs on the streets you ride.",
+    "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്സിന് ഇതിന്റെ അർത്ഥം, കൂടുതൽ ബൈക്ക് ഓപ്ഷനുകളും വേഗത്തിൽ EVകൾ നിങ്ങളുടെ റോഡുകളിൽ വരും."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,5 +1,220 @@
 [
  {
+  "id": "b4742b1d26e6",
+  "created": "2027-01-01T21:10:12+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/pm-modi-responds-to-bangladesh-pm-tarique-rahmans-new-year-greetings-12539390#publisher=newsstand",
+  "headline": "മോഡി, ബംഗ്ലാദേശി പ്രധാനമന്ത്രിയുടെ പുതുവത്സരാശംസകൾ അംഗീകരിച്ചു",
+  "hook": "പുറത്തുനിന്നുള്ള ആശംസയും ജമ്ദാനി kurtaയും ഒരു സാംസ്കാരിക കൈമാറ്റം",
+  "what": "ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ താരിക് രഹ്മാൻ, ഇന്ത്യയുടെ പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡിക്ക് പുതുവത്സരാശംസകൾ അയച്ചു. കൂടാതെ, പരമ്പരാഗത ജമ്ദാനി kurta ഒരു സമ്മാനമായി അയച്ചു. മോഡി അതിന് മറുപടി നൽകി.",
+  "why": "ഇത് രണ്ട് രാജ്യങ്ങളിലെ സൗഹൃദം, സാംസ്കാരിക ബന്ധം സൂചിപ്പിക്കുന്നു. യുവാക്കൾക്ക് അന്താരാഷ്ട്ര ബന്ധങ്ങളുടെ പ്രാധാന്യം മനസ്സിലാക്കാൻ ഇത് ഒരു ഉദാഹരണമാണ്.",
+  "tags": [
+   "IndiaBangladesh",
+   "പുതുവത്സരം",
+   "ദൂതവ്യവഹാരം",
+   "ഫാഷൻ"
+  ],
+  "say": "പുറത്തുനിന്നുള്ള ആശംസയും ജമ്ദാനി kurtaയും ഒരു സാംസ്കാരിക കൈമാറ്റം. ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ താരിക് രഹ്മാൻ, ഇന്ത്യയുടെ പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡിക്ക് പുതുവത്സരാശംസകൾ അയച്ചു. കൂടാതെ, പരമ്പരാഗത ജമ്ദാനി kurta ഒരു സമ്മാനമായി അയച്ചു. മോഡി അതിന് മറുപടി നൽകി. ഇത് രണ്ട് രാജ്യങ്ങളിലെ സൗഹൃദം, സാംസ്കാരിക ബന്ധം കാണിക്കുന്നു. യുവാക്കൾക്ക് അന്താരാഷ്ട്ര ബന്ധങ്ങളുടെ പ്രാധാന്യം മനസ്സിലാക്കാൻ ഇത് ഒരു ഉദാഹരണമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "IndiaBangladesh",
+   "NewYear",
+   "Diplomacy",
+   "Fashion"
+  ],
+  "beats": {
+   "cover": "NEW YEAR GIFT EXCHANGE!",
+   "cover_accent": "GIFT",
+   "beats": [
+    {
+     "title": "NEW YEAR SURPRISE?",
+     "accent": "SURPRISE",
+     "query": "new year greeting",
+     "en": "Did a New Year wish turn into a fashion exchange between India and Bangladesh?",
+     "ml": "ഒരു പുതുവത്സരാശംസ, ഫാഷന്‍ എക്സ്ചേഞ്ചായി മാറി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mail package",
+     "en": "Bangladesh’s PM Tarique Rahman not only sent greetings, he mailed a traditional Jamdani kurta to Modi.",
+     "ml": "ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ തറീക്ക് റഹ്മാൻ, ആശംസകൾ മാത്രമല്ല, മോഡിക്ക് ഒരു Jamdani kurta കൂടി അയച്ചു."
+    },
+    {
+     "title": "JAMDANI KURTA",
+     "accent": "JAMDANI",
+     "query": "jamdani kurta",
+     "en": "The kurta is hand‑woven Jamdani, a centuries‑old craft known for its intricate patterns.",
+     "ml": "ജംദാനി ഒരു കൈവേലാ തുണിയാണ്, സങ്കീർണ്ണ പാറ്റേണുകൾ കൊണ്ട് പ്രശസ്തം, ബംഗ്ലാദേശിന്റെ പൈതൃകമാണ്."
+    },
+    {
+     "title": "MODI'S RESPONSE",
+     "accent": "RESPONSE",
+     "query": "prime minister replying",
+     "en": "Modi acknowledged the wishes and thanked Rahman, reinforcing the friendly tone.",
+     "ml": "മോഡി ആശംസകൾ അംഗീകരിച്ചു, നന്ദി പറഞ്ഞു, സൗഹൃദം ഉറപ്പാക്കി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "india bangladesh friendship",
+     "en": "Such diplomatic gestures boost goodwill and show how cultural exchange can strengthen neighbourly ties.",
+     "ml": "ഇത്തരത്തിലുള്ള ചാരിത്രിക സമ്മാനങ്ങൾ, അയൽക്കാർക്കിടയിലെ ബന്ധം ശക്തമാക്കുന്നു, നമ്മുടെ രാജ്യത്തിന് ഗുണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "dab90d90120d",
+  "created": "2027-01-01T21:10:17+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdWVoTVFWdFZrenVfZ1cxYkgyWjVGQ2R5aXJCZzVHWXpxVm1Yd1RKYVpuMnRTSE1JSGZpa25yVi1XeDc3OS05M1JLSk5hQVZXMTMxTFJPUmZ2YnRvZlJFNnZQSFpNUXFSdzNvcm4yNVYwVHVJV2tMNF82Z1Fld3hiRkxlTUhBdXQxMEdmRVpXUEZkVHgtM0RjbE1HRkxWaVBSWDlubkI2RlJvYlg4anZfRmdoS05WeTh3MDFOYzl4Mm9RTEw5WTVkMEx0SG9PTUtHQ09yMlZLMXIyMk9FZjU1a1M2eEdwN1ppV0RhcEpKcjRJUHB5T3lDV0l1bWFaQXN3SWJiOEdIT0ZpYjg?oc=5",
+  "headline": "സ്റ്റോക്ക്സ് പിന്തുണയിക്കുന്നു പി‌എസ്‌എല്ലിന്റെ വലിയ പണം‑തന്ത്രം",
+  "hook": "ഇംഗ്ലണ്ട് താരമെന്ന് പറഞ്ഞാൽ, പണം ക്രിക്കറ്റിന്റെ ശ്രദ്ധ മാറ്റാം.",
+  "what": "കെ.കെ.ആർ.യുമായി 14 കോടി കരാറിന് ശേഷം, ബെൻ സ്റ്റോക്ക്സ് പി‌എസ്‌എല്ലിന്റെ വിദേശ താരങ്ങളിലേക്കുള്ള വലിയ ചെലവിനുള്ള തന്ത്രത്തെ പ്രശംസിച്ചു. അദ്ദേഹം ഈ പണം ഇന്ത്യൻ പ്രീമിയർ ലീഗിനെ വെല്ലുവിളിക്കും എന്ന് കരുതുന്നു.",
+  "why": "ക്രിക്കറ്റ് ആരാധകർക്ക്, ഇത് കളിക്കാരുടെ അന്താരാഷ്ട്ര ചലനങ്ങളും പുതിയ മത്സരങ്ങളും കാണാൻ അവസരം നൽകും. പി‌എസ്‌എൽ മത്സരങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "സ്പോർട്സ്"
+  ],
+  "say": "ഇംഗ്ലണ്ട് താരമെന്ന് പറഞ്ഞാൽ, പണം ക്രിക്കറ്റിന്റെ ശ്രദ്ധ മാറ്റാം. കെ.കെ.ആർ.യുമായി 14 കോടി കരാർ കഴിഞ്ഞു, ബെൻ സ്റ്റോക്ക്സ് പി‌എസ്‌എല്ലിന്റെ വിദേശ താരങ്ങളിലേക്കുള്ള വലിയ ചെലവിനുള്ള തന്ത്രത്തെ പ്രശംസിച്ചു. അദ്ദേഹം ഈ പണം ഇന്ത്യൻ പ്രീമിയർ ലീഗിനെ വെല്ലുവിളിക്കും എന്ന് കരുതുന്നു. ക്രിക്കറ്റ് ആരാധകർക്ക്, ഇതു കളിക്കാരുടെ അന്താരാഷ്ട്ര ചലനങ്ങളും പുതിയ മത്സരങ്ങളും കാണാൻ അവസരം നൽകും. പി‌എസ്‌എൽ മത്സരങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "sports"
+  ],
+  "beats": {
+   "cover": "BIG MONEY, BIG CRICKET?",
+   "cover_accent": "MONEY",
+   "beats": [
+    {
+     "title": "MONEY SHIFT?",
+     "accent": "MONEY",
+     "query": "cricket stadium lights",
+     "en": "What if big cash could move cricket’s focus from India to Pakistan?",
+     "ml": "പണം വലിയതാണെങ്കിൽ ക്രിക്കറ്റിന്റെ ശ്രദ്ധ ഇന്ത്യയിൽ നിന്ന് പാക്കിസ്ഥാനിലേക്ക് മാറുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Ben Stokes interview",
+     "en": "Ben Stokes says the Pakistan Super League is pouring cash into foreign stars, aiming to rival the IPL.",
+     "ml": "ബെൻ സ്റ്റോക്ക്സ് പറയുന്നു, പി.എസ്.എൽ വിദേശ താരങ്ങളിൽ വലിയ പണം ചെലവഴിച്ച് ഐപിഎല്ലിനെ മത്സരം ചെയ്യാൻ ശ്രമിക്കുന്നു."
+    },
+    {
+     "title": "14 CRORE DEAL",
+     "accent": "CRORE",
+     "query": "KKR sponsorship",
+     "en": "He recently signed a 14‑crore deal with Kolkata Knight Riders, showing his belief in big money moves.",
+     "ml": "അവൻ അടുത്തിടെ കൊൽക്കത്താ നൈറ്റ് റൈഡേഴ്സുമായി 14 കോടി ഡീൽ ഒപ്പിട്ടു, വലിയ പണം മാറ്റം കൊണ്ടുവരുമെന്ന് വിശ്വസിക്കുന്നു."
+    },
+    {
+     "title": "PSL'S BIG BUDGET",
+     "accent": "BIG",
+     "query": "PSL foreign players",
+     "en": "The PSL is spending heavily on overseas talent, offering lucrative contracts to attract stars.",
+     "ml": "പി.എസ്.എൽ വിദേശ താരങ്ങൾക്ക് വലിയ കരാറുകൾ നൽകി, ആകർഷകമായ പാക്കേജുകൾ നൽകുന്നു."
+    },
+    {
+     "title": "IPL VS PSL",
+     "accent": "IPL",
+     "query": "IPL stadium crowd",
+     "en": "With this financial firepower, the PSL hopes to match the IPL’s global hype and viewership.",
+     "ml": "ഈ സാമ്പത്തിക ശക്തിയോടെ, പി.എസ്.എൽ ഐപിഎല്ലിന്റെ ആഗോള ഹൈപ്പും വീക്ഷണവും പൊരുത്തപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching cricket",
+     "en": "For Indian teens, it means more cricket choices, new heroes to watch, and a bigger stage for talent.",
+     "ml": "ഇന്ത്യൻ ടെൻഷൻമാർക്ക്, ഇതു കൂടുതൽ ക്രിക്കറ്റ് ഓപ്ഷനുകൾ, പുതിയ ഹീറോകൾ, കൂടാതെ പ്രതിഭകൾക്ക് വലിയ വേദി നൽകുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "a5200a2f9e05",
+  "created": "2027-01-01T21:15:15+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "BikeAdvice",
+  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hobTdBck84eURlUkEtbDYtNjd6S1pzM1Bnb0dHaDk4bEJjSVU3Ni1XZVh5VmZOM1BDOTFOUTR1d2hkaVl0X0NZeE1XYlRBWnoyVG1NeHhhNDJ3ei1XNEprUVBvNk5ua1E5RkVRZ3NBZjFIclI2Sm0zam1XZW90VnFn?oc=5",
+  "headline": "TVS-യുടെ ഡിസംബർ വിൽപ്പന 26% ഉയർന്നു, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്നു",
+  "hook": "രണ്ട് ചക്രവാഹനങ്ങളുടെ വിൽപ്പനയിൽ വലിയ വർധന, TVS‑യുടെ പ്രവചനം മറികടന്നു.",
+  "what": "TVS Motor‑ന് ഡിസംബർ 2026‑ൽ 610,066 രണ്ട് ചക്രവാഹനങ്ങൾ വിതരണം ചെയ്തു, കഴിഞ്ഞ വർഷത്തേക്കാൾ 26% വർധന. മൊത്തം ഡിസ്‌പാച്ചുകൾ 6.10 ലക്ഷം ആയി, ഇലക്ട്രിക് മോഡലുകളുടെ വിതരണം 83% വർധിച്ചു.",
+  "why": "യുവ റൈഡർമാരുടെ ആവശ്യം ശക്തമാണെന്ന് ഇത് കാണിക്കുന്നു, കൂടുതൽ EV ബൈക്കുകൾ വരാനിടയുണ്ട്; പുതിയ മോഡലുകൾക്ക് ശ്രദ്ധ കൊടുക്കൂ.",
+  "tags": [
+   "TVS",
+   "രണ്ടുചക്രവാഹനം",
+   "വിൽപ്പന",
+   "ഇലക്ട്രിക്",
+   "India"
+  ],
+  "say": "TVS‑യുടെ ഡിസംബർ വിൽപ്പനയിൽ 26% വർധന, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്നു. TVS Motor‑ന് ഡിസംബർ 2026‑ൽ 610,066 രണ്ട് ചക്രവാഹനങ്ങൾ വിതരണം ചെയ്തു. ഇത് കഴിഞ്ഞ വർഷത്തേക്കാൾ 26% കൂടുതലാണ്. മൊത്തം ഡിസ്‌പാച്ചുകൾ 6.10 ലക്ഷം ആയി, ഇലക്ട്രിക് മോഡലുകളുടെ വിതരണം 83% വർധിച്ചു. യുവ റൈഡർമാരുടെ ആവശ്യം ശക്തമാണെന്ന് ഇത് തെളിയിക്കുന്നു. ഇനി കൂടുതൽ EV ബൈക്കുകൾ വരും. പുതിയ മോഡലുകൾക്ക് ശ്രദ്ധ കൊടുക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "TVS",
+   "twoWheeler",
+   "sales",
+   "EV",
+   "India"
+  ],
+  "beats": {
+   "cover": "TVS SALES SKYROCKET 2026",
+   "cover_accent": "SKYROCKET",
+   "beats": [
+    {
+     "title": "WHY THE SURGE?",
+     "accent": "SURGE",
+     "query": "busy city traffic bikes",
+     "en": "TVS just announced a 26% jump in December sales, topping 5.8 lakh bikes.",
+     "ml": "TVS December sales 26% വർധിച്ചു, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്ന് പോയി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "factory line motorcycles",
+     "en": "But the real story is the numbers behind the scenes – 610,066 two‑wheelers were delivered in December alone.",
+     "ml": "പക്ഷേ, പിന്നിലെ സംഖ്യകൾ നോക്കൂ – ഡിസംബർ മാസത്തിൽ മാത്രം 610,066 രണ്ട് ചക്രങ്ങൾ ഡെലിവർ ചെയ്തു."
+    },
+    {
+     "title": "EV BOOST",
+     "accent": "EV",
+     "query": "electric scooter charging",
+     "en": "Electric models surged 83%, showing young riders are shifting to greener rides.",
+     "ml": "ഇലക്ട്രിക് മോഡലുകൾ 83% വളർന്നു, യുവ റൈഡർമാർ ഗ്രീൻ ബൈക്കുകൾക്ക് മാറുന്നു."
+    },
+    {
+     "title": "TOTAL DISPATCH",
+     "accent": "TOTAL",
+     "query": "warehouse bike pallets",
+     "en": "Overall, TVS dispatched 6.10 lakh bikes in the month, beating forecasts.",
+     "ml": "മൊത്തത്തിൽ TVS 6.10 ലക്ഷം ബൈക്കുകൾ ഡിസംബറിൽ അയച്ചു, പ്രവചനങ്ങളെ മറികടന്നു."
+    },
+    {
+     "title": "WHAT'S NEXT?",
+     "accent": "NEXT",
+     "query": "young rider on bike",
+     "en": "For Indian teens, this means more bike choices and faster EV roll‑outs on the streets you ride.",
+     "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്സിന് ഇതിന്റെ അർത്ഥം, കൂടുതൽ ബൈക്ക് ഓപ്ഷനുകളും വേഗത്തിൽ EVകൾ നിങ്ങളുടെ റോഡുകളിൽ വരും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "690fe3eecc45",
   "created": "2027-01-01T00:27:34+05:30",
   "category": "sports",
@@ -2312,86 +2527,6 @@
    "healthinsurance",
    "India",
    "youngadults"
-  ]
- },
- {
-  "id": "9edbb4891a61",
-  "created": "2026-12-18T04:30:27+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-  "headline": "ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ അപകടം, പരിക്കില്ല",
-  "hook": "പുതുതായി തുറന്ന റോബോട്ട്‌ടാക്സി മേഖലയിൽ ഒറ്റവാഹന അപകടം.",
-  "what": "ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ ഒരു ഏകവാഹന അപകടത്തില്‍ ഇടപെട്ടു. കമ്പനി റോബോട്ട്‌ടാക്സി സേവനം വ്യാപിപ്പിച്ച പ്രദേശത്ത് ഇത് സംഭവിച്ചു. ആരും പരിക്കേറ്റില്ല.",
-  "why": "സ്വയംചാലിത വാഹനങ്ങളുടെ എണ്ണം കൂടുമ്പോള്‍ സാങ്കേതിക പ്രശ്നങ്ങള്‍ ഉണ്ടാകാം, അതിനാല്‍ യുവ യാത്രികര്‍ ജാഗ്രത പാലിക്കണം.",
-  "tags": [
-   "Tesla",
-   "robotaxi",
-   "Texas",
-   "autonomous",
-   "safety"
-  ],
-  "say": "പുതുതായി തുറന്ന റോബോട്ട്‌ടാക്സി മേഖലയിൽ ഒറ്റവാഹന അപകടം. ടെസ്‌ളാ സൈബർകാബ് ടെക്സാസില്‍ ഒരു ഏകവാഹന അപകടത്തില്‍ ഇടപെട്ടു. കമ്പനി റോബോട്ട്‌ടാക്സി സേവനം വ്യാപിപ്പിച്ച പ്രദേശത്ത് ഇത് സംഭവിച്ചു. ആരും പരിക്കേറ്റില്ല. സ്വയംചാലിത വാഹനങ്ങളുടെ എണ്ണം കൂടുമ്പോള്‍ സാങ്കേതിക പ്രശ്നങ്ങള്‍ ഉണ്ടാകാം, അതിനാല്‍ യുവ യാത്രികര്‍ ജാഗ്രത പാലിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "Tesla",
-   "robotaxi",
-   "Texas",
-   "autonomous",
-   "safety"
-  ]
- },
- {
-  "id": "94c76ff7ded6",
-  "created": "2026-12-18T03:58:34+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-  "headline": "പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ച് 36 പേർ മരണം",
-  "hook": "പലരും മരിച്ച ഖനി ദുരന്തം, ഉടമകൾ രക്ഷപ്പെട്ടു",
-  "what": "പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ചു, 18 കൂടുതൽ ശവദേഹങ്ങൾ കണ്ടെത്തി, മരണസംഖ്യ 36 ആയി. ഖനി നടത്തിപ്പുകാരുടെ രണ്ട് ഡയറക്ടർമാർ അഭാവത്തിൽ ആയതിനാൽ, പോലീസ് അവരെ തിരയാൻ നോട്ട് പുറപ്പെടുവിച്ചു.",
-  "why": "ഈ സംഭവത്തിൽ ഖനി സുരക്ഷയുടെ പ്രശ്നം വ്യക്തമാകുന്നു, ഉത്തരവാദിത്വം ആവശ്യമാണ്. യുവാക്കൾ ജോലി സുരക്ഷയും നിയമപരമായ നിയന്ത്രണങ്ങളും കുറിച്ച് അറിവ് വർദ്ധിപ്പിക്കണം.",
-  "tags": [
-   "പശ്ചിമബംഗാൾ",
-   "ഖനി ദുരന്തം",
-   "സുരക്ഷ",
-   "ഇന്ത്യാ വാർത്ത"
-  ],
-  "say": "പലരും മരിച്ച ഖനി ദുരന്തം, ഉടമകൾ രക്ഷപ്പെട്ടു. പശ്ചിമ ബംഗാളിലെ ചൈനാകുറി ഖനി പൊട്ടിത്തെറിച്ചു. 18 കൂടുതൽ ശവദേഹങ്ങൾ കണ്ടെത്തി, മരണസംഖ്യ 36 ആയി. ഖനി നടത്തിപ്പുകാരുടെ രണ്ട് ഡയറക്ടർമാർ അഭാവത്തിൽ ആയതിനാൽ, പോലീസ് അവരെ തിരയാൻ നോട്ട് പുറപ്പെടുവിച്ചു. ഇത് ഖനി സുരക്ഷയുടെ പ്രശ്നം കാണിക്കുന്നു. ഉത്തരവാദിത്വം ആവശ്യമാണ്. യുവാക്കൾ ജോലി സുരക്ഷയും നിയമപരമായ നിയന്ത്രണങ്ങളും കുറിച്ച് അറിവ് വർദ്ധിപ്പിക്കണം.",
-  "ok": true,
-  "tags_en": [
-   "WestBengal",
-   "MineAccident",
-   "Safety",
-   "IndiaNews"
-  ]
- },
- {
-  "id": "4f4af68c2f6d",
-  "created": "2026-12-18T03:59:22+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "NDTV",
-  "source_url": "https://www.ndtv.com/world-news/i-have-nothing-to-hide-trump-after-us-congress-overrides-his-veto-to-epstein-bill-12480367#publisher=newsstand",
-  "headline": "ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി",
-  "hook": "അമേരിക്കൻ കോൺഗ്രസ് അസാധാരണമായി ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി",
-  "what": "ജെഫ്രി എപ്സ്റ്റീന്റെ കേസ് സംബന്ധിച്ച ബില്ലിൽ ട്രംപ് വിധിക്കുന്ന വീറ്റോ അമേരിക്കൻ കോൺഗ്രസ് റദ്ദാക്കി. ഈ നടപടി എപ്പോഴും വരുന്ന ഫയലുകളുടെ പുറത്തേക്കുള്ള പ്രവർത്തനത്തിലേക്ക് നയിക്കും.",
-  "why": "ഇത് പ്രസിഡന്റിന്റെ തീരുമാനങ്ങളെ മറികടക്കാൻ കോൺഗ്രസിന്റെ ശക്തിയെ കാണിക്കുന്നു. വ്യത്യസ്ത രാജ്യങ്ങളിലെ ഗവൺമെന്റുകൾ എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്ന് ഇന്ത്യൻ യുവാക്കൾക്ക് ശ്രദ്ധിക്കാം.",
-  "tags": [
-   "യുഎസ് കോൺഗ്രസ്",
-   "വീറ്റോ",
-   "എപ്സ്റ്റീൻ",
-   "ട്രംപ്"
-  ],
-  "say": "അമേരിക്കൻ കോൺഗ്രസ്, ട്രംപിന്റെ വീറ്റോ റദ്ദാക്കി. ജെഫ്രി എപ്സ്റ്റീന്റെ കേസ് സംബന്ധിച്ച ബില്ലിലായിരുന്നു ഈ വീറ്റോ. ഇത് എന്തുകൊണ്ട് പ്രധാനമാണ്? ഇത് പ്രസിഡന്റിന്റെ തീരുമാനങ്ങളെ മറികടക്കാൻ കോൺഗ്രസിന്റെ ശക്തി കാണിക്കുന്നു. വ്യത്യസ്ത രാജ്യങ്ങളിലെ ഗവൺമെന്റുകൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് ഇന്ത്യൻ യുവാക്കൾക്ക് മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.",
-  "ok": true,
-  "tags_en": [
-   "US Congress",
-   "Veto",
-   "Epstein",
-   "Trump"
   ]
  }
 ]

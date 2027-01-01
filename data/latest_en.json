@@ -1,5 +1,194 @@
 [
  {
+  "id": "b4742b1d26e6",
+  "created": "2027-01-01T21:10:12+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/india-news/pm-modi-responds-to-bangladesh-pm-tarique-rahmans-new-year-greetings-12539390#publisher=newsstand",
+  "headline": "Modi acknowledges Bangladesh PM's New Year wishes and gift",
+  "hook": "A cross‑border greeting turned into a fashion exchange",
+  "what": "Bangladesh Prime Minister Tarique Rahman sent New Year greetings to Indian Prime Minister Narendra Modi. He also mailed a traditional Jamdani kurta as a present. Modi replied to the greetings.",
+  "why": "The exchange highlights friendly ties between the neighboring countries and shows cultural goodwill. It reminds young Indians of the role of diplomatic gestures.",
+  "tags": [
+   "IndiaBangladesh",
+   "NewYear",
+   "Diplomacy",
+   "Fashion"
+  ],
+  "beats": {
+   "cover": "NEW YEAR GIFT EXCHANGE!",
+   "cover_accent": "GIFT",
+   "beats": [
+    {
+     "title": "NEW YEAR SURPRISE?",
+     "accent": "SURPRISE",
+     "query": "new year greeting",
+     "en": "Did a New Year wish turn into a fashion exchange between India and Bangladesh?",
+     "ml": "ഒരു പുതുവത്സരാശംസ, ഫാഷന്‍ എക്സ്ചേഞ്ചായി മാറി?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "mail package",
+     "en": "Bangladesh’s PM Tarique Rahman not only sent greetings, he mailed a traditional Jamdani kurta to Modi.",
+     "ml": "ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ തറീക്ക് റഹ്മാൻ, ആശംസകൾ മാത്രമല്ല, മോഡിക്ക് ഒരു Jamdani kurta കൂടി അയച്ചു."
+    },
+    {
+     "title": "JAMDANI KURTA",
+     "accent": "JAMDANI",
+     "query": "jamdani kurta",
+     "en": "The kurta is hand‑woven Jamdani, a centuries‑old craft known for its intricate patterns.",
+     "ml": "ജംദാനി ഒരു കൈവേലാ തുണിയാണ്, സങ്കീർണ്ണ പാറ്റേണുകൾ കൊണ്ട് പ്രശസ്തം, ബംഗ്ലാദേശിന്റെ പൈതൃകമാണ്."
+    },
+    {
+     "title": "MODI'S RESPONSE",
+     "accent": "RESPONSE",
+     "query": "prime minister replying",
+     "en": "Modi acknowledged the wishes and thanked Rahman, reinforcing the friendly tone.",
+     "ml": "മോഡി ആശംസകൾ അംഗീകരിച്ചു, നന്ദി പറഞ്ഞു, സൗഹൃദം ഉറപ്പാക്കി."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "india bangladesh friendship",
+     "en": "Such diplomatic gestures boost goodwill and show how cultural exchange can strengthen neighbourly ties.",
+     "ml": "ഇത്തരത്തിലുള്ള ചാരിത്രിക സമ്മാനങ്ങൾ, അയൽക്കാർക്കിടയിലെ ബന്ധം ശക്തമാക്കുന്നു, നമ്മുടെ രാജ്യത്തിന് ഗുണം."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "dab90d90120d",
+  "created": "2027-01-01T21:10:17+05:30",
+  "category": "sports",
+  "breaking": false,
+  "source": "The Times of India",
+  "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdWVoTVFWdFZrenVfZ1cxYkgyWjVGQ2R5aXJCZzVHWXpxVm1Yd1RKYVpuMnRTSE1JSGZpa25yVi1XeDc3OS05M1JLSk5hQVZXMTMxTFJPUmZ2YnRvZlJFNnZQSFpNUXFSdzNvcm4yNVYwVHVJV2tMNF82Z1Fld3hiRkxlTUhBdXQxMEdmRVpXUEZkVHgtM0RjbE1HRkxWaVBSWDlubkI2RlJvYlg4anZfRmdoS05WeTh3MDFOYzl4Mm9RTEw5WTVkMEx0SG9PTUtHQ09yMlZLMXIyMk9FZjU1a1M2eEdwN1ppV0RhcEpKcjRJUHB5T3lDV0l1bWFaQXN3SWJiOEdIT0ZpYjg?oc=5",
+  "headline": "Stokes backs PSL’s cash‑heavy plan to rival IPL",
+  "hook": "The England star says big money can shift cricket’s spotlight.",
+  "what": "After a 14‑crore sponsorship with KKR, Ben Stokes praised the Pakistan Super League’s strategy of spending heavily on foreign talent. He believes the league’s financial muscle can compete with the Indian Premier League.",
+  "why": "For Indian teens who follow cricket, it signals more global player movement and possible new viewing options. Keep an eye on PSL matches for fresh talent and entertainment.",
+  "tags": [
+   "cricket",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "sports"
+  ],
+  "beats": {
+   "cover": "BIG MONEY, BIG CRICKET?",
+   "cover_accent": "MONEY",
+   "beats": [
+    {
+     "title": "MONEY SHIFT?",
+     "accent": "MONEY",
+     "query": "cricket stadium lights",
+     "en": "What if big cash could move cricket’s focus from India to Pakistan?",
+     "ml": "പണം വലിയതാണെങ്കിൽ ക്രിക്കറ്റിന്റെ ശ്രദ്ധ ഇന്ത്യയിൽ നിന്ന് പാക്കിസ്ഥാനിലേക്ക് മാറുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "Ben Stokes interview",
+     "en": "Ben Stokes says the Pakistan Super League is pouring cash into foreign stars, aiming to rival the IPL.",
+     "ml": "ബെൻ സ്റ്റോക്ക്സ് പറയുന്നു, പി.എസ്.എൽ വിദേശ താരങ്ങളിൽ വലിയ പണം ചെലവഴിച്ച് ഐപിഎല്ലിനെ മത്സരം ചെയ്യാൻ ശ്രമിക്കുന്നു."
+    },
+    {
+     "title": "14 CRORE DEAL",
+     "accent": "CRORE",
+     "query": "KKR sponsorship",
+     "en": "He recently signed a 14‑crore deal with Kolkata Knight Riders, showing his belief in big money moves.",
+     "ml": "അവൻ അടുത്തിടെ കൊൽക്കത്താ നൈറ്റ് റൈഡേഴ്സുമായി 14 കോടി ഡീൽ ഒപ്പിട്ടു, വലിയ പണം മാറ്റം കൊണ്ടുവരുമെന്ന് വിശ്വസിക്കുന്നു."
+    },
+    {
+     "title": "PSL'S BIG BUDGET",
+     "accent": "BIG",
+     "query": "PSL foreign players",
+     "en": "The PSL is spending heavily on overseas talent, offering lucrative contracts to attract stars.",
+     "ml": "പി.എസ്.എൽ വിദേശ താരങ്ങൾക്ക് വലിയ കരാറുകൾ നൽകി, ആകർഷകമായ പാക്കേജുകൾ നൽകുന്നു."
+    },
+    {
+     "title": "IPL VS PSL",
+     "accent": "IPL",
+     "query": "IPL stadium crowd",
+     "en": "With this financial firepower, the PSL hopes to match the IPL’s global hype and viewership.",
+     "ml": "ഈ സാമ്പത്തിക ശക്തിയോടെ, പി.എസ്.എൽ ഐപിഎല്ലിന്റെ ആഗോള ഹൈപ്പും വീക്ഷണവും പൊരുത്തപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers watching cricket",
+     "en": "For Indian teens, it means more cricket choices, new heroes to watch, and a bigger stage for talent.",
+     "ml": "ഇന്ത്യൻ ടെൻഷൻമാർക്ക്, ഇതു കൂടുതൽ ക്രിക്കറ്റ് ഓപ്ഷനുകൾ, പുതിയ ഹീറോകൾ, കൂടാതെ പ്രതിഭകൾക്ക് വലിയ വേദി നൽകുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "a5200a2f9e05",
+  "created": "2027-01-01T21:15:15+05:30",
+  "category": "headlines",
+  "breaking": false,
+  "source": "BikeAdvice",
+  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hobTdBck84eURlUkEtbDYtNjd6S1pzM1Bnb0dHaDk4bEJjSVU3Ni1XZVh5VmZOM1BDOTFOUTR1d2hkaVl0X0NZeE1XYlRBWnoyVG1NeHhhNDJ3ei1XNEprUVBvNk5ua1E5RkVRZ3NBZjFIclI2Sm0zam1XZW90VnFn?oc=5",
+  "headline": "TVS December sales jump 26% to over 5.8 lakh bikes",
+  "hook": "A big boost for two‑wheelers as TVS tops forecasts.",
+  "what": "TVS Motor reported December 2026 deliveries of 610,066 two‑wheelers, a 26% rise from the previous year. Total dispatches hit 6.10 lakh, with electric models climbing 83%.",
+  "why": "The surge shows strong demand among young riders and may bring more EV options on Indian roads; watch for upcoming bike launches.",
+  "tags": [
+   "TVS",
+   "twoWheeler",
+   "sales",
+   "EV",
+   "India"
+  ],
+  "beats": {
+   "cover": "TVS SALES SKYROCKET 2026",
+   "cover_accent": "SKYROCKET",
+   "beats": [
+    {
+     "title": "WHY THE SURGE?",
+     "accent": "SURGE",
+     "query": "busy city traffic bikes",
+     "en": "TVS just announced a 26% jump in December sales, topping 5.8 lakh bikes.",
+     "ml": "TVS December sales 26% വർധിച്ചു, 5.8 ലക്ഷം ബൈക്കുകൾ കടന്ന് പോയി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "factory line motorcycles",
+     "en": "But the real story is the numbers behind the scenes – 610,066 two‑wheelers were delivered in December alone.",
+     "ml": "പക്ഷേ, പിന്നിലെ സംഖ്യകൾ നോക്കൂ – ഡിസംബർ മാസത്തിൽ മാത്രം 610,066 രണ്ട് ചക്രങ്ങൾ ഡെലിവർ ചെയ്തു."
+    },
+    {
+     "title": "EV BOOST",
+     "accent": "EV",
+     "query": "electric scooter charging",
+     "en": "Electric models surged 83%, showing young riders are shifting to greener rides.",
+     "ml": "ഇലക്ട്രിക് മോഡലുകൾ 83% വളർന്നു, യുവ റൈഡർമാർ ഗ്രീൻ ബൈക്കുകൾക്ക് മാറുന്നു."
+    },
+    {
+     "title": "TOTAL DISPATCH",
+     "accent": "TOTAL",
+     "query": "warehouse bike pallets",
+     "en": "Overall, TVS dispatched 6.10 lakh bikes in the month, beating forecasts.",
+     "ml": "മൊത്തത്തിൽ TVS 6.10 ലക്ഷം ബൈക്കുകൾ ഡിസംബറിൽ അയച്ചു, പ്രവചനങ്ങളെ മറികടന്നു."
+    },
+    {
+     "title": "WHAT'S NEXT?",
+     "accent": "NEXT",
+     "query": "young rider on bike",
+     "en": "For Indian teens, this means more bike choices and faster EV roll‑outs on the streets you ride.",
+     "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്സിന് ഇതിന്റെ അർത്ഥം, കൂടുതൽ ബൈക്ക് ഓപ്ഷനുകളും വേഗത്തിൽ EVകൾ നിങ്ങളുടെ റോഡുകളിൽ വരും."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
   "id": "690fe3eecc45",
   "created": "2027-01-01T00:27:34+05:30",
   "category": "sports",
@@ -2302,110 +2491,6 @@
     }
    ],
    "ml_ok": true
-  }
- },
- {
-  "id": "2a599c67c0f8",
-  "created": "2026-12-18T05:01:36+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "Livemint",
-  "source_url": "https://www.livemint.com/money/aditya-birla-health-rejects-man-s-claim-despite-medical-reports-consumer-commission-orders-rs-1-74-lakh-payout-11797529593057.html",
-  "headline": "Consumer panel orders Aditya Birla Health to pay ₹1.74 Lakh",
-  "hook": "A court says a health insurer must cough up cash after rejecting a claim.",
-  "what": "Mohd Anas Khan filed a complaint after Aditya Birla Health turned down his claim despite medical reports. The consumer commission directed the insurer to pay him ₹1.74 lakh, covering the amount claimed and interest.",
-  "why": "It shows that consumer bodies can enforce payouts when insurers refuse legitimate claims, so keep records and know your rights before filing health insurance claims.",
-  "tags": [
-   "consumerrights",
-   "healthinsurance",
-   "India",
-   "youngadults"
-  ]
- },
- {
-  "id": "9edbb4891a61",
-  "created": "2026-12-18T04:30:27+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-  "headline": "Tesla Cybercab crashes in Texas, no injuries reported",
-  "hook": "A lone Tesla robotaxi hit a snag in its new zone.",
-  "what": "A Tesla Cybercab was involved in a single-vehicle accident in Texas. The incident happened after the company expanded its robotaxi service area. No one was hurt.",
-  "why": "It highlights the challenges of scaling driverless rides, reminding young commuters to stay aware around autonomous vehicles.",
-  "tags": [
-   "Tesla",
-   "robotaxi",
-   "Texas",
-   "autonomous",
-   "safety"
-  ]
- },
- {
-  "id": "94c76ff7ded6",
-  "created": "2026-12-18T03:58:34+05:30",
-  "category": "headlines",
-  "breaking": false,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-  "headline": "Coal mine blast in West Bengal kills 36, directors fled",
-  "hook": "A deadly mine blast leaves dozens dead and owners on the run.",
-  "what": "An explosion at the Chinakuri coal mine in West Bengal killed 36 people after rescuers recovered 18 more bodies. Police have issued lookout notices for two directors of the private firm that ran the mine, who have gone missing.",
-  "why": "The tragedy highlights safety concerns in mining and the need for accountability. Teens should stay informed about workplace safety and demand stricter regulations.",
-  "tags": [
-   "WestBengal",
-   "MineAccident",
-   "Safety",
-   "IndiaNews"
-  ],
-  "beats": {
-   "cover": "MINE BLAST KILLS 36",
-   "cover_accent": "BLAST",
-   "beats": [
-    {
-     "title": "DEADLY MINE BLAST",
-     "accent": "BLAST",
-     "query": "coal mine explosion",
-     "en": "A deadly mine blast in West Bengal has left 36 people dead. The explosion occurred at the Chinakuri coal mine.",
-     "ml": "West Bengal ile Chinakuri coal mine ile 36 perummarum marichu. Mine blast aayirunnu."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "police investigation",
-     "en": "But actually, this tragedy is not just an accident, it's also a story of negligence and lack of accountability.",
-     "ml": "Pakshe, ithu oru accident alle, athu pole oru negligence um, accountability illatha katha aanu."
-    },
-    {
-     "title": "WHAT HAPPENED",
-     "accent": "HAPPENED",
-     "query": "rescue operations",
-     "en": "Rescuers recovered 18 more bodies, bringing the total death toll to 36. The owners of the mine are now on the run.",
-     "ml": "Rescue team 18 shavakal koode, marananum 36 aakki. Mine uyarthavukal ippol ethraanu."
-    },
-    {
-     "title": "WHO IS RESPONSIBLE",
-     "accent": "RESPONSIBLE",
-     "query": "wanted notices",
-     "en": "Police have issued lookout notices for two directors of the private firm that ran the mine.",
-     "ml": "Police 2 director markum lookout notice iddhi. Ithu private firm aayirunnu."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "students in classroom",
-     "en": "This tragedy highlights the need for stricter safety regulations and accountability in workplaces. As teens, you should stay informed and demand better.",
-     "ml": "Ithu safety regulations um, accountability um, workplace ile shaikshikkuka. Ningalude demand better, informed aakka."
-    },
-    {
-     "title": "STAY INFORMED",
-     "accent": "INFORMED",
-     "query": "news on iPhone",
-     "en": "Stay updated on such incidents and remember, your voice matters in creating a safer work environment.",
-     "ml": "Ithu pole ulla incidents e updated aakkuka, ningalude voice matters, safer work environment undaakka."
-    }
-   ],
-   "ml_ok": false
   }
  }
 ]

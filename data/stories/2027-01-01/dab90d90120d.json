@@ -1,0 +1,95 @@
+{
+ "id": "dab90d90120d",
+ "created": "2027-01-01T21:10:17+05:30",
+ "category": "sports",
+ "region": "in",
+ "breaking": false,
+ "source": "The Times of India",
+ "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdWVoTVFWdFZrenVfZ1cxYkgyWjVGQ2R5aXJCZzVHWXpxVm1Yd1RKYVpuMnRTSE1JSGZpa25yVi1XeDc3OS05M1JLSk5hQVZXMTMxTFJPUmZ2YnRvZlJFNnZQSFpNUXFSdzNvcm4yNVYwVHVJV2tMNF82Z1Fld3hiRkxlTUhBdXQxMEdmRVpXUEZkVHgtM0RjbE1HRkxWaVBSWDlubkI2RlJvYlg4anZfRmdoS05WeTh3MDFOYzl4Mm9RTEw5WTVkMEx0SG9PTUtHQ09yMlZLMXIyMk9FZjU1a1M2eEdwN1ppV0RhcEpKcjRJUHB5T3lDV0l1bWFaQXN3SWJiOEdIT0ZpYjg?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Stokes backs PSL’s cash‑heavy plan to rival IPL",
+  "hook": "The England star says big money can shift cricket’s spotlight.",
+  "what": "After a 14‑crore sponsorship with KKR, Ben Stokes praised the Pakistan Super League’s strategy of spending heavily on foreign talent. He believes the league’s financial muscle can compete with the Indian Premier League.",
+  "why": "For Indian teens who follow cricket, it signals more global player movement and possible new viewing options. Keep an eye on PSL matches for fresh talent and entertainment.",
+  "tags": [
+   "cricket",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "sports"
+  ]
+ },
+ "ml": {
+  "headline": "സ്റ്റോക്ക്സ് പിന്തുണയിക്കുന്നു പി‌എസ്‌എല്ലിന്റെ വലിയ പണം‑തന്ത്രം",
+  "hook": "ഇംഗ്ലണ്ട് താരമെന്ന് പറഞ്ഞാൽ, പണം ക്രിക്കറ്റിന്റെ ശ്രദ്ധ മാറ്റാം.",
+  "what": "കെ.കെ.ആർ.യുമായി 14 കോടി കരാറിന് ശേഷം, ബെൻ സ്റ്റോക്ക്സ് പി‌എസ്‌എല്ലിന്റെ വിദേശ താരങ്ങളിലേക്കുള്ള വലിയ ചെലവിനുള്ള തന്ത്രത്തെ പ്രശംസിച്ചു. അദ്ദേഹം ഈ പണം ഇന്ത്യൻ പ്രീമിയർ ലീഗിനെ വെല്ലുവിളിക്കും എന്ന് കരുതുന്നു.",
+  "why": "ക്രിക്കറ്റ് ആരാധകർക്ക്, ഇത് കളിക്കാരുടെ അന്താരാഷ്ട്ര ചലനങ്ങളും പുതിയ മത്സരങ്ങളും കാണാൻ അവസരം നൽകും. പി‌എസ്‌എൽ മത്സരങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "tags": [
+   "ക്രിക്കറ്റ്",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "സ്പോർട്സ്"
+  ],
+  "say": "ഇംഗ്ലണ്ട് താരമെന്ന് പറഞ്ഞാൽ, പണം ക്രിക്കറ്റിന്റെ ശ്രദ്ധ മാറ്റാം. കെ.കെ.ആർ.യുമായി 14 കോടി കരാർ കഴിഞ്ഞു, ബെൻ സ്റ്റോക്ക്സ് പി‌എസ്‌എല്ലിന്റെ വിദേശ താരങ്ങളിലേക്കുള്ള വലിയ ചെലവിനുള്ള തന്ത്രത്തെ പ്രശംസിച്ചു. അദ്ദേഹം ഈ പണം ഇന്ത്യൻ പ്രീമിയർ ലീഗിനെ വെല്ലുവിളിക്കും എന്ന് കരുതുന്നു. ക്രിക്കറ്റ് ആരാധകർക്ക്, ഇതു കളിക്കാരുടെ അന്താരാഷ്ട്ര ചലനങ്ങളും പുതിയ മത്സരങ്ങളും കാണാൻ അവസരം നൽകും. പി‌എസ്‌എൽ മത്സരങ്ങൾ ശ്രദ്ധിക്കുക.",
+  "ok": true,
+  "tags_en": [
+   "cricket",
+   "PSL",
+   "BenStokes",
+   "IPL",
+   "sports"
+  ]
+ },
+ "beats": {
+  "cover": "BIG MONEY, BIG CRICKET?",
+  "cover_accent": "MONEY",
+  "beats": [
+   {
+    "title": "MONEY SHIFT?",
+    "accent": "MONEY",
+    "query": "cricket stadium lights",
+    "en": "What if big cash could move cricket’s focus from India to Pakistan?",
+    "ml": "പണം വലിയതാണെങ്കിൽ ക്രിക്കറ്റിന്റെ ശ്രദ്ധ ഇന്ത്യയിൽ നിന്ന് പാക്കിസ്ഥാനിലേക്ക് മാറുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "Ben Stokes interview",
+    "en": "Ben Stokes says the Pakistan Super League is pouring cash into foreign stars, aiming to rival the IPL.",
+    "ml": "ബെൻ സ്റ്റോക്ക്സ് പറയുന്നു, പി.എസ്.എൽ വിദേശ താരങ്ങളിൽ വലിയ പണം ചെലവഴിച്ച് ഐപിഎല്ലിനെ മത്സരം ചെയ്യാൻ ശ്രമിക്കുന്നു."
+   },
+   {
+    "title": "14 CRORE DEAL",
+    "accent": "CRORE",
+    "query": "KKR sponsorship",
+    "en": "He recently signed a 14‑crore deal with Kolkata Knight Riders, showing his belief in big money moves.",
+    "ml": "അവൻ അടുത്തിടെ കൊൽക്കത്താ നൈറ്റ് റൈഡേഴ്സുമായി 14 കോടി ഡീൽ ഒപ്പിട്ടു, വലിയ പണം മാറ്റം കൊണ്ടുവരുമെന്ന് വിശ്വസിക്കുന്നു."
+   },
+   {
+    "title": "PSL'S BIG BUDGET",
+    "accent": "BIG",
+    "query": "PSL foreign players",
+    "en": "The PSL is spending heavily on overseas talent, offering lucrative contracts to attract stars.",
+    "ml": "പി.എസ്.എൽ വിദേശ താരങ്ങൾക്ക് വലിയ കരാറുകൾ നൽകി, ആകർഷകമായ പാക്കേജുകൾ നൽകുന്നു."
+   },
+   {
+    "title": "IPL VS PSL",
+    "accent": "IPL",
+    "query": "IPL stadium crowd",
+    "en": "With this financial firepower, the PSL hopes to match the IPL’s global hype and viewership.",
+    "ml": "ഈ സാമ്പത്തിക ശക്തിയോടെ, പി.എസ്.എൽ ഐപിഎല്ലിന്റെ ആഗോള ഹൈപ്പും വീക്ഷണവും പൊരുത്തപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers watching cricket",
+    "en": "For Indian teens, it means more cricket choices, new heroes to watch, and a bigger stage for talent.",
+    "ml": "ഇന്ത്യൻ ടെൻഷൻമാർക്ക്, ഇതു കൂടുതൽ ക്രിക്കറ്റ് ഓപ്ഷനുകൾ, പുതിയ ഹീറോകൾ, കൂടാതെ പ്രതിഭകൾക്ക് വലിയ വേദി നൽകുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

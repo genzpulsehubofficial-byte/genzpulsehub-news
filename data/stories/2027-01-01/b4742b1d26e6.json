@@ -1,0 +1,85 @@
+{
+ "id": "b4742b1d26e6",
+ "created": "2027-01-01T21:10:12+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "NDTV",
+ "source_url": "https://www.ndtv.com/india-news/pm-modi-responds-to-bangladesh-pm-tarique-rahmans-new-year-greetings-12539390#publisher=newsstand",
+ "source_count": 3,
+ "provider": "groq",
+ "en": {
+  "headline": "Modi acknowledges Bangladesh PM's New Year wishes and gift",
+  "hook": "A cross‑border greeting turned into a fashion exchange",
+  "what": "Bangladesh Prime Minister Tarique Rahman sent New Year greetings to Indian Prime Minister Narendra Modi. He also mailed a traditional Jamdani kurta as a present. Modi replied to the greetings.",
+  "why": "The exchange highlights friendly ties between the neighboring countries and shows cultural goodwill. It reminds young Indians of the role of diplomatic gestures.",
+  "tags": [
+   "IndiaBangladesh",
+   "NewYear",
+   "Diplomacy",
+   "Fashion"
+  ]
+ },
+ "ml": {
+  "headline": "മോഡി, ബംഗ്ലാദേശി പ്രധാനമന്ത്രിയുടെ പുതുവത്സരാശംസകൾ അംഗീകരിച്ചു",
+  "hook": "പുറത്തുനിന്നുള്ള ആശംസയും ജമ്ദാനി kurtaയും ഒരു സാംസ്കാരിക കൈമാറ്റം",
+  "what": "ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ താരിക് രഹ്മാൻ, ഇന്ത്യയുടെ പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡിക്ക് പുതുവത്സരാശംസകൾ അയച്ചു. കൂടാതെ, പരമ്പരാഗത ജമ്ദാനി kurta ഒരു സമ്മാനമായി അയച്ചു. മോഡി അതിന് മറുപടി നൽകി.",
+  "why": "ഇത് രണ്ട് രാജ്യങ്ങളിലെ സൗഹൃദം, സാംസ്കാരിക ബന്ധം സൂചിപ്പിക്കുന്നു. യുവാക്കൾക്ക് അന്താരാഷ്ട്ര ബന്ധങ്ങളുടെ പ്രാധാന്യം മനസ്സിലാക്കാൻ ഇത് ഒരു ഉദാഹരണമാണ്.",
+  "tags": [
+   "IndiaBangladesh",
+   "പുതുവത്സരം",
+   "ദൂതവ്യവഹാരം",
+   "ഫാഷൻ"
+  ],
+  "say": "പുറത്തുനിന്നുള്ള ആശംസയും ജമ്ദാനി kurtaയും ഒരു സാംസ്കാരിക കൈമാറ്റം. ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ താരിക് രഹ്മാൻ, ഇന്ത്യയുടെ പ്രധാനമന്ത്രിയായ നരേന്ദ്ര മോഡിക്ക് പുതുവത്സരാശംസകൾ അയച്ചു. കൂടാതെ, പരമ്പരാഗത ജമ്ദാനി kurta ഒരു സമ്മാനമായി അയച്ചു. മോഡി അതിന് മറുപടി നൽകി. ഇത് രണ്ട് രാജ്യങ്ങളിലെ സൗഹൃദം, സാംസ്കാരിക ബന്ധം കാണിക്കുന്നു. യുവാക്കൾക്ക് അന്താരാഷ്ട്ര ബന്ധങ്ങളുടെ പ്രാധാന്യം മനസ്സിലാക്കാൻ ഇത് ഒരു ഉദാഹരണമാണ്.",
+  "ok": true,
+  "tags_en": [
+   "IndiaBangladesh",
+   "NewYear",
+   "Diplomacy",
+   "Fashion"
+  ]
+ },
+ "beats": {
+  "cover": "NEW YEAR GIFT EXCHANGE!",
+  "cover_accent": "GIFT",
+  "beats": [
+   {
+    "title": "NEW YEAR SURPRISE?",
+    "accent": "SURPRISE",
+    "query": "new year greeting",
+    "en": "Did a New Year wish turn into a fashion exchange between India and Bangladesh?",
+    "ml": "ഒരു പുതുവത്സരാശംസ, ഫാഷന്‍ എക്സ്ചേഞ്ചായി മാറി?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "mail package",
+    "en": "Bangladesh’s PM Tarique Rahman not only sent greetings, he mailed a traditional Jamdani kurta to Modi.",
+    "ml": "ബംഗ്ലാദേശിന്റെ പ്രധാനമന്ത്രിയായ തറീക്ക് റഹ്മാൻ, ആശംസകൾ മാത്രമല്ല, മോഡിക്ക് ഒരു Jamdani kurta കൂടി അയച്ചു."
+   },
+   {
+    "title": "JAMDANI KURTA",
+    "accent": "JAMDANI",
+    "query": "jamdani kurta",
+    "en": "The kurta is hand‑woven Jamdani, a centuries‑old craft known for its intricate patterns.",
+    "ml": "ജംദാനി ഒരു കൈവേലാ തുണിയാണ്, സങ്കീർണ്ണ പാറ്റേണുകൾ കൊണ്ട് പ്രശസ്തം, ബംഗ്ലാദേശിന്റെ പൈതൃകമാണ്."
+   },
+   {
+    "title": "MODI'S RESPONSE",
+    "accent": "RESPONSE",
+    "query": "prime minister replying",
+    "en": "Modi acknowledged the wishes and thanked Rahman, reinforcing the friendly tone.",
+    "ml": "മോഡി ആശംസകൾ അംഗീകരിച്ചു, നന്ദി പറഞ്ഞു, സൗഹൃദം ഉറപ്പാക്കി."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "india bangladesh friendship",
+    "en": "Such diplomatic gestures boost goodwill and show how cultural exchange can strengthen neighbourly ties.",
+    "ml": "ഇത്തരത്തിലുള്ള ചാരിത്രിക സമ്മാനങ്ങൾ, അയൽക്കാർക്കിടയിലെ ബന്ധം ശക്തമാക്കുന്നു, നമ്മുടെ രാജ്യത്തിന് ഗുണം."
+   }
+  ],
+  "ml_ok": true
+ }
+}
