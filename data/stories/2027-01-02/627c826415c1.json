@@ -1,0 +1,88 @@
+{
+ "id": "627c826415c1",
+ "created": "2027-01-02T22:05:01+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/kerala/pmgkay-logo-kerala-priority-ration-atta-packets-supplyco-ptibu9x9cqo",
+ "source_count": 2,
+ "provider": "openrouter",
+ "en": {
+  "headline": "PMGKAY logo to appear on ration atta packets in Kerala",
+  "hook": "Next time your family opens a ration atta packet, look for a new logo.",
+  "what": "Kerala has allowed Supplyco to print the PMGKAY logo on atta packets given to priority-category ration card holders. The central scheme's logo will appear alongside the state emblem on these packets.",
+  "why": "It's a small change you can actually spot at home. Check your ration atta packet to see both logos together.",
+  "tags": [
+   "ration",
+   "atta",
+   "Kerala",
+   "Supplyco",
+   "PMGKAY"
+  ]
+ },
+ "ml": {
+  "headline": "കേരളത്തിലെ റേഷൻ അട്ടപാക്കറ്റുകളിൽ PMGKAY ലോഗോ വരും",
+  "hook": "അടുത്ത തവണ വീട്ടിലെ റേഷൻ അട്ടപാക്കറ്റ് തുറക്കുമ്പോൾ ഒരു പുതിയ ലോഗോ ശ്രദ്ധിക്കൂ.",
+  "what": "പ്രാഥമിക റേഷൻ കാർഡ് ഉടമകൾക്ക് ലഭിക്കുന്ന അട്ടപാക്കറ്റുകളിൽ PMGKAY ലോഗോ ചേർക്കാൻ കേരളം SupplyCo‑ക്ക് അനുമതി നൽകി. സംസ്ഥാന ചിഹ്നത്തിനൊപ്പം കേന്ദ്ര പദ്ധതിയുടെ ലോഗോ വരുന്നു.",
+  "why": "ഇത് നിങ്ങളുടെ വീട്ടിൽ തന്നെ കാണാവുന്ന ഒരു ചെറിയ മാറ്റം. രണ്ട് ലോഗോകൾ ഒരുമിച്ച് കാണാൻ അട്ടപാക്കറ്റ് പരിശോധിക്കൂ.",
+  "tags": [
+   "റേഷൻ",
+   "അട്ട",
+   "കേരളം",
+   "Supplyco",
+   "PMGKAY"
+  ],
+  "say": "അടുത്ത തവണ വീട്ടിലെ റേഷൻ അട്ടപാക്കറ്റ് തുറക്കുമ്പോൾ ഒരു പുതിയ ലോഗോ ശ്രദ്ധിക്കൂ. പ്രാഥമിക റേഷൻ കാർഡ് ഉടമകൾക്ക് ലഭിക്കുന്ന അട്ടപാക്കറ്റുകളിൽ PMGKAY ലോഗോ ചേർക്കാൻ കേരളം SupplyCo‑ക്ക് അനുമതി നൽകി. സംസ്ഥാന ചിഹ്നത്തിനൊപ്പം കേന്ദ്ര പദ്ധതിയുടെ ലോഗോ വരുന്നു. ഇത് നിങ്ങളുടെ വീട്ടിൽ തന്നെ കാണാവുന്ന ഒരു ചെറിയ മാറ്റം. രണ്ട് ലോഗോകൾ ഒരുമിച്ച് കാണാൻ അട്ടപാക്കറ്റ് പരിശോധിക്കൂ.",
+  "ok": true,
+  "tags_en": [
+   "ration",
+   "atta",
+   "Kerala",
+   "Supplyco",
+   "PMGKAY"
+  ]
+ },
+ "beats": {
+  "cover": "LOOK FOR THE NEW LOGO",
+  "cover_accent": "LOGO",
+  "beats": [
+   {
+    "title": "NEW LOGO ALERT?",
+    "accent": "LOGO",
+    "query": "ration packet",
+    "en": "Ever wondered what new symbol might appear on your family's ration atta packet?",
+    "ml": "നിങ്ങളുടെ കുടുംബം ration atta packet തുറക്കുമ്പോൾ, ഒരു പുതിയ ലോഗോ കാണുമോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "government logo",
+    "en": "Actually, it's not a brand—it's the PMGKAY logo, the central government's food security scheme.",
+    "ml": "അസലിൽ, അത് ഒരു ബ്രാൻഡ് അല്ല—PMGKAY ലോഗോ, കേന്ദ്രത്തിന്റെ ഭക്ഷ്യ സുരക്ഷാ പദ്ധതി."
+   },
+   {
+    "title": "STATE + CENTRAL",
+    "accent": "CENTRAL",
+    "query": "Supplyco factory",
+    "en": "Kerala's Supplyco has permission to print the PMGKAY logo right next to the state emblem on atta packets for priority card holders.",
+    "ml": "കേരളത്തിലെ Supplyco, സംസ്ഥാന ചിഹ്നത്തിന് അടുത്തായി PMGKAY ലോഗോ പ്രിന്റ് ചെയ്യാൻ അനുമതി ലഭിച്ചു."
+   },
+   {
+    "title": "WHO GETS IT?",
+    "accent": "WHO",
+    "query": "priority card",
+    "en": "Only families with priority‑category ration cards will see the dual logos on their wheat flour packets.",
+    "ml": "പ്രാധാന്യ‑കാർഡുള്ള കുടുംബങ്ങൾക്കാണ് ഈ ഇരട്ട ലോഗോ കാണാൻ സാധിക്കുക."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "family kitchen",
+    "en": "It’s a tiny visual cue that the central scheme is reaching you, reminding you of food security support at home.",
+    "ml": "ഇത് ഒരു ചെറിയ സൂചന, കേന്ദ്രത്തിന്റെ സഹായം നിങ്ങളുടെ വീട്ടിൽ എത്തുന്നുവെന്ന് ഓർമ്മപ്പെടുത്തുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

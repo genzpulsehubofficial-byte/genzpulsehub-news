@@ -1,5 +1,321 @@
 [
  {
+  "id": "b79787d97a47",
+  "created": "2027-01-02T22:03:53+05:30",
+  "category": "headlines",
+  "breaking": true,
+  "source": "WSJ",
+  "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLVV1UGlDblRuM1drZjRlU0hzOFYtb1BoaTc1VW1RaU0ySWI1TU1pNkxkck5wU2w1cXREWlZzZE1TVUVDVy1zOUNJNmtmT25uTHBTYkZfTXZINVRlRVBhaG5OeHdWVE0?oc=5",
+  "headline": "US and Israel launch fresh strikes on Iran",
+  "hook": "New attacks raise tensions across the Middle East",
+  "what": "The United States and Israel carried out new airstrikes against targets in Iran, reviving conflict between the nations. Former President Donald Trump condemned Tehran and said the strikes will continue until total victory.",
+  "why": "Escalating tensions could affect global oil prices and international relations, impacting travel and study plans abroad. Keep an eye on reliable news sources for updates.",
+  "tags": [
+   "USIsrael",
+   "Iran",
+   "MiddleEast",
+   "WorldNews"
+  ],
+  "beats": {
+   "cover": "NEW MIDDLE EAST STRIKES",
+   "cover_accent": "STRIKES",
+   "beats": [
+    {
+     "title": "WHAT HAPPENED?",
+     "accent": "WHAT",
+     "query": "breaking news headlines",
+     "en": "The US and Israel just launched fresh airstrikes on Iran.",
+     "ml": "US-um Israel-um Iran-ലേക്ക് പുതിയ എയർസ്‌ട്രൈക്കുകൾ നടത്തി."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "military jets flying",
+     "en": "But actually, these attacks revive a tense conflict that’s been simmering for years.",
+     "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഈ ആക്രമണം വർഷങ്ങളായി ചൂടേറുന്ന സംഘർഷം വീണ്ടും ഉണർത്തി."
+    },
+    {
+     "title": "US STRIKES IRAN",
+     "accent": "US",
+     "query": "american fighter jets",
+     "en": "American jets hit strategic sites across Iran, targeting what officials say are nuclear‑related facilities.",
+     "ml": "അമേരിക്കൻ ജെറ്റുകൾ Iran-ലെ തന്ത്രപരമായ സ്ഥലങ്ങളെ ലക്ഷ്യം വെച്ചു, ന്യുക്ലിയർ ബന്ധമുള്ള സൗകര്യങ്ങളാണെന്ന് അവര്‍ പറയുന്നു."
+    },
+    {
+     "title": "ISRAEL'S BOMBING",
+     "accent": "ISRAEL'S",
+     "query": "israeli missiles launch",
+     "en": "Israel followed with its own strikes, focusing on missile depots and command centers.",
+     "ml": "ഇസ്രായേൽ സ്വന്തം ബോംബുകൾ വിടർത്ത്, മിസൈൽ ഡെപ്പോകളും കമാൻഡ് സെന്ററുകളും ലക്ഷ്യമാക്കി."
+    },
+    {
+     "title": "TRUMP'S WARNING",
+     "accent": "TRUMP'S",
+     "query": "donald trump speech",
+     "en": "Former President Donald Trump condemned Tehran, saying the strikes will continue until total victory.",
+     "ml": "മുൻ പ്രസിഡന്റ് ഡൊണൾഡ് ട്രംപ് ടെഹ്റാനിനെ ശപിച്ചു, മുഴുവൻ വിജയം വരെയെങ്കിലും ഈ ആക്രമണങ്ങൾ തുടരുമെന്ന് പറഞ്ഞു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "oil price graph",
+     "en": "Rising tensions could spike global oil prices and disrupt travel or study plans abroad, so stay updated.",
+     "ml": "വളരുന്ന സംഘർഷം ആഗോള എണ്ണവില ഉയർത്തി, വിദേശ യാത്രയോ പഠനമോ ബാധിക്കാം, അതിനാൽ വാർത്തകൾ ശ്രദ്ധിക്കുക."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "d4ccb7e5a884",
+  "created": "2027-01-02T22:03:59+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/crime/missing-malayali-priest-found-dead-in-bihar-school-septic-tank-after-week-long-search-vuqv0nno",
+  "headline": "Kerala priest's body recovered from Bihar school septic tank",
+  "hook": "A missing priest was found dead in a school’s septic tank after days of searching.",
+  "what": "Police in Bihar’s Jamui district retrieved the remains of a Kerala priest who vanished a week earlier. The body was located inside a school’s septic tank. Authorities are probing possible foul play and a student dispute.",
+  "why": "The incident raises safety concerns for outsiders in remote areas and stresses the need for quick reporting of missing persons. Teens should stay alert and cooperate with officials if they encounter similar situations.",
+  "tags": [
+   "Kerala",
+   "Bihar",
+   "MissingPerson",
+   "Investigation",
+   "YouthSafety"
+  ],
+  "beats": {
+   "cover": "PRIEST FOUND IN SEWAGE?",
+   "cover_accent": "SEWAGE",
+   "beats": [
+    {
+     "title": "MISSING PRIEST?",
+     "accent": "PRIEST",
+     "query": "priest missing",
+     "en": "A Kerala priest vanished, and nobody could find him.",
+     "ml": "ഒരു കേരള പ്രീസ്റ്റു അപ്രത്യക്ഷമായി, ആരും കണ്ടെത്താൻ കഴിഞ്ഞില്ല."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "septic tank",
+     "en": "His body was later discovered inside a school’s septic tank in Bihar.",
+     "ml": "അവന്റെ ശവം പിന്നീട് ബിഹാറിലെ ഒരു സ്കൂളിന്റെ സപ്റ്റിക് ടാങ്കിൽ കണ്ടെത്തി."
+    },
+    {
+     "title": "SEARCH EFFORTS",
+     "accent": "EFFORTS",
+     "query": "police search",
+     "en": "Police in Jamui district searched villages and the school for days.",
+     "ml": "ജമുയി ജില്ലയിലെ പോലീസ് ഗ്രാമങ്ങളും സ്കൂളും പല ദിവസങ്ങളായി തിരയുകയായിരുന്നു."
+    },
+    {
+     "title": "INVESTIGATION",
+     "accent": "INVESTIGATION",
+     "query": "police investigation",
+     "en": "Investigators are probing possible foul play and a student dispute.",
+     "ml": "അധ്യക്ഷർ സാധ്യതയുള്ള കുറ്റകൃത്യവും ഒരു വിദ്യാർത്ഥി തർക്കവും അന്വേഷിക്കുന്നു."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teen safety",
+     "en": "It reminds us to report missing people fast and stay alert in remote areas.",
+     "ml": "ഇത് നമ്മെ നഷ്ടപ്പെട്ടവരെ ഉടൻ റിപ്പോർട്ട് ചെയ്യാനും ദൂരപ്രദേശങ്ങളിൽ ജാഗ്രത പാലിക്കാനും ഓർമ്മപ്പെടുത്തുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "627c826415c1",
+  "created": "2027-01-02T22:05:01+05:30",
+  "category": "kerala",
+  "breaking": false,
+  "source": "Mathrubhumi English",
+  "source_url": "https://english.mathrubhumi.com/news/kerala/pmgkay-logo-kerala-priority-ration-atta-packets-supplyco-ptibu9x9cqo",
+  "headline": "PMGKAY logo to appear on ration atta packets in Kerala",
+  "hook": "Next time your family opens a ration atta packet, look for a new logo.",
+  "what": "Kerala has allowed Supplyco to print the PMGKAY logo on atta packets given to priority-category ration card holders. The central scheme's logo will appear alongside the state emblem on these packets.",
+  "why": "It's a small change you can actually spot at home. Check your ration atta packet to see both logos together.",
+  "tags": [
+   "ration",
+   "atta",
+   "Kerala",
+   "Supplyco",
+   "PMGKAY"
+  ],
+  "beats": {
+   "cover": "LOOK FOR THE NEW LOGO",
+   "cover_accent": "LOGO",
+   "beats": [
+    {
+     "title": "NEW LOGO ALERT?",
+     "accent": "LOGO",
+     "query": "ration packet",
+     "en": "Ever wondered what new symbol might appear on your family's ration atta packet?",
+     "ml": "നിങ്ങളുടെ കുടുംബം ration atta packet തുറക്കുമ്പോൾ, ഒരു പുതിയ ലോഗോ കാണുമോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "government logo",
+     "en": "Actually, it's not a brand—it's the PMGKAY logo, the central government's food security scheme.",
+     "ml": "അസലിൽ, അത് ഒരു ബ്രാൻഡ് അല്ല—PMGKAY ലോഗോ, കേന്ദ്രത്തിന്റെ ഭക്ഷ്യ സുരക്ഷാ പദ്ധതി."
+    },
+    {
+     "title": "STATE + CENTRAL",
+     "accent": "CENTRAL",
+     "query": "Supplyco factory",
+     "en": "Kerala's Supplyco has permission to print the PMGKAY logo right next to the state emblem on atta packets for priority card holders.",
+     "ml": "കേരളത്തിലെ Supplyco, സംസ്ഥാന ചിഹ്നത്തിന് അടുത്തായി PMGKAY ലോഗോ പ്രിന്റ് ചെയ്യാൻ അനുമതി ലഭിച്ചു."
+    },
+    {
+     "title": "WHO GETS IT?",
+     "accent": "WHO",
+     "query": "priority card",
+     "en": "Only families with priority‑category ration cards will see the dual logos on their wheat flour packets.",
+     "ml": "പ്രാധാന്യ‑കാർഡുള്ള കുടുംബങ്ങൾക്കാണ് ഈ ഇരട്ട ലോഗോ കാണാൻ സാധിക്കുക."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "family kitchen",
+     "en": "It’s a tiny visual cue that the central scheme is reaching you, reminding you of food security support at home.",
+     "ml": "ഇത് ഒരു ചെറിയ സൂചന, കേന്ദ്രത്തിന്റെ സഹായം നിങ്ങളുടെ വീട്ടിൽ എത്തുന്നുവെന്ന് ഓർമ്മപ്പെടുത്തുന്നു."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "935600c59516",
+  "created": "2027-01-02T22:05:06+05:30",
+  "category": "health",
+  "breaking": false,
+  "source": "Taipei Times",
+  "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhNEQza3dxUTJjRGwtRXU2SDM1aFdiaW0tZzBMaVdPTUtTNlFDWDFYNmZMVXVaWldXa01zRkVfYUwyWGs2d2NzakJRVG51R3ZwMVR4a2VjTXNad3BRcXg5dHhRSVc5Tkp0Ujhfei1VczE0YUhMMmlIWENR?oc=5",
+  "headline": "Taiwan CDC says MERS risk remains low",
+  "hook": "MERS isn’t a big threat in Taiwan right now.",
+  "what": "Taiwan’s Center for Disease Control reported that the chance of MERS spreading in the country is low. No recent community transmission has been detected.",
+  "why": "For Indian teens, it means no immediate travel concerns, but staying updated on health alerts is wise.",
+  "tags": [
+   "MERS",
+   "Taiwan",
+   "CDC",
+   "health alert"
+  ],
+  "beats": {
+   "cover": "MERS THREAT IN TAIWAN?",
+   "cover_accent": "THREAT",
+   "beats": [
+    {
+     "title": "MERS ON TAIWAN?",
+     "accent": "MERS",
+     "query": "taiwan skyline",
+     "en": "Is MERS about to spread across Taiwan?",
+     "ml": "MERS Taiwan‑ൽ പടരാൻ പോകുന്നുണ്ടോ?"
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "cdc lab",
+     "en": "But actually, Taiwan’s CDC says the risk is still very low.",
+     "ml": "പക്ഷേ, Taiwan CDC പറയുന്നു, അപകടം ഇപ്പോഴും വളരെ കുറഞ്ഞതാണ്."
+    },
+    {
+     "title": "CDC REPORTS LOW",
+     "accent": "LOW",
+     "query": "health officials",
+     "en": "The Center for Disease Control reports no recent community transmission of MERS.",
+     "ml": "Center for Disease Control പറയുന്നു, MERS‑ന്റെ സമൂഹം‑വ്യാപനം അടുത്തിടെ കണ്ടെത്തിയിട്ടില്ല."
+    },
+    {
+     "title": "NO COMMUNITY SPREAD",
+     "accent": "COMMUNITY",
+     "query": "empty streets",
+     "en": "That means the virus isn’t moving between people in the community.",
+     "ml": "അതിനർത്ഥം, വൈറസ് സമൂഹത്തിൽ ആളുകൾക്കിടയിൽ ചലിക്കുകയില്ല."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "teenagers phone",
+     "en": "For Indian teens, there’s no travel alarm, but staying alert to health news is still smart.",
+     "ml": "Indian കൗമാരക്കാരന്, യാത്രാ ഭയം ഇല്ല, പക്ഷേ ആരോഗ്യ വാർത്തകൾക്ക് ശ്രദ്ധ നൽകുന്നത് ഇപ്പോഴും ബുദ്ധിമാനാണ്."
+    }
+   ],
+   "ml_ok": true
+  }
+ },
+ {
+  "id": "ab0011197c40",
+  "created": "2027-01-02T22:05:46+05:30",
+  "category": "tech",
+  "breaking": false,
+  "source": "Gadgets360",
+  "source_url": "https://www.gadgets360.com/cryptocurrency/features/crypto-trading-fees-vs-withdrawal-fees-vs-network-fees-crypto-explainers-12503020",
+  "headline": "Crypto Fees Explained",
+  "hook": "Did you know crypto fees aren't just one type?",
+  "what": "There are different types of fees associated with crypto trading, including trading fees, withdrawal fees, and network fees. Exchange withdrawal charges may not be the same as the actual fees for processing transactions on the blockchain.",
+  "why": "Understanding these fees is important for young Indians who want to get into crypto trading. It can help them make informed decisions about their transactions.",
+  "tags": [
+   "crypto",
+   "blockchain",
+   "trading",
+   "fees"
+  ],
+  "beats": {
+   "cover": "CRYPTO FEES EXPLAINED",
+   "cover_accent": "CRYPTO",
+   "beats": [
+    {
+     "title": "CRYPTO FEES SURPRISE",
+     "accent": "SURPRISE",
+     "query": "crypto trading screen",
+     "en": "Did you know crypto fees aren't just one type? It's more complex than you think.",
+     "ml": "Crypto fees 1 type alla, enikku thonnilla, complex aayi kanum."
+    },
+    {
+     "title": "BUT ACTUALLY...",
+     "accent": "ACTUALLY",
+     "query": "blockchain animation",
+     "en": "But actually, there are different types of fees associated with crypto trading.",
+     "ml": "Pakshe, crypto trading ile ulla fees ine types undu."
+    },
+    {
+     "title": "TYPES OF FEES",
+     "accent": "FEES",
+     "query": "fee comparison chart",
+     "en": "These include trading fees, withdrawal fees, and network fees.",
+     "ml": "Athil trading fees, withdrawal fees, network fees enne undu."
+    },
+    {
+     "title": "EXCHANGE FEES",
+     "accent": "FEES",
+     "query": "exchange website screenshot",
+     "en": "Exchange withdrawal charges may not be the same as the actual fees for processing transactions on the blockchain.",
+     "ml": "Exchange ile ulla withdrawal charges, blockchain ile ulla actual fees ine samanam alla."
+    },
+    {
+     "title": "WHY IT MATTERS",
+     "accent": "MATTERS",
+     "query": "students discussing crypto",
+     "en": "Understanding these fees is important for young Indians who want to get into crypto trading.",
+     "ml": "Crypto trading ile ulla fees ine samajikkuva, young Indians ine important aanu."
+    },
+    {
+     "title": "INFORMED DECISIONS",
+     "accent": "DECISIONS",
+     "query": "person using iPhone with crypto app",
+     "en": "It can help them make informed decisions about their transactions.",
+     "ml": "Avare ulla transactions ine kurichu neriduna, informed decisions edukkum."
+    }
+   ],
+   "ml_ok": false
+  }
+ },
+ {
   "id": "b4742b1d26e6",
   "created": "2027-01-01T21:10:12+05:30",
   "category": "headlines",
@@ -2163,331 +2479,6 @@
      "query": "people reacting news",
      "en": "Watch for new police actions in the coming weeks.",
      "ml": "അടുത്ത ആഴ്ചകളിൽ പുതിയ പോലീസ് നടപടി ക്രമങ്ങൾക്കായി ശ്രദ്ധിക്കുക."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "acd356780393",
-  "created": "2026-12-23T13:25:06+05:30",
-  "category": "headlines",
-  "breaking": true,
-  "source": "The Hindu",
-  "source_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-  "headline": "Lok Sabha Holds Quiet Question Hour, Tackles GST Bills",
-  "hook": "Parliament's first calm Q‑Hour could shape taxes and sports.",
-  "what": "The lower house completed a Question Hour without any interruptions. It will now examine three GST-related bills. The upper house is set to debate a new anti‑doping legislation.",
-  "why": "Decisions on GST affect prices of everyday items, while anti‑doping rules impact Indian athletes. Stay tuned for any changes that could affect your purchases or sports interests.",
-  "tags": [
-   "parliament",
-   "GST",
-   "anti-doping",
-   "youth",
-   "India"
-  ],
-  "beats": {
-   "cover": "PARLIAMENT'S QUIET REVOLUTION",
-   "cover_accent": "QUIET",
-   "beats": [
-    {
-     "title": "FIRST QUIET Q‑HOUR?",
-     "accent": "QUIET",
-     "query": "parliament interior",
-     "en": "Did you know Parliament just held its first completely calm Question Hour?",
-     "ml": "Parliament-ൽ ആദ്യമായി പൂർണ്ണമായും ശാന്തമായ Question Hour നടന്നുവെന്ന് നിങ്ങൾക്കറിയാമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "clock ticking",
-     "en": "But actually, it wasn’t just silence – it set the stage for big tax moves.",
-     "ml": "പക്ഷെ, ഇത് വെറും ശാന്തത മാത്രമല്ല – വലിയ നികുതി മാറ്റങ്ങൾക്ക് അടിത്തറയാക്കി."
-    },
-    {
-     "title": "GST BILLS AHEAD",
-     "accent": "GST",
-     "query": "documents bills parliament",
-     "en": "Now the Lok Sabha will examine three new GST bills.",
-     "ml": "ഇപ്പോൾ Lok Sabha മൂന്ന് പുതിയ GST ബില്ലുകൾ പരിശോധിക്കും."
-    },
-    {
-     "title": "WHAT'S IN GST?",
-     "accent": "WHAT'S",
-     "query": "shopping groceries price tags",
-     "en": "These bills could change the tax on everyday items like snacks, apps, and even your iPhone accessories.",
-     "ml": "ഈ ബില്ലുകൾ സ്നാക്കുകൾ, apps, iPhone ആക്‌സസറികൾ പോലുള്ള ദൈനംദിന സാധനങ്ങളുടെ നികുതി മാറ്റാൻ സാധ്യതയുണ്ട്."
-    },
-    {
-     "title": "UPPER HOUSE ACTION",
-     "accent": "UPPER",
-     "query": "senate debate anti doping",
-     "en": "Meanwhile, the Rajya Sabha will debate a new anti‑doping law for Indian athletes.",
-     "ml": "അതേ സമയം, Rajya Sabha ഇന്ത്യൻ കായികതാരങ്ങൾക്ക് പുതിയ anti‑doping നിയമം ചർച്ച ചെയ്യും."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers shopping gym",
-     "en": "So your next purchase price or your favorite sport’s fairness could hinge on these decisions.",
-     "ml": "അതിനാൽ നിങ്ങളുടെ അടുത്ത ഷോപ്പിംഗ് വിലയോ, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള സ്പോർട്ടിന്റെ നീതിയോ, ഈ തീരുമാനങ്ങളിലേയ്ക്ക് ആശ്രയിച്ചിരിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d00d252e1146",
-  "created": "2026-12-21T05:06:01+05:30",
-  "category": "health",
-  "breaking": false,
-  "source": "CNN",
-  "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5",
-  "headline": "China reports first MERS cases in years, one fatality",
-  "hook": "A rare Middle East virus resurfaces in China, claiming a life.",
-  "what": "Three people were diagnosed with Middle East respiratory syndrome, the first cases since 2015. One patient died while the other two are receiving hospital care.",
-  "why": "The outbreak highlights the need for vigilance against emerging infections, especially for travelers and health‑aware teens.",
-  "tags": [
-   "MERS",
-   "China",
-   "health",
-   "virus",
-   "outbreak"
-  ],
-  "beats": {
-   "cover": "MERS RETURNS TO CHINA",
-   "cover_accent": "MERS",
-   "beats": [
-    {
-     "title": "RARE VIRUS BACK?",
-     "accent": "RARE",
-     "query": "virus lab",
-     "en": "Did you know a Middle East virus just showed up in China after years?",
-     "ml": "നിങ്ങൾക്ക് അറിയാമോ, മിഡിൽ ഈസ്റ്റ്‌ നിന്നുള്ള ഒരു virus വർഷങ്ങളായി ഇല്ലാതെ, ഇപ്പോൾ China‑ൽ വീണ്ടും പ്രത്യക്ഷമായി?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "news desk",
-     "en": "But actually, it's not a new outbreak – it's the first MERS cases since 2015.",
-     "ml": "പക്ഷേ, ഇത് പുതിയ outbreak അല്ല – 2015‑ന് ശേഷം ആദ്യത്തെ MERS കേസുകളാണ്."
-    },
-    {
-     "title": "THREE CASES REPORTED",
-     "accent": "THREE",
-     "query": "hospital patients",
-     "en": "Three people have been diagnosed with MERS, and two are still in hospital care.",
-     "ml": "മൂന്ന് പേർ MERS ആയി സ്ഥിരീകരിക്കപ്പെട്ടു, അതിൽ രണ്ട് പേർ ഇപ്പോഴും hospital‑ൽ ചികിത്സയിൽ."
-    },
-    {
-     "title": "ONE DEATH CONFIRMED",
-     "accent": "DEATH",
-     "query": "candle memorial",
-     "en": "Sadly, one of the patients died, marking the first fatality in years.",
-     "ml": "ദുഃഖകരമായി, ഒരു രോഗി മരണമടഞ്ഞു, വർഷങ്ങളായി ആദ്യത്തെ death ആണ്."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers using phone",
-     "en": "For traveling teens and health‑aware youth, staying alert to emerging infections can keep you safe.",
-     "ml": "യാത്ര ചെയ്യുന്ന teens‑ക്കും health‑aware യുവാക്കൾക്കും, emerging infections‑നെക്കുറിച്ച് ജാഗ്രതയോടെ ഇരിക്കുന്നത് safety‑ക്ക് സഹായിക്കും."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "7c445995e60b",
-  "created": "2026-12-20T03:24:39+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricbuzz",
-  "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1dnaFFsR2tDb2V0NmpyMWRZX29vbF95Vmd3X3hMRUhQVG1ld3FWNVF3dGlzSTgyVzdpdjRudUZxVHQza0FodDZEOGZvNHJyNHBkQkVleTZZaGhpcTl4T2VzTUF3LUEtLS1FQnpzbnBaaUdCSjdhNFhvUm1iQ0YyYU9waC1JbG9waUhKZjhBbzVSUmtvQ0dwXy1nU1NYMk0?oc=5",
-  "headline": "Abu Dhabi Knight Riders Face Gulf Giants In ILT20 Final",
-  "hook": "The ultimate showdown of the International League T20 is finally here.",
-  "what": "Abu Dhabi Knight Riders are competing against Gulf Giants in the final of the International League T20 2026. This 34th match of the tournament is taking place in Dubai on December 20th.",
-  "why": "Cricket fans can tune in to see which team lifts the championship trophy in this high-stakes clash.",
-  "tags": [
-   "cricket",
-   "ILT20",
-   "sports",
-   "Dubai"
-  ],
-  "beats": {
-   "cover": "CRICKET FINAL HEAT IN DUBAI",
-   "cover_accent": "HEAT",
-   "beats": [
-    {
-     "title": "FINAL SHOWDOWN?",
-     "accent": "SHOWDOWN",
-     "query": "cricket stadium lights",
-     "en": "The International League T20 is gearing up for its biggest night.",
-     "ml": "International League T20-ന്റെ ഏറ്റവും വലിയ രാത്രി വരാൻ പോകുന്നു."
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "team logos Abu Dhabi Knight Riders",
-     "en": "It’s not just any game – it’s the 34th match of the tournament, and it’s being played in Dubai, not Abu Dhabi.",
-     "ml": "ഇത് സാധാരണ ഗെയിം അല്ല – ഇത് ടൂർണമെന്റിന്റെ 34‑ാം മത്സരമാണ്, കൂടാതെ അബു ദാബിയിലല്ല, ദുബായിലാണ്."
-    },
-    {
-     "title": "KNIGHTS VS GIANTS",
-     "accent": "KNIGHTS",
-     "query": "cricket players celebrating",
-     "en": "The Abu Dhabi Knight Riders will clash with the Gulf Giants for the championship trophy.",
-     "ml": "അബു ദാബി നൈറ്റ് റൈഡേഴ്സും ഗൾഫ് ജൈന്റ്സും ചാമ്പ്യൻഷിപ്പ് ട്രോഫി നേടാൻ ഏറ്റുമുട്ടും."
-    },
-    {
-     "title": "DEC 20 LIVE",
-     "accent": "DEC",
-     "query": "digital clock countdown",
-     "en": "Mark your calendars – the final is on December 20th, 2026, and you can watch it live.",
-     "ml": "തീയതി നോക്കൂ – ഡിസംബർ 20, 2026-ന് ഫൈനൽ ലൈവായി കാണാം."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching cricket on phone",
-     "en": "For Indian teens, this is the chance to see future stars and feel the adrenaline of a high‑stakes T20 final.",
-     "ml": "ഇന്ത്യൻ ടെൻ‌എജേഴ്‌സിനായി, ഭാവി സ്റ്റാർസ് കാണാനും, ഉയർന്ന സമ്മർദ്ദമുള്ള T20 ഫൈനലിന്റെ ആവേശം അനുഭവിക്കാനും ഇതാണ് അവസരം."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "d47df603c900",
-  "created": "2026-12-20T03:25:05+05:30",
-  "category": "sports",
-  "breaking": false,
-  "source": "Cricinfo",
-  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOal9HV0JUZTNMVVplTVgwZFlpOWlfbnJTWlI4b05WQWlSQXBvbmtpTEdZakRHeHBRc2cwX1pSRTlxbE5kcUxRb0ZYZTB4cG85Qk9FZzNkbmg1clViOVY1MlAtYXdYem1lRVZDSndUQ0dFSndUV1VPTVVzZDRCemRUbU5vWC1fcFZwMWR4dFZFS0N0RlB4NGlaZF9Ed3dOb0hySmw5c1VyNDFIckNVd1VWeHlROWE?oc=5",
-  "headline": "Gill, Kohli each score hundreds as India clinch series",
-  "hook": "Two big knocks seal India's series win.",
-  "what": "Shubman Gill and Virat Kohli both made centuries. Their knocks helped India secure the series victory.",
-  "why": "Young fans see the impact of big innings on team success. Keep following the matches to catch more exciting performances.",
-  "tags": [
-   "cricket",
-   "india",
-   "serieswin",
-   "gill",
-   "kohli"
-  ],
-  "beats": {
-   "cover": "TWO HUNDREDS, ONE SERIES WIN!",
-   "cover_accent": "HUNDREDS",
-   "beats": [
-    {
-     "title": "CAN ONE INNINGS?",
-     "accent": "ONE",
-     "query": "cricket stadium crowd",
-     "en": "Can a single innings change the fate of a series?",
-     "ml": "ഒരു innings സീരീസിന്റെ വിധി മാറ്റുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "cricket batsman celebrating",
-     "en": "Actually, it took two centuries to seal the win.",
-     "ml": "വാസ്തവത്തിൽ, രണ്ട് centuries എടുത്തു ജയിക്കാൻ."
-    },
-    {
-     "title": "GILL'S CENTURY",
-     "accent": "GILL",
-     "query": "Shubman Gill batting",
-     "en": "Shubman Gill smashed a hundred, anchoring the chase.",
-     "ml": "Shubman Gill ഒരു hundred അടിച്ചു, ചേസിനെ സ്ഥിരമാക്കി."
-    },
-    {
-     "title": "KOHLI'S MASTERCLASS",
-     "accent": "KOHLI",
-     "query": "Virat Kohli century",
-     "en": "Virat Kohli followed with his own hundred, turning pressure into power.",
-     "ml": "Virat Kohli തന്റെ hundred കൊണ്ട് പ്രെഷർ പവർ ആക്കി."
-    },
-    {
-     "title": "INDIA WINS",
-     "accent": "WINS",
-     "query": "team celebrating victory",
-     "en": "Together, their knocks secured India's series victory.",
-     "ml": "അവരുടെ ഇരട്ട centuries കൊണ്ട് ഇന്ത്യ series ജയിച്ചു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "MATTERS",
-     "query": "teenagers watching cricket",
-     "en": "For young fans, big innings show how individual fire can lift the whole team.",
-     "ml": "യുവ ഫാൻമാർക്ക്, വലിയ innings ടീം മുഴുവൻ ഉയർത്തുന്നുവെന്ന് കാണിക്കുന്നു."
-    }
-   ],
-   "ml_ok": true
-  }
- },
- {
-  "id": "bf7e826993dd",
-  "created": "2026-12-20T03:25:12+05:30",
-  "category": "tech",
-  "breaking": false,
-  "source": "TechCrunch",
-  "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-  "headline": "Govt veto boosts NYC surveillance pricing ban",
-  "hook": "A New York governor’s move may protect your data privacy.",
-  "what": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing. The veto is being seen as a win for NYC’s ban on the practice. The city had already approved a separate ban on December 12.",
-  "why": "It shows how government actions can shape tech privacy rules, a reminder to stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
-  "tags": [
-   "surveillance",
-   "privacy",
-   "NYC",
-   "policy",
-   "tech"
-  ],
-  "beats": {
-   "cover": "NYC SURVEILLANCE PRICING BAN SURVIVES",
-   "cover_accent": "BAN",
-   "beats": [
-    {
-     "title": "YOUR DATA PRIVACY",
-     "accent": "DATA",
-     "query": "data streams",
-     "en": "Could a New York governor's move protect your data privacy?",
-     "ml": "ന്യൂയോർക്ക് ഗവർണററുടെ മുന്നേറ്റം നിങ്ങളുടെ ഡാറ്റ സ്വകാര്യത സംരക്ഷിക്കുമോ?"
-    },
-    {
-     "title": "BUT ACTUALLY...",
-     "accent": "ACTUALLY",
-     "query": "veto newsroom",
-     "en": "But actually, the veto is a win for NYC's ban on surveillance pricing.",
-     "ml": "പക്ഷേ യഥാർത്ഥത്തിൽ, വെക്ടോ NYC സർന്നൽ വിപണി നിരോധനയ്ക്ക് വിജയമാണ്."
-    },
-    {
-     "title": "GOVERNOR KATHY HOCHUL",
-     "accent": "KATHY",
-     "query": "governor press",
-     "en": "Governor Kathy Hochul vetoed a proposal that could have affected surveillance pricing.",
-     "ml": "ഗവർണറർ കതി ഹോകുൾ എന്ന നിയമവാർത്ത വെക്ടോ ചെയ്തു. അത് സർന്നൽ വിപണി പ്രവർത്തനത്തെ ബാധിച്ചിരുന്ന നിർദ്ദേശം ആകാമെന്നായിരുന്നു."
-    },
-    {
-     "title": "NYC ALREADY BANNED",
-     "accent": "NYC",
-     "query": "city ban",
-     "en": "New York City had already approved a separate ban on the practice on December 12.",
-     "ml": "NYC ഇതിനകം വെറും നിരോധനം അനുസരിച്ച് ഈ പ്രവർത്തനത്തിൽ നിരോധനം അംഗീകരിച്ചിരുന്നു, ഡിസംബർ 12."
-    },
-    {
-     "title": "VETO SEES A WIN",
-     "accent": "VETO",
-     "query": "victory celebration",
-     "en": "The veto is being seen as a win for NYC's ban.",
-     "ml": "ഈ വെക്ടോ NYC നിരോധനയ്ക്ക് വിജയമായി കാണപ്പെടുന്നു."
-    },
-    {
-     "title": "WHY IT MATTERS",
-     "accent": "WHY",
-     "query": "privacy policy",
-     "en": "It shows how government actions can shape tech privacy rules, so stay aware of surveillance policies that may affect digital life. Keep an eye on similar moves in India.",
-     "ml": "ഇത് സർക്കാർ പ്രവർത്തനങ്ങൾ സാങ്കേതിക സ്വകാര്യതാ നിയമങ്ങൾ രൂപപ്പെടുത്തുമെന്ന് കാണിക്കുന്നു. നിരീക്ഷണ നയങ്ങൾ ഡിജിറ്റൽ ജീവിതത്തെ ബാധിക്കാമെന്ന് ശ്രദ്ധിക്കുക. ഇന്ത്യയിൽ സമാന മുന്നേറ്റങ്ങൾ ശ്രദ്ധിക്കുക."
     }
    ],
    "ml_ok": true

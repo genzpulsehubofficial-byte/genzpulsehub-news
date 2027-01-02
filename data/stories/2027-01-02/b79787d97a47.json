@@ -1,0 +1,92 @@
+{
+ "id": "b79787d97a47",
+ "created": "2027-01-02T22:03:53+05:30",
+ "category": "headlines",
+ "region": "in",
+ "breaking": true,
+ "source": "WSJ",
+ "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLVV1UGlDblRuM1drZjRlU0hzOFYtb1BoaTc1VW1RaU0ySWI1TU1pNkxkck5wU2w1cXREWlZzZE1TVUVDVy1zOUNJNmtmT25uTHBTYkZfTXZINVRlRVBhaG5OeHdWVE0?oc=5",
+ "source_count": 4,
+ "provider": "groq",
+ "en": {
+  "headline": "US and Israel launch fresh strikes on Iran",
+  "hook": "New attacks raise tensions across the Middle East",
+  "what": "The United States and Israel carried out new airstrikes against targets in Iran, reviving conflict between the nations. Former President Donald Trump condemned Tehran and said the strikes will continue until total victory.",
+  "why": "Escalating tensions could affect global oil prices and international relations, impacting travel and study plans abroad. Keep an eye on reliable news sources for updates.",
+  "tags": [
+   "USIsrael",
+   "Iran",
+   "MiddleEast",
+   "WorldNews"
+  ]
+ },
+ "ml": {
+  "headline": "US, Israel Iran-ലേക്ക് പുതിയ ആക്രമണം",
+  "hook": "പുതിയ ആക്രമണങ്ങൾ മിഡിൽ ഈസ്റ്റിലെ ഉത്കണ്ഠ ഉയർത്തി",
+  "what": "യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്, ഇസ്രായേൽ എന്നിവർ Iran-ലുള്ള ലക്ഷ്യങ്ങളിലേക്കു പുതിയ എയർസ്‌ട്രൈക്കുകൾ നടത്തി, സംഘര്‍ഷം വീണ്ടും ചൂടേറി. മുന്‍ പ്രസിഡന്റ് ഡൊണള്‍ഡ് ട്രംപ് ടെഹ്റാനെ വിമര്‍ശിച്ച്, 'മൊത്തം വിജയം' വരെ ആക്രമണങ്ങള്‍ തുടരും എന്ന് പറഞ്ഞു.",
+  "why": "ഇത് ആഗോള എണ്ണവിലയും അന്താരാഷ്ട്ര ബന്ധങ്ങളും ബാധിക്കാം, വിദേശ യാത്രയും പഠനവും പദ്ധതികളില്‍ സ്വാധീനം ചെലുത്താം. വിശ്വസ്ത വാര്‍ത്താ സ്രോതസ്സുകളില്‍ നിന്ന് അപ്ഡേറ്റുകള്‍ പിന്തുടരുക.",
+  "tags": [
+   "USIsrael",
+   "Iran",
+   "MiddleEast",
+   "WorldNews"
+  ],
+  "say": "US, Israel Iran-ലേക്ക് പുതിയ ആക്രമണം നടത്തി. മിഡിൽ ഈസ്റ്റിലെ ഉത്കണ്ഠ വീണ്ടും ഉയർന്നു. യു.എസ്, ഇസ്രായേൽ Iran-യിലെ ലക്ഷ്യങ്ങളിലേക്കു എയർസ്‌ട്രൈക്കുകൾ ചെയ്തു. സംഘര്‍ഷം ചൂടേറി. മുന്‍ പ്രസിഡന്റ് ഡൊണള്‍ഡ് ട്രംപ് ടെഹ്റാനെ വിമര്‍ശിച്ച്, 'മൊത്തം വിജയം' വരെ ആക്രമണങ്ങള്‍ തുടരും എന്ന് പറഞ്ഞു. ഇതു ആഗോള എണ്ണവിലയും അന്താരാഷ്ട്ര ബന്ധങ്ങളും ബാധിക്കാം. വിദേശ യാത്ര, പഠനം, പ്ലാനുകൾ എല്ലാം സ്വാധീനിക്കാം. വിശ്വസ്ത വാര്‍ത്താ സ്രോതസ്സുകളില്‍ നിന്ന് അപ്ഡേറ്റുകള്‍ പിന്തുടരൂ.",
+  "ok": true,
+  "tags_en": [
+   "USIsrael",
+   "Iran",
+   "MiddleEast",
+   "WorldNews"
+  ]
+ },
+ "beats": {
+  "cover": "NEW MIDDLE EAST STRIKES",
+  "cover_accent": "STRIKES",
+  "beats": [
+   {
+    "title": "WHAT HAPPENED?",
+    "accent": "WHAT",
+    "query": "breaking news headlines",
+    "en": "The US and Israel just launched fresh airstrikes on Iran.",
+    "ml": "US-um Israel-um Iran-ലേക്ക് പുതിയ എയർസ്‌ട്രൈക്കുകൾ നടത്തി."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "military jets flying",
+    "en": "But actually, these attacks revive a tense conflict that’s been simmering for years.",
+    "ml": "പക്ഷേ, യഥാർത്ഥത്തിൽ, ഈ ആക്രമണം വർഷങ്ങളായി ചൂടേറുന്ന സംഘർഷം വീണ്ടും ഉണർത്തി."
+   },
+   {
+    "title": "US STRIKES IRAN",
+    "accent": "US",
+    "query": "american fighter jets",
+    "en": "American jets hit strategic sites across Iran, targeting what officials say are nuclear‑related facilities.",
+    "ml": "അമേരിക്കൻ ജെറ്റുകൾ Iran-ലെ തന്ത്രപരമായ സ്ഥലങ്ങളെ ലക്ഷ്യം വെച്ചു, ന്യുക്ലിയർ ബന്ധമുള്ള സൗകര്യങ്ങളാണെന്ന് അവര്‍ പറയുന്നു."
+   },
+   {
+    "title": "ISRAEL'S BOMBING",
+    "accent": "ISRAEL'S",
+    "query": "israeli missiles launch",
+    "en": "Israel followed with its own strikes, focusing on missile depots and command centers.",
+    "ml": "ഇസ്രായേൽ സ്വന്തം ബോംബുകൾ വിടർത്ത്, മിസൈൽ ഡെപ്പോകളും കമാൻഡ് സെന്ററുകളും ലക്ഷ്യമാക്കി."
+   },
+   {
+    "title": "TRUMP'S WARNING",
+    "accent": "TRUMP'S",
+    "query": "donald trump speech",
+    "en": "Former President Donald Trump condemned Tehran, saying the strikes will continue until total victory.",
+    "ml": "മുൻ പ്രസിഡന്റ് ഡൊണൾഡ് ട്രംപ് ടെഹ്റാനിനെ ശപിച്ചു, മുഴുവൻ വിജയം വരെയെങ്കിലും ഈ ആക്രമണങ്ങൾ തുടരുമെന്ന് പറഞ്ഞു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "oil price graph",
+    "en": "Rising tensions could spike global oil prices and disrupt travel or study plans abroad, so stay updated.",
+    "ml": "വളരുന്ന സംഘർഷം ആഗോള എണ്ണവില ഉയർത്തി, വിദേശ യാത്രയോ പഠനമോ ബാധിക്കാം, അതിനാൽ വാർത്തകൾ ശ്രദ്ധിക്കുക."
+   }
+  ],
+  "ml_ok": true
+ }
+}

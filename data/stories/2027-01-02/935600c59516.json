@@ -1,0 +1,85 @@
+{
+ "id": "935600c59516",
+ "created": "2027-01-02T22:05:06+05:30",
+ "category": "health",
+ "region": "in",
+ "breaking": false,
+ "source": "Taipei Times",
+ "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhNEQza3dxUTJjRGwtRXU2SDM1aFdiaW0tZzBMaVdPTUtTNlFDWDFYNmZMVXVaWldXa01zRkVfYUwyWGs2d2NzakJRVG51R3ZwMVR4a2VjTXNad3BRcXg5dHhRSVc5Tkp0Ujhfei1VczE0YUhMMmlIWENR?oc=5",
+ "source_count": 1,
+ "provider": "groq",
+ "en": {
+  "headline": "Taiwan CDC says MERS risk remains low",
+  "hook": "MERS isn’t a big threat in Taiwan right now.",
+  "what": "Taiwan’s Center for Disease Control reported that the chance of MERS spreading in the country is low. No recent community transmission has been detected.",
+  "why": "For Indian teens, it means no immediate travel concerns, but staying updated on health alerts is wise.",
+  "tags": [
+   "MERS",
+   "Taiwan",
+   "CDC",
+   "health alert"
+  ]
+ },
+ "ml": {
+  "headline": "തായ്വാൻ CDC പറയുന്നു MERS‑യുടെ അപകടം കുറഞ്ഞു",
+  "hook": "ഇപ്പോൾ തായ്വാനിൽ MERS വലിയ ഭീഷണി അല്ല.",
+  "what": "തായ്വാൻ രോഗനിയന്ത്രണ കേന്ദ്രം പറഞ്ഞു, MERS‑യുടെ വ്യാപന സാധ്യത വളരെ കുറവാണെന്ന്. സമൂഹത്തിൽ പുതിയ രോഗികളൊന്നും കണ്ടെത്തിയിട്ടില്ല.",
+  "why": "ഇന്ത്യൻ യുവാക്കൾക്ക് യാത്രാ പദ്ധതികളിൽ ഇപ്പോൾ പ്രത്യേക ആശങ്ക വേണ്ട, പക്ഷേ ആരോഗ്യ വാർത്തകൾ ശ്രദ്ധിക്കണം.",
+  "tags": [
+   "MERS",
+   "തായ്വാൻ",
+   "CDC",
+   "ആരോഗ്യം"
+  ],
+  "say": "ഇപ്പോൾ തായ്വാനിൽ MERS വലിയ ഭീഷണി അല്ല. തായ്വാൻ രോഗനിയന്ത്രണ കേന്ദ്രം പറഞ്ഞു, MERS‑യുടെ വ്യാപന സാധ്യത വളരെ കുറവാണെന്ന്. സമൂഹത്തിൽ പുതിയ രോഗികളൊന്നും കണ്ടെത്തിയിട്ടില്ല. ഇന്ത്യൻ യുവാക്കൾക്ക് യാത്രാ പദ്ധതികളിൽ ഇപ്പോൾ പ്രത്യേക ആശങ്ക വേണ്ട, പക്ഷേ ആരോഗ്യ വാർത്തകൾ ശ്രദ്ധിക്കണം.",
+  "ok": true,
+  "tags_en": [
+   "MERS",
+   "Taiwan",
+   "CDC",
+   "health alert"
+  ]
+ },
+ "beats": {
+  "cover": "MERS THREAT IN TAIWAN?",
+  "cover_accent": "THREAT",
+  "beats": [
+   {
+    "title": "MERS ON TAIWAN?",
+    "accent": "MERS",
+    "query": "taiwan skyline",
+    "en": "Is MERS about to spread across Taiwan?",
+    "ml": "MERS Taiwan‑ൽ പടരാൻ പോകുന്നുണ്ടോ?"
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "cdc lab",
+    "en": "But actually, Taiwan’s CDC says the risk is still very low.",
+    "ml": "പക്ഷേ, Taiwan CDC പറയുന്നു, അപകടം ഇപ്പോഴും വളരെ കുറഞ്ഞതാണ്."
+   },
+   {
+    "title": "CDC REPORTS LOW",
+    "accent": "LOW",
+    "query": "health officials",
+    "en": "The Center for Disease Control reports no recent community transmission of MERS.",
+    "ml": "Center for Disease Control പറയുന്നു, MERS‑ന്റെ സമൂഹം‑വ്യാപനം അടുത്തിടെ കണ്ടെത്തിയിട്ടില്ല."
+   },
+   {
+    "title": "NO COMMUNITY SPREAD",
+    "accent": "COMMUNITY",
+    "query": "empty streets",
+    "en": "That means the virus isn’t moving between people in the community.",
+    "ml": "അതിനർത്ഥം, വൈറസ് സമൂഹത്തിൽ ആളുകൾക്കിടയിൽ ചലിക്കുകയില്ല."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teenagers phone",
+    "en": "For Indian teens, there’s no travel alarm, but staying alert to health news is still smart.",
+    "ml": "Indian കൗമാരക്കാരന്, യാത്രാ ഭയം ഇല്ല, പക്ഷേ ആരോഗ്യ വാർത്തകൾക്ക് ശ്രദ്ധ നൽകുന്നത് ഇപ്പോഴും ബുദ്ധിമാനാണ്."
+   }
+  ],
+  "ml_ok": true
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "d4ccb7e5a884",
+ "created": "2027-01-02T22:03:59+05:30",
+ "category": "kerala",
+ "region": "kl",
+ "breaking": false,
+ "source": "Mathrubhumi English",
+ "source_url": "https://english.mathrubhumi.com/news/crime/missing-malayali-priest-found-dead-in-bihar-school-septic-tank-after-week-long-search-vuqv0nno",
+ "source_count": 2,
+ "provider": "groq",
+ "en": {
+  "headline": "Kerala priest's body recovered from Bihar school septic tank",
+  "hook": "A missing priest was found dead in a school’s septic tank after days of searching.",
+  "what": "Police in Bihar’s Jamui district retrieved the remains of a Kerala priest who vanished a week earlier. The body was located inside a school’s septic tank. Authorities are probing possible foul play and a student dispute.",
+  "why": "The incident raises safety concerns for outsiders in remote areas and stresses the need for quick reporting of missing persons. Teens should stay alert and cooperate with officials if they encounter similar situations.",
+  "tags": [
+   "Kerala",
+   "Bihar",
+   "MissingPerson",
+   "Investigation",
+   "YouthSafety"
+  ]
+ },
+ "ml": {
+  "headline": "കേരള പുരോഹിതന്റെ ശവം ബിഹാറിലെ ഒരു സ്കൂൾ സപെക്റ്റിക് ടാങ്കിൽ കണ്ടെത്തി",
+  "hook": "ഒരു ആഴ്ചയായി കാണാതിരുന്ന പുരോഹിതന്‍ സ്കൂൾ സപെക്റ്റിക് ടാങ്കില്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി.",
+  "what": "ബിഹാറിലെ ജമുയി ജില്ലയില്‍ പോലീസ് ഒരു ആഴ്ച മുമ്പ് കാണാതായ കേരള പുരോഹിതന്റെ ശവം സ്കൂളിന്റെ സപെക്റ്റിക് ടാങ്കില്‍ നിന്ന് പുറത്തെടുത്തു. ശവം കണ്ടെത്തിയ ശേഷം ഫൗൾ‑പ്ലേയും വിദ്യാർത്ഥി തർക്കവും സംബന്ധിച്ച് അന്വേഷണം ആരംഭിച്ചു.",
+  "why": "ഇത്തരത്തിലുള്ള സംഭവങ്ങള്‍ സമൂഹത്തിന്റെ സുരക്ഷാ ആശങ്കകള്‍ ഉയര്‍ത്തുന്നു, നഷ്ടപ്പെട്ടവരുടെ കുടുംബത്തിന് വിവരം ഉടന്‍ അറിയിക്കേണ്ടതിന്റെ പ്രാധാന്യം കാണിക്കുന്നു. യുവാക്കള്‍ ഇത്തരം സാഹചര്യങ്ങളില്‍ അധികാരികളുമായി സഹകരണം പുലര്‍ത്തണം.",
+  "tags": [
+   "കേരളം",
+   "ബിഹാർ",
+   "കാണാതിരിപ്പ്",
+   "അന്വേഷണം",
+   "യുവസുരക്ഷ"
+  ],
+  "say": "ഒരു ആഴ്ചയായി കാണാതിരുന്ന പുരോഹിതന്‍ സ്കൂൾ സപെക്റ്റിക് ടാങ്കില്‍ മരിച്ച നിലയില്‍ കണ്ടെത്തി. ബിഹാറിലെ ജമുയി ജില്ലയില്‍ പോലീസ് ശവം പുറത്തെടുത്തു. ഫൗൾ‑പ്ലേയും വിദ്യാർത്ഥി തർക്കവും സംബന്ധിച്ച് അന്വേഷണം തുടങ്ങി. ഇത്തരം സംഭവങ്ങള്‍ സമൂഹത്തിന്റെ സുരക്ഷാ ആശങ്കകള്‍ ഉയര്‍ത്തുന്നു. നഷ്ടപ്പെട്ടവരുടെ കുടുംബത്തിന് വിവരം ഉടന്‍ അറിയിക്കേണ്ടതിന്റെ പ്രാധാന്യം ഇതില്‍ കാണാം. യുവാക്കള്‍ ഇത്തരം സാഹചര്യങ്ങളില്‍ അധികാരികളുമായി സഹകരണം പുലര്‍ത്തണം.",
+  "ok": true,
+  "tags_en": [
+   "Kerala",
+   "Bihar",
+   "MissingPerson",
+   "Investigation",
+   "YouthSafety"
+  ]
+ },
+ "beats": {
+  "cover": "PRIEST FOUND IN SEWAGE?",
+  "cover_accent": "SEWAGE",
+  "beats": [
+   {
+    "title": "MISSING PRIEST?",
+    "accent": "PRIEST",
+    "query": "priest missing",
+    "en": "A Kerala priest vanished, and nobody could find him.",
+    "ml": "ഒരു കേരള പ്രീസ്റ്റു അപ്രത്യക്ഷമായി, ആരും കണ്ടെത്താൻ കഴിഞ്ഞില്ല."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "septic tank",
+    "en": "His body was later discovered inside a school’s septic tank in Bihar.",
+    "ml": "അവന്റെ ശവം പിന്നീട് ബിഹാറിലെ ഒരു സ്കൂളിന്റെ സപ്റ്റിക് ടാങ്കിൽ കണ്ടെത്തി."
+   },
+   {
+    "title": "SEARCH EFFORTS",
+    "accent": "EFFORTS",
+    "query": "police search",
+    "en": "Police in Jamui district searched villages and the school for days.",
+    "ml": "ജമുയി ജില്ലയിലെ പോലീസ് ഗ്രാമങ്ങളും സ്കൂളും പല ദിവസങ്ങളായി തിരയുകയായിരുന്നു."
+   },
+   {
+    "title": "INVESTIGATION",
+    "accent": "INVESTIGATION",
+    "query": "police investigation",
+    "en": "Investigators are probing possible foul play and a student dispute.",
+    "ml": "അധ്യക്ഷർ സാധ്യതയുള്ള കുറ്റകൃത്യവും ഒരു വിദ്യാർത്ഥി തർക്കവും അന്വേഷിക്കുന്നു."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "teen safety",
+    "en": "It reminds us to report missing people fast and stay alert in remote areas.",
+    "ml": "ഇത് നമ്മെ നഷ്ടപ്പെട്ടവരെ ഉടൻ റിപ്പോർട്ട് ചെയ്യാനും ദൂരപ്രദേശങ്ങളിൽ ജാഗ്രത പാലിക്കാനും ഓർമ്മപ്പെടുത്തുന്നു."
+   }
+  ],
+  "ml_ok": true
+ }
+}

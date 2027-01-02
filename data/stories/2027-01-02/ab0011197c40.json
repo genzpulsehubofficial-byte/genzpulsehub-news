@@ -1,0 +1,92 @@
+{
+ "id": "ab0011197c40",
+ "created": "2027-01-02T22:05:46+05:30",
+ "category": "tech",
+ "region": "in",
+ "breaking": false,
+ "source": "Gadgets360",
+ "source_url": "https://www.gadgets360.com/cryptocurrency/features/crypto-trading-fees-vs-withdrawal-fees-vs-network-fees-crypto-explainers-12503020",
+ "source_count": 1,
+ "provider": "cloudflare",
+ "en": {
+  "headline": "Crypto Fees Explained",
+  "hook": "Did you know crypto fees aren't just one type?",
+  "what": "There are different types of fees associated with crypto trading, including trading fees, withdrawal fees, and network fees. Exchange withdrawal charges may not be the same as the actual fees for processing transactions on the blockchain.",
+  "why": "Understanding these fees is important for young Indians who want to get into crypto trading. It can help them make informed decisions about their transactions.",
+  "tags": [
+   "crypto",
+   "blockchain",
+   "trading",
+   "fees"
+  ]
+ },
+ "ml": {
+  "headline": "ക്രിപ്റ്റോ ഫീസുകൾ വിശദീകരിച്ചിരിക്കുന്നു",
+  "hook": "ക്രിപ്റ്റോ ഫീസുകൾ ഒരു തരമല്ലെന്ന് അറിഞ്ഞിരുന്നോ?",
+  "what": "ക്രിപ്റ്റോ വ്യാപാരത്തിലുള്ള വ്യത്യസ്ത തരം ഫീസുകൾ ഉണ്ട്. ട്രേഡിംഗ് ഫീസ്, നിരോധിത ഫീസ്, നെറ്റ്വർക്ക് ഫീസ് എന്നിവ ഉൾപ്പെടെ. എക്സ്ചേഞ്ച് നിരോധിത ചാർജുകൾ, ബ്ലോക്ക്‌ചെയിനിൽ ഇടപാടുകൾ പ്രോസസ്സ് ചെയ്യുന്നതിനുള്ള യഥാർത്ഥ ഫീസുകൾക്ക് വ്യത്യസ്തമായിരിക്കാം.",
+  "why": "ക്രിപ്റ്റോ വ്യാപാരത്തിൽ ഇറങ്ങാനുള്ള ആഗ്രഹമുള്ള യുവ ഇന്ത്യാക്കാർക്ക്, ഈ ഫീസുകൾ മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്. അവരുടെ ഇടപാടുകൾക്ക് അവർക്ക് അറിവുള്ള തീരുമാനങ്ങൾ എടുക്കാൻ ഇത് സഹായിക്കും.",
+  "tags": [
+   "ക്രിപ്റ്റോ",
+   "ബ്ലോക്ക്‌ചെയിൻ",
+   "ട്രേഡിംഗ്",
+   "ഫീസ്"
+  ],
+  "say": "ക്രിപ്റ്റോ ഫീസുകൾ ഒരു തരമല്ല. ക്രിപ്റ്റോ വ്യാപാരത്തിലുള്ള വ്യത്യസ്ത തരം ഫീസുകൾ, ട്രേഡിംഗ് ഫീസ്, നിരോധിത ഫീസ്, നെറ്റ്വർക്ക് ഫീസ് എന്നിവ ഉൾപ്പെടെ. എക്സ്ചേഞ്ച് നിരോധിത ചാർജുകൾ, ബ്ലോക്ക്‌ചെയിനിൽ ഇടപാടുകൾ പ്രോസസ്സ് ചെയ്യുന്നതിനുള്ള യഥാർത്ഥ ഫീസുകൾക്ക് വ്യത്യസ്തമായിരിക്കാം. ക്രിപ്റ്റോ വ്യാപാരത്തിൽ ഇറങ്ങാനുള്ള ആഗ്രഹമുള്ള യുവ ഇന്ത്യാക്കാർക്ക്, ഈ ഫീസുകൾ മനസ്സിലാക്കുന്നത് പ്രധാനമാണ്. അവരുടെ ഇടപാടുകൾക്ക് അറിവുള്ള തീരുമാനങ്ങൾ എടുക്കാൻ ഇത് സഹായിക്കും.",
+  "ok": true,
+  "tags_en": [
+   "crypto",
+   "blockchain",
+   "trading",
+   "fees"
+  ]
+ },
+ "beats": {
+  "cover": "CRYPTO FEES EXPLAINED",
+  "cover_accent": "CRYPTO",
+  "beats": [
+   {
+    "title": "CRYPTO FEES SURPRISE",
+    "accent": "SURPRISE",
+    "query": "crypto trading screen",
+    "en": "Did you know crypto fees aren't just one type? It's more complex than you think.",
+    "ml": "Crypto fees 1 type alla, enikku thonnilla, complex aayi kanum."
+   },
+   {
+    "title": "BUT ACTUALLY...",
+    "accent": "ACTUALLY",
+    "query": "blockchain animation",
+    "en": "But actually, there are different types of fees associated with crypto trading.",
+    "ml": "Pakshe, crypto trading ile ulla fees ine types undu."
+   },
+   {
+    "title": "TYPES OF FEES",
+    "accent": "FEES",
+    "query": "fee comparison chart",
+    "en": "These include trading fees, withdrawal fees, and network fees.",
+    "ml": "Athil trading fees, withdrawal fees, network fees enne undu."
+   },
+   {
+    "title": "EXCHANGE FEES",
+    "accent": "FEES",
+    "query": "exchange website screenshot",
+    "en": "Exchange withdrawal charges may not be the same as the actual fees for processing transactions on the blockchain.",
+    "ml": "Exchange ile ulla withdrawal charges, blockchain ile ulla actual fees ine samanam alla."
+   },
+   {
+    "title": "WHY IT MATTERS",
+    "accent": "MATTERS",
+    "query": "students discussing crypto",
+    "en": "Understanding these fees is important for young Indians who want to get into crypto trading.",
+    "ml": "Crypto trading ile ulla fees ine samajikkuva, young Indians ine important aanu."
+   },
+   {
+    "title": "INFORMED DECISIONS",
+    "accent": "DECISIONS",
+    "query": "person using iPhone with crypto app",
+    "en": "It can help them make informed decisions about their transactions.",
+    "ml": "Avare ulla transactions ine kurichu neriduna, informed decisions edukkum."
+   }
+  ],
+  "ml_ok": false
+ }
+}
